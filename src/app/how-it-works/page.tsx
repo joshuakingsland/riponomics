@@ -4,7 +4,8 @@ import { useEffect, useState } from "react";
 import { ArrowLeft } from "lucide-react";
 import { AdSlot, Badge } from "../../Common";
 import { BoxSelect, readChoice, saveChoice } from "../../BoxSelector";
-import { catalog, defaultBox, demoBox } from "../../boxes";
+import { catalog, defaultBox, demoBox, provenanceLabels } from "../../boxes";
+import { plural } from "../../stats";
 import { baseSubset } from "../../boxes/ratedPool";
 export default function Guide() {
   const [box, select] = useState(defaultBox);
@@ -15,7 +16,7 @@ export default function Guide() {
     if (!saved.demo) queueMicrotask(() => select(saved));
   }, []);
   const { notes } = box,
-    { rates } = box.odds;
+    { rates, guarantees = [], provenance } = box.odds;
   const base = box.knownCards.filter((c) => c.parallel === "Base");
   const search = query.toLowerCase().trim().replace(/^#/, "");
   const entries = base.filter((c) =>
@@ -47,7 +48,8 @@ export default function Guide() {
         )}
         <h2>{box.setName}</h2>
         <b>
-          Estimated pulls · {box.region} {box.format} · {box.model.sku}
+          Estimated pulls · {[box.region, box.format].filter(Boolean).join(" ")}{" "}
+          · {box.model.sku}
         </b>
         <p>
           Source review {box.reviewed} · {box.version}. Each link below points
@@ -59,15 +61,33 @@ export default function Guide() {
           <p key={text}>{text}</p>
         ))}
         <p>
-          Purchase prices start from a dated retail listing. Enter your own
-          cost. No sold card prices are supplied. Imported prices apply only to
+          Purchase prices start from a dated retail price. Enter your own cost.
+          No sold card prices are supplied. Imported prices apply only to
           matching pulls. Complete product ROI and break-even projections remain
           unavailable.
         </p>
+        {provenance && <p>Odds basis: {provenanceLabels[provenance]}.</p>}
+        {!!guarantees.length && (
+          <details open>
+            <summary>Advertised box contents</summary>
+            {guarantees.map((g) => (
+              <div className="item" key={g.slot}>
+                <div>
+                  <b>{g.slot}</b>
+                  <p>Mean per regular pack {g.meanPerPack}</p>
+                </div>
+                <b>
+                  {g.count} per box{g.basis === "average" && " on average"}
+                </b>
+              </div>
+            ))}
+          </details>
+        )}
         {!!rates.length && (
           <details>
             <summary>
-              Published {box.shortFormat} ratios · {rates.length} groups
+              Published {box.shortFormat} ratios ·{" "}
+              {plural(rates.length, "group")}
             </summary>
             {rates.map((r) => (
               <div className="item" key={r.name}>
@@ -92,9 +112,11 @@ export default function Guide() {
         <h3>Sources</h3>
         {box.sources.map((s) => (
           <article key={s.id}>
-            <a href={s.url}>{s.location}</a>
+            <a href={s.url}>
+              {[s.title, s.location].filter(Boolean).join(" · ")}
+            </a>
             <p>
-              {s.fact}
+              {s.fact.replace(/\.?$/, ".")}
               {s.denominator && " Basis: " + s.denominator + "."}
             </p>
           </article>
@@ -111,38 +133,43 @@ export default function Guide() {
             <p>{notes.openQuestions}</p>
           </>
         )}
-        <h3>
-          Base checklist · {entries.length} of {base.length}
-        </h3>
-        <p>
-          Card numbers and subjects from the published checklist. Multiple names
-          can appear on one card. No artwork or resale prices included.
-        </p>
-        <label>
-          Search by number or name
-          <span className="field">
-            <input
-              type="search"
-              value={query}
-              onChange={(e) => set(e.target.value)}
-            />
-          </span>
-        </label>
-        <div className="checklist" tabIndex={0}>
-          {entries.map((c) => (
-            <div className="item" key={c.id}>
-              <b>#{c.number}</b>{" "}
-              <div>
-                {c.player}
-                <p>
-                  {c.team}
-                  {c.subset !== baseSubset && " · " + c.subset}
-                </p>
-              </div>
+        {!box.genericCards && (
+          <>
+            <h3>
+              Base checklist · {entries.length} of {base.length}
+            </h3>
+            <p>
+              Card numbers and subjects from the published checklist. Multiple
+              names can appear on one card. No artwork or resale prices
+              included.
+            </p>
+            <label>
+              Search by number or name
+              <span className="field">
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(e) => set(e.target.value)}
+                />
+              </span>
+            </label>
+            <div className="checklist" tabIndex={0}>
+              {entries.map((c) => (
+                <div className="item" key={c.id}>
+                  <b>#{c.number}</b>{" "}
+                  <div>
+                    {c.player}
+                    <p>
+                      {c.team}
+                      {c.subset !== baseSubset && " · " + c.subset}
+                    </p>
+                  </div>
+                </div>
+              ))}
+              {!entries.length && "No matches"}
             </div>
-          ))}
-          {!entries.length && "No matches"}
-        </div>
+          </>
+        )}
       </section>
       <section className="panel">
         <Badge />

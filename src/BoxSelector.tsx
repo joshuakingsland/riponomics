@@ -39,6 +39,17 @@ export function bonusNotes({ model, unmodeledBonusPacks }: Box) {
     ),
   ];
 }
+/** Retailer and date of the starting price, linked when a listing is known. */
+function Listing({ market }: { market: NonNullable<Box["marketPrice"]> }) {
+  const text = [market.retailer, date(market.date)].filter(Boolean).join(" · ");
+  return market.url ? (
+    <a href={market.url} title={market.note}>
+      {text}
+    </a>
+  ) : (
+    <small title={market.note}>{text}</small>
+  );
+}
 const date = (iso: string) =>
   new Date(iso).toLocaleDateString("en-US", {
     dateStyle: "medium",
@@ -130,9 +141,7 @@ export function BoxSelector({
           <strong>
             {usd(box.startingPrices.box)}
             {market ? (
-              <a href={market.url} title={market.note}>
-                {date(market.date)}
-              </a>
+              <Listing market={market} />
             ) : (
               <small>example price</small>
             )}
@@ -161,10 +170,11 @@ export function BoxSelector({
           {market ? (
             <p>
               The box price starts at {usd(box.startingPrices.box)}, based on{" "}
-              <a href={market.url}>a listing</a> seen {date(market.date)}.{" "}
-              {market.note} The pack price starts at an even share of the box.
-              Enter your own purchase cost. Resale values are unknown unless you
-              supply them.
+              {market.url ? <a href={market.url}>a listing</a> : "a price"}
+              {market.retailer && " from " + market.retailer} seen{" "}
+              {date(market.date)}. {market.note} The pack price starts at an
+              even share of the box. Enter your own purchase cost. Resale values
+              are unknown unless you supply them.
             </p>
           ) : (
             <p>

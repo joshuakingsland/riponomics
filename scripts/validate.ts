@@ -42,7 +42,7 @@ for (const row of real.rates) {
 // defineBox() already rejected malformed boxes while the catalog loaded. These
 // checks cover the files around each box and agreement between its parts.
 const today = new Date().toISOString().slice(0, 10);
-const shared = ["catalog", "index", "ratedPool", "types"];
+const shared = ["catalog", "datasetBox", "index", "ratedPool", "types"];
 assert.deepEqual(
   readdirSync("src/boxes")
     .map((f) => f.replace(/\.ts$/, ""))

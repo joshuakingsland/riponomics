@@ -12,7 +12,14 @@ import {
   plural,
   type BonusStats,
 } from "./stats";
-import { bonusPerBox, catalog, unresolved, type Card } from "./boxes";
+import {
+  bonusPerBox,
+  cardTeam,
+  cardTitle,
+  catalog,
+  unresolved,
+  type Card,
+} from "./boxes";
 import { demo, product, type Model } from "./model";
 export function describe(
   unit: string,
@@ -124,7 +131,8 @@ export function BonusBreakdown({
 }
 export function resultText(o: Opening) {
   const r = o.result,
-    { model, demo: fictional } = catalog.bySku(o.sku),
+    box = catalog.bySku(o.sku),
+    { model, demo: fictional } = box,
     bonus = bonusText(bonusStats([o])),
     bonusLine = bonus && "\n" + bonus;
   if (!fictional) {
@@ -134,7 +142,7 @@ export function resultText(o: Opening) {
       .map((c) =>
         c.parallel === unresolved
           ? unresolved
-          : "#" + c.number + " " + c.player + " · " + c.parallel,
+          : cardTitle(box, c) + " · " + c.parallel,
       );
     return (
       describe(o.unit, o.costs, snapshot(o.prices), model) +
@@ -191,19 +199,25 @@ export function Score({
   const box = catalog.bySku(model.sku),
     real = !box.demo;
   const bonusCount = bonusPerBox(model);
-  const groups: Record<string, number> = { Insert: 0, Parallel: 0, Hit: 0 };
+  const groups: Record<string, number> = {
+    Insert: 0,
+    Parallel: 0,
+    Hit: 0,
+    Other: 0,
+  };
   if (real)
     for (const o of history)
       for (const c of o.packs.flat()) {
-        const group = box.rateIndex.get(c.parallel)?.group;
+        const group = box.groupOf(c.parallel);
         if (group) groups[group]++;
-        else if (c.parallel === unresolved) groups.Hit++;
       }
   const metrics = real
     ? [
         ["Spent", usd(r.spend)],
         ["Cards", r.count],
-        ["Inserts", groups.Insert],
+        box.genericCards
+          ? ["Inserts / other", groups.Insert + groups.Other]
+          : ["Inserts", groups.Insert],
         ["Parallels", groups.Parallel],
         ["Auto / relic", groups.Hit],
         ["Unpriced", r.missing],
@@ -345,7 +359,9 @@ export function OpeningResult({
                   </small>
                   <b>{c.player}</b>
                   <span>
-                    {c.team} · #{c.number}
+                    {box.genericCards
+                      ? "Generic slot"
+                      : c.team + " · #" + c.number}
                   </span>
                 </button>
               ))}
@@ -375,10 +391,11 @@ export function OpeningResult({
             <PlayerCard box={box} card={view} />
           </div>
           <h3>
-            #{view.number} · {view.player}
+            {!box.genericCards && "#" + view.number + " · "}
+            {view.player}
           </h3>
           <p>
-            {view.team} · {view.parallel}
+            {[cardTeam(box, view), view.parallel].filter(Boolean).join(" · ")}
           </p>
           {box.rateIndex.has(view.parallel) && (
             <p>
@@ -386,7 +403,10 @@ export function OpeningResult({
               {box.rateIndex
                 .get(view.parallel)!
                 .denominator.toLocaleString("en-US")}{" "}
-              packs. Individual cards are sampled uniformly in this estimate.
+              packs.{" "}
+              {box.genericCards
+                ? "This slot stands for the whole group. No player or card number is implied."
+                : "Individual cards are sampled uniformly in this estimate."}
             </p>
           )}
         </Modal>
@@ -417,7 +437,7 @@ export function OpeningResult({
                   <div>
                     {real ? (
                       <button className="inspect" onClick={() => inspect(c)}>
-                        #{c.number} {c.player} · {c.parallel}
+                        {cardTitle(box, c)} · {c.parallel}
                       </button>
                     ) : (
                       <b>
@@ -425,7 +445,7 @@ export function OpeningResult({
                       </b>
                     )}
                     <p>
-                      {real && c.team + " · "}
+                      {real && !box.genericCards && c.team + " · "}
                       {price
                         ? [
                             price.source,

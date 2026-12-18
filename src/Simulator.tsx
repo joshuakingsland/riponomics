@@ -443,11 +443,12 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
         <div className="coverage">
           {box.notes.coverage}.{" "}
           <a href="/how-it-works#box">
-            Explore checklist and sources <MoveRight />
+            Explore {box.genericCards ? "odds" : "checklist"} and sources{" "}
+            <MoveRight />
           </a>
         </div>
       )}
-      {isReal && <ArtworkCoverage box={box} />}
+      {isReal && !box.genericCards && <ArtworkCoverage box={box} />}
       <AdSlot />
       <div className="dataFoot">
         <button onClick={() => show("Price data")}>

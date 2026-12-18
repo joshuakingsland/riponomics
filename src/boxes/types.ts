@@ -202,6 +202,17 @@ const sport = z.enum([
 ]);
 export type Sport = z.infer<typeof sport>;
 
+/** How a variant is counted. "Other" makes no claim about the kind of card. */
+const variantGroup = z.enum(["Parallel", "Insert", "Hit", "Other"]);
+export type VariantGroup = z.infer<typeof variantGroup>;
+/** Where a box's odds come from. */
+export const provenanceLabels = {
+  "official-odds-sheet": "Official odds sheet",
+  "mixed-official-and-guarantee":
+    "Selected published pack odds plus box contents",
+  "box-guarantee-derived": "Box contents only, no published pack odds verified",
+} as const;
+
 const https = z.url({ protocol: /^https$/ });
 /** US dollars with at most two decimals, within the range of the price input. */
 const usd = z
@@ -214,7 +225,7 @@ const usd = z
 const rate = z.strictObject({
   /** Variant name. Must equal `parallel` on the cards it covers. */
   name: str,
-  group: z.enum(["Parallel", "Insert", "Hit"]),
+  group: variantGroup,
   /** N in the published 1:N packs. */
   denominator: z.number().min(1),
   /** Checklist section, used by ratedPool(). */
@@ -225,6 +236,31 @@ const rate = z.strictObject({
   checklistPage: z.int().positive().optional(),
 });
 export type Rate = z.infer<typeof rate>;
+/** Advertised contents of one box, exact ("box") or on average ("average"). */
+const boxGuarantee = z.strictObject({
+  slot: str,
+  count: z.int().positive(),
+  basis: z.enum(["box", "average"]),
+  /** Share of a regular pack, such as "1/20". */
+  meanPerPack: z.string().regex(/^\d+\/\d+$/),
+});
+export const oddsEvidence = {
+  provenance: z.enum([
+    "official-odds-sheet",
+    "mixed-official-and-guarantee",
+    "box-guarantee-derived",
+  ]),
+  guarantees: z.array(boxGuarantee),
+};
+/** One piece of evidence behind a box. */
+export const sourceSchema = z.strictObject({
+  id: str,
+  title: str.optional(),
+  url: https.optional(),
+  location: str,
+  denominator: str.optional(),
+  fact: str,
+});
 const artworkSample = z.strictObject({
   /** Card ID, also the file name. */
   id: str,
@@ -248,16 +284,21 @@ const boxSchema = z.strictObject({
   format: str,
   region: str.optional(),
   sku: str.optional(),
-  setId: z.string().regex(/^[A-Za-z0-9]+$/),
+  setId: z.string().regex(/^[A-Za-z0-9]+(-[A-Za-z0-9]+)*$/),
   version: str,
   demo: z.boolean().optional(),
   marketPrice: z
     .strictObject({
       amount: usd.positive(),
       currency: z.literal("USD"),
-      url: https,
+      /** Who asked this price. Needed when there is no listing URL. */
+      retailer: str.optional(),
+      url: https.optional(),
       date: z.iso.date(),
       note: str.optional(),
+    })
+    .refine((p) => p.url || p.retailer, {
+      message: "marketPrice needs a url or a retailer",
     })
     .optional(),
   defaultPrices: z
@@ -283,8 +324,17 @@ const boxSchema = z.strictObject({
     uniqueBase: z.boolean().optional(),
     plainBonus: plainBonus.optional(),
   }),
-  odds: z.strictObject({ slots, rates: z.array(rate) }),
+  odds: z.strictObject({
+    slots,
+    rates: z.array(rate),
+    /** Groups of variants that have no published rate. */
+    groups: z.record(str, variantGroup).optional(),
+    provenance: oddsEvidence.provenance.optional(),
+    guarantees: oddsEvidence.guarantees.optional(),
+  }),
   cardPool: cards,
+  /** The pool has one generic card per variant instead of a checklist. */
+  genericCards: z.boolean().optional(),
   artwork: z.strictObject({
     path: z
       .string()
@@ -297,19 +347,9 @@ const boxSchema = z.strictObject({
   }),
   priceTemplateUrl: z
     .string()
-    .regex(/^\/[\w.-]+\.csv$/)
+    .regex(/^\/([\w-]+\/)*[\w.-]+\.csv$/)
     .optional(),
-  sources: z
-    .array(
-      z.strictObject({
-        id: str,
-        url: https.optional(),
-        location: str,
-        denominator: str.optional(),
-        fact: str,
-      }),
-    )
-    .min(1),
+  sources: z.array(sourceSchema).min(1),
   modelSource: str.optional(),
   reviewed: z.iso.date(),
   featuredPlayer: str.optional(),
@@ -381,6 +421,18 @@ function build(d: z.output<typeof boxSchema>) {
   for (const name of rateIndex.keys())
     if (name === "Base" || !variants.has(name))
       throw Error("Rate without cards: " + name);
+  const groups = new Map<string, VariantGroup>([
+    [unresolved, "Hit"],
+    ...d.odds.rates.map((r) => [r.name, r.group] as const),
+  ]);
+  for (const [name, group] of Object.entries(d.odds.groups ?? {})) {
+    if (name === "Base" || !variants.has(name) || rateIndex.has(name))
+      throw Error("Invalid group for " + name);
+    groups.set(name, group);
+  }
+  const genericCards = d.genericCards ?? false;
+  if (genericCards && variants.size !== model.cards.length)
+    throw Error("genericCards needs exactly one card per variant");
   const knownCards = model.cards.filter((c) => c.parallel !== unresolved);
   if (
     d.featuredPlayer &&
@@ -402,6 +454,9 @@ function build(d: z.output<typeof boxSchema>) {
     model,
     knownCards,
     rateIndex,
+    genericCards,
+    /** Group of a variant, or undefined for base cards. */
+    groupOf: (variant: string) => groups.get(variant),
     unmodeledBonusPacks: unmodeled,
     /** Starting purchase prices in cents. A pack defaults to its box share. */
     startingPrices: {
@@ -442,5 +497,11 @@ function build(d: z.output<typeof boxSchema>) {
 }
 export type Box = ReturnType<typeof build>;
 
+/** "#12 Player", or only the name for generic cards, which have no number. */
+export const cardTitle = (box: Pick<Box, "genericCards">, c: Card) =>
+  (box.genericCards ? "" : "#" + c.number + " ") + c.player;
+/** Team, or an empty string for generic cards. */
+export const cardTeam = (box: Pick<Box, "genericCards">, c: Card) =>
+  box.genericCards ? "" : c.team;
 /** Bonus packs opened with every box. */
 export const bonusPerBox = (m: Model) => boxLayout(m).length - m.packs;

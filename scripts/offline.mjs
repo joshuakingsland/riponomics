@@ -18,7 +18,8 @@ const worker = (
 ).outputFiles[0].text;
 // Price templates are downloads in the app, so embed every one of them.
 const downloads = Object.fromEntries(
-  readdirSync("public")
+  readdirSync("public", { recursive: true })
+    .map((f) => f.replaceAll("\\", "/"))
     .filter((f) => f.endsWith(".csv"))
     .map((f) => ["/" + f, read("public/" + f, "utf8")]),
 );

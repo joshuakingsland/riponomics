@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ChartColumn, Crosshair, Share2 } from "lucide-react";
-import { bonusPerBox, type Box, type Model } from "./boxes";
+import { bonusPerBox, cardTitle, type Box, type Model } from "./boxes";
 import { type Costs, type Prices, total, cents } from "./pricing";
 import {
   bonusText,
@@ -302,11 +302,17 @@ export function Chase({ prices, costs, share, box }: Inputs) {
   const { model, knownCards: cards, rateIndex } = box;
   const real = !box.demo;
   const { chance } = useMemo(() => engine(model), [model]);
-  const [kind, setKind] = useState<Kind>(real ? "Player" : "Exact card");
+  // Generic cards have no players or numbers to look for, only variants.
+  const generic = box.genericCards;
+  const [kind, setKind] = useState<Kind>(
+    generic ? "Parallel" : real ? "Player" : "Exact card",
+  );
   const [target, choose] = useState(
-    real
-      ? (box.featuredPlayer ?? cards[0].player.split(" / ")[0])
-      : cards[2].id,
+    generic
+      ? cards.find((c) => c.parallel !== "Base")!.parallel
+      : real
+        ? (box.featuredPlayer ?? cards[0].player.split(" / ")[0])
+        : cards[2].id,
   );
   const [qty, count] = useState("10");
   const [manual, price] = useState<string | null>(null);
@@ -336,7 +342,7 @@ export function Chase({ prices, costs, share, box }: Inputs) {
   const byId = new Map(cards.map((c) => [c.id, c]));
   const name = (id: string) => {
     const c = byId.get(id);
-    return c ? "#" + c.number + " " + c.player + " · " + c.parallel : id;
+    return c ? cardTitle(box, c) + " · " + c.parallel : id;
   };
   const normalize = (s: string) =>
     s
@@ -395,19 +401,23 @@ export function Chase({ prices, costs, share, box }: Inputs) {
             price(null);
           }}
         >
-          {Object.keys(choices).map((k) => (
+          {(generic ? ["Parallel"] : Object.keys(choices)).map((k) => (
             <option key={k} value={k}>
-              {real && k === "Parallel" ? "Parallel or insert" : k}
+              {generic
+                ? "Card type"
+                : real && k === "Parallel"
+                  ? "Parallel or insert"
+                  : k}
             </option>
           ))}
         </Select>
         {real && (
           <label>
-            Find {kind.toLowerCase()}
+            Find {generic ? "card type" : kind.toLowerCase()}
             <span className="field">
               <input
                 type="search"
-                placeholder="Name or number"
+                placeholder={generic ? "Name" : "Name or number"}
                 value={filter}
                 onChange={(e) => {
                   const text = e.target.value;
@@ -498,7 +508,9 @@ export function Chase({ prices, costs, share, box }: Inputs) {
         <p>
           {qty} boxes cost {usd(n * total(costs))}.{" "}
           {real
-            ? "Estimated odds assume independent boxes, equal weights within each checklist and the modeled slots only. " +
+            ? "Estimated odds assume independent boxes" +
+              (generic ? "" : ", equal weights within each checklist") +
+              " and the modeled slots only. " +
               box.notes.excluded
             : "Exact model odds assume independent boxes."}{" "}
           Expected spend is an average, never a guarantee.

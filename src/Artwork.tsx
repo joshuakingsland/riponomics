@@ -1,5 +1,5 @@
 import { type CSSProperties, useMemo, useState } from "react";
-import { unresolved, type Box, type Card, type Sport } from "./boxes";
+import { cardTeam, unresolved, type Box, type Card, type Sport } from "./boxes";
 import {
   type Artwork,
   type Finish,
@@ -316,7 +316,7 @@ export function PlayerCard({ box, card }: { box: Box; card: Card }) {
 function OriginalCard({ box, card }: { box: Box; card: Card }) {
   if (!box.demo) {
     const multi = card.player.includes(" / ");
-    const category = box.rateIndex.get(card.parallel)?.group || "Base";
+    const category = box.groupOf(card.parallel) ?? "Base";
     const words = card.player.split(" ");
     const size = multi
       ? 9
@@ -336,7 +336,8 @@ function OriginalCard({ box, card }: { box: Box; card: Card }) {
       >
         <div>
           <header>
-            #{card.number} <span>{box.artwork.cardLabel}</span>
+            {box.genericCards ? box.brand : "#" + card.number}{" "}
+            <span>{box.artwork.cardLabel}</span>
           </header>
           <strong style={{ fontSize: size + "cqw" }}>
             {multi
@@ -345,7 +346,9 @@ function OriginalCard({ box, card }: { box: Box; card: Card }) {
                   .map((name) => <span key={name}>{name}</span>)
               : words.map((word, i) => <span key={i}>{word}</span>)}
           </strong>
-          <p style={{ fontSize: multi ? "5.7cqw" : "7.7cqw" }}>{card.team}</p>
+          <p style={{ fontSize: multi ? "5.7cqw" : "7.7cqw" }}>
+            {cardTeam(box, card)}
+          </p>
           <b>
             {card.parallel === unresolved ? "Unresolved hit" : card.parallel}
           </b>
