@@ -4,7 +4,7 @@ import { Modal } from "./Common";
 import { Activity, Gift, RotateCcw, Share2, Star } from "lucide-react";
 import { type Session, totals, type Opening } from "./session";
 import { usd, pct } from "./Common";
-import { roi, flags } from "./pricing";
+import { roi, flags, type Quote } from "./pricing";
 import {
   bonusStats,
   bonusText,
@@ -18,9 +18,75 @@ import {
   cardTitle,
   catalog,
   unresolved,
+  type Box,
   type Card,
 } from "./boxes";
 import { demo, product, type Model } from "./model";
+
+export type RankedPull = {
+  card: Card;
+  price: Quote | undefined;
+  cents: number;
+  packIndex: number;
+  cardIndex: number;
+  sourceLabel: string;
+  isBonus: boolean;
+};
+
+const groupRank: Record<string, number> = {
+  Hit: 4,
+  Parallel: 3,
+  Insert: 2,
+  Other: 1,
+  Base: 0,
+};
+
+/**
+ * Flatten an opening's packs and sort all cards highest-to-lowest by market
+ * value, with deterministic tie-breaking (rarity group, player, card number,
+ * then original draw order). Unpriced cards always sort after priced cards.
+ */
+export function sortOpeningCards(
+  o: Pick<Opening, "packs" | "prices" | "sources" | "sku">,
+  box: Pick<Box, "groupOf"> = catalog.bySku(o.sku),
+): RankedPull[] {
+  const flat: RankedPull[] = [];
+  o.packs.forEach((pack, packIndex) => {
+    const src = o.sources[packIndex];
+    const isBonus = src?.kind === "bonus";
+    const sourceLabel = src?.label || (isBonus ? "Bonus pack" : "Pack " + (packIndex + 1));
+    pack.forEach((card, cardIndex) => {
+      const price = o.prices[card.id];
+      flat.push({
+        card,
+        price,
+        cents: price ? price.cents : -1,
+        packIndex,
+        cardIndex,
+        sourceLabel,
+        isBonus,
+      });
+    });
+  });
+
+  flat.sort((a, b) => {
+    if (b.cents !== a.cents) return b.cents - a.cents;
+    const ga = groupRank[box.groupOf(a.card.parallel) ?? "Base"] ?? 0;
+    const gb = groupRank[box.groupOf(b.card.parallel) ?? "Base"] ?? 0;
+    if (gb !== ga) return gb - ga;
+    const byPlayer = a.card.player.localeCompare(b.card.player);
+    if (byPlayer !== 0) return byPlayer;
+    const byNumber = a.card.number.localeCompare(b.card.number, undefined, {
+      numeric: true,
+    });
+    if (byNumber !== 0) return byNumber;
+    if (a.packIndex !== b.packIndex) return a.packIndex - b.packIndex;
+    return a.cardIndex - b.cardIndex;
+  });
+
+  return flat;
+}
+
 export function describe(
   unit: string,
   costs: Opening["costs"],
@@ -136,13 +202,15 @@ export function resultText(o: Opening) {
     bonus = bonusText(bonusStats([o])),
     bonusLine = bonus && "\n" + bonus;
   if (!fictional) {
-    const pulls = o.packs
-      .flat()
-      .filter((c) => c.parallel !== "Base")
-      .map((c) =>
-        c.parallel === unresolved
+    const pulls = sortOpeningCards(o, box)
+      .filter((p) => p.card.parallel !== "Base")
+      .map((p) =>
+        p.card.parallel === unresolved
           ? unresolved
-          : cardTitle(box, c) + " · " + c.parallel,
+          : cardTitle(box, p.card) +
+            " · " +
+            p.card.parallel +
+            (p.price ? " (" + usd(p.price.cents) + ")" : ""),
       );
     return (
       describe(o.unit, o.costs, snapshot(o.prices), model) +
@@ -152,6 +220,9 @@ export function resultText(o: Opening) {
       r.count +
       " cards • cost " +
       usd(r.spend) +
+      (r.missing < r.count
+        ? " • est. value " + usd(r.gross) + " • net " + usd(r.net)
+        : "") +
       " • " +
       r.missing +
       " unpriced.\n" +
@@ -199,40 +270,30 @@ export function Score({
   const box = catalog.bySku(model.sku),
     real = !box.demo;
   const bonusCount = bonusPerBox(model);
-  const groups: Record<string, number> = {
-    Insert: 0,
-    Parallel: 0,
-    Hit: 0,
-    Other: 0,
-  };
-  if (real)
-    for (const o of history)
-      for (const c of o.packs.flat()) {
-        const group = box.groupOf(c.parallel);
-        if (group) groups[group]++;
-      }
-  const metrics = real
-    ? [
-        ["Spent", usd(r.spend)],
-        ["Cards", r.count],
-        box.genericCards
-          ? ["Inserts / other", groups.Insert + groups.Other]
-          : ["Inserts", groups.Insert],
-        ["Parallels", groups.Parallel],
-        ["Auto / relic", groups.Hit],
-        ["Unpriced", r.missing],
-      ]
-    : [
-        ["Spent", usd(r.spend)],
-        ["Gross value", usd(r.gross)],
-        ["Net proceeds", usd(r.net)],
-        [
-          "Profit / loss",
-          r.missing ? "Unknown" : (gain > 0 ? "+" : "") + usd(gain),
-        ],
-        ["Biggest hit", r.best ? usd(r.highest) : "—"],
-        ["Unpriced", r.missing],
-      ];
+  const hasPrices = r.count === 0 || r.missing < r.count;
+  const metrics =
+    real && !hasPrices
+      ? [
+          ["Spent", usd(r.spend)],
+          ["Cards", r.count],
+          ["Gross value", "—"],
+          ["Net proceeds", "—"],
+          ["Profit / loss", "Unknown"],
+          ["Unpriced", r.missing],
+        ]
+      : [
+          ["Spent", usd(r.spend)],
+          ["Gross value", usd(r.gross)],
+          ["Net proceeds", usd(r.net)],
+          [
+            "Profit / loss",
+            r.missing
+              ? "Unknown"
+              : (gain > 0 ? "+" : "") + usd(gain),
+          ],
+          ["Biggest hit", r.best ? usd(r.highest) : "—"],
+          ["Unpriced", r.missing],
+        ];
   return (
     <section className="score" aria-label="Your session">
       <div className="line">
@@ -275,15 +336,17 @@ export function Score({
       {!!r.count && (
         <p>
           {r.count - r.missing} of {r.count} priced{" "}
-          {real
-            ? r.count === r.missing
-              ? "· No resale estimates"
-              : "· Known gross " + usd(r.gross) + " · Partial net " + usd(r.net)
-            : r.missing
-              ? "· Partial gross and net only. Unpriced cards are kept."
-              : ""}{" "}
+          {r.missing
+            ? "· Partial gross and net only. Unpriced cards are kept."
+            : ""}{" "}
           {r.best &&
-            " · Best priced card: " + r.best.player + " " + r.best.parallel}
+            " · Best priced card: " +
+              r.best.player +
+              " " +
+              r.best.parallel +
+              " (" +
+              usd(r.highest) +
+              ")"}
         </p>
       )}
     </section>
@@ -301,10 +364,14 @@ export function OpeningResult({
   const [view, inspect] = useState<Card | null>(null);
   const box = catalog.bySku(o.sku),
     real = !box.demo,
-    noPrices = real && o.result.count === o.result.missing;
+    noPrices = o.result.count === o.result.missing;
   const r = o.result,
     ratio = roi(r.net - r.spend, r.spend),
     bonus = bonusStats([o]);
+  const ranked = sortOpeningCards(o, box);
+  const gridCards = ranked.slice(0, o.unit === "box" ? 10 : 12);
+  const nonBase = ranked.filter((p) => p.card.parallel !== "Base");
+  const profit = r.profit;
   return (
     <section className="panel latest">
       <div className="line">
@@ -325,50 +392,94 @@ export function OpeningResult({
       </p>
       <div className="metrics">
         {[
-          ["Total cost", usd(r.spend)],
-          ["Gross value", noPrices ? "—" : usd(r.gross)],
-          ["Net proceeds", noPrices ? "—" : usd(r.net)],
+          ["Total cost", usd(r.spend), ""],
+          ["Gross value", noPrices ? "—" : usd(r.gross), ""],
+          ["Net proceeds", noPrices ? "—" : usd(r.net), ""],
           [
             "Profit / loss",
-            real || r.profit === null ? "Unknown" : usd(r.profit),
+            noPrices || profit === null
+              ? "Unknown"
+              : (profit > 0 ? "+" : "") + usd(profit),
+            !noPrices && profit !== null && profit !== 0
+              ? profit < 0
+                ? "loss"
+                : "gain"
+              : "",
           ],
-          ["ROI", real || r.missing || ratio === null ? "—" : pct(ratio)],
-        ].map(([k, v]) => (
+          [
+            "ROI",
+            noPrices || r.missing || ratio === null ? "—" : pct(ratio),
+            !noPrices && !r.missing && ratio !== null && ratio !== 0
+              ? ratio < 0
+                ? "loss"
+                : "gain"
+              : "",
+          ],
+        ].map(([k, v, cls]) => (
           <div key={k}>
             <small>{k}</small>
-            <strong>{v}</strong>
+            <strong className={cls}>{v}</strong>
           </div>
         ))}
       </div>
-      {real && (
-        <>
-          <p>
-            {noPrices
-              ? "No resale values supplied."
-              : "Only imported prices contribute to gross and net."}{" "}
-            Full profit projections are unavailable.
-          </p>
-          <div className="highlights">
-            {o.packs
-              .flat()
-              .filter((c) => c.parallel !== "Base")
-              .map((c, i) => (
-                <button type="button" key={i} onClick={() => inspect(c)}>
-                  <small>
-                    {c.parallel === unresolved ? "Unresolved hit" : c.parallel}
-                  </small>
-                  <b>{c.player}</b>
-                  <span>
-                    {box.genericCards
-                      ? "Generic slot"
-                      : c.team + " · #" + c.number}
-                  </span>
-                </button>
-              ))}
-          </div>
-        </>
+
+      {/* Post Chase Clarity–inspired visual pull grid sorted highest value first */}
+      <div className="pullGridWrap">
+        <div className="pullGridHead">
+          <span>
+            Cards 1–{gridCards.length} of {r.count} ·{" "}
+            <strong>Highest value first</strong>
+          </span>
+        </div>
+        <div className="pullGrid">
+          {gridCards.map((p, idx) => (
+            <button
+              type="button"
+              className="pullTile"
+              key={p.card.id + "-" + p.packIndex + "-" + p.cardIndex + "-" + idx}
+              onClick={() => inspect(p.card)}
+            >
+              <div className="pullCardFrame">
+                <PlayerCard box={box} card={p.card} />
+              </div>
+              <div className="pullMeta">
+                <b>{p.card.player}</b>
+                <small>
+                  {!box.genericCards ? "#" + p.card.number + " · " : ""}
+                  {p.card.parallel === unresolved
+                    ? "Unresolved hit"
+                    : p.card.parallel}
+                </small>
+                <strong className="pullPrice">
+                  {p.price ? usd(p.price.cents) : "Unpriced"}
+                </strong>
+              </div>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {real && nonBase.length > 0 && (
+        <div className="highlights">
+          {nonBase.map((p, i) => (
+            <button type="button" key={i} onClick={() => inspect(p.card)}>
+              <small>
+                {p.card.parallel === unresolved
+                  ? "Unresolved hit"
+                  : p.card.parallel}
+                {p.price ? " · " + usd(p.price.cents) : ""}
+              </small>
+              <b>{p.card.player}</b>
+              <span>
+                {box.genericCards
+                  ? p.sourceLabel
+                  : p.card.team + " · #" + p.card.number}
+              </span>
+            </button>
+          ))}
+        </div>
       )}
-      {!real && !!r.missing && (
+      {!!r.missing && (
         <p>
           Partial gross and net only. Unpriced cards are kept for this lower
           bound. Profit unavailable.
@@ -384,7 +495,7 @@ export function OpeningResult({
       {view && (
         <Modal
           title="Card details"
-          fictional={false}
+          fictional={box.demo}
           close={() => inspect(null)}
         >
           <div className="stage previewCard">
@@ -395,8 +506,20 @@ export function OpeningResult({
             {view.player}
           </h3>
           <p>
-            {[cardTeam(box, view), view.parallel].filter(Boolean).join(" · ")}
+            {[
+              cardTeam(box, view),
+              view.parallel,
+              o.prices[view.id] ? usd(o.prices[view.id].cents) : "Unpriced",
+            ]
+              .filter(Boolean)
+              .join(" · ")}
           </p>
+          {o.prices[view.id] && (
+            <p>
+              Market comp: {o.prices[view.id].source} · {o.prices[view.id].date}{" "}
+              · {o.prices[view.id].provenance}
+            </p>
+          )}
           {box.rateIndex.has(view.parallel) && (
             <p>
               {box.shortFormat} rate for this entire group · 1:
@@ -412,57 +535,49 @@ export function OpeningResult({
         </Modal>
       )}
       <details open={expanded}>
-        <summary>View all {r.count} cards and price sources</summary>
-        {o.packs.map((pack, i) => (
-          <div key={i}>
-            {o.sources[i].kind === "bonus" ? (
-              <h3 className="bonusHeader">
-                <BonusTag />
-                {o.sources[i].bonusPackId && o.sources[i].label}
-                <small>
-                  {plural(pack.length, "card")} ·{" "}
-                  {plural(
-                    pack.filter((c) => c.parallel !== "Base").length,
-                    "hit",
+        <summary>
+          View all {r.count} cards (highest value first) and price sources
+        </summary>
+        {ranked.map((p, idx) => {
+          const { card: c, price } = p;
+          return (
+            <div className="item" key={idx}>
+              <div>
+                {real ? (
+                  <button className="inspect" onClick={() => inspect(c)}>
+                    {cardTitle(box, c)} · {c.parallel}
+                  </button>
+                ) : (
+                  <b>
+                    #{c.number} {c.player} · {c.parallel}
+                  </b>
+                )}
+                <p>
+                  {p.isBonus ? (
+                    <span className="bonusHeader">
+                      <BonusTag />
+                      {p.sourceLabel}
+                    </span>
+                  ) : (
+                    p.sourceLabel
                   )}
-                </small>
-              </h3>
-            ) : (
-              <h3>{o.sources[i].label}</h3>
-            )}
-            {pack.map((c, j) => {
-              const price = o.prices[c.id];
-              return (
-                <div className="item" key={j}>
-                  <div>
-                    {real ? (
-                      <button className="inspect" onClick={() => inspect(c)}>
-                        {cardTitle(box, c)} · {c.parallel}
-                      </button>
-                    ) : (
-                      <b>
-                        #{c.number} {c.player} · {c.parallel}
-                      </b>
-                    )}
-                    <p>
-                      {real && !box.genericCards && c.team + " · "}
-                      {price
-                        ? [
-                            price.source,
-                            price.date,
-                            price.provenance,
-                            price.samples + " sales",
-                            ...flags(price),
-                          ].join(" · ")
-                        : "Unpriced"}
-                    </p>
-                  </div>
-                  <b>{price ? usd(price.cents) : "—"}</b>
-                </div>
-              );
-            })}
-          </div>
-        ))}
+                  {" · "}
+                  {real && !box.genericCards && c.team + " · "}
+                  {price
+                    ? [
+                        price.source,
+                        price.date,
+                        price.provenance,
+                        price.samples + " sales",
+                        ...flags(price),
+                      ].join(" · ")
+                    : "Unpriced"}
+                </p>
+              </div>
+              <b>{price ? usd(price.cents) : "—"}</b>
+            </div>
+          );
+        })}
       </details>
     </section>
   );

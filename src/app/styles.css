@@ -1725,3 +1725,246 @@ progress {
     height: clamp(220px, 30svh, 340px);
   }
 }
+
+/* === Upgraded Product-Themed Card Art & Post Chase Clarity Pull Grid === */
+.metrics .loss {
+  color: #b52a22;
+}
+.metrics .gain {
+  color: #166534;
+}
+
+.playerCard.official {
+  padding: 7px;
+  background: linear-gradient(
+    145deg,
+    var(--card-trim, #fcecc6),
+    #ffffff 45%,
+    var(--card-accent, #d73a2d) 100%
+  );
+  box-shadow:
+    0 10px 28px #0c182855,
+    inset 0 0 0 1px #ffffffaa;
+}
+.playerCard.official > div {
+  position: relative;
+  color: var(--card-ink, #ffffff);
+  background:
+    radial-gradient(
+      circle at 82% 18%,
+      color-mix(in srgb, var(--card-accent2, #f2b824) 26%, transparent),
+      transparent 55%
+    ),
+    repeating-linear-gradient(
+      -35deg,
+      #ffffff0d 0 2px,
+      transparent 2px 9px
+    ),
+    linear-gradient(
+      152deg,
+      var(--card-bg1, #142d50) 0%,
+      var(--card-bg2, #071529) 62%,
+      var(--card-accent, #d73a2d) 62% 67%,
+      var(--card-bg2, #071529) 67% 100%
+    );
+  border: 1px solid color-mix(in srgb, var(--card-trim, #fcecc6) 55%, transparent);
+}
+.playerCard.official.foilCard {
+  background: linear-gradient(
+    130deg,
+    var(--card-accent, #0284c7),
+    #f8fafc 32%,
+    var(--card-accent2, #eab308) 58%,
+    #e0f2fe 80%,
+    var(--card-accent, #0284c7)
+  );
+}
+.playerCard.official.Hit {
+  background: linear-gradient(
+    135deg,
+    #f59e0b 0%,
+    #fef3c7 28%,
+    #a855f7 56%,
+    #38bdf8 82%,
+    #f59e0b 100%
+  );
+}
+.playerCard.official.vintageCard {
+  background: linear-gradient(145deg, #d6bc8b, #f4e6c8 50%, #b5945b);
+}
+.playerCard.official.vintageCard > div {
+  color: #362012;
+  background:
+    radial-gradient(circle at 50% 35%, #fcf5e5, #e6d1a7 85%);
+  border: 2px double #7c5321;
+}
+.playerCard.official.vintageCard strong {
+  text-shadow: none;
+  color: #362012;
+}
+.playerCard.official.vintageCard p,
+.playerCard.official.vintageCard b {
+  background: #362012;
+  color: #f9eed7;
+}
+.playerCard.official header {
+  align-items: center;
+  opacity: 0.94;
+}
+.playerCard.official .cardYear {
+  background: color-mix(in srgb, var(--card-accent, #d73a2d) 85%, #000);
+  color: #fff;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 5.5cqw;
+}
+.playerCard.official .cardCenter {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: auto 0;
+}
+.playerCard.official .cardFoot {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.playerCard.official .autoFlourish {
+  width: 78%;
+  height: 12cqw;
+  margin: 2px auto;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #ffffffeb;
+  color: #102a5c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px #00000033;
+}
+.playerCard.official .sigSvg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.playerCard.official .relicSwatch {
+  width: 76%;
+  margin: 2px auto;
+  padding: 5px 6px;
+  border-radius: 4px;
+  text-align: center;
+  font: 700 5.5cqw var(--mono);
+  letter-spacing: 1px;
+  color: #fff;
+  border: 1.5px solid #ffffffaa;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      #ffffff22 0 3px,
+      transparent 3px 6px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      #00000022 0 3px,
+      transparent 3px 6px
+    ),
+    var(--card-accent, #9e2a2b);
+}
+
+/* Post Chase Clarity–inspired Highest-Value-First Pull Grid */
+.pullGridWrap {
+  margin: 18px 0 14px;
+}
+.pullGridHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.pullGridHead strong {
+  color: var(--ink);
+}
+.pullGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+@media (max-width: 960px) {
+  .pullGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .pullGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+.pullTile {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid #e4dfd4;
+  background: #faf8f3;
+  gap: 8px;
+  min-width: 0;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.pullTile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px #1026441c;
+}
+.pullCardFrame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 0.71;
+}
+.pullCardFrame .playerCard {
+  position: relative;
+  top: auto;
+  height: 100%;
+  width: 100%;
+  transform: none;
+  animation: none;
+  box-shadow: 0 4px 12px #14202c2e;
+}
+.pullCardFrame .playerCard:after {
+  display: none;
+}
+.pullCardFrame .playerCard.photo.landscape {
+  top: auto;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 0.71;
+}
+.pullMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.pullMeta b {
+  font-size: 13px;
+  line-height: 1.2;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pullMeta small {
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pullPrice {
+  font: 700 14px var(--mono);
+  color: #166534;
+  margin-top: 2px;
+}

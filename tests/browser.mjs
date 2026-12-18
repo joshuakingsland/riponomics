@@ -142,6 +142,21 @@ try {
   assert.equal(await page.locator(".playerCard").innerText(), first);
   await btn("Reveal all").click();
   assert.equal(await page.locator(".latest .item").count(), 240);
+  assert.equal(await page.locator(".pullGrid .pullTile").count(), 10);
+  const itemPrices = await page
+    .locator(".latest .item > b")
+    .evaluateAll((els) =>
+      els.map((el) => {
+        const m = el.textContent?.match(/\$([\d,]+\.\d{2})/);
+        return m ? Number(m[1].replace(/,/g, "")) : -1;
+      }),
+    );
+  for (let i = 1; i < itemPrices.length; i++) {
+    assert(
+      itemPrices[i - 1] >= itemPrices[i],
+      "Expected highest-to-lowest sorting at index " + i,
+    );
+  }
   await page.locator(".highlights button").first().click();
   await page.getByRole("dialog", { name: "Card details" }).waitFor();
   await page.keyboard.press("Escape");
@@ -363,11 +378,17 @@ try {
       await page.locator(".latest .bonusBreakdown").count(),
       bonus ? 1 : 0,
     );
-    if (bonus)
-      assert.deepEqual(
-        await page.locator(".latest .bonusBreakdown dd").allInnerTexts(),
-        [String(bonus), String(4 * bonus), String(4 * bonus), "—"],
-      );
+    if (bonus) {
+      const bonusVals = await page
+        .locator(".latest .bonusBreakdown dd")
+        .allInnerTexts();
+      assert.deepEqual(bonusVals.slice(0, 3), [
+        String(bonus),
+        String(4 * bonus),
+        String(4 * bonus),
+      ]);
+      assert.match(bonusVals[3], /^\$\d[\d,]*\.\d{2}$/);
+    }
     await btn("Share").click();
     const text = await page.getByLabel("Shareable summary").inputValue();
     assert(text.includes("Estimated pulls") && !/NaN|undefined/.test(text));
@@ -390,7 +411,7 @@ try {
       buffer: Buffer.from(
         fs
           .readFileSync("public" + href, "utf8")
-          .replaceAll(/0\.00$/gm, "30.00"),
+          .replaceAll(/\d+\.\d{2}$/gm, "30.00"),
       ),
     });
     const count = data.model.cards.length;

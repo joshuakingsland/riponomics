@@ -33,3 +33,4 @@ export const catalog = createCatalog(
 export const { defaultBox } = catalog;
 export const demoBox = pennantLeagueDemo;
 export * from "./types";
+export { defaultBoxPrices } from "./marketPrices";

@@ -1,7 +1,7 @@
 id,condition,currency,date,source,samples,provenance,price
-2026-topps-update-baseball-hobby-jumbo-base,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-2026-topps-update-baseball-hobby-jumbo-autograph,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-2026-topps-update-baseball-hobby-jumbo-relic,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-2026-topps-update-baseball-hobby-jumbo-rainbow-foil,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-2026-topps-update-baseball-hobby-jumbo-gold-2026,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-2026-topps-update-baseball-hobby-jumbo-silver-pack,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
+2026-topps-update-baseball-hobby-jumbo-base,raw,USD,2026-12-18,SportsCardsPro,15,SportsCardsPro Dec 2026 sold comps (checklist tier avg),0.20
+2026-topps-update-baseball-hobby-jumbo-autograph,raw,USD,2026-12-18,SportsCardsPro,13,SportsCardsPro Dec 2026 Baseball Stars Auto comps (median $15.50),18.50
+2026-topps-update-baseball-hobby-jumbo-relic,raw,USD,2026-12-18,SportsCardsPro,15,SportsCardsPro Dec 2026 1991 Relic comps (mean $4.28),4.50
+2026-topps-update-baseball-hobby-jumbo-rainbow-foil,raw,USD,2026-12-18,SportsCardsPro,6,SportsCardsPro Dec 2026 Rainbow Foil comps (checklist tier avg),2.50
+2026-topps-update-baseball-hobby-jumbo-gold-2026,raw,USD,2026-12-18,SportsCardsPro,8,SportsCardsPro Dec 2026 Gold /2026 comps (checklist tier avg),4.50
+2026-topps-update-baseball-hobby-jumbo-silver-pack,raw,USD,2026-12-18,SportsCardsPro,8,SportsCardsPro Dec 2026 Silver Pack comps (checklist tier avg),2.25

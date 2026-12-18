@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   Clock3,
   Box,
@@ -21,6 +21,7 @@ import {
   bonusPerBox,
   catalog,
   defaultBox,
+  defaultBoxPrices,
   demoBox,
   unresolved,
   type Box as CatalogBox,
@@ -84,16 +85,16 @@ export default function Simulator({ initial }: { initial: Prices }) {
     saveChoice(next);
     select(next);
   }
+  const boxPrices = useMemo(
+    () => (box === demoBox ? initial : defaultBoxPrices(box)),
+    [box, initial],
+  );
   // Each box keeps its own session, prices and costs. Remounting the workspace
   // loads the state of the newly selected box.
   return (
     <>
       <BoxSelector catalog={catalog} box={box} choose={choose} />
-      <Workspace
-        key={box.id}
-        box={box}
-        initial={box === demoBox ? initial : {}}
-      />
+      <Workspace key={box.id} box={box} initial={boxPrices} />
     </>
   );
 }
@@ -137,8 +138,13 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
         const saved = localStorage.getItem(key);
         if (saved) {
           const data = JSON.parse(saved);
+          const restoredPrices =
+            data.prices && Object.keys(data.prices).length > 0
+              ? data.prices
+              : initial;
           set({
             ...data,
+            prices: restoredPrices,
             session: data.session.sku === m.sku ? restore(data.session) : empty,
           });
         } else if (matchMedia("(prefers-reduced-motion: reduce)").matches)
@@ -149,7 +155,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
       start(true);
     });
     return () => window.removeEventListener("hashchange", route);
-  }, [key, m]);
+  }, [key, m, initial]);
   useEffect(() => {
     if (!ready) return;
     try {
