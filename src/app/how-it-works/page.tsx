@@ -1,18 +1,28 @@
 "use client";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ArrowLeft } from "lucide-react";
 import { AdSlot, Badge } from "../../Common";
-import { real, product } from "../../model";
-import sets from "../../../data/hobby-checklist.json";
-const list = sets["BASE SET"];
+import { BoxSelect, readChoice, saveChoice } from "../../BoxSelector";
+import { catalog, defaultBox, demoBox } from "../../boxes";
+import { baseSubset } from "../../boxes/ratedPool";
 export default function Guide() {
+  const [box, select] = useState(defaultBox);
   const [query, set] = useState("");
-  const entries = Object.entries(list).filter((row) =>
-    row
+  // Follow the box picked in the simulator. The demo has its own section below.
+  useEffect(() => {
+    const saved = readChoice();
+    if (!saved.demo) queueMicrotask(() => select(saved));
+  }, []);
+  const { notes } = box,
+    { rates } = box.odds;
+  const base = box.knownCards.filter((c) => c.parallel === "Base");
+  const search = query.toLowerCase().trim().replace(/^#/, "");
+  const entries = base.filter((c) =>
+    [c.number, c.player, c.team, c.subset]
       .join(" ")
       .toLowerCase()
-      .includes(query.toLowerCase().trim().replace(/^#/, "")),
+      .includes(search),
   );
   return (
     <main className="width guide">
@@ -21,84 +31,91 @@ export default function Guide() {
         Back to simulator
       </Link>
       <h1>How it works</h1>
-      <section className="panel" id="topps">
-        <h2>{real.name}</h2>
+      <section className="panel" id="box">
+        {catalog.boxes.length > 1 && (
+          <BoxSelect
+            catalog={catalog}
+            box={box}
+            demos={false}
+            choose={(id) => {
+              const next = catalog.get(id);
+              saveChoice(next);
+              select(next);
+              set("");
+            }}
+          />
+        )}
+        <h2>{box.setName}</h2>
         <b>
-          Estimated pulls · {real.region} {real.format} · {real.sku}
+          Estimated pulls · {box.region} {box.format} · {box.model.sku}
         </b>
         <p>
-          Source review {real.accessed} · {real.version}. Each link below points
-          to manufacturer information. No Hobby odds apply to other formats.
+          Source review {box.reviewed} · {box.version}. Each link below points
+          to the evidence used. No {box.shortFormat} odds apply to other
+          formats.
         </p>
         <h3>What’s in the simulator?</h3>
+        {notes.guide.map((text) => (
+          <p key={text}>{text}</p>
+        ))}
         <p>
-          Each modeled box has 20 regular packs of 12. The base set, player
-          names, teams and card numbers come from the Topps checklist. We use
-          the Hobby column for 30 selected groups, interpreting each ratio as a
-          per-pack rate. The pack layout and individual player probabilities are
-          estimates. The artwork is original.
+          Purchase prices start from a dated retail listing. Enter your own
+          cost. No sold card prices are supplied. Imported prices apply only to
+          matching pulls. Complete product ROI and break-even projections remain
+          unavailable.
         </p>
-        <p>
-          Ten slots always draw standard base cards. One slot draws either a
-          parallel, an insert or another base card. The last slot normally draws
-          a base card. In one random pack it holds the guaranteed autograph or
-          relic instead. A loose pack samples a random position. The Silver Pack
-          is excluded.
-        </p>
-        <p>
-          A hit listed at 1 in N packs gets 20/N of the single box hit slot. The
-          covered groups account for 73.27% of this slot. Other hits stay
-          unidentified. Omitted inserts may cause the model to overstate base
-          pulls.
-        </p>
-        <p>
-          Player print weights are unavailable. We give each card number in a
-          group equal weight, including all 350 base numbers for each modeled
-          base parallel. Plain base numbers cannot repeat within one box in this
-          model. Other draws can repeat. Player chases include named appearances
-          on shared cards, across covered sets only. We calculate the chance of
-          missing across the slots while tracking how many base numbers have
-          been removed. Across n independent boxes the chance is 1 − (1 − p)ⁿ
-          and expected spending is box cost ÷ p. Neither is guaranteed.
-        </p>
-        <p>
-          Enter purchase prices yourself. No sold prices are supplied. Imported
-          prices apply only to matching pulls. Complete product ROI and
-          break-even projections remain unavailable.
-        </p>
-        <details>
-          <summary>Published Hobby ratios · 30 groups</summary>
-          {real.rates.map((r) => (
-            <div className="item" key={r.name}>
-              <div>
-                <b>{r.name}</b>
-                <p>
-                  {r.group} · Odds p. {r.oddsPage} · Checklist starts p.{" "}
-                  {r.checklistPage}
-                </p>
+        {!!rates.length && (
+          <details>
+            <summary>
+              Published {box.shortFormat} ratios · {rates.length} groups
+            </summary>
+            {rates.map((r) => (
+              <div className="item" key={r.name}>
+                <div>
+                  <b>{r.name}</b>
+                  <p>
+                    {[
+                      r.group,
+                      r.oddsPage && "Odds p. " + r.oddsPage,
+                      r.checklistPage &&
+                        "Checklist starts p. " + r.checklistPage,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")}
+                  </p>
+                </div>
+                <b>1:{r.denominator.toLocaleString("en-US")}</b>
               </div>
-              <b>1:{r.denominator.toLocaleString("en-US")}</b>
-            </div>
-          ))}
-        </details>
-        <h3>Manufacturer sources</h3>
-        {real.sources.map((s) => (
+            ))}
+          </details>
+        )}
+        <h3>Sources</h3>
+        {box.sources.map((s) => (
           <article key={s.id}>
             <a href={s.url}>{s.location}</a>
             <p>
-              {s.fact} Basis: {s.denominator}.
+              {s.fact}
+              {s.denominator && " Basis: " + s.denominator + "."}
             </p>
           </article>
         ))}
-        <h3>Derived count</h3>
-        <p>{real.derived}</p>
-        <h3>Open questions</h3>
+        {notes.derived && (
+          <>
+            <h3>Derived count</h3>
+            <p>{notes.derived}</p>
+          </>
+        )}
+        {notes.openQuestions && (
+          <>
+            <h3>Open questions</h3>
+            <p>{notes.openQuestions}</p>
+          </>
+        )}
+        <h3>
+          Base checklist · {entries.length} of {base.length}
+        </h3>
         <p>
-          {real.contradictions} {real.unknown} {real.next}
-        </p>
-        <h3>Base checklist · {entries.length} of 350</h3>
-        <p>
-          Card numbers and subjects from the official checklist. Multiple names
+          Card numbers and subjects from the published checklist. Multiple names
           can appear on one card. No artwork or resale prices included.
         </p>
         <label>
@@ -112,14 +129,14 @@ export default function Guide() {
           </span>
         </label>
         <div className="checklist" tabIndex={0}>
-          {entries.map(([id, [name, team, detail]]) => (
-            <div className="item" key={id}>
-              <b>#{id}</b>{" "}
+          {entries.map((c) => (
+            <div className="item" key={c.id}>
+              <b>#{c.number}</b>{" "}
               <div>
-                {name}
+                {c.player}
                 <p>
-                  {team}
-                  {detail && " · " + detail}
+                  {c.team}
+                  {c.subset !== baseSubset && " · " + c.subset}
                 </p>
               </div>
             </div>
@@ -129,7 +146,9 @@ export default function Guide() {
       </section>
       <section className="panel">
         <Badge />
-        <h2>{product.name} · Hobby Box</h2>
+        <h2>
+          {demoBox.setName} · {demoBox.format}
+        </h2>
         <p>
           Every opening is simulated. The fictional checklist, pack design, odds
           and prices are original examples for exploring risk. They cannot
@@ -148,7 +167,7 @@ export default function Guide() {
           All 24 fictional players are equally eligible for each finish by
           design. Draws use replacement, so duplicates count. The seeded
           generator uses identical rules for every opening. History stores the
-          seed, model v{product.version}, costs and price snapshot locally.
+          seed, model v{demoBox.version}, costs and price snapshot locally.
           Reset removes history. Batch runs are separate.
         </p>
         <h3>What could I recover?</h3>

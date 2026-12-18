@@ -1,22 +1,60 @@
 import { type CSSProperties, useMemo, useState } from "react";
-import { type Card, rateIndex, unresolved } from "./model";
+import { unresolved, type Box, type Card, type Sport } from "./boxes";
 import {
   type Artwork,
   type Finish,
   artworkCoverage,
-  resolveArtwork,
+  artworkFor,
 } from "./artworkLookup";
-export function Pack({ isReal = false }: { isReal?: boolean }) {
+/** Ball or emblem in the middle of the pack. Stitching is for baseball only. */
+function Emblem({ sport }: { sport: Sport }) {
+  if (sport !== "baseball")
+    return (
+      <use
+        href="#star"
+        transform="rotate(-22) scale(6)"
+        fill="#b52a22"
+        stroke="none"
+      />
+    );
+  return [0, 180].map((a) => (
+    <g
+      key={a}
+      transform={"rotate(" + a + ")"}
+      stroke="#b52a22"
+      strokeWidth="1.6"
+      fill="none"
+    >
+      <path d="M-42 -41Q0 -9 42 -41" />
+      {Array.from({ length: 13 }, (_, i) => {
+        const x = (i - 6) * 6.4;
+        return (
+          <path
+            key={i}
+            transform={
+              "translate(" +
+              x +
+              " " +
+              (-25 - x * x * 0.009) +
+              ") rotate(" +
+              -x +
+              ")"
+            }
+            d="M-2 -4L1 0L-2 4"
+          />
+        );
+      })}
+    </g>
+  ));
+}
+export function Pack({ box }: { box: Box }) {
+  const { title, subtitle } = box.artwork.wrapper;
   return (
     <svg
       className="packet"
       viewBox="0 0 260 380"
       role="img"
-      aria-label={
-        isReal
-          ? "2026 Topps Series 1 Baseball · simulated Hobby pack"
-          : "Pennant League 2026 baseball foil pack"
-      }
+      aria-label={box.setName + " · simulated " + box.shortFormat + " pack"}
     >
       <defs>
         <linearGradient id="ink" x2=".25" y2="1">
@@ -103,41 +141,13 @@ export function Pack({ isReal = false }: { isReal?: boolean }) {
           <use href="#star" x="-35" fill="#ed3a2b" />
           <use href="#star" x="35" fill="#ed3a2b" />
           <text y="7" fontSize="21" letterSpacing="1.5">
-            2026
+            {box.year}
           </text>
         </g>
         <g transform="translate(133 146) rotate(22)">
           <circle r="67" fill="#081a32" stroke="#fcecc6" strokeWidth="3" />
           <circle r="59" fill="url(#ball)" />
-          {[0, 180].map((a) => (
-            <g
-              key={a}
-              transform={"rotate(" + a + ")"}
-              stroke="#b52a22"
-              strokeWidth="1.6"
-              fill="none"
-            >
-              <path d="M-42 -41Q0 -9 42 -41" />
-              {Array.from({ length: 13 }, (_, i) => {
-                const x = (i - 6) * 6.4;
-                return (
-                  <path
-                    key={i}
-                    transform={
-                      "translate(" +
-                      x +
-                      " " +
-                      (-25 - x * x * 0.009) +
-                      ") rotate(" +
-                      -x +
-                      ")"
-                    }
-                    d="M-2 -4L1 0L-2 4"
-                  />
-                );
-              })}
-            </g>
-          ))}
+          <Emblem sport={box.sport} />
         </g>
         <g transform="rotate(-8 130 218)">
           <text
@@ -152,7 +162,7 @@ export function Pack({ isReal = false }: { isReal?: boolean }) {
             textLength="227"
             lengthAdjust="spacingAndGlyphs"
           >
-            {isReal ? "Series 1" : "Pennant"}
+            {title}
           </text>
           <path
             d="M31 260Q111 234 229 246L224 254Q136 244 31 260"
@@ -170,7 +180,7 @@ export function Pack({ isReal = false }: { isReal?: boolean }) {
             textLength="227"
             lengthAdjust="spacingAndGlyphs"
           >
-            {isReal ? "Series 1" : "Pennant"}
+            {title}
           </text>
           <text
             x="135"
@@ -181,7 +191,7 @@ export function Pack({ isReal = false }: { isReal?: boolean }) {
             strokeWidth="5"
             paintOrder="stroke"
           >
-            {isReal ? "HOBBY" : "LEAGUE"}
+            {subtitle}
           </text>
         </g>
         <g fill="#e63e30">
@@ -189,10 +199,10 @@ export function Pack({ isReal = false }: { isReal?: boolean }) {
           <use href="#star" x="207" y="309" />
         </g>
         <text x="131" y="317" fontSize="25" letterSpacing="3.5">
-          BASEBALL
+          {box.model.sport.toUpperCase()}
         </text>
         <text x="131" y="338" fontSize="12" letterSpacing="2.4">
-          {isReal ? 12 : 8} TRADING CARDS
+          {box.cardsPerPack} TRADING CARDS
         </text>
         {[0, 354].map((y) => (
           <g key={y}>
@@ -268,8 +278,11 @@ function PhotoCard({
     </div>
   );
 }
-export function ArtworkCoverage({ cards }: { cards: readonly Card[] }) {
-  const { base, variants } = useMemo(() => artworkCoverage(cards), [cards]);
+export function ArtworkCoverage({ box }: { box: Box }) {
+  const { base, variants } = useMemo(
+    () => artworkCoverage(box.knownCards, artworkFor(box)),
+    [box],
+  );
   const n = (x: number) => x.toLocaleString("en-US");
   return (
     <div className="artCoverage">
@@ -293,17 +306,17 @@ export function ArtworkCoverage({ cards }: { cards: readonly Card[] }) {
     </div>
   );
 }
-export function PlayerCard({ card }: { card: Card }) {
+export function PlayerCard({ box, card }: { box: Box; card: Card }) {
   const [failedSrc, fail] = useState<string | null>(null);
-  const art = resolveArtwork(card);
+  const art = artworkFor(box)(card);
   if (art.kind === "svg" || art.src === failedSrc)
-    return <OriginalCard card={card} />;
+    return <OriginalCard box={box} card={card} />;
   return <PhotoCard key={art.src} art={art} failed={() => fail(art.src)} />;
 }
-function OriginalCard({ card }: { card: Card }) {
-  if (card.id.startsWith("S126-")) {
+function OriginalCard({ box, card }: { box: Box; card: Card }) {
+  if (!box.demo) {
     const multi = card.player.includes(" / ");
-    const category = rateIndex.get(card.parallel)?.group || "Base";
+    const category = box.rateIndex.get(card.parallel)?.group || "Base";
     const words = card.player.split(" ");
     const size = multi
       ? 9
@@ -323,7 +336,7 @@ function OriginalCard({ card }: { card: Card }) {
       >
         <div>
           <header>
-            #{card.number} <span>S1 • 26</span>
+            #{card.number} <span>{box.artwork.cardLabel}</span>
           </header>
           <strong style={{ fontSize: size + "cqw" }}>
             {multi
@@ -345,7 +358,7 @@ function OriginalCard({ card }: { card: Card }) {
     <div className={"playerCard " + card.parallel}>
       <div>
         <header>
-          #{card.number} <span>PL • 26</span>
+          #{card.number} <span>{box.artwork.cardLabel}</span>
         </header>
         <strong>
           {card.player.split(" ").map((w) => (

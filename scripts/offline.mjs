@@ -1,5 +1,10 @@
 import { build } from "esbuild";
-import { readFileSync as read, writeFileSync, mkdirSync } from "node:fs";
+import {
+  readFileSync as read,
+  readdirSync,
+  writeFileSync,
+  mkdirSync,
+} from "node:fs";
 import path from "node:path";
 const options = {
   bundle: true,
@@ -11,16 +16,19 @@ const options = {
 const worker = (
   await build({ ...options, entryPoints: ["src/batch.worker.ts"] })
 ).outputFiles[0].text;
-const csv = read("public/prices.csv", "utf8");
-const toppsCsv = read("public/topps-prices-template.csv", "utf8");
+// Price templates are downloads in the app, so embed every one of them.
+const downloads = Object.fromEntries(
+  readdirSync("public")
+    .filter((f) => f.endsWith(".csv"))
+    .map((f) => ["/" + f, read("public/" + f, "utf8")]),
+);
 const js = (
   await build({
     ...options,
     entryPoints: ["scripts/offline.tsx"],
     define: {
       ...options.define,
-      DEMO_CSV: JSON.stringify(csv),
-      TOPPS_CSV: JSON.stringify(toppsCsv),
+      DOWNLOADS: JSON.stringify(downloads),
     },
     plugins: [
       {

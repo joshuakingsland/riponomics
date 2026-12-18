@@ -10,7 +10,6 @@ import {
   ArrowRight,
   RotateCcw,
   Database,
-  Info,
   PackageOpen,
   MoveRight,
   ChevronRight,
@@ -19,16 +18,15 @@ import {
 import { type Costs, type Prices, cents, defaultCosts, total } from "./pricing";
 import { type Unit } from "./engine";
 import {
-  boxLayout,
-  product,
-  real,
-  hobby,
-  estimate,
+  bonusPerBox,
+  catalog,
+  defaultBox,
+  demoBox,
   unresolved,
-  knownCards,
-  rateIndex,
-  type Model,
-} from "./model";
+  type Box as CatalogBox,
+} from "./boxes";
+import { estimate } from "./model";
+import { BoxSelector, readChoice, saveChoice } from "./BoxSelector";
 import {
   type Session,
   serialize,
@@ -38,22 +36,12 @@ import {
   purchase,
   reveal,
 } from "./session";
-import {
-  Money,
-  Select,
-  Badge,
-  Modal,
-  Share,
-  AdSlot,
-  usd,
-  seed,
-} from "./Common";
+import { Money, Badge, Modal, Share, AdSlot, usd, seed } from "./Common";
 import { ArtworkCoverage, Pack, PlayerCard } from "./Artwork";
 import { Fees, PricesPanel } from "./Settings";
 import { Batch, Chase } from "./Experiments";
 import { BonusTag, Score, OpeningResult, resultText } from "./Results";
 
-const preference = "riponomics/selected-sku";
 const titles = {
   rip: "Pack simulator",
   simulate: "Box simulator",
@@ -74,55 +62,47 @@ type Dialog =
   | "Reset session?"
   | "Share summary"
   | "Price data"
-  | "Format details"
   | null;
-function init(prices: Prices, isReal: boolean): Store {
+function init(prices: Prices, { startingPrices }: CatalogBox): Store {
   return {
     session: empty,
     prices,
-    pack: isReal ? { ...defaultCosts, price: 0 } : defaultCosts,
-    box: { ...defaultCosts, price: isReal ? 0 : 3000 },
+    pack: { ...defaultCosts, price: startingPrices.pack },
+    box: { ...defaultCosts, price: startingPrices.box },
     motion: false,
     unit: "pack",
   };
 }
 export default function Simulator({ initial }: { initial: Prices }) {
-  const [selected, select] = useState(hobby);
+  const [box, select] = useState(defaultBox);
   useEffect(() => {
-    try {
-      if (localStorage.getItem(preference) === product.sku)
-        queueMicrotask(() => select(product));
-    } catch {}
+    const saved = readChoice();
+    queueMicrotask(() => select(saved));
   }, []);
-  function switchProduct(value: string) {
-    const next = value === "real" ? hobby : product;
-    try {
-      localStorage.setItem(preference, next.sku);
-    } catch {}
+  function choose(id: string) {
+    const next = catalog.get(id);
+    saveChoice(next);
     select(next);
   }
+  // Each box keeps its own session, prices and costs. Remounting the workspace
+  // loads the state of the newly selected box.
   return (
-    <Workspace
-      key={selected.sku}
-      m={selected}
-      initial={selected === hobby ? {} : initial}
-      switchProduct={switchProduct}
-    />
+    <>
+      <BoxSelector catalog={catalog} box={box} choose={choose} />
+      <Workspace
+        key={box.id}
+        box={box}
+        initial={box === demoBox ? initial : {}}
+      />
+    </>
   );
 }
-function Workspace({
-  m,
-  initial,
-  switchProduct,
-}: {
-  m: Model;
-  initial: Prices;
-  switchProduct: (v: string) => void;
-}) {
+function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
+  const m = box.model;
   const key = "riponomics/" + m.sku + "/" + m.version;
-  const isReal = m === hobby;
+  const isReal = !box.demo;
   const [page, setPage] = useState<Page>("rip");
-  const [db, set] = useState(() => init(initial, isReal));
+  const [db, set] = useState(() => init(initial, box));
   const [ready, start] = useState(false),
     [storageError, fail] = useState(false);
   const [dialog, show] = useState<Dialog>(null);
@@ -206,20 +186,20 @@ function Workspace({
     summaryText(s);
     show("Share summary");
   }
-  const bonusPerBox = boxLayout(m).length - m.packs;
+  const bonusCount = bonusPerBox(m);
   const isBox = unit === "box",
     covered = Object.keys(prices).length;
   const pack = latest?.packs[packIndex];
   const source = latest?.sources[packIndex];
   const beforeBonus = latest?.sources[packIndex + 1]?.kind === "bonus";
-  const exp = { costs, prices, share, model: m };
+  const exp = { costs, prices, share, box };
   return (
     <main className={"width " + (db.motion ? "reduced" : "")}>
       <div className="heading">
         <div>
           <h1>{titles[page]}</h1>
           {isReal ? (
-            <a href="/how-it-works#topps" className="badge realBadge">
+            <a href="/how-it-works#box" className="badge realBadge">
               {estimate}
             </a>
           ) : (
@@ -243,22 +223,6 @@ function Workspace({
       )}
       <div className={"workspace " + (page !== "rip" ? "analysis" : "")}>
         <section className="panel controls">
-          <Select
-            label="Product"
-            value={isReal ? "real" : "demo"}
-            change={switchProduct}
-          >
-            <option value="real">{real.name}</option>
-            <option value="demo">{product.name} · Demo</option>
-          </Select>
-          <div className="format">
-            <span>Format</span>
-            <button onClick={() => show("Format details")}>
-              {isReal ? "US Hobby · 20 × 12" : m.format}
-              <Info />
-            </button>
-          </div>
-
           {opening && active ? (
             <div className="inProgress">
               <h2>{isBox ? "Box" : "Pack"} in progress</h2>
@@ -396,7 +360,7 @@ function Workspace({
                     : isBox
                       ? m.packs +
                         " packs" +
-                        (bonusPerBox ? " + " + bonusPerBox + " bonus" : "")
+                        (bonusCount ? " + " + bonusCount + " bonus" : "")
                       : m.regular.length + " cards"}
                 </span>
               )}
@@ -416,7 +380,7 @@ function Workspace({
                 key={latest.seed + "-" + shown}
                 aria-live="polite"
               >
-                <PlayerCard card={card} />
+                <PlayerCard box={box} card={card} />
                 <div className="priceTag">
                   {card.parallel !== "Base" && (
                     <b>
@@ -428,21 +392,21 @@ function Workspace({
                   {latest.prices[card.id]
                     ? usd(latest.prices[card.id].cents)
                     : isReal
-                      ? rateIndex.has(card.parallel)
+                      ? box.rateIndex.has(card.parallel)
                         ? "Group 1:" +
-                          rateIndex
+                          box.rateIndex
                             .get(card.parallel)!
                             .denominator.toLocaleString("en-US") +
                           " packs"
-                        : card.parallel === unresolved
-                          ? ""
-                          : "Base card"
+                        : card.parallel === "Base"
+                          ? "Base card"
+                          : ""
                       : "Unpriced"}
                 </div>
               </div>
             ) : (
               <div className="art">
-                <Pack isReal={isReal} />
+                <Pack box={box} />
               </div>
             )}
             {opening && !active && (
@@ -477,19 +441,18 @@ function Workspace({
       )}
       {isReal && (
         <div className="coverage">
-          Official checklist · Estimated pack layout · Silver Pack excluded.{" "}
-          <a href="/how-it-works#topps">
+          {box.notes.coverage}.{" "}
+          <a href="/how-it-works#box">
             Explore checklist and sources <MoveRight />
           </a>
         </div>
       )}
-      {isReal && <ArtworkCoverage cards={knownCards} />}
+      {isReal && <ArtworkCoverage box={box} />}
       <AdSlot />
       <div className="dataFoot">
         <button onClick={() => show("Price data")}>
           <Database />
-          Price data · {covered}/{isReal ? knownCards.length : m.cards.length}{" "}
-          priced <ChevronRight />
+          Price data · {covered}/{box.knownCards.length} priced <ChevronRight />
         </button>
         <span>
           Model v{m.version} · {m.sku}
@@ -508,7 +471,7 @@ function Workspace({
           )}
           {dialog === "Price data" && (
             <PricesPanel
-              model={m}
+              box={box}
               prices={prices}
               initial={initial}
               save={(p) => {
@@ -561,45 +524,6 @@ function Workspace({
               </div>
             </>
           )}
-          {dialog === "Format details" &&
-            (isReal ? (
-              <>
-                <h3>
-                  {real.name} · {m.sku}
-                </h3>
-                <p>{real.sources[0].fact}</p>
-                <p>
-                  Estimated regular packs only. One autograph or relic replaces
-                  a base card in one randomly selected pack. About 27% of box
-                  hits fall outside the covered subsets, so those stay
-                  unidentified. Silver Packs are excluded.
-                </p>
-                <p>
-                  Pack and box prices start at $0. Enter your own purchase cost.
-                  Resale values are unknown unless you supply them.
-                </p>
-                <a href="/how-it-works#topps">
-                  View rates and model assumptions
-                </a>
-              </>
-            ) : (
-              <>
-                <h3>
-                  {m.name} · {m.format}
-                </h3>
-                <p>
-                  Six packs of eight cards and one two-card Spotlight bonus
-                  pack. One autograph replaces a foil in each box. A loose pack
-                  comes from a random regular pack position.
-                </p>
-                <p>
-                  Pack and box prices and costs are saved separately. An opening
-                  is charged once at the first card. All cards are counted
-                  immediately.
-                </p>
-                <a href="/how-it-works">See the odds and rules</a>
-              </>
-            ))}
         </Modal>
       )}
     </main>

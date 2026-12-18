@@ -24,7 +24,7 @@ export function Header() {
     const changed = () =>
       set(
         location.protocol === "file:"
-          ? ["#help", "#topps"].includes(location.hash)
+          ? ["#help", "#box"].includes(location.hash)
             ? "help"
             : location.hash.slice(1) || "rip"
           : location.pathname === "/"

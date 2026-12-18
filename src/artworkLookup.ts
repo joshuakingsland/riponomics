@@ -1,12 +1,12 @@
-import file from "../data/artwork.json";
-import { type Card, rateIndex, unresolved } from "./model";
+import {
+  defaultBox,
+  unresolved,
+  type ArtworkSample,
+  type Box,
+  type Card,
+} from "./boxes";
 
-export type ArtworkSample = {
-  id: string;
-  player: string;
-  ext: string;
-  landscape: boolean;
-};
+type Rates = Box["rateIndex"];
 export type VariantKind = "parallel" | "insert" | "autograph" | "relic";
 /** Frame style for a simulated variant. */
 export type Finish =
@@ -34,8 +34,10 @@ export type Artwork =
     }
   | { kind: "svg" };
 
-export const artworkSrc = (s: Pick<ArtworkSample, "id" | "ext">) =>
-  "/card-art/" + encodeURIComponent(s.id) + "." + s.ext;
+export const artworkSrc = (
+  s: Pick<ArtworkSample, "id" | "ext">,
+  path = defaultBox.artwork.path,
+) => path + encodeURIComponent(s.id) + "." + s.ext;
 
 const normalize = (name: string) =>
   name
@@ -48,8 +50,11 @@ const normalize = (name: string) =>
 const isKind = (finish: Finish): finish is Exclude<VariantKind, "parallel"> =>
   finish === "insert" || finish === "autograph" || finish === "relic";
 
-export function variantKind(name: string): VariantKind {
-  const group = rateIndex.get(name)?.group;
+export function variantKind(
+  name: string,
+  rates: Rates = defaultBox.rateIndex,
+): VariantKind {
+  const group = rates.get(name)?.group;
   if (group === "Parallel") return "parallel";
   if (group === "Insert") return "insert";
   if (/\bauto(graph)?s?\b/i.test(name)) return "autograph";
@@ -57,8 +62,11 @@ export function variantKind(name: string): VariantKind {
   return /foil|holo|refractor/i.test(name) ? "parallel" : "insert";
 }
 
-export function variantFinish(name: string): Finish {
-  const kind = variantKind(name);
+export function variantFinish(
+  name: string,
+  rates: Rates = defaultBox.rateIndex,
+): Finish {
+  const kind = variantKind(name, rates);
   if (kind === "autograph" || kind === "relic") return kind;
   // Names of known parallels decide the frame even before odds are published.
   if (/independence day/i.test(name)) return "independence";
@@ -69,7 +77,11 @@ export function variantFinish(name: string): Finish {
   return /rainbow|holo|foil|refractor/i.test(name) ? "rainbow" : "color";
 }
 
-export function createArtworkLookup(samples: readonly ArtworkSample[]) {
+export function createArtworkLookup(
+  samples: readonly ArtworkSample[],
+  box: Pick<Box, "artwork" | "rateIndex"> = defaultBox,
+) {
+  const src = (s: ArtworkSample) => artworkSrc(s, box.artwork.path);
   // Base sample IDs look like "<set>-Base-<number>". The set prefix is part of
   // every key so one product never borrows another product's pictures.
   const exact = new Map(samples.map((s) => [s.id, s]));
@@ -98,7 +110,7 @@ export function createArtworkLookup(samples: readonly ArtworkSample[]) {
     if (own)
       return {
         kind: "exact",
-        src: artworkSrc(own),
+        src: src(own),
         landscape: own.landscape,
         alt: `${card.player} #${card.number} · ${card.parallel}`,
       };
@@ -106,28 +118,42 @@ export function createArtworkLookup(samples: readonly ArtworkSample[]) {
       return { kind: "svg" };
     const base = findBase(card);
     if (!base) return { kind: "svg" };
-    const finish = variantFinish(card.parallel);
+    const finish = variantFinish(card.parallel, box.rateIndex);
     const printed = /^(.*?) ?\/ ?(\d+)$/.exec(card.parallel);
     return {
       kind: "simulated",
-      src: artworkSrc(base.sample),
+      src: src(base.sample),
       landscape: base.sample.landscape,
       alt: `Simulated ${card.player} #${card.number} · ${card.parallel}, shown with base card #${base.number} artwork`,
       // A named parallel finish is never an insert, whatever the rate table has.
       variant: isKind(finish) ? finish : "parallel",
       label: printed?.[1] ?? card.parallel,
       finish,
-      // Topps numbers the flagship Gold parallel to the year.
       serial:
         card.serial ??
-        (printed ? Number(printed[2]) : finish === "gold" ? 2026 : null),
+        (printed
+          ? Number(printed[2])
+          : finish === "gold"
+            ? (box.artwork.goldSerial ?? null)
+            : null),
       baseNumber: base.number,
     };
   };
 }
 
-export const artworkSamples: readonly ArtworkSample[] = file.samples;
-export const resolveArtwork = createArtworkLookup(artworkSamples);
+const lookups = new WeakMap<Box, ReturnType<typeof createArtworkLookup>>();
+/** The artwork lookup for one box, built on first use. */
+export function artworkFor(box: Box) {
+  let lookup = lookups.get(box);
+  if (!lookup) {
+    lookup = createArtworkLookup(box.artwork.samples, box);
+    lookups.set(box, lookup);
+  }
+  return lookup;
+}
+export const artworkSamples: readonly ArtworkSample[] =
+  defaultBox.artwork.samples;
+export const resolveArtwork = artworkFor(defaultBox);
 
 /** Counts how each card in a checklist is drawn, using the live lookup rules. */
 export function artworkCoverage(

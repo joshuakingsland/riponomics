@@ -60,8 +60,10 @@ try {
   await page.goto(url);
   await page.locator(".primary:enabled").waitFor();
   await page.evaluate(() => document.fonts.ready);
+  const topps = "2026-topps-series-1-baseball-hobby",
+    demo = "pennant-league-demo";
   const selectProduct = (key) =>
-    page.getByLabel("Product", { exact: true }).selectOption(key);
+    page.getByLabel("Choose a box", { exact: true }).selectOption(key);
   async function shareHobby(name) {
     await btn(name).click();
     const value = await page.getByLabel("Shareable summary").inputValue();
@@ -74,10 +76,28 @@ try {
   }
   await fits();
   assert.equal(
-    await page.getByLabel("Product", { exact: true }).inputValue(),
-    "real",
+    await page.getByLabel("Choose a box", { exact: true }).inputValue(),
+    topps,
   );
   assert.equal(await page.locator(".badge").innerText(), "Estimated pulls");
+  // Sport pills and option groups appear together, once there are two sports.
+  assert.equal(
+    await page.locator(".sports").count(),
+    (await page.locator(".boxBar optgroup").count()) ? 1 : 0,
+  );
+  const facts = page.locator(".boxFacts");
+  for (const text of ["Baseball", "Hobby Box", "20 packs × 12 cards"])
+    await facts.getByText(text, { exact: true }).waitFor();
+  await facts.getByText("+ 1 Silver Pack (not simulated)").waitFor();
+  await facts.getByText("$239.94").waitFor();
+  assert.equal(await page.getByLabel("Pack price (USD)").inputValue(), "12.00");
+  await btn("Format details").click();
+  await page
+    .getByRole("dialog")
+    .getByText(/FGC006544-DB\. 20 packs/)
+    .waitFor();
+  await page.keyboard.press("Escape");
+  await page.getByText("9 / 350 base photos").waitFor();
   await snap("hobby-phone");
   await page.getByLabel("Pack price (USD)").fill("6.25");
   await btn("Rip pack").click();
@@ -135,8 +155,14 @@ try {
   await page.setViewportSize({ width: 1366, height: 900 });
   await snap("hobby-desktop");
   await page.setViewportSize({ width: 390, height: 844 });
-  await selectProduct("demo");
+  await selectProduct(demo);
   await page.locator(".primary:enabled").waitFor();
+  // Switching swaps the configuration, prices, pack and coverage panels.
+  await facts.getByText("6 packs × 8 cards", { exact: true }).waitFor();
+  await facts.getByText("+ 1 bonus pack", { exact: true }).waitFor();
+  assert.equal(await page.getByLabel("Pack price (USD)").inputValue(), "5.00");
+  assert.equal(await page.locator(".artCoverage").count(), 0);
+  await page.getByText("Price data · 144/144 priced").waitFor();
   assert.equal(await spend(), "$0.00");
   await fits();
   await snap("phone");
@@ -254,7 +280,9 @@ try {
   await link("Simulate").click();
   await btn("Simulate 1,000 boxes").click();
   await page.getByText("Unavailable", { exact: true }).waitFor();
-  await page.getByRole("combobox", { name: "Product" }).selectOption("real");
+  await page
+    .getByRole("combobox", { name: "Choose a box" })
+    .selectOption(topps);
   await page.locator(".realBadge").first().waitFor();
   await link("Rip packs").click();
   assert.equal(await spend(), "$0.00");
@@ -264,7 +292,7 @@ try {
   await page.setViewportSize({ width: 320, height: 640 });
   await fits();
   await link("Back to simulator").click();
-  await selectProduct("demo");
+  await selectProduct(demo);
   await btn("Rip pack").waitFor();
   await fits();
   await link("Chase").click();

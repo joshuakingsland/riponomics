@@ -1,14 +1,9 @@
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
-import {
-  boxLayout,
-  product,
-  real,
-  hobby,
-  knownCards,
-  validate,
-} from "../src/model";
-import { artworkSamples, artworkSrc } from "../src/artworkLookup";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { product, real, hobby, knownCards } from "../src/model";
+import { boxLayout, catalog, sportLabels, validateModel } from "../src/boxes";
+import { engine, random } from "../src/engine";
+import { artworkSrc } from "../src/artworkLookup";
 import base from "../data/topps-base.json";
 import { importPrices } from "../src/pricing";
 const prices = importPrices(
@@ -44,39 +39,75 @@ for (const row of real.rates) {
   assert(knownCards.some((c) => c.parallel === row.name));
 }
 
-// validate() rejects malformed bonus packs and slot rules. Also confirm that the
-// box layout agrees with each configuration.
-for (const m of [product, hobby]) {
-  validate(m);
-  const packs = boxLayout(m);
-  const bonusPacks = m.bonusPacks ?? [];
-  assert.equal(
-    packs.filter((p) => p.source.kind === "regular").length,
-    m.packs,
+// defineBox() already rejected malformed boxes while the catalog loaded. These
+// checks cover the files around each box and agreement between its parts.
+const today = new Date().toISOString().slice(0, 10);
+const shared = ["catalog", "index", "ratedPool", "types"];
+assert.deepEqual(
+  readdirSync("src/boxes")
+    .map((f) => f.replace(/\.ts$/, ""))
+    .filter((f) => !shared.includes(f))
+    .sort(),
+  catalog.all.map((b) => b.id).sort(),
+  "Every box file must be named after its ID and registered in src/boxes/index.ts",
+);
+for (const box of catalog.all) {
+  const m = validateModel(box.model),
+    plan = boxLayout(m),
+    at = (text: string) => box.id + ": " + text;
+
+  // Collation, pack rules and bonus packs
+  const regular = plan.filter((p) => p.source.kind === "regular");
+  assert.equal(regular.length, box.packsPerBox, at("packs"));
+  assert(
+    regular.every((p) => p.slots.length === box.cardsPerPack),
+    at("pack size"),
   );
-  for (const b of bonusPacks) {
-    const opened = packs.filter((p) => p.source.bonusPackId === b.id);
+  for (const b of m.bonusPacks ?? []) {
+    const opened = plan.filter((p) => p.source.bonusPackId === b.id);
     assert.equal(opened.length, b.includedInBox ? b.packsPerBox : 0);
     assert(opened.every((p) => p.slots.length === b.cardsPerPack));
   }
-  console.log(
-    m.sku,
-    bonusPacks.length,
-    "configured bonus pack types,",
-    (m.rules?.length ?? 0) +
-      bonusPacks.reduce((n, b) => n + (b.rules?.length ?? 0), 0),
-    "slot replacement rules.",
-  );
-}
+  const { open, chance } = engine(m),
+    cards = open("box", random(1)).flat();
+  assert(cards.every(Boolean), at("opening"));
 
-// Every card sample needs a matching catalog card and a served image.
-const cardIds = new Map(knownCards.map((c) => [c.id, c]));
-const cardSamples = artworkSamples.filter((s) => s.id.startsWith("S126-"));
-for (const s of cardSamples) {
-  assert.equal(cardIds.get(s.id)?.player, s.player, "Artwork subject " + s.id);
-  assert(
-    existsSync("public" + artworkSrc(s)),
-    "Copy " + s.id + "." + s.ext + " from .private-art to public/card-art",
+  // Odds
+  for (const { name } of box.odds.rates) {
+    const p = chance((c) => c.parallel === name);
+    assert(p > 0 && p <= 1, at("odds for " + name));
+  }
+
+  // Prices, sources and dates
+  assert(box.reviewed <= today, at("reviewed is in the future"));
+  if (box.marketPrice)
+    assert(box.marketPrice.date <= today, at("marketPrice is in the future"));
+  assert(box.startingPrices.box > 0, at("starting price"));
+  if (box.priceTemplateUrl) {
+    const file = "public" + box.priceTemplateUrl;
+    assert(existsSync(file), at("missing " + file));
+    importPrices(readFileSync(file, "utf8"), box.knownCards, today);
+  }
+
+  // Every card sample needs a matching catalog card and a served image. The
+  // ID "box" is reserved for a product photo, which the app does not show.
+  const byId = new Map(box.knownCards.map((c) => [c.id, c]));
+  const samples = box.artwork.samples.filter((s) => s.id !== "box");
+  for (const s of samples) {
+    assert.equal(byId.get(s.id)?.player, s.player, at("artwork " + s.id));
+    const file = "public" + artworkSrc(s, box.artwork.path);
+    assert(existsSync(file), at("missing " + file));
+  }
+  console.log(
+    `${box.id}: ${sportLabels[box.sport]}, ${box.packsPerBox} × ${box.cardsPerPack}, ` +
+      `${plan.length - regular.length} bonus packs opened, ` +
+      `${box.knownCards.length} variants, ${box.odds.rates.length} rates, ` +
+      `${samples.length} artwork samples, ${box.sources.length} sources.`,
   );
 }
-console.log(cardSamples.length, "card artwork samples available.");
+console.log(
+  catalog.boxes.length,
+  "boxes and",
+  catalog.demos.length,
+  "demo valid.",
+);

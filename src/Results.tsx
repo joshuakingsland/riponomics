@@ -12,27 +12,18 @@ import {
   plural,
   type BonusStats,
 } from "./stats";
-import {
-  boxLayout,
-  demo,
-  product,
-  hobby,
-  disclaimer,
-  catalog,
-  rateIndex,
-  unresolved,
-  type Card,
-  type Model,
-} from "./model";
+import { bonusPerBox, catalog, unresolved, type Card } from "./boxes";
+import { demo, product, type Model } from "./model";
 export function describe(
   unit: string,
   costs: Opening["costs"],
   priceLabel: string,
   model = product,
 ) {
-  const c = costs;
+  const c = costs,
+    box = catalog.bySku(model.sku);
   return [
-    "Riponomics • " + (model === hobby ? disclaimer : demo),
+    "Riponomics • " + (box.demo ? demo : box.notes.disclaimer),
     model.name +
       " • " +
       model.format +
@@ -133,10 +124,10 @@ export function BonusBreakdown({
 }
 export function resultText(o: Opening) {
   const r = o.result,
-    model = catalog(o.sku),
+    { model, demo: fictional } = catalog.bySku(o.sku),
     bonus = bonusText(bonusStats([o])),
     bonusLine = bonus && "\n" + bonus;
-  if (model === hobby) {
+  if (!fictional) {
     const pulls = o.packs
       .flat()
       .filter((c) => c.parallel !== "Base")
@@ -161,7 +152,7 @@ export function resultText(o: Opening) {
     );
   }
   return (
-    describe(o.unit, o.costs, snapshot(o.prices)) +
+    describe(o.unit, o.costs, snapshot(o.prices), model) +
     "\nSeed " +
     o.seed +
     " • " +
@@ -197,13 +188,14 @@ export function Score({
 }) {
   const r = totals(history),
     gain = r.net - r.spend;
-  const real = model === hobby;
-  const bonusPerBox = boxLayout(model).length - model.packs;
+  const box = catalog.bySku(model.sku),
+    real = !box.demo;
+  const bonusCount = bonusPerBox(model);
   const groups: Record<string, number> = { Insert: 0, Parallel: 0, Hit: 0 };
   if (real)
     for (const o of history)
       for (const c of o.packs.flat()) {
-        const group = rateIndex.get(c.parallel)?.group;
+        const group = box.rateIndex.get(c.parallel)?.group;
         if (group) groups[group]++;
         else if (c.parallel === unresolved) groups.Hit++;
       }
@@ -257,12 +249,12 @@ export function Score({
           </div>
         ))}
       </div>
-      {bonusPerBox > 0 && (
+      {bonusCount > 0 && (
         <div className="bonusSession">
           <BonusTag />
           <span>
             {bonusText(r.bonus) ||
-              "None opened yet. Each box includes " + bonusPerBox + "."}
+              "None opened yet. Each box includes " + bonusCount + "."}
           </span>
         </div>
       )}
@@ -293,8 +285,8 @@ export function OpeningResult({
   share: () => void;
 }) {
   const [view, inspect] = useState<Card | null>(null);
-  const model = catalog(o.sku),
-    real = model === hobby,
+  const box = catalog.bySku(o.sku),
+    real = !box.demo,
     noPrices = real && o.result.count === o.result.missing;
   const r = o.result,
     ratio = roi(r.net - r.spend, r.spend),
@@ -380,7 +372,7 @@ export function OpeningResult({
           close={() => inspect(null)}
         >
           <div className="stage previewCard">
-            <PlayerCard card={view} />
+            <PlayerCard box={box} card={view} />
           </div>
           <h3>
             #{view.number} · {view.player}
@@ -388,10 +380,10 @@ export function OpeningResult({
           <p>
             {view.team} · {view.parallel}
           </p>
-          {rateIndex.has(view.parallel) && (
+          {box.rateIndex.has(view.parallel) && (
             <p>
-              Hobby rate for this entire group · 1:
-              {rateIndex
+              {box.shortFormat} rate for this entire group · 1:
+              {box.rateIndex
                 .get(view.parallel)!
                 .denominator.toLocaleString("en-US")}{" "}
               packs. Individual cards are sampled uniformly in this estimate.

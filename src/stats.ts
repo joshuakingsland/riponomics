@@ -1,12 +1,5 @@
 import { opener } from "./engine";
-import {
-  product,
-  hobby,
-  rateIndex,
-  unresolved,
-  type Card,
-  type PackSource,
-} from "./model";
+import { product, hobby, type Card, type PackSource } from "./model";
 import { type Prices, type Costs, total, settings } from "./pricing";
 export type Job = {
   sku?: string;
@@ -171,14 +164,15 @@ export function hobbyBatch(
   const open = opener(model, {}, settings.parse(job.costs), seed);
   const counts: Record<string, number> = {};
   const bonus = emptyBonus();
-  for (const key of [...rateIndex.keys(), unresolved]) counts[key] = 0;
+  for (const { parallel } of model.cards)
+    if (parallel !== "Base") counts[parallel] = 0;
   for (let i = 1; i <= n; i++) {
     const seen = new Set<string>();
     const { packs, sources } = open("box");
     addBonus(bonus, { packs, sources, prices: {} });
     for (const pack of packs)
       for (const c of pack) if (c.parallel !== "Base") seen.add(c.parallel);
-    for (const name of seen) counts[name] = (counts[name] ?? 0) + 1;
+    for (const name of seen) counts[name]++;
     if (i % (n / 50) === 0) progress?.(i);
   }
   return { counts, bonus };
