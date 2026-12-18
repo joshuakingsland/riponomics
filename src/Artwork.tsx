@@ -838,14 +838,23 @@ const kindLabels = {
 function PhotoCard({
   art,
   failed,
+  eager = false,
 }: {
   art: Exclude<Artwork, { kind: "svg" }>;
   failed: () => void;
+  eager?: boolean;
 }) {
   const image = (
     // Plain img keeps the standalone HTML build free of the Next image server.
     // eslint-disable-next-line @next/next/no-img-element
-    <img src={art.src} alt={art.alt} draggable={false} onError={failed} />
+    <img
+      src={art.src}
+      alt={art.alt}
+      draggable={false}
+      loading={eager ? "eager" : "lazy"}
+      decoding="async"
+      onError={failed}
+    />
   );
   const shape = art.landscape ? " landscape" : "";
   if (art.kind === "exact")
@@ -906,12 +915,12 @@ export function ArtworkCoverage({ box }: { box: Box }) {
   );
 }
 
-export function PlayerCard({ box, card }: { box: Box; card: Card }) {
+export function PlayerCard({ box, card, eager = false }: { box: Box; card: Card; eager?: boolean }) {
   const [failedSrc, fail] = useState<string | null>(null);
   const art = artworkFor(box)(card);
   if (art.kind === "svg" || art.src === failedSrc)
     return <OriginalCard box={box} card={card} />;
-  return <PhotoCard key={art.src} art={art} failed={() => fail(art.src)} />;
+  return <PhotoCard key={art.src} art={art} eager={eager} failed={() => fail(art.src)} />;
 }
 
 /** Atmospheric stadium / gridiron / court / rink backdrop inside the card window. */

@@ -47,6 +47,7 @@ export default defineBox({
     slots: [...Array<string>(10).fill("Base"), "Feature", "Base"],
     guarantee: { count: 1, index: 11, slot: "Hit" },
     uniqueBase: true,
+    uniquePools: true,
   },
   odds: { slots, rates },
   cardPool,

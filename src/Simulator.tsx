@@ -1,4 +1,5 @@
 "use client";
+import dynamic from "next/dynamic";
 import { useEffect, useMemo, useState } from "react";
 import {
   Clock3,
@@ -6,16 +7,18 @@ import {
   SlidersHorizontal,
   Zap,
   Layers,
-  FastForward,
-  ArrowRight,
   RotateCcw,
   Database,
-  PackageOpen,
-  MoveRight,
-  ChevronRight,
   Trash2,
 } from "lucide-react";
-import { type Costs, type Prices, cents, defaultCosts, total } from "./pricing";
+import {
+  type Costs,
+  type Prices,
+  cents,
+  defaultCosts,
+  roi,
+  total,
+} from "./pricing";
 import { type Unit } from "./engine";
 import {
   bonusPerBox,
@@ -23,7 +26,6 @@ import {
   defaultBox,
   defaultBoxPrices,
   demoBox,
-  unresolved,
   type Box as CatalogBox,
 } from "./boxes";
 import { estimate } from "./model";
@@ -36,19 +38,36 @@ import {
   add,
   purchase,
   reveal,
+  totals,
 } from "./session";
-import { Money, Badge, Modal, Share, AdSlot, usd, seed } from "./Common";
-import { ArtworkCoverage, Pack, PlayerCard } from "./Artwork";
-import { Fees, PricesPanel } from "./Settings";
-import { Batch, Chase } from "./Experiments";
-import { BonusTag, Score, OpeningResult, resultText } from "./Results";
+import { Money, Badge, Modal, Share, usd, pct, seed } from "./Common";
+import { ArtworkCoverage, Pack } from "./Artwork";
+import { OpeningResult, Score, resultText } from "./Results";
+
+const Batch = dynamic(
+  () => import("./Experiments").then((m) => m.Batch),
+  { ssr: false },
+);
+const Chase = dynamic(
+  () => import("./Experiments").then((m) => m.Chase),
+  { ssr: false },
+);
+const Fees = dynamic(
+  () => import("./Settings").then((m) => m.Fees),
+  { ssr: false },
+);
+const PricesPanel = dynamic(
+  () => import("./Settings").then((m) => m.PricesPanel),
+  { ssr: false },
+);
 
 const titles = {
-  rip: "Pack simulator",
-  simulate: "Box simulator",
-  chase: "Chase calculator",
+  rip: "Pack & Box Simulator",
+  simulate: "Box Simulator",
+  chase: "Chase Calculator",
 };
 type Page = keyof typeof titles;
+type ScoreTab = "opening" | "session";
 type Store = {
   session: Session;
   prices: Prices;
@@ -64,6 +83,7 @@ type Dialog =
   | "Share summary"
   | "Price data"
   | null;
+
 function init(prices: Prices, { startingPrices }: CatalogBox): Store {
   return {
     session: empty,
@@ -71,9 +91,10 @@ function init(prices: Prices, { startingPrices }: CatalogBox): Store {
     pack: { ...defaultCosts, price: startingPrices.pack },
     box: { ...defaultCosts, price: startingPrices.box },
     motion: false,
-    unit: "pack",
+    unit: "box",
   };
 }
+
 export default function Simulator({ initial }: { initial: Prices }) {
   const [box, select] = useState(defaultBox);
   useEffect(() => {
@@ -89,8 +110,6 @@ export default function Simulator({ initial }: { initial: Prices }) {
     () => (box === demoBox ? initial : defaultBoxPrices(box)),
     [box, initial],
   );
-  // Each box keeps its own session, prices and costs. Remounting the workspace
-  // loads the state of the newly selected box.
   return (
     <>
       <BoxSelector catalog={catalog} box={box} choose={choose} />
@@ -98,30 +117,24 @@ export default function Simulator({ initial }: { initial: Prices }) {
     </>
   );
 }
+
 function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
   const m = box.model;
   const key = "riponomics/" + m.sku + "/" + m.version;
   const isReal = !box.demo;
   const [page, setPage] = useState<Page>("rip");
+  const [scoreTab, setScoreTab] = useState<ScoreTab>("opening");
   const [db, set] = useState(() => init(initial, box));
-  const [ready, start] = useState(false),
-    [storageError, fail] = useState(false);
+  const [ready, start] = useState(false);
+  const [storageError, fail] = useState(false);
   const [dialog, show] = useState<Dialog>(null);
   const [summary, summaryText] = useState("");
   const [input, edit] = useState<{ unit: Unit; text: string } | null>(null);
-  const [fresh, resetStage] = useState(false);
-  const [all, showAll] = useState(false);
+
   const { session, prices } = db;
   const unit = page === "rip" ? db.unit : "box";
-  const latest = session.history[0],
-    shown = session.shown;
-  const active = latest && shown < latest.result.count;
-  const opening = latest && !fresh && page === "rip";
-  const card = latest?.packs.flat()[shown - 1];
-  let packIndex = 0,
-    offset = shown;
-  while (latest && offset > latest.packs[packIndex].length)
-    offset -= latest.packs[packIndex++].length;
+  const latest = session.history[0];
+
   useEffect(() => {
     const route = () =>
       setPage(
@@ -142,13 +155,16 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
             data.prices && Object.keys(data.prices).length > 0
               ? data.prices
               : initial;
+          const restoredSession =
+            data.session?.sku === m.sku ? restore(data.session) : empty;
           set({
             ...data,
             prices: restoredPrices,
-            session: data.session.sku === m.sku ? restore(data.session) : empty,
+            session: restoredSession,
           });
-        } else if (matchMedia("(prefers-reduced-motion: reduce)").matches)
+        } else if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
           set((prev) => ({ ...prev, motion: true }));
+        }
       } catch {
         fail(true);
       }
@@ -156,6 +172,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
     });
     return () => window.removeEventListener("hashchange", route);
   }, [key, m, initial]);
+
   useEffect(() => {
     if (!ready) return;
     try {
@@ -168,369 +185,487 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
       queueMicrotask(() => fail(true));
     }
   }, [db, ready, storageError, key, m]);
+
   function update(patch: Partial<Store>) {
     set((prev) => ({ ...prev, ...patch }));
   }
+
   const value =
     input?.unit === unit ? input.text : (db[unit].price / 100).toFixed(2);
   let costs: Costs | null = null;
   try {
     costs = { ...db[unit], price: cents(value) };
   } catch {}
+
   function rip() {
-    if (!costs || !ready || active) return;
+    if (!costs || !ready) return;
     const o = purchase(unit, costs, prices, seed(), m);
-    set((prev) => ({ ...prev, session: add(prev.session, o) }));
-    resetStage(false);
-    showAll(false);
+    // Instant full reveal (Post Chase Clarity flow)
+    set((prev) => ({
+      ...prev,
+      session: reveal(add(prev.session, o), o.result.count),
+    }));
+    setScoreTab("opening");
   }
-  function advance(n: number) {
-    set((prev) => ({ ...prev, session: reveal(prev.session, n) }));
-  }
+
   const close = () => show(null);
   function share(s: string) {
     summaryText(s);
     show("Share summary");
   }
+
   const bonusCount = bonusPerBox(m);
-  const isBox = unit === "box",
-    covered = Object.keys(prices).length;
-  const pack = latest?.packs[packIndex];
-  const source = latest?.sources[packIndex];
-  const beforeBonus = latest?.sources[packIndex + 1]?.kind === "bonus";
+  const isBox = unit === "box";
+  const covered = Object.keys(prices).length;
   const exp = { costs, prices, share, box };
+
+  // Compute active scoreboard metrics (This opening vs Session totals)
+  const sessionTotals = useMemo(() => totals(session.history), [session.history]);
+  const activeSpend =
+    scoreTab === "opening"
+      ? latest
+        ? latest.result.spend
+        : 0
+      : sessionTotals.spend;
+  const activeGross =
+    scoreTab === "opening"
+      ? latest
+        ? latest.result.gross
+        : null
+      : session.history.length
+        ? sessionTotals.gross
+        : null;
+  const activeNet =
+    scoreTab === "opening"
+      ? latest
+        ? latest.result.net
+        : null
+      : session.history.length
+        ? sessionTotals.net
+        : null;
+  const activeMissing =
+    scoreTab === "opening"
+      ? latest
+        ? latest.result.missing
+        : 0
+      : sessionTotals.missing;
+  const activeCount =
+    scoreTab === "opening"
+      ? latest
+        ? latest.result.count
+        : 0
+      : sessionTotals.count;
+  const activeNoPrices = activeCount > 0 && activeCount === activeMissing;
+  const activeProfit =
+    activeNet !== null && !activeNoPrices
+      ? activeNet - activeSpend
+      : null;
+  const activeRoi =
+    activeNet !== null && activeSpend > 0 && !activeNoPrices
+      ? roi(activeNet - activeSpend, activeSpend)
+      : null;
+
+  const readyCards = Math.min(5, isBox ? 5 : box.cardsPerPack);
+
   return (
     <main className={"width " + (db.motion ? "reduced" : "")}>
-      <div className="heading">
-        <div>
-          <h1>{titles[page]}</h1>
-          {isReal ? (
-            <a href="/how-it-works#box" className="badge realBadge">
-              {estimate}
-            </a>
-          ) : (
-            <Badge />
-          )}
-        </div>
-        <button
-          aria-label="Session history"
-          className="outline history"
-          onClick={() => show("Session history")}
-        >
-          <Clock3 />
-          <span>Session history</span>
-        </button>
-      </div>
       {storageError && (
-        <p role="alert">
+        <p role="alert" className="storageAlert">
           Local storage is unavailable or full. New changes may be lost on
           refresh. Export any results you need and reset the session.
         </p>
       )}
-      <div className={"workspace " + (page !== "rip" ? "analysis" : "")}>
-        <section className="panel controls">
-          {opening && active ? (
-            <div className="inProgress">
-              <h2>{isBox ? "Box" : "Pack"} in progress</h2>
-              <p>
-                {shown} of {latest.result.count} cards revealed. This {unit} is
-                already counted in your session.
-              </p>
-              <progress
-                aria-label="Cards revealed"
-                value={shown}
-                max={latest.result.count}
+
+      {page === "rip" ? (
+        <>
+          {/* Compact Product / Price / Tools Strip (Post Chase Clarity style) */}
+          <section className="configStrip" aria-label="Opening configuration">
+            <div className="configField">
+              <span className="configLabel">Product</span>
+              <div className="switch compact">
+                {(["pack", "box"] as const).map((u) => (
+                  <button
+                    key={u}
+                    type="button"
+                    className={db.unit === u ? "active" : ""}
+                    onClick={() => {
+                      update({ unit: u });
+                      edit(null);
+                    }}
+                  >
+                    {u === "pack" ? <Layers /> : <Box />}
+                    {u === "pack" ? "Pack" : "Box"}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="configField priceField">
+              <Money
+                label={isBox ? "Box price (USD)" : "Pack price (USD)"}
+                value={value}
+                change={(text) => {
+                  edit({ unit, text });
+                  try {
+                    update({ [unit]: { ...db[unit], price: cents(text) } });
+                  } catch {}
+                }}
               />
             </div>
-          ) : (
-            <>
-              {page === "rip" && (
-                <div className="switch">
-                  {(["pack", "box"] as const).map((u) => (
-                    <button
-                      key={u}
-                      aria-pressed={unit === u}
-                      disabled={!!active}
-                      onClick={() => {
-                        update({ unit: u });
-                        if (unit !== u) resetStage(true);
-                      }}
-                    >
-                      {u === "pack" ? <Layers /> : <Box />}
-                      {u === "pack" ? "Pack" : "Box"}
-                    </button>
-                  ))}
-                </div>
-              )}
-              <div className="costInput">
-                <Money
-                  label={(isBox ? "Box" : "Pack") + " price (USD)"}
-                  value={value}
-                  change={(text) => {
-                    edit({ unit, text });
-                    try {
-                      update({
-                        [unit]: { ...db[unit], price: cents(text) },
-                      });
-                    } catch {}
-                  }}
-                />
-                <button className="link" onClick={() => show("Costs & fees")}>
-                  <SlidersHorizontal />
-                  Costs & fees
-                </button>
-              </div>
-              {!costs && (
-                <small role="alert">
-                  Use 0 to 999999.99 with up to two decimals.
-                </small>
-              )}
-            </>
-          )}
-          <div className="pay">
-            <div className="line">
-              <b>
-                {opening && active ? "Already paid" : "Total cost"}
-                {page !== "rip" ? " per box" : ""}
-              </b>
-              <strong>
-                {opening && active
-                  ? usd(latest.result.spend)
-                  : costs
-                    ? usd(total(costs))
-                    : "—"}
-              </strong>
+
+            <div className="configTools">
+              <button
+                type="button"
+                className="toolBtn"
+                onClick={() => show("Costs & fees")}
+              >
+                <SlidersHorizontal />
+                Costs &amp; fees
+              </button>
+              <button
+                type="button"
+                className="toolBtn"
+                onClick={() => show("Price data")}
+              >
+                <Database />
+                Price data · {covered}/{box.knownCards.length}
+              </button>
+              <button
+                type="button"
+                className="toolBtn"
+                aria-label="Session history"
+                onClick={() => show("Session history")}
+              >
+                <Clock3 />
+                History ({session.history.length})
+              </button>
             </div>
-            {page === "rip" &&
-              (active ? (
-                <div className="reveal">
-                  <button className="primary" onClick={() => advance(1)}>
-                    {offset < pack.length
-                      ? "Next card"
-                      : beforeBonus
-                        ? "Open bonus pack"
-                        : "Next pack"}{" "}
-                    <ArrowRight />
-                  </button>
-                  <div className="line">
-                    <button onClick={() => advance(pack.length - offset || 1)}>
-                      {offset === pack.length ? "Skip to next" : "Skip pack"}{" "}
-                      <FastForward />
-                    </button>
-                    <button
-                      onClick={() => {
-                        advance(latest.result.count);
-                        showAll(true);
-                      }}
-                    >
-                      Reveal all <Layers />
-                    </button>
-                  </div>
+          </section>
+
+          {/* Main Rip Stage Card — Immediately Above the Fold! */}
+          <section className="ripStage" aria-label="Rip simulator stage">
+            <div className="ripStageHead">
+              <div className="ripStageTitle">
+                <h2>
+                  {isBox
+                    ? box.format +
+                      " (" +
+                      box.packsPerBox +
+                      " packs × " +
+                      box.cardsPerPack +
+                      ")"
+                    : "Single pack (" + box.cardsPerPack + " cards)"}
+                </h2>
+                <div className="ripStageLinks">
+                  {isReal ? (
+                    <a href="/how-it-works#box" className="badge realBadge">
+                      {estimate}
+                    </a>
+                  ) : (
+                    <Badge />
+                  )}
+                  <a href="#simulate">Pull rates</a>
+                  <a href="/how-it-works#box">Checklist &amp; sources</a>
+                  {bonusCount > 0 && isBox && (
+                    <span className="bonusInlineNote">
+                      +{bonusCount} bonus{" "}
+                      {bonusCount === 1 ? "pack" : "packs"}
+                    </span>
+                  )}
                 </div>
-              ) : (
+              </div>
+
+              <div className="ripCtaWrap">
                 <button
-                  className="primary"
+                  type="button"
+                  className="primary ripCta"
                   disabled={!costs || !ready}
                   onClick={rip}
                 >
-                  <Zap fill="currentColor" />
-                  Rip {unit}
+                  <Zap />
+                  {isBox ? "Rip box" : "Rip pack"}
                 </button>
-              ))}
-          </div>
-        </section>
-        {page === "simulate" ? (
-          <Batch {...exp} />
-        ) : page === "chase" ? (
-          <Chase {...exp} />
-        ) : (
-          <section className="stage" aria-label="Card reveal">
-            <div className="stageTop">
-              {opening && source?.kind === "bonus" ? (
-                <span className="bonus">
-                  <BonusTag />
-                  {(source.bonusPackId ? source.label + " · " : "") +
-                    offset +
-                    " / " +
-                    pack.length}
-                </span>
-              ) : (
-                <span>
-                  <Layers />
-                  {opening
-                    ? (isBox ? "Pack " + (packIndex + 1) : "Card") +
-                      " · " +
-                      offset +
-                      " / " +
-                      pack.length
-                    : isBox
-                      ? m.packs +
-                        " packs" +
-                        (bonusCount ? " + " + bonusCount + " bonus" : "")
-                      : m.regular.length + " cards"}
-                </span>
-              )}
-              <button
-                aria-label="Reduce motion"
-                aria-pressed={db.motion}
-                title="Reduce motion"
-                onClick={() => update({ motion: !db.motion })}
-              >
-                <FastForward />
-                <span>{db.motion ? "Motion off" : "Motion on"}</span>
-              </button>
+                <small className="ripCtaSub">
+                  1 {isBox ? "box" : "pack"} ·{" "}
+                  {costs ? usd(total(costs)) : "—"} simulated · Tap to rip
+                </small>
+              </div>
             </div>
-            {opening ? (
-              <div
-                className="draw"
-                key={latest.seed + "-" + shown}
-                aria-live="polite"
-              >
-                <PlayerCard box={box} card={card} />
-                <div className="priceTag">
-                  {card.parallel !== "Base" && (
-                    <b>
-                      {card.parallel === unresolved
-                        ? "Unresolved hit"
-                        : card.parallel}
-                    </b>
-                  )}{" "}
-                  {latest.prices[card.id]
-                    ? usd(latest.prices[card.id].cents)
-                    : isReal
-                      ? box.rateIndex.has(card.parallel)
-                        ? "Group 1:" +
-                          box.rateIndex
-                            .get(card.parallel)!
-                            .denominator.toLocaleString("en-US") +
-                          " packs"
-                        : card.parallel === "Base"
-                          ? "Base card"
-                          : ""
-                      : "Unpriced"}
-                </div>
-              </div>
-            ) : (
-              <div className="art">
-                <Pack box={box} />
-              </div>
-            )}
-            {opening && !active && (
-              <button
-                className="stageReset"
-                aria-label="Show unopened pack"
-                onClick={() => resetStage(true)}
-              >
-                <RotateCcw />
-              </button>
-            )}
-          </section>
-        )}
-      </div>
 
-      {page === "rip" && (
-        <>
-          <Score
-            model={m}
-            history={session.history}
-            reset={() => show("Reset session?")}
-          />
-          {latest && !active && (
-            <OpeningResult
-              key={latest.seed}
-              expanded={all}
-              opening={latest}
-              share={() => share(resultText(latest))}
-            />
-          )}
-        </>
-      )}
-      {isReal && (
-        <div className="coverage">
-          {box.notes.coverage}.{" "}
-          <a href="/how-it-works#box">
-            Explore {box.genericCards ? "odds" : "checklist"} and sources{" "}
-            <MoveRight />
-          </a>
-        </div>
-      )}
-      {isReal && !box.genericCards && <ArtworkCoverage box={box} />}
-      <AdSlot />
-      <div className="dataFoot">
-        <button onClick={() => show("Price data")}>
-          <Database />
-          Price data · {covered}/{box.knownCards.length} priced <ChevronRight />
-        </button>
-        <span>
-          Model v{m.version} · {m.sku}
-        </span>
-      </div>
-      {dialog && (
-        <Modal fictional={!isReal} title={dialog} close={close}>
-          {dialog === "Costs & fees" && (
-            <Fees
-              costs={db[unit]}
-              save={(c) => {
-                update({ [unit]: c });
-                close();
-              }}
-            />
-          )}
-          {dialog === "Price data" && (
-            <PricesPanel
-              box={box}
-              prices={prices}
-              initial={initial}
-              save={(p) => {
-                update({ prices: p });
-                close();
-              }}
-            />
-          )}
-          {dialog === "Share summary" && <Share summary={summary} />}
-          {dialog === "Session history" &&
-            (!latest ? (
-              <p>No openings yet. Rip a pack or box to start a session.</p>
-            ) : (
-              session.history.map((o, i) => (
-                <details key={o.seed + "-" + i}>
-                  <summary>
-                    <PackageOpen /> {o.unit === "pack" ? "Pack" : "Box"} #
-                    {session.history.length - i} · {usd(o.result.spend)} ·{" "}
-                    {new Date(o.at).toLocaleString()}
-                  </summary>
-                  <OpeningResult
-                    opening={o}
-                    share={() => share(resultText(o))}
-                  />
-                </details>
-              ))
-            ))}
-          {dialog === "Reset session?" && (
-            <>
-              <p>
-                Clear all openings and session totals from this browser? Your
-                prices and costs will be kept.
-              </p>
-              <div className="actions">
-                <button className="outline" onClick={close}>
-                  Cancel
+            {/* Unified This Opening / Session Totals Bar */}
+            <div className="stageScoreBar">
+              <div className="scoreToggle" role="tablist" aria-label="Stats view">
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={scoreTab === "opening"}
+                  className={scoreTab === "opening" ? "active" : ""}
+                  onClick={() => setScoreTab("opening")}
+                >
+                  This opening
                 </button>
                 <button
-                  className="primary"
-                  onClick={() => {
-                    update({ session: empty });
-                    resetStage(true);
-                    showAll(false);
-                    close();
-                  }}
+                  type="button"
+                  role="tab"
+                  aria-selected={scoreTab === "session"}
+                  className={scoreTab === "session" ? "active" : ""}
+                  onClick={() => setScoreTab("session")}
                 >
-                  <Trash2 />
-                  Reset session
+                  Session totals
+                  {session.history.length > 0 && (
+                    <span className="countPill">{session.history.length}</span>
+                  )}
                 </button>
+                {session.history.length > 0 && (
+                  <button
+                    type="button"
+                    className="resetMini"
+                    aria-label="Reset"
+                    onClick={() => show("Reset session?")}
+                  >
+                    <RotateCcw />
+                    Reset
+                  </button>
+                )}
               </div>
-            </>
+
+              <div className="numbers stageNumbers">
+                <div>
+                  <small>Simulated spend</small>
+                  <strong>{usd(activeSpend)}</strong>
+                </div>
+                <div>
+                  <small>Estimated card value</small>
+                  <strong>
+                    {activeGross === null || activeNoPrices
+                      ? "—"
+                      : usd(activeGross)}
+                  </strong>
+                </div>
+                <div>
+                  <small>Net after fees</small>
+                  <strong>
+                    {activeNet === null || activeNoPrices
+                      ? "—"
+                      : usd(activeNet)}
+                  </strong>
+                </div>
+                <div>
+                  <small>Difference / ROI</small>
+                  <strong
+                    className={
+                      !activeNoPrices &&
+                      activeProfit !== null &&
+                      activeProfit !== 0
+                        ? activeProfit < 0
+                          ? "loss"
+                          : "gain"
+                        : ""
+                    }
+                  >
+                    {activeProfit === null || activeNoPrices
+                      ? "—"
+                      : (activeProfit > 0 ? "+" : "") + usd(activeProfit)}
+                    {activeRoi !== null && (
+                      <span className="roiTag"> ({pct(activeRoi)})</span>
+                    )}
+                  </strong>
+                </div>
+              </div>
+            </div>
+
+            {/* Card Grid Area */}
+            {latest ? (
+              <OpeningResult
+                key={latest.seed + "-" + session.history.length}
+                opening={latest}
+                share={() => share(resultText(latest))}
+                embedded
+              />
+            ) : (
+              <div className="readyStage">
+                <div className="readyBoxCol">
+                  <Pack box={box} />
+                </div>
+                <div className="readyCardsCol">
+                  <p className="readyPrompt">
+                    Ready to rip <strong>{box.setName}</strong> — every card is
+                    a real verified photo priced from Dec 2026 SportsCardsPro
+                    comps, sorted highest value first.
+                  </p>
+                  <div className="readyBackGrid">
+                    {Array.from({ length: readyCards }, (_, i) => (
+                      <button
+                        key={i}
+                        type="button"
+                        className="cardBackSlot"
+                        disabled={!costs || !ready}
+                        onClick={rip}
+                      >
+                        <div className="cardBackInner">
+                          <span className="cardBackLogo">RIPONOMICS</span>
+                          <small>{box.year}</small>
+                        </div>
+                        <span className="cardBackLabel">Card {i + 1}</span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+          </section>
+
+          <div className="coverageFoot">
+            <ArtworkCoverage box={box} />
+          </div>
+        </>
+      ) : (
+        <>
+          <div className="heading">
+            <div>
+              <h1>{titles[page]}</h1>
+              {isReal ? (
+                <a href="/how-it-works#box" className="badge realBadge">
+                  {estimate}
+                </a>
+              ) : (
+                <Badge />
+              )}
+            </div>
+            <button
+              type="button"
+              aria-label="Session history"
+              className="outline history"
+              onClick={() => show("Session history")}
+            >
+              <Clock3 />
+              <span>Session history</span>
+            </button>
+          </div>
+          <div className="workspace analysis">
+            <section className="panel controls">
+              <div className="line">
+                <label className="grow">
+                  Box price (USD)
+                  <Money
+                    label=""
+                    value={value}
+                    change={(text) => {
+                      edit({ unit: "box", text });
+                      try {
+                        update({ box: { ...db.box, price: cents(text) } });
+                      } catch {}
+                    }}
+                  />
+                </label>
+              </div>
+              <button
+                type="button"
+                className="outline full"
+                onClick={() => show("Costs & fees")}
+              >
+                <SlidersHorizontal /> Costs &amp; fees
+              </button>
+              <button
+                type="button"
+                className="outline full"
+                onClick={() => show("Price data")}
+              >
+                <Database /> Price data · {covered}/{box.knownCards.length} priced
+              </button>
+            </section>
+            {page === "simulate" ? <Batch {...exp} /> : <Chase {...exp} />}
+          </div>
+          <Score
+            history={session.history}
+            model={m}
+            reset={() => show("Reset session?")}
+          />
+        </>
+      )}
+
+      {dialog === "Costs & fees" && (
+        <Modal title="Costs & fees" fictional={box.demo} close={close}>
+          <Fees
+            costs={db[unit]}
+            save={(c) => {
+              update({ [unit]: c });
+              close();
+            }}
+          />
+        </Modal>
+      )}
+      {dialog === "Price data" && (
+        <Modal title="Price data" fictional={box.demo} close={close}>
+          <PricesPanel
+            box={box}
+            prices={prices}
+            initial={initial}
+            save={(p) => {
+              update({ prices: p });
+              close();
+            }}
+          />
+        </Modal>
+      )}
+      {dialog === "Session history" && (
+        <Modal title="Session history" fictional={box.demo} close={close}>
+          {!session.history.length ? (
+            <p>No openings yet in this session.</p>
+          ) : (
+            <div className="historyList">
+              {session.history.map((o, i) => (
+                <div key={i} className="historyRow">
+                  <div>
+                    <b>
+                      {o.unit === "box" ? "Hobby Box" : "Single Pack"} · Seed{" "}
+                      {o.seed}
+                    </b>
+                    <small>
+                      {o.result.count} cards · Spent {usd(o.result.spend)} ·
+                      Gross {usd(o.result.gross)}
+                    </small>
+                  </div>
+                  <button
+                    type="button"
+                    className="link"
+                    onClick={() => share(resultText(o))}
+                  >
+                    Share
+                  </button>
+                </div>
+              ))}
+            </div>
           )}
+        </Modal>
+      )}
+      {dialog === "Reset session?" && (
+        <Modal title="Reset session?" fictional={box.demo} close={close}>
+          <p>
+            Clears your {session.history.length} saved opening
+            {session.history.length === 1 ? "" : "s"} for {box.setName}. Your
+            custom prices and fees stay saved.
+          </p>
+          <div className="line">
+            <button type="button" className="outline" onClick={close}>
+              Cancel
+            </button>
+            <button
+              type="button"
+              className="primary"
+              onClick={() => {
+                update({ session: empty });
+                close();
+              }}
+            >
+              <Trash2 /> Reset session
+            </button>
+          </div>
+        </Modal>
+      )}
+      {dialog === "Share summary" && (
+        <Modal title="Share summary" fictional={box.demo} close={close}>
+          <Share summary={summary} />
         </Modal>
       )}
     </main>

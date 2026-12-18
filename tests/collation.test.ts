@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { catalog } from "../src/boxes";
 import {
   boxLayout,
   product,
@@ -218,4 +219,46 @@ test("invalid bonus packs and rules are rejected", () => {
   ])
     assert.throws(() => build(bad), JSON.stringify(bad));
   assert.doesNotThrow(() => build({ rules: Array(7).fill(rule()) }));
+});
+
+test("uniquePools prevents duplicate pulls within a single box across all 11 hobby boxes", () => {
+  for (const box of catalog.boxes) {
+    const m = box.model;
+    assert.equal(m.uniquePools, true, box.id + " must enable uniquePools");
+    const poolSize: Record<string, number> = Object.create(null);
+    for (const c of m.cards) poolSize[c.parallel] = (poolSize[c.parallel] ?? 0) + 1;
+
+    const eng = engine(m);
+    for (const seed of [1, 42, 999]) {
+      const runA = eng.open("box", random(seed)).flat();
+      const runB = eng.open("box", random(seed)).flat();
+      assert.deepEqual(
+        runA.map((c) => c.id),
+        runB.map((c) => c.id),
+        box.id + " deterministic replay for seed " + seed,
+      );
+
+      const byParallel: Record<string, string[]> = Object.create(null);
+      for (const c of runA) (byParallel[c.parallel] ??= []).push(c.id);
+
+      for (const [parallel, ids] of Object.entries(byParallel)) {
+        const uniqueCount = new Set(ids).size;
+        const size = poolSize[parallel];
+        if (ids.length <= size) {
+          assert.equal(
+            uniqueCount,
+            ids.length,
+            `${box.id} [${parallel}] seed ${seed}: expected 0 duplicates (${uniqueCount}/${ids.length})`,
+          );
+        } else {
+          // Pool smaller than draw count: must exhaust every unique card before repeating
+          assert.equal(
+            uniqueCount,
+            size,
+            `${box.id} [${parallel}] seed ${seed}: expected all ${size} unique cards before wrap, got ${uniqueCount}`,
+          );
+        }
+      }
+    }
+  }
 });

@@ -1,7 +1,7 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { PlayerCard } from "./Artwork";
 import { Modal } from "./Common";
-import { Activity, Gift, RotateCcw, Share2, Star } from "lucide-react";
+import { Activity, ChevronLeft, ChevronRight, Gift, RotateCcw, Share2, Sparkles, Star } from "lucide-react";
 import { type Session, totals, type Opening } from "./session";
 import { usd, pct } from "./Common";
 import { roi, flags, type Quote } from "./pricing";
@@ -352,233 +352,347 @@ export function Score({
     </section>
   );
 }
+
+type PullFilter = "all" | "hits" | "value5" | "pack";
+const PAGE_SIZE = 20;
+
 export function OpeningResult({
   opening: o,
   share,
-  expanded = false,
+  embedded = false,
 }: {
-  expanded?: boolean;
   opening: Opening;
   share: () => void;
+  embedded?: boolean;
 }) {
-  const [view, inspect] = useState<Card | null>(null);
-  const box = catalog.bySku(o.sku),
-    real = !box.demo,
-    noPrices = o.result.count === o.result.missing;
-  const r = o.result,
-    ratio = roi(r.net - r.spend, r.spend),
-    bonus = bonusStats([o]);
-  const ranked = sortOpeningCards(o, box);
-  const gridCards = ranked.slice(0, o.unit === "box" ? 10 : 12);
-  const nonBase = ranked.filter((p) => p.card.parallel !== "Base");
-  const profit = r.profit;
-  return (
-    <section className="panel latest">
-      <div className="line">
-        <h2>Latest opening</h2>
-        <button className="link" onClick={share}>
-          <Share2 />
-          Share
-        </button>
-      </div>
-      <p>
-        {o.unit === "box"
-          ? "Full box · " +
-            plural(o.packs.length - bonus.packs, "pack") +
-            (bonus.packs ? " + " + bonus.packs + " bonus" : "")
-          : "Single pack"}{" "}
-        · {r.count - r.missing}/{r.count} priced · {r.missing + " unpriced"} ·
-        Seed {o.seed} · v{o.version}
-      </p>
-      <div className="metrics">
-        {[
-          ["Total cost", usd(r.spend), ""],
-          ["Gross value", noPrices ? "—" : usd(r.gross), ""],
-          ["Net proceeds", noPrices ? "—" : usd(r.net), ""],
-          [
-            "Profit / loss",
-            noPrices || profit === null
-              ? "Unknown"
-              : (profit > 0 ? "+" : "") + usd(profit),
-            !noPrices && profit !== null && profit !== 0
-              ? profit < 0
-                ? "loss"
-                : "gain"
-              : "",
-          ],
-          [
-            "ROI",
-            noPrices || r.missing || ratio === null ? "—" : pct(ratio),
-            !noPrices && !r.missing && ratio !== null && ratio !== 0
-              ? ratio < 0
-                ? "loss"
-                : "gain"
-              : "",
-          ],
-        ].map(([k, v, cls]) => (
-          <div key={k}>
-            <small>{k}</small>
-            <strong className={cls}>{v}</strong>
-          </div>
-        ))}
-      </div>
+  const [view, inspect] = useState<RankedPull | null>(null);
+  const [filter, setFilter] = useState<PullFilter>("all");
+  const [selectedPack, setSelectedPack] = useState(0);
+  const [pageIdx, setPageIdx] = useState(0);
 
-      {/* Post Chase Clarity–inspired visual pull grid sorted highest value first */}
-      <div className="pullGridWrap">
-        <div className="pullGridHead">
-          <span>
-            Cards 1–{gridCards.length} of {r.count} ·{" "}
-            <strong>Highest value first</strong>
-          </span>
-        </div>
-        <div className="pullGrid">
-          {gridCards.map((p, idx) => (
+  const box = catalog.bySku(o.sku);
+  const real = !box.demo;
+  const noPrices = o.result.count === o.result.missing;
+  const r = o.result;
+  const ratio = roi(r.net - r.spend, r.spend);
+  const bonus = useMemo(() => bonusStats([o]), [o]);
+  const ranked = useMemo(() => sortOpeningCards(o, box), [o, box]);
+  const nonBase = useMemo(
+    () => ranked.filter((p) => p.card.parallel !== "Base"),
+    [ranked],
+  );
+  const value5 = useMemo(
+    () => ranked.filter((p) => p.cents >= 500),
+    [ranked],
+  );
+
+  const filtered = useMemo(() => {
+    if (filter === "hits") return nonBase;
+    if (filter === "value5") return value5;
+    if (filter === "pack") {
+      return ranked
+        .filter((p) => p.packIndex === selectedPack)
+        .sort((a, b) => a.cardIndex - b.cardIndex);
+    }
+    return ranked;
+  }, [filter, nonBase, value5, ranked, selectedPack]);
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const safePage = Math.min(pageIdx, totalPages - 1);
+  const start = safePage * PAGE_SIZE;
+  const visible = filtered.slice(start, start + PAGE_SIZE);
+
+  function switchFilter(next: PullFilter) {
+    setFilter(next);
+    setPageIdx(0);
+  }
+
+  const rangeText =
+    filtered.length === 0
+      ? "0 cards"
+      : "Cards " +
+        (start + 1) +
+        "–" +
+        Math.min(start + visible.length, filtered.length) +
+        " of " +
+        filtered.length;
+
+  const inner = (
+    <>
+      {!embedded && (
+        <>
+          <div className="line">
+            <h2>Latest opening</h2>
+            <button type="button" className="link" onClick={share}>
+              <Share2 />
+              Share receipt
+            </button>
+          </div>
+          <p className="openingMetaLine">
+            {o.unit === "box"
+              ? "Full box · " +
+                plural(o.packs.length - bonus.packs, "pack") +
+                (bonus.packs ? " + " + bonus.packs + " bonus" : "")
+              : "Single pack"}{" "}
+            · {r.count - r.missing}/{r.count} priced · Seed {o.seed}
+          </p>
+          <div className="metrics">
+            {[
+              ["Total cost", usd(r.spend), ""],
+              ["Gross value", noPrices ? "—" : usd(r.gross), ""],
+              ["Net proceeds", noPrices ? "—" : usd(r.net), ""],
+              [
+                "Profit / loss",
+                noPrices || r.profit === null
+                  ? "Unknown"
+                  : (r.profit > 0 ? "+" : "") + usd(r.profit),
+                !noPrices && r.profit !== null && r.profit !== 0
+                  ? r.profit < 0
+                    ? "loss"
+                    : "gain"
+                  : "",
+              ],
+              [
+                "ROI",
+                noPrices || r.missing || ratio === null ? "—" : pct(ratio),
+                !noPrices && !r.missing && ratio !== null && ratio !== 0
+                  ? ratio < 0
+                    ? "loss"
+                    : "gain"
+                  : "",
+              ],
+            ].map(([k, v, cls]) => (
+              <div key={k}>
+                <small>{k}</small>
+                <strong className={cls}>{v}</strong>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+
+      {/* Filter & Pagination Bar — Post Chase Clarity style */}
+      <div className="pullToolbar">
+        <div className="pullFilters" role="group" aria-label="Filter pulls">
+          <button
+            type="button"
+            className={filter === "all" ? "active" : ""}
+            onClick={() => switchFilter("all")}
+          >
+            All ({ranked.length})
+          </button>
+          <button
+            type="button"
+            className={filter === "hits" ? "active" : ""}
+            onClick={() => switchFilter("hits")}
+          >
+            Hits &amp; Parallels ({nonBase.length})
+          </button>
+          <button
+            type="button"
+            className={filter === "value5" ? "active" : ""}
+            onClick={() => switchFilter("value5")}
+          >
+            $5+ ({value5.length})
+          </button>
+          {o.packs.length > 1 && (
             <button
               type="button"
-              className="pullTile"
-              key={p.card.id + "-" + p.packIndex + "-" + p.cardIndex + "-" + idx}
-              onClick={() => inspect(p.card)}
+              className={filter === "pack" ? "active" : ""}
+              onClick={() => switchFilter("pack")}
             >
-              <div className="pullCardFrame">
-                <PlayerCard box={box} card={p.card} />
-              </div>
-              <div className="pullMeta">
-                <b>{p.card.player}</b>
-                <small>
-                  {!box.genericCards ? "#" + p.card.number + " · " : ""}
-                  {p.card.parallel === unresolved
-                    ? "Unresolved hit"
-                    : p.card.parallel}
-                </small>
-                <strong className="pullPrice">
-                  {p.price ? usd(p.price.cents) : "Unpriced"}
-                </strong>
-              </div>
+              By Pack
             </button>
-          ))}
+          )}
+        </div>
+
+        <div className="pullPager">
+          {filter === "pack" && o.packs.length > 1 && (
+            <select
+              aria-label="Choose pack"
+              className="packSelect"
+              value={selectedPack}
+              onChange={(e) => {
+                setSelectedPack(Number(e.target.value));
+                setPageIdx(0);
+              }}
+            >
+              {o.packs.map((_, i) => (
+                <option key={i} value={i}>
+                  {o.sources[i]?.label || "Pack " + (i + 1)}
+                </option>
+              ))}
+            </select>
+          )}
+          <span className="pullRange">
+            {rangeText}
+            {filter !== "pack" && (
+              <>
+                {" "}
+                · <strong>Highest value first</strong>
+              </>
+            )}
+          </span>
+          {totalPages > 1 && (
+            <div className="pagerBtns">
+              <button
+                type="button"
+                aria-label="Previous page"
+                disabled={safePage === 0}
+                onClick={() => setPageIdx((p) => Math.max(0, p - 1))}
+              >
+                <ChevronLeft />
+              </button>
+              <button
+                type="button"
+                aria-label="Next page"
+                disabled={safePage >= totalPages - 1}
+                onClick={() => setPageIdx((p) => Math.min(totalPages - 1, p + 1))}
+              >
+                <ChevronRight />
+              </button>
+            </div>
+          )}
         </div>
       </div>
 
-      {real && nonBase.length > 0 && (
-        <div className="highlights">
-          {nonBase.map((p, i) => (
-            <button type="button" key={i} onClick={() => inspect(p.card)}>
-              <small>
-                {p.card.parallel === unresolved
-                  ? "Unresolved hit"
-                  : p.card.parallel}
-                {p.price ? " · " + usd(p.price.cents) : ""}
-              </small>
-              <b>{p.card.player}</b>
-              <span>
-                {box.genericCards
-                  ? p.sourceLabel
-                  : p.card.team + " · #" + p.card.number}
-              </span>
-            </button>
-          ))}
+      {/* Visual Card Pull Grid (5 cols desktop / 2 cols mobile) */}
+      {visible.length === 0 ? (
+        <div className="emptyFilter">
+          <p>No cards match this filter in this opening.</p>
+          <button
+            type="button"
+            className="outline"
+            onClick={() => switchFilter("all")}
+          >
+            Show all {ranked.length} cards
+          </button>
+        </div>
+      ) : (
+        <div className="pullGrid">
+          {visible.map((p, idx) => {
+            const isChase = p.cents >= 2500;
+            const isHit =
+              !isChase &&
+              (p.cents >= 500 ||
+                (p.card.parallel !== "Base" &&
+                  (box.groupOf(p.card.parallel) === "Hit" ||
+                    box.groupOf(p.card.parallel) === "Parallel")));
+            const tierCls = isChase
+              ? " tierChase"
+              : isHit
+                ? " tierHit"
+                : "";
+            return (
+              <button
+                type="button"
+                className={"pullTile" + tierCls}
+                key={p.card.id + "-" + p.packIndex + "-" + p.cardIndex + "-" + idx}
+                onClick={() => inspect(p)}
+              >
+                <div className="pullCardFrame">
+                  {(isChase || isHit) && (
+                    <span className={"pullBadge" + (isChase ? " chase" : "")}>
+                      {isChase ? (
+                        <>
+                          <Sparkles /> CHASE
+                        </>
+                      ) : (
+                        <>
+                          <Star /> HIT
+                        </>
+                      )}
+                    </span>
+                  )}
+                  <PlayerCard box={box} card={p.card} eager={safePage === 0 && idx < 5} />
+                </div>
+                <div className="pullMeta">
+                  <b>{p.card.player}</b>
+                  <small>
+                    {!box.genericCards ? "#" + p.card.number + " · " : ""}
+                    {p.card.parallel === unresolved
+                      ? "Unresolved hit"
+                      : p.card.parallel}
+                  </small>
+                  <strong
+                    className={
+                      "pullPrice" + (p.cents >= 500 ? " high" : "")
+                    }
+                  >
+                    {p.price ? usd(p.price.cents) : "Unpriced"}
+                  </strong>
+                </div>
+              </button>
+            );
+          })}
         </div>
       )}
-      {!!r.missing && (
-        <p>
-          Partial gross and net only. Unpriced cards are kept for this lower
-          bound. Profit unavailable.
-        </p>
-      )}
-      {r.best && (
-        <p>
-          <Star /> Biggest priced hit · {r.best.player} · {r.best.parallel} ·{" "}
-          {usd(r.highest)}
-        </p>
+
+      {bonus.packs > 0 && (
+        <div className="bonusHeader">
+          <BonusTag />
+          <span>{plural(bonus.packs, "bonus pack")} opened in this box</span>
+        </div>
       )}
       <BonusBreakdown stats={bonus} />
+
+      <div className="stageFooterRow">
+        <span className="openingMetaLine">
+          {o.unit === "box"
+            ? "Full box · " +
+              plural(o.packs.length - bonus.packs, "pack") +
+              (bonus.packs ? " + " + bonus.packs + " bonus" : "")
+            : "Single pack"}{" "}
+          · {r.count - r.missing}/{r.count} priced · Seed {o.seed}
+        </span>
+        <div className="stageFooterActions">
+          <a href={"/how-it-works" + (real ? "#box" : "")}>
+            Values &amp; model details
+          </a>
+          <button type="button" className="outline shareBtn" onClick={share}>
+            <Share2 />
+            Share receipt
+          </button>
+        </div>
+      </div>
+
       {view && (
         <Modal
           title="Card details"
           fictional={box.demo}
           close={() => inspect(null)}
         >
-          <div className="stage previewCard">
-            <PlayerCard box={box} card={view} />
+          <div className="inspect">
+            <PlayerCard box={box} card={view.card} eager />
+            <div>
+              <h3>{cardTitle(box, view.card)}</h3>
+              <p>
+                {cardTeam(box, view.card)}
+                {cardTeam(box, view.card) ? " · " : ""}
+                {view.card.parallel === unresolved
+                  ? "Unresolved hit"
+                  : view.card.parallel}
+                {view.card.serial ? " /" + view.card.serial : ""}
+              </p>
+              <p className="inspectPrice">
+                {view.price ? usd(view.price.cents) : "Unpriced"}
+                {view.price?.source ? " · " + view.price.source : ""}
+              </p>
+              <p className="inspectOrigin">
+                Pulled in {view.sourceLabel}
+                {view.isBonus ? " (Bonus pack)" : ""}
+                {view.price ? " · " + flags(view.price).join(", ") : ""}
+              </p>
+            </div>
           </div>
-          <h3>
-            {!box.genericCards && "#" + view.number + " · "}
-            {view.player}
-          </h3>
-          <p>
-            {[
-              cardTeam(box, view),
-              view.parallel,
-              o.prices[view.id] ? usd(o.prices[view.id].cents) : "Unpriced",
-            ]
-              .filter(Boolean)
-              .join(" · ")}
-          </p>
-          {o.prices[view.id] && (
-            <p>
-              Market comp: {o.prices[view.id].source} · {o.prices[view.id].date}{" "}
-              · {o.prices[view.id].provenance}
-            </p>
-          )}
-          {box.rateIndex.has(view.parallel) && (
-            <p>
-              {box.shortFormat} rate for this entire group · 1:
-              {box.rateIndex
-                .get(view.parallel)!
-                .denominator.toLocaleString("en-US")}{" "}
-              packs.{" "}
-              {box.genericCards
-                ? "This slot stands for the whole group. No player or card number is implied."
-                : "Individual cards are sampled uniformly in this estimate."}
-            </p>
-          )}
         </Modal>
       )}
-      <details open={expanded}>
-        <summary>
-          View all {r.count} cards (highest value first) and price sources
-        </summary>
-        {ranked.map((p, idx) => {
-          const { card: c, price } = p;
-          return (
-            <div className="item" key={idx}>
-              <div>
-                {real ? (
-                  <button className="inspect" onClick={() => inspect(c)}>
-                    {cardTitle(box, c)} · {c.parallel}
-                  </button>
-                ) : (
-                  <b>
-                    #{c.number} {c.player} · {c.parallel}
-                  </b>
-                )}
-                <p>
-                  {p.isBonus ? (
-                    <span className="bonusHeader">
-                      <BonusTag />
-                      {p.sourceLabel}
-                    </span>
-                  ) : (
-                    p.sourceLabel
-                  )}
-                  {" · "}
-                  {real && !box.genericCards && c.team + " · "}
-                  {price
-                    ? [
-                        price.source,
-                        price.date,
-                        price.provenance,
-                        price.samples + " sales",
-                        ...flags(price),
-                      ].join(" · ")
-                    : "Unpriced"}
-                </p>
-              </div>
-              <b>{price ? usd(price.cents) : "—"}</b>
-            </div>
-          );
-        })}
-      </details>
-    </section>
+    </>
+  );
+
+  return embedded ? (
+    <div className="latest embedded">{inner}</div>
+  ) : (
+    <section className="panel latest">{inner}</section>
   );
 }

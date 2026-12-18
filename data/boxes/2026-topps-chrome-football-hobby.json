@@ -1116,7 +1116,782 @@
         "subset": "Autograph",
         "parallel": "Autograph",
         "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-13",
+        "number": "13",
+        "player": "Brian Robinson Jr.",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-8",
+        "number": "8",
+        "player": "Will Johnson",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-14",
+        "number": "14",
+        "player": "Drake London",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-15",
+        "number": "15",
+        "player": "Olamide Zaccheaus",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-11",
+        "number": "11",
+        "player": "Tua Tagovailoa",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-17",
+        "number": "17",
+        "player": "Chris Lindstrom",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-16",
+        "number": "16",
+        "player": "Kyle Pitts Sr.",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-12",
+        "number": "12",
+        "player": "Bijan Robinson",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-21",
+        "number": "21",
+        "player": "Rashod Bateman",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-18",
+        "number": "18",
+        "player": "Jalon Walker",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-26",
+        "number": "26",
+        "player": "Roquan Smith",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-23",
+        "number": "23",
+        "player": "Zay Flowers",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-19",
+        "number": "19",
+        "player": "Lamar Jackson",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-30",
+        "number": "30",
+        "player": "James Cook",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-22",
+        "number": "22",
+        "player": "Devontez Walker",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-28",
+        "number": "28",
+        "player": "Kyle Hamilton",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-32",
+        "number": "32",
+        "player": "Keon Coleman",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-33",
+        "number": "33",
+        "player": "Khalil Shakir",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-34",
+        "number": "34",
+        "player": "Dawson Knox",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-37",
+        "number": "37",
+        "player": "Christian Benford",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-43",
+        "number": "43",
+        "player": "Jimmy Horn Jr.",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-36",
+        "number": "36",
+        "player": "Dion Dawkins",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-38",
+        "number": "38",
+        "player": "Bryce Young",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-45",
+        "number": "45",
+        "player": "Derrick Brown",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-35",
+        "number": "35",
+        "player": "Dalton Kincaid",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-46",
+        "number": "46",
+        "player": "Jaycee Horn",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-48",
+        "number": "48",
+        "player": "D'Andre Swift",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-52",
+        "number": "52",
+        "player": "Colston Loveland",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-50",
+        "number": "50",
+        "player": "Rome Odunze",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-56",
+        "number": "56",
+        "player": "Jaylon Johnson",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-59",
+        "number": "59",
+        "player": "Ja'Marr Chase",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-53",
+        "number": "53",
+        "player": "Joe Thuney",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-58",
+        "number": "58",
+        "player": "Chase Brown",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-61",
+        "number": "61",
+        "player": "Andrei Iosivas",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-63",
+        "number": "63",
+        "player": "Dexter Lawrence II",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-60",
+        "number": "60",
+        "player": "Tee Higgins",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-55",
+        "number": "55",
+        "player": "Montez Sweat",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-66",
+        "number": "66",
+        "player": "Quinshon Judkins",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-64",
+        "number": "64",
+        "player": "Evan McPherson",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-67",
+        "number": "67",
+        "player": "Dylan Sampson",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-68",
+        "number": "68",
+        "player": "Jerry Jeudy",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-65",
+        "number": "65",
+        "player": "Shedeur Sanders",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-70",
+        "number": "70",
+        "player": "Mason Graham",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-69",
+        "number": "69",
+        "player": "Harold Fannin Jr.",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-74",
+        "number": "74",
+        "player": "Grant Delpit",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-71",
+        "number": "71",
+        "player": "Myles Garrett",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-76",
+        "number": "76",
+        "player": "Javonte Williams",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-73",
+        "number": "73",
+        "player": "Denzel Ward",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-72",
+        "number": "72",
+        "player": "Carson Schwesinger",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-75",
+        "number": "75",
+        "player": "Dak Prescott",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-79",
+        "number": "79",
+        "player": "Jake Ferguson",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-77",
+        "number": "77",
+        "player": "George Pickens",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-80",
+        "number": "80",
+        "player": "Quinnen Williams",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-83",
+        "number": "83",
+        "player": "DaRon Bland",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-86",
+        "number": "86",
+        "player": "J.K. Dobbins",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-82",
+        "number": "82",
+        "player": "DeMarvion Overshown",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-81",
+        "number": "81",
+        "player": "Kenny Clark",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-84",
+        "number": "84",
+        "player": "Brandon Aubrey",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-88",
+        "number": "88",
+        "player": "Courtland Sutton",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-87",
+        "number": "87",
+        "player": "RJ Harvey",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-89",
+        "number": "89",
+        "player": "Jaylen Waddle",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-91",
+        "number": "91",
+        "player": "Zach Allen",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-93",
+        "number": "93",
+        "player": "Talanoa Hufanga",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-100",
+        "number": "100",
+        "player": "Amon-Ra St. Brown",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-92",
+        "number": "92",
+        "player": "Nik Bonitto",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-99",
+        "number": "99",
+        "player": "Jameson Williams",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-101",
+        "number": "101",
+        "player": "Sam LaPorta",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-103",
+        "number": "103",
+        "player": "Jack Campbell",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-105",
+        "number": "105",
+        "player": "Jordan Love",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-108",
+        "number": "108",
+        "player": "Matthew Golden",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-107",
+        "number": "107",
+        "player": "Christian Watson",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-110",
+        "number": "110",
+        "player": "Savion Williams",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-102",
+        "number": "102",
+        "player": "Aidan Hutchinson",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-109",
+        "number": "109",
+        "player": "Jayden Reed",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-112",
+        "number": "112",
+        "player": "Edgerrin Cooper",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-111",
+        "number": "111",
+        "player": "Tucker Kraft",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-104",
+        "number": "104",
+        "player": "Brian Branch",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-117",
+        "number": "117",
+        "player": "Woody Marks",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-115",
+        "number": "115",
+        "player": "CJ Stroud",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-118",
+        "number": "118",
+        "player": "Nico Collins",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-116",
+        "number": "116",
+        "player": "David Montgomery",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-122",
+        "number": "122",
+        "player": "Derek Stingley Jr.",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-113",
+        "number": "113",
+        "player": "Micah Parsons",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-123",
+        "number": "123",
+        "player": "Kamari Lassiter",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-121",
+        "number": "121",
+        "player": "Will Anderson Jr.",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-124",
+        "number": "124",
+        "player": "Reed Blankenship",
+        "team": "2026 Topps Chrome Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
       }
-    ]
+    ],
+    "uniquePools": true
   }
 }
