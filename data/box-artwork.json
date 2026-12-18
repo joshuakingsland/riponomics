@@ -3,12 +3,6 @@
     "path": "/card-art/2026-topps-series-2-baseball-hobby/",
     "samples": [
       {
-        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CS",
-        "player": "Cam Schlittler",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JC",
         "player": "Justin Crawford",
         "ext": "webp",
@@ -33,12 +27,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KAZ",
-        "player": "Kazuma Okamoto",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KGI",
         "player": "Kirk Gibson",
         "ext": "webp",
@@ -47,12 +35,6 @@
       {
         "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KMC",
         "player": "Kevin McGonigle",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-MUR",
-        "player": "Munetaka Murakami",
         "ext": "webp",
         "landscape": false
       },
@@ -1985,6 +1967,372 @@
       {
         "id": "2026-topps-series-2-baseball-hobby-Base-696",
         "player": "Andrew Hoffmann",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CB",
+        "player": "Chase Burns",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-RA",
+        "player": "Roman Anthony",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-AG",
+        "player": "Andre Granillo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-AGA",
+        "player": "Andres Galarraga",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-BC",
+        "player": "Bubba Chandler",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-BG",
+        "player": "Brandyn Garcia",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-BH",
+        "player": "Brady House",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-BSA",
+        "player": "Bret Saberhagen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CBL",
+        "player": "Charlie Blackmon",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CD",
+        "player": "Chase DeLauter",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CK",
+        "player": "C.J. Kayfus",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CLE",
+        "player": "Cliff Lee",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CMO",
+        "player": "Christian Moore",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CO",
+        "player": "Jose Corniell",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CT",
+        "player": "Colby Thomas",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-GUZ",
+        "player": "Denzer Guzman",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-IP",
+        "player": "Isaac Paredes",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JJ",
+        "player": "Jeremiah Jackson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JR",
+        "player": "Jim Rice",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JT",
+        "player": "Jonah Tong",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KG",
+        "player": "Kirk Gibson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-NC",
+        "player": "Nathan Church",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-NM",
+        "player": "Nolan McLean",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-TO",
+        "player": "Tony Oliva",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-TP",
+        "player": "Tony Perez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-ZC",
+        "player": "Zach Cole",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CS",
+        "player": "Cam Schlittler",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JC",
+        "player": "Jac Caglianone",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-RA",
+        "player": "Roman Anthony",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-SST",
+        "player": "Sal Stewart",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-AF",
+        "player": "Alex Freeland",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-AV",
+        "player": "Anthony Volpe",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-BC",
+        "player": "Bubba Chandler",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-BH",
+        "player": "Brady House",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CB",
+        "player": "Chase Burns",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CBE",
+        "player": "Cody Bellinger",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CH",
+        "player": "Cade Horton",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CK",
+        "player": "C.J. Kayfus",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CM",
+        "player": "Colson Montgomery",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CMO",
+        "player": "Christian Moore",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CW",
+        "player": "Carson Williams",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JM",
+        "player": "Jakob Marsee",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JP",
+        "player": "Jeremy Pena",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JS",
+        "player": "Juan Soto",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JT",
+        "player": "Jonah Tong",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JW",
+        "player": "Jacob Wilson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-KT",
+        "player": "Kyle Teel",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-MF",
+        "player": "Max Fried",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-MM",
+        "player": "Manny Machado",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-MMU",
+        "player": "Max Muncy",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-MT",
+        "player": "Mike Trout",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-PA",
+        "player": "Pete Alonso",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-RAJ",
+        "player": "Ronald Acuna Jr.",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-RL",
+        "player": "Royce Lewis",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-RS",
+        "player": "Roki Sasaki",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-SB",
+        "player": "Samuel Basallo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-SS",
+        "player": "Seiya Suzuki",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-SSC",
+        "player": "Spencer Schwellenbach",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-TS",
+        "player": "Trevor Story",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-WS",
+        "player": "Will Smith",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-YD",
+        "player": "Yu Darvish",
         "ext": "webp",
         "landscape": false
       }
@@ -4549,92 +4897,8 @@
     "path": "/card-art/2026-topps-chrome-update-baseball-hobby/",
     "samples": [
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-AG",
-        "player": "Adolis Garcia",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-AR",
-        "player": "Austin Riley",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-AV",
-        "player": "Anthony Volpe",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BA",
-        "player": "Braxton Ashcraft",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BB",
-        "player": "Byron Buxton",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BD",
-        "player": "Brendan Donovan",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BF",
-        "player": "Brian Fitzpatrick",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BN",
-        "player": "Brandon Nimmo",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BSE",
-        "player": "Blake Snell",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BV",
-        "player": "Brandon Valenzuela",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-BBE",
-        "player": "Brendan Beck",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-BM",
-        "player": "Brice Matthews",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-CBE",
-        "player": "Carson Benge",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-CP",
         "player": "Connor Prielipp",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-CRW",
-        "player": "Justin Crawford",
         "ext": "webp",
         "landscape": false
       },
@@ -4645,56 +4909,8 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-DGI",
-        "player": "Drew Gilbert",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-GE",
-        "player": "George Valera",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-GK",
-        "player": "George Klassen",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-HL",
-        "player": "Hao-Yu Lee",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-JQ",
         "player": "Jeferson Quero",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-JR",
-        "player": "Jesus Rodriguez",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-KR",
-        "player": "Kendry Rojas",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-MCK",
-        "player": "Joe Mack",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-TB",
-        "player": "Travis Bazzana",
         "ext": "webp",
         "landscape": false
       },
@@ -5713,80 +5929,8 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JBE",
-        "player": "Jake Bennett",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-FR",
-        "player": "Felix Reyes",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SB",
-        "player": "Sean Burke",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RWS",
-        "player": "Ryan Weiss",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CC",
-        "player": "Coleman Crow",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-ERO",
-        "player": "Elmer Rodriguez",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TMR",
-        "player": "Trevor Martin",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TU",
-        "player": "Tyler Uberstine",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TS",
-        "player": "Tyler Schweitzer",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RWA",
-        "player": "Ryan Watson",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JE",
-        "player": "Josh Ekness",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-WU",
         "player": "Walbert Urena",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JJ",
-        "player": "Jim Jarvis",
         "ext": "webp",
         "landscape": false
       },
@@ -5803,44 +5947,8 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JFR",
-        "player": "Jose Franco",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CSE",
-        "player": "Christian Scott",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RD",
         "player": "Rodolfo Duran",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CB",
-        "player": "Carter Baumler",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DDT",
-        "player": "Duncan Davitt",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SM",
-        "player": "Spencer Miles",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DMY",
-        "player": "Dane Myers",
         "ext": "webp",
         "landscape": false
       },
@@ -5851,26 +5959,8 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-MP",
-        "player": "Matt Pushard",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DD",
-        "player": "Deyvison De Los Santos",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JF",
         "player": "Jose Fernandez",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-LAC",
-        "player": "Luisangel Acuna",
         "ext": "webp",
         "landscape": false
       },
@@ -5881,56 +5971,8 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RH",
-        "player": "Rhys Hoskins",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SS",
-        "player": "Sung-Mun Song",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DS",
-        "player": "Daniel Susac",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CF",
-        "player": "Cameron Foster",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TSG",
-        "player": "Tyler Samaniego",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SA",
-        "player": "Sam Antonacci",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JB",
         "player": "Juan Brito",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-GC",
-        "player": "Gavin Collyer",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-TG",
-        "player": "Trey Gibson",
         "ext": "webp",
         "landscape": false
       },
@@ -5941,134 +5983,80 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KG",
-        "player": "Konnor Griffin",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-CC",
         "player": "Corbin Carroll",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MMI",
-        "player": "Mason Miller",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-CJ",
+        "player": "Carter Jensen",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SMS",
-        "player": "Sung-Mun Song",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-DB",
+        "player": "Dylan Beavers",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-BR",
-        "player": "Ben Rice",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-GT",
+        "player": "Grant Taylor",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KS",
-        "player": "Kyle Schwarber",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-JC",
+        "player": "Jac Caglianone",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-TY",
-        "player": "Trey Yesavage",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-JT",
+        "player": "Jonah Tong",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MM",
-        "player": "Munetaka Murakami",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-LM",
+        "player": "Luis Morales",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KM",
-        "player": "Kevin McGonigle",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-MA",
+        "player": "Maximo Acosta",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-OA",
-        "player": "Ozzie Albies",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-MB",
+        "player": "Mason Barnett",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-JW",
-        "player": "JJ Wetherholt",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-AB",
-        "player": "Alex Bregman",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-CE",
-        "player": "Connelly Early",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-NS",
-        "player": "Noah Schultz",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SO",
-        "player": "Shohei Ohtani",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SS",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-SS",
         "player": "Sal Stewart",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-PS",
-        "player": "Paul Skenes",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-WBE",
+        "player": "Warming Bernabel",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MW",
-        "player": "Masyn Winn",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-ZM",
+        "player": "Zach Maxwell",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RRAU-MM",
-        "player": "Munetaka Murakami",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RRAU-JM",
-        "player": "Joe Mack",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-TA-SLM",
-        "player": "Francisco Lindor / Nolan McLean / Juan Soto",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-TA-MHS",
-        "player": "Kyle Stowers / Joe Mack / Liam Hicks",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-CHRU-RL",
+        "player": "Rhett Lowder",
         "ext": "webp",
         "landscape": false
       }
@@ -6078,44 +6066,14 @@
     "path": "/card-art/2026-bowman-chrome-baseball-hobby/",
     "samples": [
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AA",
-        "player": "Aiva Arquette",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AF",
-        "player": "Andrew Fischer",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AG",
         "player": "Angeibel Gomez",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AT",
-        "player": "Andrew Tess",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-BC",
         "player": "Brandon Clarke",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-CC",
-        "player": "Charlie Condon",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-CGU",
-        "player": "Carlos Gutierrez",
         "ext": "webp",
         "landscape": false
       },
@@ -6132,38 +6090,8 @@
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-DSH",
-        "player": "David Shields",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-EF",
-        "player": "Edward Florentino",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-EH",
-        "player": "Ethan Holliday",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-FA",
         "player": "Franklin Arias",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-GJ",
-        "player": "Gage Jump",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-GL",
-        "player": "George Lombard Jr.",
         "ext": "webp",
         "landscape": false
       },
@@ -6174,50 +6102,14 @@
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-HE",
-        "player": "Handelfry Encarnacion",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-HL",
         "player": "Hyun Seung Lee",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JJ",
-        "player": "Jared Jones",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JS",
-        "player": "Juan Sanchez",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JS-2",
         "player": "Jaider Suarez",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-KG",
-        "player": "Konnor Griffin",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-KMC",
-        "player": "Kevin McGonigle",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-LH",
-        "player": "Luis Hernandez",
         "ext": "webp",
         "landscape": false
       },
@@ -6240,20 +6132,8 @@
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WA-2",
-        "player": "Wehiwa Aloy",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WG",
         "player": "Wilton Guerrero Jr.",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WS",
-        "player": "Wyatt Sanford",
         "ext": "webp",
         "landscape": false
       },
@@ -7044,74 +6924,554 @@
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-LP",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CRA-KM",
+        "player": "Kevin McGonigle",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CRA-SS",
+        "player": "Sung-Mun Song",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CRA-BC",
+        "player": "Bubba Chandler",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-JCAR-LD",
+        "player": "Leo De Vries",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-SDO",
+        "player": "Sebastian Dos Santos",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-MB",
+        "player": "Manuel Bolivar",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JC",
+        "player": "Johenssy Colome",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-ALO",
+        "player": "Alex Lodise",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AD",
+        "player": "Angel De Los Santos",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AOW",
+        "player": "Avery Owusu-Asiedu",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-RAR",
+        "player": "Rubel Arias",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AC",
+        "player": "Argenis Cayama",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AH",
+        "player": "Andri Hidalgo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AL",
+        "player": "Adrian Lunar",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AMA",
+        "player": "Anthony Martinez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AN",
+        "player": "Alejandro Nunez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AN-2",
+        "player": "Angel Nunez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AO",
+        "player": "Austin Overn",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AP",
+        "player": "Alexander Pio",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AS",
+        "player": "Angel Salio",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-ASA",
+        "player": "Alimber Santa",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-BBU",
+        "player": "Brandon Butterworth",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-BJ",
+        "player": "Brendan Jones",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-BN",
+        "player": "Braden Nett",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-BW",
+        "player": "Braylen Wimmer",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-CA",
+        "player": "Chris Arroyo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-CR",
+        "player": "Cleiner Ramirez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-DB",
+        "player": "Dawvris Brito",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-DK",
+        "player": "Dax Kilby",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-DM",
+        "player": "Darell Morel",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-EA",
+        "player": "Enddy Azocar",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-EC",
+        "player": "Elaineiker Coronado",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-ED",
+        "player": "Edward Duran",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-ED-2",
+        "player": "Erick De La Cruz",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-EM",
+        "player": "Ezequiel Melbourne",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-EMER",
+        "player": "Enmanuel Merlo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-EPE",
+        "player": "Enyervert Perez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-EQ",
+        "player": "Eduardo Quintero",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-ER",
+        "player": "Elian Rosario",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-FB",
+        "player": "Fabricio Blanco",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-FE",
+        "player": "Francisco Espinoza",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-FR",
+        "player": "Francisco Renteria",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-GB",
+        "player": "Gustavo Baptista",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-IC",
+        "player": "Isaias Castillo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JCA",
+        "player": "Jose Castro",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JCU",
+        "player": "Jeancer Custodio",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JGO",
+        "player": "Josuar Gonzalez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JH",
+        "player": "Jeyson Horton",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JHE",
+        "player": "Joniel Hernandez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JLO",
+        "player": "Jaiden Lo Re",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JPA",
+        "player": "JoJo Parker",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JR",
+        "player": "Juan Rijo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JRO",
+        "player": "Juan Rojas",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JRU",
+        "player": "Juan Rujano",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JSU",
+        "player": "Joseph Sullivan",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JT",
+        "player": "Juan Torres",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-KA",
+        "player": "Keaton Anthony",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-KCA",
+        "player": "Kyle Carr",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-KMA",
+        "player": "Keyner Martinez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-LA",
+        "player": "Louis Andujar",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-LC",
+        "player": "Luis Cova",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-LD",
+        "player": "Liam Doyle",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-LD-2",
+        "player": "Luis De La Torre",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-LDA",
+        "player": "Logan Dawson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-LP",
         "player": "Luis Pena",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-SK",
-        "player": "Seong-Jun Kim",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-LR",
+        "player": "Leonardo Reynoso",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-JT",
-        "player": "James Tibbs III",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-MM",
+        "player": "Miguel Mendez",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-TB",
-        "player": "Travis Bazzana",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-NDE",
+        "player": "Nauris De La Cruz",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-CJ",
-        "player": "Carter Jensen",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-PC",
+        "player": "Patrick Copen",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-DG",
-        "player": "Denzer Guzman",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-PG",
+        "player": "Pedro Gomez",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-SS",
-        "player": "Sal Stewart",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-RA",
+        "player": "Randy Arias",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-CD",
-        "player": "Chase DeLauter",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-RD",
+        "player": "Ramiro Dominguez",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-EH",
-        "player": "Ethan Holliday",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-RD-2",
+        "player": "Ricky Duran",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-CM",
-        "player": "Colson Montgomery",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-RE",
+        "player": "Romeli Espinosa",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-JC",
-        "player": "Jac Caglianone",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-RG",
+        "player": "Randy Guzman",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-AF",
-        "player": "Alex Freeland",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-RS",
+        "player": "Randy Santana",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-SB",
+        "player": "Sebastian Blanco",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-SDE",
+        "player": "Slater de Brun",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-SJ",
+        "player": "Sir Jamison Jones",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-SL",
+        "player": "Sean Paul Linan",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-SN",
+        "player": "Samy Natera Jr.",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-SS",
+        "player": "Santiago Solarte",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-SSE",
+        "player": "Samil Serrano",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-ST",
+        "player": "Stharlin Torres",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-TH",
+        "player": "Talon Haley",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WAR",
+        "player": "Wellington Aracena",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WD",
+        "player": "Wilder Dalis",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WV",
+        "player": "Wyatt Vincent",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WW",
+        "player": "Will Watson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-YA",
+        "player": "Yunior Amparo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-YM",
+        "player": "Yadier Munoz",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-YS",
+        "player": "Yordani Soto",
         "ext": "webp",
         "landscape": false
       }
@@ -7121,44 +7481,8 @@
     "path": "/card-art/2026-topps-allen-ginter-baseball-hobby/",
     "samples": [
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-AK",
-        "player": "Alejandro Kirk",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-AM",
-        "player": "Andrew McCutchen",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-AP",
-        "player": "Albert Pujols",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-BB",
         "player": "Barry Bonds",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-BH",
-        "player": "Brady House",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-BW",
-        "player": "Bobby Witt Jr.",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CAG",
-        "player": "Jac Caglianone",
         "ext": "webp",
         "landscape": false
       },
@@ -7169,134 +7493,14 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CCA",
-        "player": "Corbin Carroll",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CM",
-        "player": "Colson Montgomery",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CMO",
-        "player": "Christian Moore",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CRJ",
-        "player": "Cal Ripken Jr.",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CS",
-        "player": "Chandler Simpson",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CSM",
-        "player": "Cam Smith",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CY",
-        "player": "Christian Yelich",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-DB",
-        "player": "Drake Baldwin",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-DBE",
-        "player": "Dylan Beavers",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-DJ",
         "player": "Derek Jeter",
         "ext": "webp",
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-EL",
-        "player": "Evan Longoria",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-FH",
-        "player": "Felix Hernandez",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-FL",
-        "player": "Francisco Lindor",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-FT",
-        "player": "Fernando Tatis Jr.",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-GS",
-        "player": "Gary Sheffield",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-GSP",
-        "player": "George Springer",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-I",
-        "player": "Ichiro",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-IH",
-        "player": "Ian Happ",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-JAR",
-        "player": "Jonathan Aranda",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-JC",
-        "player": "Junior Caminero",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-JM",
         "player": "Jacob Misiorowski",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-MSI",
-        "player": "Matt Shaw",
         "ext": "webp",
         "landscape": false
       },
@@ -8777,12 +8981,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BW",
-        "player": "Bobby Witt Jr.",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-TT",
         "player": "Trea Turner",
         "ext": "webp",
@@ -8809,12 +9007,6 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ARO",
         "player": "Alex Rodriguez",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DS",
-        "player": "Dansby Swanson",
         "ext": "webp",
         "landscape": false
       },
@@ -8849,24 +9041,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ZW",
-        "player": "Zack Wheeler",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-WA",
-        "player": "Willy Adames",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JDU",
-        "player": "Jarren Duran",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MT",
         "player": "Mike Trout",
         "ext": "webp",
@@ -8875,12 +9049,6 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-SO",
         "player": "Shohei Ohtani",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JH",
-        "player": "Jung Hoo Lee",
         "ext": "webp",
         "landscape": false
       },
@@ -8939,12 +9107,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-KSC",
-        "player": "Kyle Schwarber",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-FT",
         "player": "Fernando Tatis Jr.",
         "ext": "webp",
@@ -8995,12 +9157,6 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MMA",
         "player": "Manny Machado",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JV",
-        "player": "Joey Votto",
         "ext": "webp",
         "landscape": false
       },
@@ -9071,12 +9227,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-YY",
-        "player": "Yoshinobu Yamamoto",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ST",
         "player": "Spencer Torkelson",
         "ext": "webp",
@@ -9113,18 +9263,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-TS",
-        "player": "Tarik Skubal",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AR",
-        "player": "Austin Riley",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-RG",
         "player": "Riley Greene",
         "ext": "webp",
@@ -9157,12 +9295,6 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AV",
         "player": "Anthony Volpe",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-YA",
-        "player": "Yordan Alvarez",
         "ext": "webp",
         "landscape": false
       },
@@ -9269,12 +9401,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-SSZ",
-        "player": "Seiya Suzuki",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-AN",
         "player": "Aaron Nola",
         "ext": "webp",
@@ -9283,24 +9409,6 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JMA",
         "player": "Joe Mauer",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-MS",
-        "player": "Matt Shaw",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DP",
-        "player": "Dustin Pedroia",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-HA",
-        "player": "Hank Aaron",
         "ext": "webp",
         "landscape": false
       },
@@ -9331,12 +9439,6 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DGI",
         "player": "Drew Gilbert",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DO",
-        "player": "David Ortiz",
         "ext": "webp",
         "landscape": false
       },
@@ -9401,24 +9503,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-CW",
-        "player": "Carson Whisenhunt",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TGW",
-        "player": "Tony Gwynn",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-ET",
-        "player": "Ezequiel Tovar",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TS",
         "player": "Tyler Soderstrom",
         "ext": "webp",
@@ -9457,12 +9541,6 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-LW",
         "player": "Larry Walker",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CF",
-        "player": "Cecil Fielder",
         "ext": "webp",
         "landscape": false
       },
@@ -9521,12 +9599,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-PF",
-        "player": "Prince Fielder",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JT",
         "player": "Jim Thome",
         "ext": "webp",
@@ -9557,30 +9629,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BR",
-        "player": "Bryan Reynolds",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JMO",
-        "player": "Jared Monaco",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JRI",
-        "player": "Jim Rice",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BD",
-        "player": "Brendan Donovan",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MB",
         "player": "Michael Busch",
         "ext": "webp",
@@ -9599,12 +9647,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CYO",
-        "player": "Cole Young",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-SR",
         "player": "Scott Rolen",
         "ext": "webp",
@@ -9619,18 +9661,6 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-HG",
         "player": "Hunter Greene",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-AB",
-        "player": "Alec Bohm",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JTO",
-        "player": "Jonah Tong",
         "ext": "webp",
         "landscape": false
       },
@@ -9749,18 +9779,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-154",
-        "player": "Ivan Rodriguez",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-99",
-        "player": "Aaron Judge",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-23",
         "player": "Fernando Tatis Jr.",
         "ext": "webp",
@@ -9775,12 +9793,6 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-84",
         "player": "William Contreras",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-136",
-        "player": "Trey Yesavage",
         "ext": "webp",
         "landscape": false
       },
@@ -9827,12 +9839,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-124",
-        "player": "Sammy Sosa",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-168",
         "player": "Sal Stewart",
         "ext": "webp",
@@ -9841,12 +9847,6 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-110",
         "player": "Geraldo Perdomo",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-44",
-        "player": "Julio Rodriguez",
         "ext": "webp",
         "landscape": false
       },
@@ -9877,6 +9877,366 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-94",
         "player": "James Wood",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-CT",
+        "player": "Colby Thomas",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-JM",
+        "player": "Jacob Melton",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-MBA",
+        "player": "Mason Barnett",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-HHE",
+        "player": "Heriberto Hernandez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-MMG",
+        "player": "Michael McGreevy",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-SM",
+        "player": "Shad Mayfield",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-DGN",
+        "player": "Denzer Guzman",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-BM",
+        "player": "Brice Matthews",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-JJ",
+        "player": "Josh Jung",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-MS",
+        "player": "Matt Shaw",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-CM",
+        "player": "Coby Mayo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-GT",
+        "player": "Grant Taylor",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-DY",
+        "player": "Dylan Beavers",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-BB",
+        "player": "Byron Buxton",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-CA",
+        "player": "CJ Abrams",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-CSI",
+        "player": "Chandler Simpson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-APT",
+        "player": "Andy Pettitte",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-GN",
+        "player": "Garrett Nickelsen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-NH",
+        "player": "Nico Hoerner",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-CSM",
+        "player": "Cam Smith",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-PKI",
+        "player": "Pat Kirch",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-AVS",
+        "player": "Andy Van Slyke",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-AN",
+        "player": "Alysha Newman",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-ETA",
+        "player": "Erick the Architect",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-CV",
+        "player": "Chris Van Vliet",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-KT",
+        "player": "Kyle Teel",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-FJ",
+        "player": "Fergie Jenkins",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-APG",
+        "player": "Andy Pages",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-TA",
+        "player": "Tyson Apostol",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-BLA",
+        "player": "Barry Larkin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-AB",
+        "player": "Adrian Beltre",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-TT",
+        "player": "Trea Turner",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-DT",
+        "player": "Darrell Taylor",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-TRS",
+        "player": "Trombone Shorty",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-TY",
+        "player": "Trey Yesavage",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-JBA",
+        "player": "Jeff Bagwell",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-JT",
+        "player": "Jim Thome",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-ARZ",
+        "player": "Anthony Rizzo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-CYE",
+        "player": "Christian Yelich",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-JO",
+        "player": "John O'Callaghan",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-WB",
+        "player": "Wade Boggs",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-HM",
+        "player": "Hideki Matsui",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-CD",
+        "player": "Chase DeLauter",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-CJ",
+        "player": "Chipper Jones",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-JOST",
+        "player": "Colin Jost",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-OA",
+        "player": "John Oates",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-SA",
+        "player": "Samuel Basallo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-TBZ",
+        "player": "Travis Bazzana",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-DO",
+        "player": "David Ortiz",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-MMC",
+        "player": "Mark McGwire",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-PMZ",
+        "player": "Pedro Martinez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-MR",
+        "player": "Manny Ramirez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-JJW",
+        "player": "JJ Wetherholt",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-STB",
+        "player": "Steve Burns",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-PT",
+        "player": "Payton Tolle",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-PS",
+        "player": "Paul Skenes",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-GA",
+        "player": "Gavin McKenna",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-JMI",
+        "player": "Jacob Misiorowski",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-YY",
+        "player": "Yoshinobu Yamamoto",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-MA-KO",
+        "player": "Sandy Koufax",
         "ext": "webp",
         "landscape": false
       }
