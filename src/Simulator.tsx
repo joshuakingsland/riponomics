@@ -19,6 +19,7 @@ import {
 import { type Costs, type Prices, cents, defaultCosts, total } from "./pricing";
 import { type Unit } from "./engine";
 import {
+  boxLayout,
   product,
   real,
   hobby,
@@ -205,6 +206,7 @@ function Workspace({
     summaryText(s);
     show("Share summary");
   }
+  const hasBonus = boxLayout(m).length > m.packs;
   const isBox = unit === "box",
     covered = Object.keys(prices).length;
   const pack = latest?.packs[packIndex];
@@ -371,8 +373,10 @@ function Workspace({
               <span>
                 <Layers />
                 {opening
-                  ? (packIndex >= m.packs
-                      ? "Bonus"
+                  ? (latest.sources[packIndex].kind === "bonus"
+                      ? latest.sources[packIndex].bonusPackId
+                        ? latest.sources[packIndex].label
+                        : "Bonus"
                       : isBox
                         ? "Pack " + (packIndex + 1)
                         : "Card") +
@@ -381,7 +385,7 @@ function Workspace({
                     " / " +
                     pack.length
                   : isBox
-                    ? m.packs + (isReal ? " packs" : " packs + bonus")
+                    ? m.packs + (hasBonus ? " packs + bonus" : " packs")
                     : m.regular.length + " cards"}
               </span>
               <button

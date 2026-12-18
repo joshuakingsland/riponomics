@@ -1306,3 +1306,111 @@ progress {
   top: 9%;
   height: 82%;
 }
+.bonusTag {
+  margin-left: 8px;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 11px;
+  color: white;
+  background: var(--ink);
+}
+.playerCard.photo {
+  padding: 0;
+}
+.playerCard.photo.landscape {
+  height: auto;
+  width: min(86%, 460px);
+  aspect-ratio: 1.4;
+  top: 18%;
+}
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.playerCard.simulated {
+  --frame: #8fb9cf;
+}
+.playerCard.simulated.insert {
+  --frame: #146462;
+}
+.playerCard.simulated.autograph {
+  --frame: #78347f;
+}
+.playerCard.simulated.relic {
+  --frame: #8a4b21;
+}
+.playerCard.simulated > div {
+  position: relative;
+  padding: 3.5cqw 5cqw 0;
+  border-radius: 0;
+  justify-content: flex-start;
+  background: var(--frame);
+}
+.playerCard.simulated.parallel > div {
+  background:
+    linear-gradient(
+      125deg,
+      #fff0 8%,
+      #fff9 22%,
+      #fff0 36%,
+      #fff7 58%,
+      #fff0 72%,
+      #fff5 90%
+    ),
+    var(--frame);
+}
+.playerCard.simulated.insert > div {
+  background:
+    repeating-linear-gradient(135deg, #fff2 0 2cqw, transparent 2cqw 4cqw),
+    var(--frame);
+}
+.playerCard.simulated.autograph > div {
+  box-shadow: inset 0 0 0 1.4cqw #e8c66a;
+}
+.playerCard.simulated.relic > div {
+  outline: 0.8cqw dashed #f6dfbd;
+  outline-offset: -1.8cqw;
+}
+.simulated img {
+  height: 126cqw;
+  flex: none;
+  border-radius: 1.5cqw;
+}
+.simulated mark {
+  position: absolute;
+  top: 6cqw;
+  right: 7.5cqw;
+  padding: 1cqw 2.4cqw;
+  border-radius: 1.5cqw;
+  font: 700 5cqw/1.2 var(--mono);
+  text-transform: uppercase;
+  color: white;
+  background: #102644e6;
+}
+.simulated footer {
+  all: unset;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2cqw;
+}
+.playerCard.simulated b,
+.playerCard.simulated small {
+  padding: 0.6cqw 2cqw;
+  border-radius: 1cqw;
+  line-height: 1.05;
+  white-space: nowrap;
+  color: white;
+  background: var(--ink);
+}
+.playerCard.simulated b {
+  font-size: 6.2cqw;
+}
+.playerCard.simulated small {
+  font-size: 4.2cqw;
+  letter-spacing: 0;
+}
