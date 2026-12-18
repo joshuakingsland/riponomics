@@ -132,6 +132,46 @@
       "ext": "webp",
       "landscape": false,
       "alternate": true
+    },
+    {
+      "id": "S126-Base-138",
+      "player": "Jac Caglianone",
+      "source": "https://ripped.topps.com/2026-2026-topps-series-1-baseball-rookies/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1602_FR-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-10",
+      "player": "Jacob Misiorowski",
+      "source": "https://ripped.topps.com/2026-2026-topps-series-1-baseball-rookies/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1606_FR-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-157",
+      "player": "Colson Montgomery",
+      "source": "https://ripped.topps.com/2026-2026-topps-series-1-baseball-rookies/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1613_FR-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-104",
+      "player": "Samuel Basallo",
+      "source": "https://ripped.topps.com/2026-2026-topps-series-1-baseball-rookies/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1656_FR-1-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-4",
+      "player": "Jonah Tong",
+      "source": "https://ripped.topps.com/2026-2026-topps-series-1-baseball-rookies/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1667_FR-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
     }
   ]
 }
