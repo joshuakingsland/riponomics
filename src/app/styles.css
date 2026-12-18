@@ -472,7 +472,7 @@ label,
   margin-top: 10px;
 }
 .numbers > div {
-  padding: 0 15% 0 17%;
+  padding: 0 14px;
   border-right: 1px dashed #ffffff45;
   min-width: 0;
 }
@@ -494,10 +494,11 @@ label,
 .numbers strong,
 .metrics strong {
   display: block;
-  font: 600 clamp(21px, 2vw, 29px)/1.2 var(--mono);
-  letter-spacing: -1px;
+  font: 600 clamp(17px, 1.75vw, 25px)/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  letter-spacing: -0.75px;
   margin-top: 7px;
-  overflow-wrap: anywhere;
 }
 .numbers .loss {
   color: #ff9689;
@@ -1967,4 +1968,25 @@ progress {
   font: 700 14px var(--mono);
   color: #166534;
   margin-top: 2px;
+}
+
+/* === Artwork V2: Full-bleed SVG Collectible Trading Cards === */
+.playerCard.svgCard {
+  padding: 0;
+  background: transparent;
+  box-shadow: 0 10px 26px #0f1c2e3d;
+  border-radius: 10px;
+}
+.playerCard.svgCard .cardSvg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+.pullCardFrame .playerCard.svgCard {
+  box-shadow: 0 4px 14px #0f1c2e2b;
+  border-radius: 8px;
+}
+.pullCardFrame .playerCard.svgCard .cardSvg {
+  border-radius: 8px;
 }
