@@ -1,27 +1,33 @@
-# Real-World Market Prices & Sources • 18 December 2026
+# Card values on 18 December 2026
 
-All 11 verified sports hobby boxes in Riponomics ship with grounded, raw (ungraded) USD secondary-market prices researched on **December 18, 2026** from **SportsCardsPro** completed-sale market tables (`sportscardspro.com/console/...`).
+Single-card listing floors inflated common base values across hundreds of draws. Repeated round estimates, mismatched color parallels and small pools concentrated in autographs or special cards inflated other slots. Allen & Ginter alone previously attributed about $259 to base, $81 to Silver Portrait and $119 to hits. The revised contributions are $50, $12 and $48.
 
-## Methodology & Transparency
+## Sources and pricing rules
 
-- **Exact sold comps vs. tier averages**:
-  - For **2026 Topps Series 1 Baseball Hobby** (5,252 individual checklist cards), 39 marquee stars, rookies, and case hits (e.g., Shohei Ohtani, Aaron Judge, Jacob Misiorowski RC, Roman Anthony RC, Paul Skenes, Pete Crow-Armstrong, Jac Caglianone RC, Bobby Witt Jr., Zack Wheeler, Tarik Skubal) use their **exact SportsCardsPro ungraded sold comp** as of Dec 18, 2026. All other cards in each of the 30 rated variants and 350 base cards use a **comp-calibrated tier average** transparently labeled in each card's `provenance` field.
-  - For the **10 generic-slot hobby boxes**, each modeled slot represents the checklist-wide average card in that tier (not just the top 10 stars). Because SportsCardsPro console pages sort by popularity by default, tier prices are calibrated from observed non-star / median / mean completed sales so simulated box EV reflects realistic hobby wax economics (typically ~20%–55% gross return on sealed hobby box cost).
-- **Sealed box prices**: Verified retailer asking prices from Dave & Adam's Card World (10 boxes) and Diamond Cards Online (2026 Topps Series 1 Baseball Hobby), as documented in [`docs/dacardworld-top10-sources.md`](./dacardworld-top10-sources.md) and `data/sources.json`.
-- **Override anytime**: Users can still upload their own CSV via **Price data** or download the pre-filled CSV templates in `public/price-templates/` and `public/topps-prices-template.csv`.
+The ten [Dave & Adam’s snapshot](dacardworld-top10-sources.md) prices match the catalog. Series 1 retains the [Diamond Cards](https://www.diamondcardsonline.com/2026-topps-series-1-baseball-hobby-box/) $239.94 quote. These are dated asking prices. Series 1 retains its existing exact quotes and tier averages including $0.15 commons. The supplied SportsCardsPro export lacks that main set. The unidentified Other auto or relic draws remain unpriced (243 in this run).
 
-## Verified Box & Tier Pricing Summary (Dec 18, 2026)
+For the other 2,578 entries, use the supplied December 18 [SportsCardsPro](https://www.sportscardspro.com/) ungraded snapshot. Match product, normalized player, number, subset and simulated parallel. Ignore incidental photo colors and graded columns. Use untagged autos and plain versions of named parallels. Prizm uses Silver for base and rookie parallels and autos, Red as a proxy for unspecified numbered cards and untagged Emergent or Fireworks inserts. A missing or blank match uses the median positive quote in that group (452 fallbacks). Samples count input price rows for the primary comparison, not underlying sales. CSV provenance identifies the input and any subsequent adjustment. The numeric JSON and provenance JSON supply the same values at runtime.
 
-| Hobby Box | Sealed Box | Modeled Tiers (Raw USD) | Approx. Gross EV | Primary Comp Sources |
-| --- | --- | --- | --- | --- |
-| **2026 Topps Series 1 Baseball Hobby** | $239.94 | Base $0.15 (stars $1.32–$2.00), Rainbow Foil $2.25, Gold /2026 $4.50 (Judge $35.00), Inserts $1.10–$1.75, Relics $3.50–$12.00, Autos $18.50–$119.99, Heavy Lumber $55.13 (Ohtani $410.30), All Aces $445.50 (Ohtani $5,321.29) | ~$75–$90 | [Topps S1](https://www.sportscardspro.com/console/baseball-cards-2026-topps), [Real One Auto](https://www.sportscardspro.com/console/baseball-cards-2026-topps-flagship-real-one-autograph), [All Aces](https://www.sportscardspro.com/console/baseball-cards-2026-topps-all-aces), [Heavy Lumber](https://www.sportscardspro.com/console/baseball-cards-2026-topps-heavy-lumber), [Topps Profiles](https://www.sportscardspro.com/console/baseball-cards-2026-topps-profiles), [Big Ticket](https://www.sportscardspro.com/console/baseball-cards-2026-topps-big-ticket-players) |
-| **2026 Topps Chrome Update Baseball Hobby** | $444.95 | Base $0.65, Refractor $3.50, Autograph $32.00 | ~$102 | [Chrome Update](https://www.sportscardspro.com/console/baseball-cards-2026-topps-chrome-update) |
-| **2026 Topps Update Series Baseball Jumbo** | $374.95 | Base $0.20, Rainbow Foil $2.50, Gold /2026 $4.50, Relic $4.50, Autograph $18.50, Silver Pack $2.25 | ~$135 | [Topps Update](https://www.sportscardspro.com/console/baseball-cards-2026-topps-update), [Stars Auto](https://www.sportscardspro.com/console/baseball-cards-2026-topps-update-baseball-stars-autograph) |
-| **2026 Topps Series 2 Baseball Hobby** | $149.95 | Base $0.15, Rainbow Foil $2.25, Auto/Relic $7.50, Silver Pack $2.00 | ~$55 | [Topps Series 2](https://www.sportscardspro.com/console/baseball-cards-2026-topps-series-2), [1991 Relic](https://www.sportscardspro.com/console/baseball-cards-2026-topps-series-2-1991-relic) |
-| **2026 Bowman Chrome Baseball Hobby** | $579.95 | Base $0.85, Refractor /499 $6.50, Autograph $28.00 | ~$107 | [Bowman Chrome](https://www.sportscardspro.com/console/baseball-cards-2026-bowman-chrome), [Prospect Auto](https://www.sportscardspro.com/console/baseball-cards-2026-bowman-chrome-prospect-autograph) |
-| **2026 Topps Allen & Ginter Baseball Hobby** | $189.95 | Base $0.20, Silver Portrait $1.50, Auto/Relic/Rip/Plate $14.00 | ~$72 | [Allen & Ginter](https://www.sportscardspro.com/console/baseball-cards-2026-topps-allen-&-ginter), [A&G Auto Relic](https://www.sportscardspro.com/console/baseball-cards-2026-topps-allen-&-ginter-autograph-relic) |
-| **2026 Topps Chrome Football Hobby** | $509.95 | Base $0.75, Refractor $3.00, Autograph $35.00 | ~$109 | [Topps Chrome FB](https://www.sportscardspro.com/console/football-cards-2026-topps-chrome) |
-| **2025 Panini Prizm Football Hobby** | $749.95 | Base $0.50, Base Prizm $2.75, Rookie Prizm $9.50, Numbered Prizm $14.00, Insert $2.50, Autograph $38.00 | ~$308 | [Panini Prizm FB](https://www.sportscardspro.com/console/football-cards-2025-panini-prizm) |
-| **2026 Bowman Football Hobby** | $364.95 | Base $0.35, Paper Vet Yellow /275 $5.00, Autograph $45.00 | ~$145 | [Bowman FB](https://www.sportscardspro.com/console/football-cards-2026-bowman), [Bowman Chrome NFL Auto](https://www.sportscardspro.com/console/football-cards-2026-bowman-chrome-autograph-nfl) |
-| **2026-27 Topps Hoops Basketball Hobby** | $189.95 | Base $0.25, Rainbow $3.00, Pixel Burst $4.50, Autograph $18.00 | ~$87 | [2026 Hoops](https://www.sportscardspro.com/console/basketball-cards-2026-topps-nba-hoops), [2025 Hoops baseline](https://www.sportscardspro.com/console/basketball-cards-2025-topps-nba-hoops) |
-| **2026-27 Upper Deck Series 1 Hockey Hobby** | $139.95 | Base $0.15, Young Guns $6.50, Outburst Silver $9.50, UD Canvas $2.00 | ~$76 | [UD Series 1 Hockey](https://www.sportscardspro.com/console/hockey-cards-2026-upper-deck), [UD Canvas](https://www.sportscardspro.com/console/hockey-cards-2026-upper-deck-ud-canvas) |
+- Below $3, base commons receive $0.10 below $1, $0.15 below $1.50, $0.25 below $2 and $0.35 otherwise. Selected stars and key rookies including Ohtani, Judge, Mendoza, Dart, Flagg and McDavid retain 65% with a $0.50 minimum. Ordinary bases at $3 or higher retain their quotes.
+- Below $2, halve Rainbow Foil, Silver Pack, Silver Portrait, Rainbow, Pixel Burst, Canvas, Prizm inserts, Base Prizm and plain Refractor quotes for bulk liquidity.
+- Slot estimates preserve the source quote in provenance. Allen & Ginter models 20% autograph relic and 80% pooled full-size A/B and framed mini relic median ($4.25). This approximates a mixed hit without separate rip or plate draws. Series 2 keeps relic quotes and blends autograph positions equally with the $3.90 relic median, implying about 21% autos across 24 positions.
+- Series 2 910-series cards and hockey SP-1 appear in ordinary base rotation. Weight their premium above $0.15 at 5% to approximate scarcity. For Canvas and Outburst Silver multiply by the full priced subset mean divided by the selected pool mean before bulk adjustment ($4.42 and $8.79 respective checklist means). These adjustments estimate contribution per draw. They are assumptions, not individual resale quotes or published odds.
+- Fixed card lists limit upside. Chrome Update and Bowman Chrome fall below the approximate gross target. Those two and Update Jumbo had no net wins in this sample. Several others fall short of 5%. The model does not invent higher chase prices to reach a win rate.
+
+## Simulation results
+
+Each pair shows before → after. Amounts are USD. Each model ran 1,000 boxes with seed 12345. Net proceeds deduct 12% plus $1 per sold card and assign zero proceeds below $2. ROI subtracts sealed cost and divides by that cost. Wins require strictly exceeding cost.
+
+|Box|Cost|Mean gross|Mean net proceeds|Gross ROI|Net ROI|Net wins|Gross wins|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|Series 1|239.94|82.51 → 82.51|19.79 → 19.79|-65.6% → -65.6%|-91.8% → -91.8%|0.6% → 0.6%|1.0% → 1.0%|
+|Series 2|149.95|354.36 → 98.91|72.04 → 44.06|136.3% → -34.0%|-52.0% → -70.6%|0.9% → 8.0%|100.0% → 15.1%|
+|Update Jumbo|374.95|601.45 → 168.82|146.81 → 74.25|60.4% → -55.0%|-60.8% → -80.2%|0.3% → 0.0%|100.0% → 5.6%|
+|Chrome Update|444.95|201.37 → 102.53|92.38 → 59.00|-54.7% → -77.0%|-79.2% → -86.7%|0.0% → 0.0%|0.0% → 0.0%|
+|Bowman Chrome|579.95|229.69 → 109.09|129.13 → 78.58|-60.4% → -81.2%|-77.7% → -86.5%|0.0% → 0.0%|0.0% → 0.0%|
+|Allen & Ginter|189.95|459.28 → 110.65|180.07 → 53.66|141.8% → -41.8%|-5.2% → -71.8%|40.9% → 0.4%|100.0% → 7.6%|
+|Chrome Football|509.95|374.59 → 224.72|247.57 → 168.68|-26.5% → -55.9%|-51.5% → -66.9%|0.0% → 13.5%|7.8% → 13.5%|
+|Prizm Football|749.95|865.23 → 516.03|603.24 → 410.97|15.4% → -31.2%|-19.6% → -45.2%|17.6% → 0.6%|73.4% → 5.4%|
+|Bowman Football|364.95|340.41 → 196.21|149.06 → 145.16|-6.7% → -46.2%|-59.2% → -60.2%|0.0% → 6.2%|45.6% → 7.9%|
+|Hoops|189.95|332.84 → 148.11|189.70 → 80.25|75.2% → -22.0%|-0.1% → -57.8%|43.7% → 3.9%|100.0% → 8.4%|
+|UD Series 1|139.95|260.17 → 100.72|84.28 → 52.61|85.9% → -28.0%|-39.8% → -62.4%|13.1% → 2.6%|100.0% → 20.0%|
