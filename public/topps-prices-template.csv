@@ -1,12 +1,12 @@
 id,condition,currency,date,source,samples,provenance,price
-S126-Base-270,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-S126-Gold-1,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-S126-Rainbow-Foil-20,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-S126-Topps-Profiles-TP-14,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-S126-Topps-Profiles-TP-23,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-S126-Big-Ticket-Players-BTP-9,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-S126-2025-Greatest-Hits-GH-20,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-S126-All-Aces-AA-9,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-S126-Heavy-Lumber-HL-16,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-S126-Real-One-Auto-314,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-S126-1991-Autograph-91A-CH,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
+S126-Base-270,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 sold comps (checklist tier avg),0.15
+S126-Gold-1,raw,USD,2026-12-18,SportsCardsPro,5,SportsCardsPro Dec 2026 Aaron Judge Gold /2026 comp,35.00
+S126-Rainbow-Foil-20,raw,USD,2026-12-18,SportsCardsPro,6,SportsCardsPro Dec 2026 Rainbow Foil tier avg,2.50
+S126-Topps-Profiles-TP-14,raw,USD,2026-12-18,SportsCardsPro,23,SportsCardsPro Dec 2026 Topps Profiles base median ($1.46),1.45
+S126-Topps-Profiles-TP-23,raw,USD,2026-12-18,SportsCardsPro,12,SportsCardsPro Dec 2026 Roman Anthony #TP-23 exact comp,1.51
+S126-Big-Ticket-Players-BTP-9,raw,USD,2026-12-18,SportsCardsPro,21,SportsCardsPro Dec 2026 Big Ticket Players base median ($1.39),1.40
+S126-2025-Greatest-Hits-GH-20,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 insert tier avg,1.25
+S126-All-Aces-AA-9,raw,USD,2026-12-18,SportsCardsPro,6,SportsCardsPro Dec 2026 Zack Wheeler #AA-9 exact comp,196.39
+S126-Heavy-Lumber-HL-16,raw,USD,2026-12-18,SportsCardsPro,20,SportsCardsPro Dec 2026 Heavy Lumber base median ($55.13),55.13
+S126-Real-One-Auto-314,raw,USD,2026-12-18,SportsCardsPro,18,SportsCardsPro Dec 2026 Flagship Real One Auto base median ($119.99),119.99
+S126-1991-Autograph-91A-CH,raw,USD,2026-12-18,SportsCardsPro,12,SportsCardsPro Dec 2026 1991 Auto tier avg,24.00

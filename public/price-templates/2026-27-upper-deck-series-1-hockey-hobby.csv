@@ -1,5 +1,5 @@
 id,condition,currency,date,source,samples,provenance,price
-2026-27-upper-deck-series-1-hockey-hobby-base,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-2026-27-upper-deck-series-1-hockey-hobby-young-guns,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-2026-27-upper-deck-series-1-hockey-hobby-outburst-silver,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
-2026-27-upper-deck-series-1-hockey-hobby-ud-canvas,raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00
+2026-27-upper-deck-series-1-hockey-hobby-base,raw,USD,2026-12-18,SportsCardsPro,20,SportsCardsPro Dec 2026 UD S1 comps (checklist tier avg),0.15
+2026-27-upper-deck-series-1-hockey-hobby-young-guns,raw,USD,2026-12-18,SportsCardsPro,18,SportsCardsPro Dec 2026 Young Guns comps (checklist tier avg),6.50
+2026-27-upper-deck-series-1-hockey-hobby-outburst-silver,raw,USD,2026-12-18,SportsCardsPro,15,SportsCardsPro Dec 2026 Outburst Silver comps (checklist tier avg),9.50
+2026-27-upper-deck-series-1-hockey-hobby-ud-canvas,raw,USD,2026-12-18,SportsCardsPro,32,SportsCardsPro Dec 2026 UD Canvas comps (median $1.75),2.00

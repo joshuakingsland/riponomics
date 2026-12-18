@@ -126,14 +126,15 @@ for (const { file, priceTemplate, sourceUrls, ...entry } of index)
       header,
       "id,condition,currency,date,source,samples,provenance,price",
     );
-    assert.deepEqual(
-      rows.sort(),
-      ids
-        .map(
-          (x) =>
-            x +
-            ",raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00",
-        )
-        .sort(),
-    );
+    const csvIds = rows.map((r) => r.split(",")[0]).sort();
+    assert.deepEqual(csvIds, [...ids].sort());
+    for (const row of rows) {
+      const [id, cond, cur, date, source, samples, provenance, price] = row.split(",");
+      assert.ok(id && cond === "raw" && cur === "USD");
+      assert.equal(date, "2026-12-18");
+      assert.notEqual(source, "TEMPLATE");
+      assert.ok(Number(samples) > 0, id + " should have positive comp sample count");
+      assert.ok(!/placeholder/i.test(provenance), id + " should have real provenance");
+      assert.ok(Number(price) > 0, id + " should have positive real-world market price");
+    }
   });
