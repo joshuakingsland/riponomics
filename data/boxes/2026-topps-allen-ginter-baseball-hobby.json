@@ -2579,6 +2579,1662 @@
         "subset": "Base",
         "parallel": "Base",
         "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BW",
+        "number": "FSRA-BW",
+        "player": "Bobby Witt Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-TT",
+        "number": "FSRA-TT",
+        "player": "Trea Turner",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JRA",
+        "number": "FSRA-JRA",
+        "player": "Jose Ramirez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-XB",
+        "number": "FSRA-XB",
+        "player": "Xander Bogaerts",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JA",
+        "number": "FSRA-JA",
+        "player": "Jonathan Aranda",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ARO",
+        "number": "FSRA-ARO",
+        "player": "Alex Rodriguez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DS",
+        "number": "FSRA-DS",
+        "player": "Dansby Swanson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-WS",
+        "number": "FSRA-WS",
+        "player": "Will Smith",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-FF",
+        "number": "FSRA-FF",
+        "player": "Freddie Freeman",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JB",
+        "number": "FSRA-JB",
+        "player": "Javier Baez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JW",
+        "number": "FSRA-JW",
+        "player": "James Wood",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JT",
+        "number": "FSRA-JT",
+        "player": "J.T. Realmuto",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ZW",
+        "number": "FSRA-ZW",
+        "player": "Zack Wheeler",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-WA",
+        "number": "FSRA-WA",
+        "player": "Willy Adames",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JDU",
+        "number": "FSRA-JDU",
+        "player": "Jarren Duran",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MT",
+        "number": "FSRA-MT",
+        "player": "Mike Trout",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-SO",
+        "number": "FSRA-SO",
+        "player": "Shohei Ohtani",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JH",
+        "number": "FSRA-JH",
+        "player": "Jung Hoo Lee",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-GST",
+        "number": "FSRA-GST",
+        "player": "Giancarlo Stanton",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DCR",
+        "number": "FSRA-DCR",
+        "player": "Dylan Crews",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JC",
+        "number": "FSRA-JC",
+        "player": "Jackson Chourio",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MBA",
+        "number": "FSRA-MBA",
+        "player": "Moises Ballesteros",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MO",
+        "number": "FSRA-MO",
+        "player": "Matt Olson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-KS",
+        "number": "FSRA-KS",
+        "player": "Kodai Senga",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-SI",
+        "number": "FSRA-SI",
+        "player": "Shota Imanaga",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AW",
+        "number": "FSRA-AW",
+        "player": "Austin Wells",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CR",
+        "number": "FSRA-CR",
+        "player": "Ceddanne Rafaela",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-KSC",
+        "number": "FSRA-KSC",
+        "player": "Kyle Schwarber",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-FT",
+        "number": "FSRA-FT",
+        "player": "Fernando Tatis Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MH",
+        "number": "FSRA-MH",
+        "player": "Michael Harris II",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JM",
+        "number": "FSRA-JM",
+        "player": "Jackson Merrill",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ZG",
+        "number": "FSRA-ZG",
+        "player": "Zac Gallen",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CC",
+        "number": "FSRA-CC",
+        "player": "Corbin Carroll",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-GS",
+        "number": "FSRA-GS",
+        "player": "George Springer",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BH",
+        "number": "FSRA-BH",
+        "player": "Bryce Harper",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-PC",
+        "number": "FSRA-PC",
+        "player": "Pete Crow-Armstrong",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MMA",
+        "number": "FSRA-MMA",
+        "player": "Manny Machado",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JV",
+        "number": "FSRA-JV",
+        "player": "Joey Votto",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-FL",
+        "number": "FSRA-FL",
+        "player": "Francisco Lindor",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JDO",
+        "number": "FSRA-JDO",
+        "player": "Jasson Dominguez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JP",
+        "number": "FSRA-JP",
+        "player": "Jeremy Pena",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JR",
+        "number": "FSRA-JR",
+        "player": "Julio Rodriguez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DC",
+        "number": "FSRA-DC",
+        "player": "Denzel Clarke",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JAV",
+        "number": "FSRA-JAV",
+        "player": "Jose Altuve",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CSA",
+        "number": "FSRA-CSA",
+        "player": "Chris Sale",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MB",
+        "number": "FSRA-MB",
+        "player": "Mookie Betts",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JCJ",
+        "number": "FSRA-JCJ",
+        "player": "Jazz Chisholm Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-PS",
+        "number": "FSRA-PS",
+        "player": "Paul Skenes",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JSO",
+        "number": "FSRA-JSO",
+        "player": "Juan Soto",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-YY",
+        "number": "FSRA-YY",
+        "player": "Yoshinobu Yamamoto",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ST",
+        "number": "FSRA-ST",
+        "player": "Spencer Torkelson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JHO",
+        "number": "FSRA-JHO",
+        "player": "Jackson Holliday",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-NK",
+        "number": "FSRA-NK",
+        "player": "Nick Kurtz",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DB",
+        "number": "FSRA-DB",
+        "player": "Drake Baldwin",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-OA",
+        "number": "FSRA-OA",
+        "player": "Ozzie Albies",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-RAJ",
+        "number": "FSRA-RAJ",
+        "player": "Ronald Acuna Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-TS",
+        "number": "FSRA-TS",
+        "player": "Tarik Skubal",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AR",
+        "number": "FSRA-AR",
+        "player": "Austin Riley",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-RG",
+        "number": "FSRA-RG",
+        "player": "Riley Greene",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CSE",
+        "number": "FSRA-CSE",
+        "player": "Corey Seager",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AJ",
+        "number": "FSRA-AJ",
+        "player": "Aaron Judge",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-GP",
+        "number": "FSRA-GP",
+        "player": "Geraldo Perdomo",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MG",
+        "number": "FSRA-MG",
+        "player": "Mark Grace",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AV",
+        "number": "FSRA-AV",
+        "player": "Anthony Volpe",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-YA",
+        "number": "FSRA-YA",
+        "player": "Yordan Alvarez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ED",
+        "number": "FSRA-ED",
+        "player": "Elly De La Cruz",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CY",
+        "number": "FSRA-CY",
+        "player": "Christian Yelich",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-RD",
+        "number": "FSRA-RD",
+        "player": "Rafael Devers",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BR",
+        "number": "FSRA-BR",
+        "player": "Brent Rooker",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-VG",
+        "number": "FSRA-VG",
+        "player": "Vladimir Guerrero Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BRI",
+        "number": "FSRA-BRI",
+        "player": "Ben Rice",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CSM",
+        "number": "FSRA-CSM",
+        "player": "Cam Smith",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CB",
+        "number": "FSRA-CB",
+        "player": "Cody Bellinger",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-GM",
+        "number": "FSRB-GM",
+        "player": "Greg Maddux",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-RC",
+        "number": "FSRB-RC",
+        "player": "Roberto Clemente",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-CS",
+        "number": "FSRB-CS",
+        "player": "CC Sabathia",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-AR",
+        "number": "FSRB-AR",
+        "player": "Adley Rutschman",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JT",
+        "number": "FSRB-JT",
+        "player": "Jonah Tong",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TP",
+        "number": "FSRB-TP",
+        "player": "Tony Perez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DW",
+        "number": "FSRB-DW",
+        "player": "David Wright",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-FM",
+        "number": "FSRB-FM",
+        "player": "Fred McGriff",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-CR",
+        "number": "FSRB-CR",
+        "player": "Cal Ripken Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-SSZ",
+        "number": "FSRB-SSZ",
+        "player": "Seiya Suzuki",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-AN",
+        "number": "FSRB-AN",
+        "player": "Aaron Nola",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JMA",
+        "number": "FSRB-JMA",
+        "player": "Joe Mauer",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-MS",
+        "number": "FSRB-MS",
+        "player": "Matt Shaw",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DP",
+        "number": "FSRB-DP",
+        "player": "Dustin Pedroia",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-HA",
+        "number": "FSRB-HA",
+        "player": "Hank Aaron",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JCA",
+        "number": "FSRB-JCA",
+        "player": "Jose Canseco",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JS",
+        "number": "FSRB-JS",
+        "player": "Johan Santana",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TH",
+        "number": "FSRB-TH",
+        "player": "Teoscar Hernandez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-KT",
+        "number": "FSRB-KT",
+        "player": "Kyle Teel",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DGI",
+        "number": "FSRB-DGI",
+        "player": "Drew Gilbert",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DO",
+        "number": "FSRB-DO",
+        "player": "David Ortiz",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-OH",
+        "number": "FSRB-OH",
+        "player": "Orel Hershiser",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DJ",
+        "number": "FSRB-DJ",
+        "player": "Derek Jeter",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-SC",
+        "number": "FSRB-SC",
+        "player": "Steve Carlton",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TM",
+        "number": "FSRB-TM",
+        "player": "Tim McGraw",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-OCR",
+        "number": "FSRB-OCR",
+        "player": "Oneil Cruz",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TGV",
+        "number": "FSRB-TGV",
+        "player": "Tom Glavine",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-THU",
+        "number": "FSRB-THU",
+        "player": "Torii Hunter",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JR",
+        "number": "FSRB-JR",
+        "player": "Joe Ryan",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DL",
+        "number": "FSRB-DL",
+        "player": "Daylen Lile",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-XZ",
+        "number": "FSRB-XZ",
+        "player": "Xzibit",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-CW",
+        "number": "FSRB-CW",
+        "player": "Carson Whisenhunt",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TGW",
+        "number": "FSRB-TGW",
+        "player": "Tony Gwynn",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-ET",
+        "number": "FSRB-ET",
+        "player": "Ezequiel Tovar",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TS",
+        "number": "FSRB-TS",
+        "player": "Tyler Soderstrom",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JC",
+        "number": "FSRB-JC",
+        "player": "Jimmy Crooks",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-BBN",
+        "number": "FSRB-BBN",
+        "player": "Bert Blyleven",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-SN",
+        "number": "FSRB-SN",
+        "player": "Josh Sneed",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-KO",
+        "number": "FSRB-KO",
+        "player": "Kazuma Okamoto",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-IR",
+        "number": "FMR-IR",
+        "player": "Ivan Rodriguez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-LW",
+        "number": "FMR-LW",
+        "player": "Larry Walker",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CF",
+        "number": "FMR-CF",
+        "player": "Cecil Fielder",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CV",
+        "number": "FMR-CV",
+        "player": "Chris Van Vliet",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-DS",
+        "number": "FMR-DS",
+        "player": "Dansby Swanson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-TA",
+        "number": "FMR-TA",
+        "player": "Tyson Apostol",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JMU",
+        "number": "FMR-JMU",
+        "player": "Justin Mourneau",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-WC",
+        "number": "FMR-WC",
+        "player": "Willson Contreras",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MT",
+        "number": "FMR-MT",
+        "player": "Mike Trout",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-YA",
+        "number": "FMR-YA",
+        "player": "Yordan Alvarez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-TT",
+        "number": "FMR-TT",
+        "player": "Trea Turner",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-SI",
+        "number": "FMR-SI",
+        "player": "Shota Imanaga",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-PF",
+        "number": "FMR-PF",
+        "player": "Prince Fielder",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JT",
+        "number": "FMR-JT",
+        "player": "Jim Thome",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JML",
+        "number": "FMR-JML",
+        "player": "Jackson Merrill",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-LN",
+        "number": "FMR-LN",
+        "player": "Lars Nootbaar",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BJ",
+        "number": "FMR-BJ",
+        "player": "Bonnie-Jill Laflin",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-AP",
+        "number": "FMR-AP",
+        "player": "Andy Pettitte",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BR",
+        "number": "FMR-BR",
+        "player": "Bryan Reynolds",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JMO",
+        "number": "FMR-JMO",
+        "player": "Jared Monaco",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JRI",
+        "number": "FMR-JRI",
+        "player": "Jim Rice",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BD",
+        "number": "FMR-BD",
+        "player": "Brendan Donovan",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MB",
+        "number": "FMR-MB",
+        "player": "Michael Busch",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-DC",
+        "number": "FMR-DC",
+        "player": "Dylan Crews",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JCR",
+        "number": "FMR-JCR",
+        "player": "Jimmy Crooks",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CYO",
+        "number": "FMR-CYO",
+        "player": "Cole Young",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-SR",
+        "number": "FMR-SR",
+        "player": "Scott Rolen",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BWI",
+        "number": "FMR-BWI",
+        "player": "Bernie Williams",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-HG",
+        "number": "FMR-HG",
+        "player": "Hunter Greene",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-AB",
+        "number": "FMR-AB",
+        "player": "Alec Bohm",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JTO",
+        "number": "FMR-JTO",
+        "player": "Jonah Tong",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MSA",
+        "number": "FMR-MSA",
+        "player": "Matt Shaw",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MS",
+        "number": "FMR-MS",
+        "player": "Marcus Semien",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-DB",
+        "number": "FMR-DB",
+        "player": "Drake Baldwin",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JRO",
+        "number": "FMR-JRO",
+        "player": "Jimmy Rollins",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BRO",
+        "number": "FMR-BRO",
+        "player": "Brent Rooker",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CWI",
+        "number": "FMR-CWI",
+        "player": "Carson Williams",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-RR",
+        "number": "FMR-RR",
+        "player": "Ryan Ritter",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JM",
+        "number": "FMR-JM",
+        "player": "Joe Mauer",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-19",
+        "number": "RIP-19",
+        "player": "Roman Anthony",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-139",
+        "number": "RIP-139",
+        "player": "JJ Wetherholt",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-11",
+        "number": "RIP-11",
+        "player": "Jose Ramirez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-91",
+        "number": "RIP-91",
+        "player": "Edwin Diaz",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-177",
+        "number": "RIP-177",
+        "player": "Kyle Tucker",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-39",
+        "number": "RIP-39",
+        "player": "Jackson Holliday",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-87",
+        "number": "RIP-87",
+        "player": "Jose Altuve",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-155",
+        "number": "RIP-155",
+        "player": "Ty Cobb",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-162",
+        "number": "RIP-162",
+        "player": "Shea Langeliers",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-33",
+        "number": "RIP-33",
+        "player": "Corbin Carroll",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-32",
+        "number": "RIP-32",
+        "player": "Fred McGriff",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-154",
+        "number": "RIP-154",
+        "player": "Ivan Rodriguez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-99",
+        "number": "RIP-99",
+        "player": "Aaron Judge",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-23",
+        "number": "RIP-23",
+        "player": "Fernando Tatis Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-157",
+        "number": "RIP-157",
+        "player": "Randy Johnson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-84",
+        "number": "RIP-84",
+        "player": "William Contreras",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-136",
+        "number": "RIP-136",
+        "player": "Trey Yesavage",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-156",
+        "number": "RIP-156",
+        "player": "Kyle Schwarber",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-65",
+        "number": "RIP-65",
+        "player": "Carl Yastrzemski",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-10",
+        "number": "RIP-10",
+        "player": "Chris Sale",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-102",
+        "number": "RIP-102",
+        "player": "Jhostynxon Garcia",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-51",
+        "number": "RIP-51",
+        "player": "Tony Perez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-46",
+        "number": "RIP-46",
+        "player": "Mike Schmidt",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-132",
+        "number": "RIP-132",
+        "player": "Manny Machado",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-124",
+        "number": "RIP-124",
+        "player": "Sammy Sosa",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-168",
+        "number": "RIP-168",
+        "player": "Sal Stewart",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-110",
+        "number": "RIP-110",
+        "player": "Geraldo Perdomo",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-44",
+        "number": "RIP-44",
+        "player": "Julio Rodriguez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-170",
+        "number": "RIP-170",
+        "player": "Ian Happ",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-96",
+        "number": "RIP-96",
+        "player": "Jacob Misiorowski",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-187",
+        "number": "RIP-187",
+        "player": "Lou Brock",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-125",
+        "number": "RIP-125",
+        "player": "Chase Utley",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-94",
+        "number": "RIP-94",
+        "player": "James Wood",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
       }
     ],
     "uniquePools": true

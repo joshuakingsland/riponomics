@@ -615,18 +615,6 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-series-2-baseball-hobby-Base-910-1",
-        "player": "Shohei Ohtani",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
-        "id": "2026-topps-series-2-baseball-hobby-Base-910-8",
-        "player": "Pete Crow Armstrong",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-351",
         "player": "Dillon Dingler",
         "ext": "webp",
@@ -1047,22 +1035,10 @@
         "landscape": false
       },
       {
-        "id": "2026-topps-series-2-baseball-hobby-Base-910-11",
-        "player": "Elly De L Cruz",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-topps-series-2-baseball-hobby-Base-385",
         "player": "Nick Raquet",
         "ext": "webp",
         "landscape": false
-      },
-      {
-        "id": "2026-topps-series-2-baseball-hobby-Base-910-12",
-        "player": "Fernando Tats",
-        "ext": "webp",
-        "landscape": true
       },
       {
         "id": "2026-topps-series-2-baseball-hobby-Base-430",
@@ -5729,6 +5705,372 @@
         "player": "David Bednar",
         "ext": "webp",
         "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TM",
+        "player": "Tanner Murray",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JBE",
+        "player": "Jake Bennett",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-FR",
+        "player": "Felix Reyes",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SB",
+        "player": "Sean Burke",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RWS",
+        "player": "Ryan Weiss",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CC",
+        "player": "Coleman Crow",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-ERO",
+        "player": "Elmer Rodriguez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TMR",
+        "player": "Trevor Martin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TU",
+        "player": "Tyler Uberstine",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TS",
+        "player": "Tyler Schweitzer",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RWA",
+        "player": "Ryan Watson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JE",
+        "player": "Josh Ekness",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-WU",
+        "player": "Walbert Urena",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JJ",
+        "player": "Jim Jarvis",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-ER",
+        "player": "Eduardo Rivera",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RW",
+        "player": "Ryan Ward",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JFR",
+        "player": "Jose Franco",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CSE",
+        "player": "Christian Scott",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RD",
+        "player": "Rodolfo Duran",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CB",
+        "player": "Carter Baumler",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DDT",
+        "player": "Duncan Davitt",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SM",
+        "player": "Spencer Miles",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DMY",
+        "player": "Dane Myers",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-WD",
+        "player": "Wilber Dotel",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-MP",
+        "player": "Matt Pushard",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DD",
+        "player": "Deyvison De Los Santos",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JF",
+        "player": "Jose Fernandez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-LAC",
+        "player": "Luisangel Acuna",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-ND",
+        "player": "Nick Davila",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RH",
+        "player": "Rhys Hoskins",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SS",
+        "player": "Sung-Mun Song",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DS",
+        "player": "Daniel Susac",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CF",
+        "player": "Cameron Foster",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TSG",
+        "player": "Tyler Samaniego",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SA",
+        "player": "Sam Antonacci",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JB",
+        "player": "Juan Brito",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-GC",
+        "player": "Gavin Collyer",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-TG",
+        "player": "Trey Gibson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-YP",
+        "player": "Yohendrick Pinango",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KG",
+        "player": "Konnor Griffin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-CC",
+        "player": "Corbin Carroll",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MMI",
+        "player": "Mason Miller",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SMS",
+        "player": "Sung-Mun Song",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-BR",
+        "player": "Ben Rice",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KS",
+        "player": "Kyle Schwarber",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-TY",
+        "player": "Trey Yesavage",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MM",
+        "player": "Munetaka Murakami",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KM",
+        "player": "Kevin McGonigle",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-OA",
+        "player": "Ozzie Albies",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-JW",
+        "player": "JJ Wetherholt",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-AB",
+        "player": "Alex Bregman",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-CE",
+        "player": "Connelly Early",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-NS",
+        "player": "Noah Schultz",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SO",
+        "player": "Shohei Ohtani",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SS",
+        "player": "Sal Stewart",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-PS",
+        "player": "Paul Skenes",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MW",
+        "player": "Masyn Winn",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RRAU-MM",
+        "player": "Munetaka Murakami",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RRAU-JM",
+        "player": "Joe Mack",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-TA-SLM",
+        "player": "Francisco Lindor / Nolan McLean / Juan Soto",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-TA-MHS",
+        "player": "Kyle Stowers / Joe Mack / Liam Hicks",
+        "ext": "webp",
+        "landscape": false
       }
     ]
   },
@@ -6698,6 +7040,78 @@
       {
         "id": "2026-bowman-chrome-baseball-hobby-Base-46",
         "player": "Kyle Tucker",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-LP",
+        "player": "Luis Pena",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-SK",
+        "player": "Seong-Jun Kim",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-JT",
+        "player": "James Tibbs III",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-TB",
+        "player": "Travis Bazzana",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-CJ",
+        "player": "Carter Jensen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-DG",
+        "player": "Denzer Guzman",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-SS",
+        "player": "Sal Stewart",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-CD",
+        "player": "Chase DeLauter",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-EH",
+        "player": "Ethan Holliday",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-CM",
+        "player": "Colson Montgomery",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-JC",
+        "player": "Jac Caglianone",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-BBA-AF",
+        "player": "Alex Freeland",
         "ext": "webp",
         "landscape": false
       }
@@ -8359,6 +8773,1110 @@
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Base-39",
         "player": "Bob Nightengale",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BW",
+        "player": "Bobby Witt Jr.",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-TT",
+        "player": "Trea Turner",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JRA",
+        "player": "Jose Ramirez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-XB",
+        "player": "Xander Bogaerts",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JA",
+        "player": "Jonathan Aranda",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ARO",
+        "player": "Alex Rodriguez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DS",
+        "player": "Dansby Swanson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-WS",
+        "player": "Will Smith",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-FF",
+        "player": "Freddie Freeman",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JB",
+        "player": "Javier Baez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JW",
+        "player": "James Wood",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JT",
+        "player": "J.T. Realmuto",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ZW",
+        "player": "Zack Wheeler",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-WA",
+        "player": "Willy Adames",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JDU",
+        "player": "Jarren Duran",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MT",
+        "player": "Mike Trout",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-SO",
+        "player": "Shohei Ohtani",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JH",
+        "player": "Jung Hoo Lee",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-GST",
+        "player": "Giancarlo Stanton",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DCR",
+        "player": "Dylan Crews",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JC",
+        "player": "Jackson Chourio",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MBA",
+        "player": "Moises Ballesteros",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MO",
+        "player": "Matt Olson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-KS",
+        "player": "Kodai Senga",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-SI",
+        "player": "Shota Imanaga",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AW",
+        "player": "Austin Wells",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CR",
+        "player": "Ceddanne Rafaela",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-KSC",
+        "player": "Kyle Schwarber",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-FT",
+        "player": "Fernando Tatis Jr.",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MH",
+        "player": "Michael Harris II",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JM",
+        "player": "Jackson Merrill",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ZG",
+        "player": "Zac Gallen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CC",
+        "player": "Corbin Carroll",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-GS",
+        "player": "George Springer",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BH",
+        "player": "Bryce Harper",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-PC",
+        "player": "Pete Crow-Armstrong",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MMA",
+        "player": "Manny Machado",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JV",
+        "player": "Joey Votto",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-FL",
+        "player": "Francisco Lindor",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JDO",
+        "player": "Jasson Dominguez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JP",
+        "player": "Jeremy Pena",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JR",
+        "player": "Julio Rodriguez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DC",
+        "player": "Denzel Clarke",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JAV",
+        "player": "Jose Altuve",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CSA",
+        "player": "Chris Sale",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MB",
+        "player": "Mookie Betts",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JCJ",
+        "player": "Jazz Chisholm Jr.",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-PS",
+        "player": "Paul Skenes",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JSO",
+        "player": "Juan Soto",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-YY",
+        "player": "Yoshinobu Yamamoto",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ST",
+        "player": "Spencer Torkelson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JHO",
+        "player": "Jackson Holliday",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-NK",
+        "player": "Nick Kurtz",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DB",
+        "player": "Drake Baldwin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-OA",
+        "player": "Ozzie Albies",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-RAJ",
+        "player": "Ronald Acuna Jr.",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-TS",
+        "player": "Tarik Skubal",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AR",
+        "player": "Austin Riley",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-RG",
+        "player": "Riley Greene",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CSE",
+        "player": "Corey Seager",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AJ",
+        "player": "Aaron Judge",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-GP",
+        "player": "Geraldo Perdomo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MG",
+        "player": "Mark Grace",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AV",
+        "player": "Anthony Volpe",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-YA",
+        "player": "Yordan Alvarez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ED",
+        "player": "Elly De La Cruz",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CY",
+        "player": "Christian Yelich",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-RD",
+        "player": "Rafael Devers",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BR",
+        "player": "Brent Rooker",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-VG",
+        "player": "Vladimir Guerrero Jr.",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BRI",
+        "player": "Ben Rice",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CSM",
+        "player": "Cam Smith",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CB",
+        "player": "Cody Bellinger",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-GM",
+        "player": "Greg Maddux",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-RC",
+        "player": "Roberto Clemente",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-CS",
+        "player": "CC Sabathia",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-AR",
+        "player": "Adley Rutschman",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JT",
+        "player": "Jonah Tong",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TP",
+        "player": "Tony Perez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DW",
+        "player": "David Wright",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-FM",
+        "player": "Fred McGriff",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-CR",
+        "player": "Cal Ripken Jr.",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-SSZ",
+        "player": "Seiya Suzuki",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-AN",
+        "player": "Aaron Nola",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JMA",
+        "player": "Joe Mauer",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-MS",
+        "player": "Matt Shaw",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DP",
+        "player": "Dustin Pedroia",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-HA",
+        "player": "Hank Aaron",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JCA",
+        "player": "Jose Canseco",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JS",
+        "player": "Johan Santana",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TH",
+        "player": "Teoscar Hernandez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-KT",
+        "player": "Kyle Teel",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DGI",
+        "player": "Drew Gilbert",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DO",
+        "player": "David Ortiz",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-OH",
+        "player": "Orel Hershiser",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DJ",
+        "player": "Derek Jeter",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-SC",
+        "player": "Steve Carlton",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TM",
+        "player": "Tim McGraw",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-OCR",
+        "player": "Oneil Cruz",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TGV",
+        "player": "Tom Glavine",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-THU",
+        "player": "Torii Hunter",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JR",
+        "player": "Joe Ryan",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DL",
+        "player": "Daylen Lile",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-XZ",
+        "player": "Xzibit",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-CW",
+        "player": "Carson Whisenhunt",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TGW",
+        "player": "Tony Gwynn",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-ET",
+        "player": "Ezequiel Tovar",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TS",
+        "player": "Tyler Soderstrom",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JC",
+        "player": "Jimmy Crooks",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-BBN",
+        "player": "Bert Blyleven",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-SN",
+        "player": "Josh Sneed",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-KO",
+        "player": "Kazuma Okamoto",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-IR",
+        "player": "Ivan Rodriguez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-LW",
+        "player": "Larry Walker",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CF",
+        "player": "Cecil Fielder",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CV",
+        "player": "Chris Van Vliet",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-DS",
+        "player": "Dansby Swanson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-TA",
+        "player": "Tyson Apostol",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JMU",
+        "player": "Justin Mourneau",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-WC",
+        "player": "Willson Contreras",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MT",
+        "player": "Mike Trout",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-YA",
+        "player": "Yordan Alvarez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-TT",
+        "player": "Trea Turner",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-SI",
+        "player": "Shota Imanaga",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-PF",
+        "player": "Prince Fielder",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JT",
+        "player": "Jim Thome",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JML",
+        "player": "Jackson Merrill",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-LN",
+        "player": "Lars Nootbaar",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BJ",
+        "player": "Bonnie-Jill Laflin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-AP",
+        "player": "Andy Pettitte",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BR",
+        "player": "Bryan Reynolds",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JMO",
+        "player": "Jared Monaco",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JRI",
+        "player": "Jim Rice",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BD",
+        "player": "Brendan Donovan",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MB",
+        "player": "Michael Busch",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-DC",
+        "player": "Dylan Crews",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JCR",
+        "player": "Jimmy Crooks",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CYO",
+        "player": "Cole Young",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-SR",
+        "player": "Scott Rolen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BWI",
+        "player": "Bernie Williams",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-HG",
+        "player": "Hunter Greene",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-AB",
+        "player": "Alec Bohm",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JTO",
+        "player": "Jonah Tong",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MSA",
+        "player": "Matt Shaw",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MS",
+        "player": "Marcus Semien",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-DB",
+        "player": "Drake Baldwin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JRO",
+        "player": "Jimmy Rollins",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BRO",
+        "player": "Brent Rooker",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CWI",
+        "player": "Carson Williams",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-RR",
+        "player": "Ryan Ritter",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JM",
+        "player": "Joe Mauer",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-19",
+        "player": "Roman Anthony",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-139",
+        "player": "JJ Wetherholt",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-11",
+        "player": "Jose Ramirez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-91",
+        "player": "Edwin Diaz",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-177",
+        "player": "Kyle Tucker",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-39",
+        "player": "Jackson Holliday",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-87",
+        "player": "Jose Altuve",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-155",
+        "player": "Ty Cobb",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-162",
+        "player": "Shea Langeliers",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-33",
+        "player": "Corbin Carroll",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-32",
+        "player": "Fred McGriff",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-154",
+        "player": "Ivan Rodriguez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-99",
+        "player": "Aaron Judge",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-23",
+        "player": "Fernando Tatis Jr.",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-157",
+        "player": "Randy Johnson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-84",
+        "player": "William Contreras",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-136",
+        "player": "Trey Yesavage",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-156",
+        "player": "Kyle Schwarber",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-65",
+        "player": "Carl Yastrzemski",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-10",
+        "player": "Chris Sale",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-102",
+        "player": "Jhostynxon Garcia",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-51",
+        "player": "Tony Perez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-46",
+        "player": "Mike Schmidt",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-132",
+        "player": "Manny Machado",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-124",
+        "player": "Sammy Sosa",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-168",
+        "player": "Sal Stewart",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-110",
+        "player": "Geraldo Perdomo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-44",
+        "player": "Julio Rodriguez",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-170",
+        "player": "Ian Happ",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-96",
+        "player": "Jacob Misiorowski",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-187",
+        "player": "Lou Brock",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-125",
+        "player": "Chase Utley",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-94",
+        "player": "James Wood",
         "ext": "webp",
         "landscape": false
       }
@@ -14412,12 +15930,6 @@
         "landscape": false
       },
       {
-        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-SP-1",
-        "player": "Gavin McKenna",
-        "ext": "webp",
-        "landscape": false
-      },
-      {
         "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-103",
         "player": "Jesper Bratt",
         "ext": "webp",
@@ -15572,6 +17084,1848 @@
       {
         "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-119",
         "player": "Ridly Greig",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-28",
+        "player": "Andrei Vasilevskiy",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-47",
+        "player": "Miro Heiskanen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-30",
+        "player": "Brett Pesce",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-52",
+        "player": "Brett Howden",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-25",
+        "player": "John Gibson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-94",
+        "player": "Theo Lindstein",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-83",
+        "player": "Zachary L'Heureux",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-93",
+        "player": "William Villeneuve",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-33",
+        "player": "Anthony Cirelli",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-57",
+        "player": "Frank Nazar",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-7",
+        "player": "Robert Thomas",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-14",
+        "player": "Zach Werenski",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-71",
+        "player": "Dan Vladar",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-24",
+        "player": "Shane Pinto",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-66",
+        "player": "William Nylander",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-85",
+        "player": "Vincent Trocheck",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-81",
+        "player": "Elias Lindholm",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-112",
+        "player": "Drew Fortescue",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-111",
+        "player": "Kenny Connors",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-27",
+        "player": "Joel Edmundson",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-8",
+        "player": "Andrew Copp",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-110",
+        "player": "Topias Vilen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-108",
+        "player": "Adam Sykora",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-84",
+        "player": "Jackson Blake",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-76",
+        "player": "Olli Maatta",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-41",
+        "player": "Gabe Vilardi",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-117",
+        "player": "Danil Zhilkin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-36",
+        "player": "Kent Johnson",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-17",
+        "player": "Adam Klapka",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-19",
+        "player": "Filip Forsberg",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-82",
+        "player": "Pavel Buchnevich",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-119",
+        "player": "Lenni Hameenaho",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-2",
+        "player": "Ondrej Palat",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-45",
+        "player": "Joey Daccord",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-79",
+        "player": "Nathan MacKinnon",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-58",
+        "player": "Elias Pettersson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-55",
+        "player": "Matthew Tkachuk",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-6",
+        "player": "Artturi Lehkonen",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-53",
+        "player": "Casey DeSmith",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-50",
+        "player": "Owen Power",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-12",
+        "player": "Zeev Buium",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-70",
+        "player": "Vasily Podkolzin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-72",
+        "player": "Denton Mateychuk",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-29",
+        "player": "Mason McTavish",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-74",
+        "player": "Sam Bennett",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-49",
+        "player": "Aliaksei Protas",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-87",
+        "player": "Leo Carlsson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-40",
+        "player": "Artyom Levshunov",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-92",
+        "player": "Jared Wright",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-114",
+        "player": "Oscar Fisker Molgaard",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-77",
+        "player": "Ilya Sorokin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-64",
+        "player": "Shane Wright",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-38",
+        "player": "Nick Suzuki",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-35",
+        "player": "Jordan Binnington",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-75",
+        "player": "Logan Cooley",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-26",
+        "player": "Marco Rossi",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-48",
+        "player": "Jacob Markstrom",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-37",
+        "player": "Cam York",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-42",
+        "player": "Adam Fox",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-59",
+        "player": "Moritz Seider",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-100",
+        "player": "Mike Benning",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-116",
+        "player": "Jorian Donovan",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-46",
+        "player": "Brady Tkachuk",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-95",
+        "player": "Angus Booth",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-67",
+        "player": "Jaccob Slavin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-65",
+        "player": "Brock Faber",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-54",
+        "player": "John Marino",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-96",
+        "player": "Nathan Gaucher",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-73",
+        "player": "Brayden Point",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-1",
+        "player": "Quinton Byfield",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-3",
+        "player": "Rasmus Dahlin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-10",
+        "player": "Jeremy Swayman",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-31",
+        "player": "Jakob Chychrun",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-56",
+        "player": "Vladislav Gavrikov",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-4",
+        "player": "Connor Hellebuyck",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-34",
+        "player": "Carter Verhaeghe",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-44",
+        "player": "Matt Coronato",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-86",
+        "player": "Jonas Brodin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-20",
+        "player": "John Tavares",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-22",
+        "player": "Seth Jarvis",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-43",
+        "player": "Ryan O'Reilly",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-89",
+        "player": "Jason Robertson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-32",
+        "player": "Scott Wedgewood",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-51",
+        "player": "Kirill Kaprizov",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-15",
+        "player": "Bo Horvat",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-68",
+        "player": "Alexander Wennberg",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-80",
+        "player": "Dmitry Orlov",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-88",
+        "player": "Pavel Dorofeyev",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-60",
+        "player": "Mikhail Sergachev",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-62",
+        "player": "Mark Scheifele",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-101",
+        "player": "Jake Allen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-51",
+        "player": "Esa Lindell",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-241",
+        "player": "Mike Benning",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-172",
+        "player": "Clayton Keller",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-127",
+        "player": "Owen Tippett",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-87",
+        "player": "Jesper Wallstedt",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-39",
+        "player": "Josh Manson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-100",
+        "player": "Nicolas Hague",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-190",
+        "player": "Justin Sourdif",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-80",
+        "player": "Adrian Kempe",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-239",
+        "player": "Drew Fortescue",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-18",
+        "player": "Owen Power",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-65",
+        "player": "Mattias Ekholm",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-28",
+        "player": "William Carrier",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-187",
+        "player": "Anthony Beauvillier",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-153",
+        "player": "Alexey Toropchenko",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-59",
+        "player": "Lucas Raymond",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-125",
+        "player": "Christian Dvorak",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-1",
+        "player": "Chris Kreider",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-168",
+        "player": "Karel Vejmelka",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-195",
+        "player": "Alex Iafallo",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-102",
+        "player": "Luke Hughes",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-97",
+        "player": "Luke Evangelista",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-166",
+        "player": "Easton Cowan",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-196",
+        "player": "Josh Morrissey",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-89",
+        "player": "Oliver Kapanen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-13",
+        "player": "Tage Thompson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-23",
+        "player": "Joel Hanley",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-186",
+        "player": "Martin Fehervary",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-41",
+        "player": "Sam Malinski",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-148",
+        "player": "Brandon Montour",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-21",
+        "player": "Adam Klapka",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-200",
+        "player": "Checklist",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-16",
+        "player": "Jason Zucker",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-5",
+        "player": "Jackson LaCombe",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-234",
+        "player": "Josh Samanski",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-124",
+        "player": "Tyler Kleven",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-36",
+        "player": "Alex Vlasic",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-235",
+        "player": "Adam Sykora",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-56",
+        "player": "Dylan Larkin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-141",
+        "player": "Adam Gaudette",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-92",
+        "player": "Phillip Danault",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-68",
+        "player": "Sam Reinhart",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-14",
+        "player": "Jack Quinn",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-236",
+        "player": "Hunter McDonald",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-154",
+        "player": "Jake Neighbours",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-193",
+        "player": "Kyle Connor",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-155",
+        "player": "Jake Guentzel",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-52",
+        "player": "Oskar Back",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-42",
+        "player": "Scott Wedgewood",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-216",
+        "player": "Kai Uchacz",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-202",
+        "player": "Cole O'Hara",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-88",
+        "player": "Alex Newhook",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-221",
+        "player": "Oscar Fisker Molgaard",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-212",
+        "player": "Abram Wiebe",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-6",
+        "player": "Drew Helleson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-61",
+        "player": "Michael Rasmussen",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-150",
+        "player": "Jimmy Snuggerud",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-162",
+        "player": "Steven Lorentz",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-145",
+        "player": "Philipp Grubauer",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-243",
+        "player": "Sacha Boisvert",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-184",
+        "player": "Kaedan Korczak",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-120",
+        "player": "Tim Stutzle",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-180",
+        "player": "Adin Hill",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-122",
+        "player": "Thomas Chabot",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-12",
+        "player": "Morgan Geekie",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-110",
+        "player": "Alexander Romanov",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-11",
+        "player": "Michael Eyssimont",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-15",
+        "player": "Mattias Samuelsson",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-129",
+        "player": "Travis Konecny",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-130",
+        "player": "Nick Seeler",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-99",
+        "player": "Steven Stamkos",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-198",
+        "player": "Neal Pionk",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-146",
+        "player": "Vince Dunn",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-25",
+        "player": "Jalen Chatfield",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-98",
+        "player": "Nick Perbix",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-108",
+        "player": "Anthony Duclair",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-152",
+        "player": "Colton Parayko",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-123",
+        "player": "Dylan Cozens",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-194",
+        "player": "Dylan DeMelo",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-35",
+        "player": "Spencer Knight",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-73",
+        "player": "Anton Lundell",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-136",
+        "player": "Parker Wotherspoon",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-169",
+        "player": "Jack McBain",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-232",
+        "player": "Jake Livanavage",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-226",
+        "player": "Viking Gustafsson Nyberg",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-66",
+        "player": "Vasily Podkolzin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-4",
+        "player": "Cutter Gauthier",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-238",
+        "player": "Jorian Donovan",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-40",
+        "player": "Brock Nelson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-211",
+        "player": "Mikulas Hovorka",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-19",
+        "player": "Joel Farabee",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-85",
+        "player": "Jonas Brodin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-45",
+        "player": "Miles Wood",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-27",
+        "player": "Sebastian Aho",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-38",
+        "player": "Gavin Brindley",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-91",
+        "player": "Noah Dobson",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-181",
+        "player": "Tomas Hertl",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-191",
+        "player": "Logan Thompson",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-126",
+        "player": "Travis Sanheim",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-3",
+        "player": "Troy Terry",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-79",
+        "player": "Cody Ceci",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-179",
+        "player": "Filip Chytil",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-230",
+        "player": "Simon Lundmark",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-161",
+        "player": "Morgan Rielly",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-144",
+        "player": "Frederick Gaudreau",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-69",
+        "player": "Jonah Gadjovich",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-233",
+        "player": "Marek Alscher",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-138",
+        "player": "William Eklund",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-204",
+        "player": "Topias Vilen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-50",
+        "player": "Jake Oettinger",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-208",
+        "player": "William Villeneuve",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-117",
+        "player": "Alexis Lafreniere",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-133",
+        "player": "Bryan Rust",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-151",
+        "player": "Jordan Kyrou",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-33",
+        "player": "Wyatt Kaiser",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-8",
+        "player": "Tanner Jeannot",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-219",
+        "player": "Luke Haymes",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-95",
+        "player": "Roman Josi",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-134",
+        "player": "Kris Letang",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-43",
+        "player": "Martin Necas",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-30",
+        "player": "Nikolaj Ehlers",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-119",
+        "player": "Ridly Greig",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-147",
+        "player": "Kaapo Kakko",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-118",
+        "player": "William Borgen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-137",
+        "player": "Dmitry Orlov",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-105",
+        "player": "Connor Brown",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-86",
+        "player": "Nico Sturm",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-247",
+        "player": "Angus Booth",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-159",
+        "player": "Jonas Johansson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-163",
+        "player": "Joseph Woll",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-173",
+        "player": "Lawson Crouse",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-29",
+        "player": "Shayne Gostisbehere",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-227",
+        "player": "Kenny Connors",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-90",
+        "player": "Cole Caufield",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-245",
+        "player": "Tyson Gross",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-188",
+        "player": "Tom Wilson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-37",
+        "player": "Cale Makar",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-128",
+        "player": "Dan Vladar",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-104",
+        "player": "Brett Pesce",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-71",
+        "player": "Aaron Ekblad",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-106",
+        "player": "Timo Meier",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-7",
+        "player": "Mason Lohrei",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-183",
+        "player": "Jack Eichel",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-229",
+        "player": "Theo Lindstein",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-175",
+        "player": "Marcus Pettersson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-83",
+        "player": "Ryan Hartman",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-197",
+        "player": "Dylan Samberg",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-31",
+        "player": "Ryan Donato",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-76",
+        "player": "Joel Armia",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-131",
+        "player": "Erik Karlsson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-116",
+        "player": "Mika Zibanejad",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-53",
+        "player": "Matt Duchene",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-93",
+        "player": "Kaiden Guhle",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-2",
+        "player": "Frank Vatrano",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-165",
+        "player": "Oliver Ekman-Larsson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-47",
+        "player": "Ivan Provorov",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-74",
+        "player": "Sam Bennett",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-158",
+        "player": "Nikita Kucherov",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-215",
+        "player": "Ludvig Jansson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-171",
+        "player": "Sean Durzi",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-64",
+        "player": "Ryan Nugent-Hopkins",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-107",
+        "player": "Simon Holmstrom",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-237",
+        "player": "David Spacek",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-176",
+        "player": "Linus Karlsson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-22",
+        "player": "Dustin Wolf",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-246",
+        "player": "Ryan Tverberg",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-182",
+        "player": "Ivan Barbashev",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-58",
+        "player": "J.T. Compher",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-32",
+        "player": "Andre Burakovsky",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-49",
+        "player": "Kirill Marchenko",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-96",
+        "player": "Ozzy Wiesblatt",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-240",
+        "player": "Oliver Bonk",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-57",
+        "player": "Albert Johansson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-140",
+        "player": "Tyler Toffoli",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-115",
+        "player": "Urho Vaakanainen",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-121",
+        "player": "Drake Batherson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-225",
+        "player": "Nathan Gaucher",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-149",
+        "player": "Philip Broberg",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-203",
+        "player": "Jared Wright",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-48",
+        "player": "Mathieu Olivier",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-75",
+        "player": "Anton Forsberg",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-189",
+        "player": "Dylan Strome",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-112",
+        "player": "Mathew Barzal",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-46",
+        "player": "Adam Fantilli",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-81",
+        "player": "Matt Boldy",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-248",
+        "player": "Ronan Seeley",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-70",
+        "player": "Brad Marchand",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-113",
+        "player": "J.T. Miller",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-111",
+        "player": "Emil Heineman",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-174",
+        "player": "Thatcher Demko",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-78",
+        "player": "Trevor Moore",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-192",
+        "player": "Ryan Leonard",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-9",
+        "player": "Charlie McAvoy",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-63",
+        "player": "Trent Frederic",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-20",
+        "player": "Jonathan Huberdeau",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-26",
+        "player": "Logan Stankoven",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-231",
+        "player": "Avery Hayes",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-60",
+        "player": "Mason Appleton",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-82",
+        "player": "Jared Spurgeon",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-217",
+        "player": "William Stromgren",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-156",
+        "player": "Nick Paul",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-214",
+        "player": "Danil Zhilkin",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-114",
+        "player": "Will Cuylle",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-62",
+        "player": "Matt Savoie",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-10",
+        "player": "Fraser Minten",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-157",
+        "player": "Yanni Gourde",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-205",
+        "player": "Tyson Hinds",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-185",
+        "player": "Shea Theodore",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-143",
+        "player": "Matty Beniers",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-55",
+        "player": "Radek Faksa",
+        "ext": "webp",
+        "landscape": true
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-142",
+        "player": "Yaroslav Askarov",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-178",
+        "player": "Zeev Buium",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-44",
+        "player": "Damon Severson",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-135",
+        "player": "Ben Kindel",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-244",
+        "player": "Lenni Hameenaho",
+        "ext": "webp",
+        "landscape": false
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-160",
+        "player": "Gage Goncalves",
         "ext": "webp",
         "landscape": false
       }

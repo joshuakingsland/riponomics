@@ -1820,6 +1820,555 @@
         "subset": "Base",
         "parallel": "Base",
         "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TM",
+        "number": "AC-TM",
+        "player": "Tanner Murray",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JBE",
+        "number": "AC-JBE",
+        "player": "Jake Bennett",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-FR",
+        "number": "AC-FR",
+        "player": "Felix Reyes",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SB",
+        "number": "AC-SB",
+        "player": "Sean Burke",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RWS",
+        "number": "AC-RWS",
+        "player": "Ryan Weiss",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CC",
+        "number": "AC-CC",
+        "player": "Coleman Crow",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-ERO",
+        "number": "AC-ERO",
+        "player": "Elmer Rodriguez",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TMR",
+        "number": "AC-TMR",
+        "player": "Trevor Martin",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TU",
+        "number": "AC-TU",
+        "player": "Tyler Uberstine",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TS",
+        "number": "AC-TS",
+        "player": "Tyler Schweitzer",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RWA",
+        "number": "AC-RWA",
+        "player": "Ryan Watson",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JE",
+        "number": "AC-JE",
+        "player": "Josh Ekness",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-WU",
+        "number": "AC-WU",
+        "player": "Walbert Urena",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JJ",
+        "number": "AC-JJ",
+        "player": "Jim Jarvis",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-ER",
+        "number": "AC-ER",
+        "player": "Eduardo Rivera",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RW",
+        "number": "AC-RW",
+        "player": "Ryan Ward",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JFR",
+        "number": "AC-JFR",
+        "player": "Jose Franco",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CSE",
+        "number": "AC-CSE",
+        "player": "Christian Scott",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RD",
+        "number": "AC-RD",
+        "player": "Rodolfo Duran",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CB",
+        "number": "AC-CB",
+        "player": "Carter Baumler",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DDT",
+        "number": "AC-DDT",
+        "player": "Duncan Davitt",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SM",
+        "number": "AC-SM",
+        "player": "Spencer Miles",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DMY",
+        "number": "AC-DMY",
+        "player": "Dane Myers",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-WD",
+        "number": "AC-WD",
+        "player": "Wilber Dotel",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-MP",
+        "number": "AC-MP",
+        "player": "Matt Pushard",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DD",
+        "number": "AC-DD",
+        "player": "Deyvison De Los Santos",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JF",
+        "number": "AC-JF",
+        "player": "Jose Fernandez",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-LAC",
+        "number": "AC-LAC",
+        "player": "Luisangel Acuna",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-ND",
+        "number": "AC-ND",
+        "player": "Nick Davila",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RH",
+        "number": "AC-RH",
+        "player": "Rhys Hoskins",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SS",
+        "number": "AC-SS",
+        "player": "Sung-Mun Song",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DS",
+        "number": "AC-DS",
+        "player": "Daniel Susac",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CF",
+        "number": "AC-CF",
+        "player": "Cameron Foster",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TSG",
+        "number": "AC-TSG",
+        "player": "Tyler Samaniego",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SA",
+        "number": "AC-SA",
+        "player": "Sam Antonacci",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JB",
+        "number": "AC-JB",
+        "player": "Juan Brito",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-GC",
+        "number": "AC-GC",
+        "player": "Gavin Collyer",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-TG",
+        "number": "RA-TG",
+        "player": "Trey Gibson",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-YP",
+        "number": "RA-YP",
+        "player": "Yohendrick Pinango",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KG",
+        "number": "91CUA-KG",
+        "player": "Konnor Griffin",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-CC",
+        "number": "91CUA-CC",
+        "player": "Corbin Carroll",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MMI",
+        "number": "91CUA-MMI",
+        "player": "Mason Miller",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SMS",
+        "number": "91CUA-SMS",
+        "player": "Sung-Mun Song",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-BR",
+        "number": "91CUA-BR",
+        "player": "Ben Rice",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KS",
+        "number": "91CUA-KS",
+        "player": "Kyle Schwarber",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-TY",
+        "number": "91CUA-TY",
+        "player": "Trey Yesavage",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MM",
+        "number": "91CUA-MM",
+        "player": "Munetaka Murakami",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KM",
+        "number": "91CUA-KM",
+        "player": "Kevin McGonigle",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-OA",
+        "number": "91CUA-OA",
+        "player": "Ozzie Albies",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-JW",
+        "number": "91CUA-JW",
+        "player": "JJ Wetherholt",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-AB",
+        "number": "91CUA-AB",
+        "player": "Alex Bregman",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-CE",
+        "number": "91CUA-CE",
+        "player": "Connelly Early",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-NS",
+        "number": "91CUA-NS",
+        "player": "Noah Schultz",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SO",
+        "number": "91CUA-SO",
+        "player": "Shohei Ohtani",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SS",
+        "number": "91CUA-SS",
+        "player": "Sal Stewart",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-PS",
+        "number": "91CUA-PS",
+        "player": "Paul Skenes",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MW",
+        "number": "91CUA-MW",
+        "player": "Masyn Winn",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RRAU-MM",
+        "number": "RRAU-MM",
+        "player": "Munetaka Murakami",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RRAU-JM",
+        "number": "RRAU-JM",
+        "player": "Joe Mack",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-TA-SLM",
+        "number": "TA-SLM",
+        "player": "Francisco Lindor / Nolan McLean / Juan Soto",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-TA-MHS",
+        "number": "TA-MHS",
+        "player": "Kyle Stowers / Joe Mack / Liam Hicks",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
       }
     ],
     "uniquePools": true

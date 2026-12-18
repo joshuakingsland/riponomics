@@ -8,7 +8,6 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-series-2-baseball-hobby-Base-443,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.75 listing-floor adjusted,0.25
 2026-topps-series-2-baseball-hobby-Base-468,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.25 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-458,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.18 listing-floor adjusted,0.15
-2026-topps-series-2-baseball-hobby-Base-910-8,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $7.37 special in common slot 5% weight,0.51
 2026-topps-series-2-baseball-hobby-Base-626,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-448,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.33 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-530,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.23 listing-floor adjusted,0.15
@@ -62,7 +61,6 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-series-2-baseball-hobby-Base-473,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.12 listing-floor adjusted,0.35
 2026-topps-series-2-baseball-hobby-Base-516,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.79 listing-floor adjusted,0.10
 2026-topps-series-2-baseball-hobby-Base-557,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.65 listing-floor adjusted,0.25
-2026-topps-series-2-baseball-hobby-Base-910-1,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $34.63 special in common slot 5% weight,1.87
 2026-topps-series-2-baseball-hobby-Base-357,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.50 listing-floor adjusted,0.10
 2026-topps-series-2-baseball-hobby-Base-425,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.96 listing-floor adjusted,0.10
 2026-topps-series-2-baseball-hobby-Base-427,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
@@ -104,16 +102,16 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-series-2-baseball-hobby-Rainbow-Foil-468,raw,USD,2026-12-18,SportsCardsPro,47,Rainbow Foil SCP median fallback $1.52 bulk adjusted,0.76
 2026-topps-series-2-baseball-hobby-Rainbow-Foil-520,raw,USD,2026-12-18,SportsCardsPro,47,Rainbow Foil SCP median fallback $1.52 bulk adjusted,0.76
 2026-topps-series-2-baseball-hobby-Rainbow-Foil-542,raw,USD,2026-12-18,SportsCardsPro,1,Rainbow Foil exact SCP $1.99 bulk adjusted,1.00
-2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-MUR,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $354.51 mixed slot 50% auto 50% relic median,179.21
-2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KMC,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $212.50 mixed slot 50% auto 50% relic median,108.20
-2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JM,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $400.00 mixed slot 50% auto 50% relic median,201.95
-2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-SS,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $80.00 mixed slot 50% auto 50% relic median,41.95
-2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CS,raw,USD,2026-12-18,SportsCardsPro,36,1991-autograph SCP median fallback $22.62 mixed slot 50% auto 50% relic median,13.26
-2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JMA,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $4.00 mixed slot 50% auto 50% relic median,3.95
-2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KAZ,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $140.00 mixed slot 50% auto 50% relic median,71.95
-2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JC,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $59.50 mixed slot 50% auto 50% relic median,31.70
-2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KGI,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $160.00 mixed slot 50% auto 50% relic median,81.95
-2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JCA,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $100.47 mixed slot 50% auto 50% relic median,52.19
+2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-MUR,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $354.51,354.51
+2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KMC,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $212.50,212.50
+2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JM,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $400.00,400.00
+2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-SS,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $80.00,80.00
+2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CS,raw,USD,2026-12-18,SportsCardsPro,36,1991-autograph SCP median fallback $22.62,22.62
+2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JMA,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $4.00,4.00
+2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KAZ,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $140.00,140.00
+2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JC,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $59.50,59.50
+2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KGI,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $160.00,160.00
+2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JCA,raw,USD,2026-12-18,SportsCardsPro,1,1991-autograph exact SCP $100.47,100.47
 2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-FT,raw,USD,2026-12-18,SportsCardsPro,1,1991-relic exact SCP $4.24,4.24
 2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-ZW,raw,USD,2026-12-18,SportsCardsPro,1,1991-relic exact SCP $2.67,2.67
 2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-PS,raw,USD,2026-12-18,SportsCardsPro,1,1991-relic exact SCP $6.55,6.55
@@ -172,9 +170,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-series-2-baseball-hobby-Base-688,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.99 listing-floor adjusted,0.10
 2026-topps-series-2-baseball-hobby-Base-661,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.24 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-394,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.99 listing-floor adjusted,0.10
-2026-topps-series-2-baseball-hobby-Base-910-11,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.54 listing-floor adjusted special in common slot 5% weight,0.27
 2026-topps-series-2-baseball-hobby-Base-385,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
-2026-topps-series-2-baseball-hobby-Base-910-12,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $5.50 special in common slot 5% weight,0.42
 2026-topps-series-2-baseball-hobby-Base-430,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.87 listing-floor adjusted,0.10
 2026-topps-series-2-baseball-hobby-Base-405,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.49 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-447,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.00 listing-floor adjusted,0.35

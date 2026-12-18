@@ -208,15 +208,6 @@
         "serial": null
       },
       {
-        "id": "2026-topps-series-2-baseball-hobby-Base-910-8",
-        "number": "910-8",
-        "player": "Pete Crow Armstrong",
-        "team": "2026 Topps Series 2 Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
         "id": "2026-topps-series-2-baseball-hobby-Base-626",
         "number": "626",
         "player": "Max Muncy",
@@ -688,15 +679,6 @@
         "id": "2026-topps-series-2-baseball-hobby-Base-557",
         "number": "557",
         "player": "Kyle Higashioka",
-        "team": "2026 Topps Series 2 Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-topps-series-2-baseball-hobby-Base-910-1",
-        "number": "910-1",
-        "player": "Shohei Ohtani",
         "team": "2026 Topps Series 2 Baseball",
         "subset": "Base",
         "parallel": "Base",
@@ -1684,27 +1666,9 @@
         "serial": null
       },
       {
-        "id": "2026-topps-series-2-baseball-hobby-Base-910-11",
-        "number": "910-11",
-        "player": "Elly De L Cruz",
-        "team": "2026 Topps Series 2 Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
         "id": "2026-topps-series-2-baseball-hobby-Base-385",
         "number": "385",
         "player": "Nick Raquet",
-        "team": "2026 Topps Series 2 Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-topps-series-2-baseball-hobby-Base-910-12",
-        "number": "910-12",
-        "player": "Fernando Tats",
         "team": "2026 Topps Series 2 Baseball",
         "subset": "Base",
         "parallel": "Base",
