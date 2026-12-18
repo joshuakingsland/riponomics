@@ -1,5 +1,4 @@
 id,condition,currency,date,source,samples,provenance,price
-2026-27-upper-deck-series-1-hockey-hobby-Base-SP-1,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $80.00 special in common slot 5% weight,4.14
 2026-27-upper-deck-series-1-hockey-hobby-Base-67,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.61 listing-floor adjusted,1.05
 2026-27-upper-deck-series-1-hockey-hobby-Base-109,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.99 listing-floor adjusted,0.25
 2026-27-upper-deck-series-1-hockey-hobby-Base-34,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.63 listing-floor adjusted,1.06
@@ -101,61 +100,61 @@ id,condition,currency,date,source,samples,provenance,price
 2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-233,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.49,1.49
 2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-248,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.50,1.50
 2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-204,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.75,1.75
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-206,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $262.50 checklist mix x0.1650,43.30
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-201,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $140.37 checklist mix x0.1650,23.16
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-223,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $256.45 checklist mix x0.1650,42.30
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-209,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $197.56 checklist mix x0.1650,32.59
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-109,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $41.20 checklist mix x0.1650,6.80
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-242,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $24.85 checklist mix x0.1650,4.10
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-224,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $8.75 checklist mix x0.1650,1.44
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-220,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $75.86 checklist mix x0.1650,12.51
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-67,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $18.00 checklist mix x0.1650,2.97
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-222,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $50.50 checklist mix x0.1650,8.33
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-250,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $32.55 checklist mix x0.1650,5.37
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-54,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.49 checklist mix x0.1650,0.41
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-210,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $45.00 checklist mix x0.1650,7.42
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-94,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $18.27 checklist mix x0.1650,3.01
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-218,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $39.50 checklist mix x0.1650,6.52
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-34,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $11.41 checklist mix x0.1650,1.88
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-103,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.99 checklist mix x0.1650,0.49
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-249,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $22.92 checklist mix x0.1650,3.78
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-207,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $13.08 checklist mix x0.1650,2.16
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-213,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $10.72 checklist mix x0.1650,1.77
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-84,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $15.48 checklist mix x0.1650,2.55
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-228,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $14.99 checklist mix x0.1650,2.47
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-164,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $9.39 checklist mix x0.1650,1.55
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-139,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $15.99 checklist mix x0.1650,2.64
-2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-24,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.98 checklist mix x0.1650,0.16
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-23,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $38.91 checklist mix x0.3683,14.33
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-109,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $51.13 checklist mix x0.3683,18.83
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-99,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $69.41 checklist mix x0.3683,25.56
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-97,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $92.92 checklist mix x0.3683,34.22
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-107,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $11.76 checklist mix x0.3683,4.33
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-120,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $14.10 checklist mix x0.3683,5.19
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-90,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.91 checklist mix x0.3683,1.44
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-101,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $5.11 checklist mix x0.3683,1.88
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-106,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $10.25 checklist mix x0.3683,3.77
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-98,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.48 checklist mix x0.3683,1.28
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-13,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.36 checklist mix x0.3683,0.87
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-5,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.93 checklist mix x0.3683,1.45
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-61,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.32 checklist mix x0.3683,1.22
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-103,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.69 checklist mix x0.3683,1.36
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-39,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.64 checklist mix x0.3683,0.97
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-78,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.09 checklist mix x0.3683,0.77
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-63,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.92 checklist mix x0.3683,1.44
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-91,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $5.00 checklist mix x0.3683,1.84
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-115,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.34 bulk adjusted checklist mix x0.3683,0.25
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-69,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.97 checklist mix x0.3683,1.09
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-118,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.00 checklist mix x0.3683,1.10
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-9,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.07 checklist mix x0.3683,0.76
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-18,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.49 bulk adjusted checklist mix x0.3683,0.27
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-21,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.20 bulk adjusted checklist mix x0.3683,0.22
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-102,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $6.41 checklist mix x0.3683,2.36
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-104,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.93 checklist mix x0.3683,1.08
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-11,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.22 checklist mix x0.3683,0.82
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-105,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.99 checklist mix x0.3683,1.47
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-113,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.52 checklist mix x0.3683,1.30
-2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-16,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.30 bulk adjusted checklist mix x0.3683,0.24
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-206,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $262.50,262.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-201,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $140.37,140.37
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-223,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $256.45,256.45
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-209,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $197.56,197.56
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-109,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $41.20,41.20
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-242,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $24.85,24.85
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-224,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $8.75,8.75
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-220,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $75.86,75.86
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-67,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $18.00,18.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-222,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $50.50,50.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-250,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $32.55,32.55
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-54,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.49,2.49
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-210,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $45.00,45.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-94,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $18.27,18.27
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-218,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $39.50,39.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-34,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $11.41,11.41
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-103,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.99,2.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-249,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $22.92,22.92
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-207,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $13.08,13.08
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-213,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $10.72,10.72
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-84,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $15.48,15.48
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-228,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $14.99,14.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-164,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $9.39,9.39
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-139,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $15.99,15.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-24,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.98,0.98
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-23,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $38.91,38.91
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-109,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $51.13,51.13
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-99,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $69.41,69.41
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-97,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $92.92,92.92
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-107,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $11.76,11.76
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-120,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $14.10,14.10
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-90,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.91,3.91
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-101,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $5.11,5.11
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-106,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $10.25,10.25
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-98,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.48,3.48
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-13,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.36,2.36
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-5,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.93,3.93
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-61,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.32,3.32
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-103,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.69,3.69
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-39,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.64,2.64
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-78,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.09,2.09
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-63,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.92,3.92
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-91,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $5.00,5.00
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-115,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.34 bulk adjusted,0.67
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-69,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.97,2.97
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-118,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.00,3.00
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-9,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.07,2.07
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-18,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.49 bulk adjusted,0.75
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-21,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.20 bulk adjusted,0.60
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-102,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $6.41,6.41
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-104,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.93,2.93
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-11,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.22,2.22
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-105,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.99,3.99
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-113,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.52,3.52
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-16,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.30 bulk adjusted,0.65
 2026-27-upper-deck-series-1-hockey-hobby-Base-51,raw,USD,2026-12-18,SportsCardsPro,202,base SCP median fallback $1.49 listing-floor adjusted,0.15
 2026-27-upper-deck-series-1-hockey-hobby-Base-47,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.13 listing-floor adjusted,0.15
 2026-27-upper-deck-series-1-hockey-hobby-Base-48,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.19 listing-floor adjusted,0.15
@@ -253,3 +252,310 @@ id,condition,currency,date,source,samples,provenance,price
 2026-27-upper-deck-series-1-hockey-hobby-Base-82,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.35 listing-floor adjusted,0.15
 2026-27-upper-deck-series-1-hockey-hobby-Base-111,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.29 listing-floor adjusted,0.15
 2026-27-upper-deck-series-1-hockey-hobby-Base-119,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.87 listing-floor adjusted,0.25
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-28,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.75 bulk adjusted,0.88
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-47,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.88 bulk adjusted,0.94
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-30,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.99 bulk adjusted,1.00
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-52,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.89 bulk adjusted,0.95
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-25,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.48 bulk adjusted,0.74
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-94,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.47,3.47
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-83,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $0.99 bulk adjusted,0.50
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-93,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.12,2.12
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-33,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.53 bulk adjusted,0.77
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-57,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.99 bulk adjusted,1.00
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-7,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.87 bulk adjusted,0.94
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-14,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.75 bulk adjusted,0.88
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-71,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.32,2.32
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-24,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.43 bulk adjusted,0.72
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-66,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.57 bulk adjusted,0.79
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-85,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.73 bulk adjusted,0.87
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-81,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.25 bulk adjusted,0.63
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-112,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.11,3.11
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-111,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.95,2.95
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-27,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.57 bulk adjusted,0.79
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-8,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.37 bulk adjusted,0.69
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-110,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.25,3.25
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-108,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $4.25,4.25
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-84,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.94 bulk adjusted,0.97
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-76,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.74 bulk adjusted,0.87
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-41,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.02 bulk adjusted,0.51
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-117,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $3.23,3.23
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-36,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.40 bulk adjusted,0.70
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-17,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.52 bulk adjusted,0.76
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-19,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.01,2.01
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-82,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.99 bulk adjusted,1.00
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-119,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $4.56,4.56
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-2,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.24 bulk adjusted,0.62
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-45,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.30,2.30
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-79,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.17,2.17
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-58,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.04,2.04
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-55,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.99,2.99
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-6,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.85 bulk adjusted,0.93
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-53,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.55 bulk adjusted,0.78
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-50,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.25 bulk adjusted,0.63
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-12,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.99 bulk adjusted,1.00
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-70,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.63 bulk adjusted,0.82
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-72,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.40 bulk adjusted,0.70
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-29,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.73 bulk adjusted,0.87
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-74,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.98 bulk adjusted,0.99
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-49,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.77 bulk adjusted,0.89
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-87,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.91 bulk adjusted,0.96
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-40,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.66 bulk adjusted,0.83
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-92,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.49,2.49
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-114,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.80,2.80
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-77,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.03,2.03
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-64,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.99 bulk adjusted,1.00
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-38,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.50 bulk adjusted,0.75
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-35,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.36 bulk adjusted,0.68
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-75,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.53 bulk adjusted,0.77
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-26,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.64 bulk adjusted,0.82
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-48,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.25 bulk adjusted,0.63
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-37,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.56 bulk adjusted,0.78
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-42,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.49 bulk adjusted,0.75
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-59,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.59 bulk adjusted,0.80
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-100,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.97,2.97
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-116,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.87 bulk adjusted,0.94
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-46,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.84 bulk adjusted,0.92
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-95,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.31,2.31
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-67,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.42 bulk adjusted,0.71
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-65,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.99 bulk adjusted,1.00
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-54,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.25 bulk adjusted,0.63
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-96,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.99,2.99
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-73,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.88 bulk adjusted,0.94
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-1,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.25 bulk adjusted,0.63
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-3,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.50 bulk adjusted,0.75
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-10,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.99 bulk adjusted,1.00
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-31,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.25 bulk adjusted,0.63
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-56,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.75 bulk adjusted,0.88
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-4,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.50 bulk adjusted,0.75
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-34,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.50 bulk adjusted,0.75
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-44,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.95 bulk adjusted,0.98
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-86,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.44 bulk adjusted,0.72
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-20,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.40 bulk adjusted,0.70
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-22,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.63 bulk adjusted,0.82
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-43,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.00 bulk adjusted,0.50
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-89,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.65 bulk adjusted,0.83
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-32,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.74 bulk adjusted,0.87
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-51,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.95,2.95
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-15,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.40 bulk adjusted,0.70
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-68,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $2.12,2.12
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-80,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.74 bulk adjusted,0.87
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-88,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.40 bulk adjusted,0.70
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-60,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.82 bulk adjusted,0.91
+2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-62,raw,USD,2026-12-18,SportsCardsPro,1,ud-canvas exact SCP $1.40 bulk adjusted,0.70
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-101,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.90,2.90
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-51,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.52,1.52
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-241,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.55,5.55
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-172,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.54,3.54
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-127,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.42,1.42
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-87,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $18.99,18.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-39,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.00,3.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-100,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.99,0.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-190,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.50,1.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-80,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.10,2.10
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-239,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $8.09,8.09
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-18,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.37,1.37
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-65,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.00,1.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-28,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.37,1.37
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-187,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.34,3.34
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-153,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $6.88,6.88
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-59,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.92,3.92
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-125,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.32,1.32
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-1,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.82,1.82
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-168,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.71,3.71
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-195,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.02,1.02
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-102,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.63,4.63
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-97,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.86,0.86
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-166,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $7.27,7.27
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-196,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.00,3.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-89,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.50,4.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-13,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.74,2.74
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-23,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.99,1.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-186,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.10,2.10
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-41,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.45,3.45
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-148,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.66,2.66
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-21,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.25,1.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-200,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $8.63,8.63
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-16,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.25,3.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-5,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.25,3.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-234,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $6.28,6.28
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-124,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.54,1.54
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-36,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.56,4.56
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-235,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $13.29,13.29
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-56,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.93,2.93
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-141,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.50,2.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-92,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.58,5.58
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-68,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.38,5.38
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-14,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.70,0.70
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-236,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $8.50,8.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-154,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.86,3.86
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-193,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.99,3.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-155,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.55,2.55
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-52,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.70,0.70
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-42,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.50,5.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-216,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.89,4.89
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-202,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.40,4.40
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-88,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.97,4.97
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-221,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.00,5.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-212,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.55,5.55
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-6,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.99,4.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-61,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.76,1.76
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-150,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $6.50,6.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-162,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.25,1.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-145,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.83,2.83
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-243,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $23.36,23.36
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-184,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.48,3.48
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-120,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.60,4.60
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-180,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.79,2.79
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-122,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.99,1.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-12,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.45,2.45
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-110,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.88,0.88
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-11,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.60,1.60
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-15,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.99,1.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-129,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $7.69,7.69
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-130,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.70,0.70
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-99,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.88,1.88
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-198,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.97,2.97
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-146,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.00,2.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-25,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.29,1.29
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-98,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.38,1.38
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-108,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.99,2.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-152,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.50,1.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-123,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.60,0.60
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-194,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.97,0.97
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-35,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.99,3.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-73,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.26,3.26
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-136,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.20,2.20
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-169,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.00,3.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-232,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $9.39,9.39
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-226,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $9.05,9.05
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-66,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.49,2.49
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-4,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.02,5.02
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-238,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $7.00,7.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-40,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.26,2.26
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-211,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.75,3.75
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-19,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.05,1.05
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-85,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.77,2.77
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-45,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.60,3.60
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-27,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.99,4.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-38,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.61,2.61
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-91,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $6.08,6.08
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-181,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.80,1.80
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-191,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.42,2.42
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-126,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.97,3.97
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-3,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.89,2.89
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-79,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.55,2.55
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-179,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.99,0.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-230,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.68,2.68
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-161,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.69,0.69
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-144,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.44,1.44
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-69,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.80,1.80
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-233,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.76,4.76
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-138,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.25,3.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-204,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $6.13,6.13
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-50,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.00,3.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-208,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $12.00,12.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-117,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.99,0.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-133,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.65,4.65
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-151,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.71,0.71
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-33,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.99,0.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-8,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.91,1.91
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-219,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $6.50,6.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-95,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.25,1.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-134,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.07,4.07
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-43,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.50,4.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-30,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.99,4.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-119,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.40,2.40
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-147,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.70,1.70
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-118,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.12,2.12
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-137,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.15,2.15
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-105,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.50,1.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-86,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.99,1.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-247,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.99,4.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-159,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.99,0.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-163,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.63,3.63
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-173,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.24,3.24
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-29,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.06,2.06
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-227,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.96,3.96
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-90,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $7.02,7.02
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-245,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $7.55,7.55
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-188,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.75,2.75
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-37,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $6.06,6.06
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-128,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.25,3.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-104,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.72,1.72
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-71,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.25,1.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-106,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.99,1.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-7,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.49,2.49
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-183,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.51,2.51
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-229,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $9.99,9.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-175,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.84,1.84
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-83,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.38,3.38
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-197,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.99,0.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-31,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.49,1.49
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-76,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.00,1.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-131,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.34,3.34
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-116,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.99,0.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-53,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.99,0.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-93,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.10,2.10
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-2,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.09,2.09
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-165,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.70,0.70
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-47,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.25,3.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-74,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.75,1.75
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-158,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $6.99,6.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-215,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.19,4.19
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-171,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.55,1.55
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-64,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.00,3.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-107,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.69,2.69
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-237,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $17.94,17.94
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-176,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.52,1.52
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-22,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.00,2.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-246,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.43,5.43
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-182,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.00,2.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-58,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.49,3.49
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-32,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.14,2.14
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-49,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.29,2.29
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-96,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.00,2.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-240,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $26.86,26.86
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-57,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.87,1.87
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-140,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.97,0.97
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-115,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.99,1.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-121,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.25,2.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-225,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.63,5.63
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-149,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.25,1.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-203,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.00,5.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-48,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.01,2.01
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-75,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.02,1.02
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-189,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.53,1.53
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-112,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.81,3.81
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-46,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.70,0.70
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-81,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.62,4.62
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-248,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.51,3.51
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-70,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.75,5.75
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-113,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.00,2.00
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-111,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.25,2.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-174,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.02,2.02
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-78,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.50,1.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-192,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $5.50,5.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-9,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.50,3.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-63,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.69,0.69
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-20,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.69,0.69
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-26,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.99,4.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-231,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $7.89,7.89
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-60,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.50,1.50
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-82,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.98,2.98
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-217,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $7.79,7.79
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-156,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.76,1.76
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-214,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.93,3.93
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-114,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $3.25,3.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-62,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.43,1.43
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-10,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $15.28,15.28
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-157,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.15,2.15
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-205,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.41,4.41
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-185,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $1.25,1.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-143,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.99,2.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-55,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.25,2.25
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-142,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $4.99,4.99
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-178,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.21,2.21
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-44,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $0.71,0.71
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-135,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $7.05,7.05
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-244,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $12.96,12.96
+2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-160,raw,USD,2026-12-18,SportsCardsPro,1,Outburst Silver exact SCP $2.25,2.25

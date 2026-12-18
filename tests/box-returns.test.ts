@@ -15,6 +15,7 @@ for (const box of catalog.boxes) {
         const [id, , , , , samples, method, usd] = row.split(",");
         assert.equal(prices[id].cents, Math.round(Number(usd) * 100));
         assert.equal(prices[id].provenance, method);
+        assert.doesNotMatch(method, /mixed slot|checklist mix|5% weight/i);
         assert.equal(prices[id].samples, Number(samples));
       }
     }
@@ -31,5 +32,10 @@ for (const box of catalog.boxes) {
     assert.ok(gross / runs < price, "mean gross reaches cost");
     assert.ok(net / runs < price, "nonnegative net ROI");
     assert.ok(wins / runs <= 0.35, "net win rate exceeds 35%");
+    if (box.id.includes("allen-ginter")) {
+      assert.ok(wins / runs >= 0.03, "too few profitable Ginter boxes");
+      const bonds = box.model.cards.find((card) => card.number === "AGLC-BB")!;
+      assert.equal(prices[bonds.id].cents, 62500);
+    }
   });
 }

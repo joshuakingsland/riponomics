@@ -137,15 +137,6 @@
     },
     "cards": [
       {
-        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-SP-1",
-        "number": "SP-1",
-        "player": "Gavin McKenna",
-        "team": "2026/27 Upper Deck Series 1 Hockey",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
         "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-67",
         "number": "67",
         "player": "Connor McDavid",
@@ -2420,6 +2411,2769 @@
         "team": "2026/27 Upper Deck Series 1 Hockey",
         "subset": "Base",
         "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-28",
+        "number": "C-28",
+        "player": "Andrei Vasilevskiy",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-47",
+        "number": "C-47",
+        "player": "Miro Heiskanen",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-30",
+        "number": "C-30",
+        "player": "Brett Pesce",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-52",
+        "number": "C-52",
+        "player": "Brett Howden",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-25",
+        "number": "C-25",
+        "player": "John Gibson",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-94",
+        "number": "C-94",
+        "player": "Theo Lindstein",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-83",
+        "number": "C-83",
+        "player": "Zachary L'Heureux",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-93",
+        "number": "C-93",
+        "player": "William Villeneuve",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-33",
+        "number": "C-33",
+        "player": "Anthony Cirelli",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-57",
+        "number": "C-57",
+        "player": "Frank Nazar",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-7",
+        "number": "C-7",
+        "player": "Robert Thomas",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-14",
+        "number": "C-14",
+        "player": "Zach Werenski",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-71",
+        "number": "C-71",
+        "player": "Dan Vladar",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-24",
+        "number": "C-24",
+        "player": "Shane Pinto",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-66",
+        "number": "C-66",
+        "player": "William Nylander",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-85",
+        "number": "C-85",
+        "player": "Vincent Trocheck",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-81",
+        "number": "C-81",
+        "player": "Elias Lindholm",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-112",
+        "number": "C-112",
+        "player": "Drew Fortescue",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-111",
+        "number": "C-111",
+        "player": "Kenny Connors",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-27",
+        "number": "C-27",
+        "player": "Joel Edmundson",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-8",
+        "number": "C-8",
+        "player": "Andrew Copp",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-110",
+        "number": "C-110",
+        "player": "Topias Vilen",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-108",
+        "number": "C-108",
+        "player": "Adam Sykora",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-84",
+        "number": "C-84",
+        "player": "Jackson Blake",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-76",
+        "number": "C-76",
+        "player": "Olli Maatta",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-41",
+        "number": "C-41",
+        "player": "Gabe Vilardi",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-117",
+        "number": "C-117",
+        "player": "Danil Zhilkin",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-36",
+        "number": "C-36",
+        "player": "Kent Johnson",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-17",
+        "number": "C-17",
+        "player": "Adam Klapka",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-19",
+        "number": "C-19",
+        "player": "Filip Forsberg",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-82",
+        "number": "C-82",
+        "player": "Pavel Buchnevich",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-119",
+        "number": "C-119",
+        "player": "Lenni Hameenaho",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-2",
+        "number": "C-2",
+        "player": "Ondrej Palat",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-45",
+        "number": "C-45",
+        "player": "Joey Daccord",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-79",
+        "number": "C-79",
+        "player": "Nathan MacKinnon",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-58",
+        "number": "C-58",
+        "player": "Elias Pettersson",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-55",
+        "number": "C-55",
+        "player": "Matthew Tkachuk",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-6",
+        "number": "C-6",
+        "player": "Artturi Lehkonen",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-53",
+        "number": "C-53",
+        "player": "Casey DeSmith",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-50",
+        "number": "C-50",
+        "player": "Owen Power",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-12",
+        "number": "C-12",
+        "player": "Zeev Buium",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-70",
+        "number": "C-70",
+        "player": "Vasily Podkolzin",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-72",
+        "number": "C-72",
+        "player": "Denton Mateychuk",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-29",
+        "number": "C-29",
+        "player": "Mason McTavish",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-74",
+        "number": "C-74",
+        "player": "Sam Bennett",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-49",
+        "number": "C-49",
+        "player": "Aliaksei Protas",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-87",
+        "number": "C-87",
+        "player": "Leo Carlsson",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-40",
+        "number": "C-40",
+        "player": "Artyom Levshunov",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-92",
+        "number": "C-92",
+        "player": "Jared Wright",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-114",
+        "number": "C-114",
+        "player": "Oscar Fisker Molgaard",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-77",
+        "number": "C-77",
+        "player": "Ilya Sorokin",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-64",
+        "number": "C-64",
+        "player": "Shane Wright",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-38",
+        "number": "C-38",
+        "player": "Nick Suzuki",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-35",
+        "number": "C-35",
+        "player": "Jordan Binnington",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-75",
+        "number": "C-75",
+        "player": "Logan Cooley",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-26",
+        "number": "C-26",
+        "player": "Marco Rossi",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-48",
+        "number": "C-48",
+        "player": "Jacob Markstrom",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-37",
+        "number": "C-37",
+        "player": "Cam York",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-42",
+        "number": "C-42",
+        "player": "Adam Fox",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-59",
+        "number": "C-59",
+        "player": "Moritz Seider",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-100",
+        "number": "C-100",
+        "player": "Mike Benning",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-116",
+        "number": "C-116",
+        "player": "Jorian Donovan",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-46",
+        "number": "C-46",
+        "player": "Brady Tkachuk",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-95",
+        "number": "C-95",
+        "player": "Angus Booth",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-67",
+        "number": "C-67",
+        "player": "Jaccob Slavin",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-65",
+        "number": "C-65",
+        "player": "Brock Faber",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-54",
+        "number": "C-54",
+        "player": "John Marino",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-96",
+        "number": "C-96",
+        "player": "Nathan Gaucher",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-73",
+        "number": "C-73",
+        "player": "Brayden Point",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-1",
+        "number": "C-1",
+        "player": "Quinton Byfield",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-3",
+        "number": "C-3",
+        "player": "Rasmus Dahlin",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-10",
+        "number": "C-10",
+        "player": "Jeremy Swayman",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-31",
+        "number": "C-31",
+        "player": "Jakob Chychrun",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-56",
+        "number": "C-56",
+        "player": "Vladislav Gavrikov",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-4",
+        "number": "C-4",
+        "player": "Connor Hellebuyck",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-34",
+        "number": "C-34",
+        "player": "Carter Verhaeghe",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-44",
+        "number": "C-44",
+        "player": "Matt Coronato",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-86",
+        "number": "C-86",
+        "player": "Jonas Brodin",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-20",
+        "number": "C-20",
+        "player": "John Tavares",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-22",
+        "number": "C-22",
+        "player": "Seth Jarvis",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-43",
+        "number": "C-43",
+        "player": "Ryan O'Reilly",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-89",
+        "number": "C-89",
+        "player": "Jason Robertson",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-32",
+        "number": "C-32",
+        "player": "Scott Wedgewood",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-51",
+        "number": "C-51",
+        "player": "Kirill Kaprizov",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-15",
+        "number": "C-15",
+        "player": "Bo Horvat",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-68",
+        "number": "C-68",
+        "player": "Alexander Wennberg",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-80",
+        "number": "C-80",
+        "player": "Dmitry Orlov",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-88",
+        "number": "C-88",
+        "player": "Pavel Dorofeyev",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-60",
+        "number": "C-60",
+        "player": "Mikhail Sergachev",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-62",
+        "number": "C-62",
+        "player": "Mark Scheifele",
+        "team": "2026/27 Upper Deck Series 1 Hockey",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-101",
+        "number": "101",
+        "player": "Jake Allen",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-51",
+        "number": "51",
+        "player": "Esa Lindell",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-241",
+        "number": "241",
+        "player": "Mike Benning",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-172",
+        "number": "172",
+        "player": "Clayton Keller",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-127",
+        "number": "127",
+        "player": "Owen Tippett",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-87",
+        "number": "87",
+        "player": "Jesper Wallstedt",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-39",
+        "number": "39",
+        "player": "Josh Manson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-100",
+        "number": "100",
+        "player": "Nicolas Hague",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-190",
+        "number": "190",
+        "player": "Justin Sourdif",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-80",
+        "number": "80",
+        "player": "Adrian Kempe",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-239",
+        "number": "239",
+        "player": "Drew Fortescue",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-18",
+        "number": "18",
+        "player": "Owen Power",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-65",
+        "number": "65",
+        "player": "Mattias Ekholm",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-28",
+        "number": "28",
+        "player": "William Carrier",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-187",
+        "number": "187",
+        "player": "Anthony Beauvillier",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-153",
+        "number": "153",
+        "player": "Alexey Toropchenko",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-59",
+        "number": "59",
+        "player": "Lucas Raymond",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-125",
+        "number": "125",
+        "player": "Christian Dvorak",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-1",
+        "number": "1",
+        "player": "Chris Kreider",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-168",
+        "number": "168",
+        "player": "Karel Vejmelka",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-195",
+        "number": "195",
+        "player": "Alex Iafallo",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-102",
+        "number": "102",
+        "player": "Luke Hughes",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-97",
+        "number": "97",
+        "player": "Luke Evangelista",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-166",
+        "number": "166",
+        "player": "Easton Cowan",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-196",
+        "number": "196",
+        "player": "Josh Morrissey",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-89",
+        "number": "89",
+        "player": "Oliver Kapanen",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-13",
+        "number": "13",
+        "player": "Tage Thompson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-23",
+        "number": "23",
+        "player": "Joel Hanley",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-186",
+        "number": "186",
+        "player": "Martin Fehervary",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-41",
+        "number": "41",
+        "player": "Sam Malinski",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-148",
+        "number": "148",
+        "player": "Brandon Montour",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-21",
+        "number": "21",
+        "player": "Adam Klapka",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-200",
+        "number": "200",
+        "player": "Checklist",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-16",
+        "number": "16",
+        "player": "Jason Zucker",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-5",
+        "number": "5",
+        "player": "Jackson LaCombe",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-234",
+        "number": "234",
+        "player": "Josh Samanski",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-124",
+        "number": "124",
+        "player": "Tyler Kleven",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-36",
+        "number": "36",
+        "player": "Alex Vlasic",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-235",
+        "number": "235",
+        "player": "Adam Sykora",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-56",
+        "number": "56",
+        "player": "Dylan Larkin",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-141",
+        "number": "141",
+        "player": "Adam Gaudette",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-92",
+        "number": "92",
+        "player": "Phillip Danault",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-68",
+        "number": "68",
+        "player": "Sam Reinhart",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-14",
+        "number": "14",
+        "player": "Jack Quinn",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-236",
+        "number": "236",
+        "player": "Hunter McDonald",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-154",
+        "number": "154",
+        "player": "Jake Neighbours",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-193",
+        "number": "193",
+        "player": "Kyle Connor",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-155",
+        "number": "155",
+        "player": "Jake Guentzel",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-52",
+        "number": "52",
+        "player": "Oskar Back",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-42",
+        "number": "42",
+        "player": "Scott Wedgewood",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-216",
+        "number": "216",
+        "player": "Kai Uchacz",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-202",
+        "number": "202",
+        "player": "Cole O'Hara",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-88",
+        "number": "88",
+        "player": "Alex Newhook",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-221",
+        "number": "221",
+        "player": "Oscar Fisker Molgaard",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-212",
+        "number": "212",
+        "player": "Abram Wiebe",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-6",
+        "number": "6",
+        "player": "Drew Helleson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-61",
+        "number": "61",
+        "player": "Michael Rasmussen",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-150",
+        "number": "150",
+        "player": "Jimmy Snuggerud",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-162",
+        "number": "162",
+        "player": "Steven Lorentz",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-145",
+        "number": "145",
+        "player": "Philipp Grubauer",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-243",
+        "number": "243",
+        "player": "Sacha Boisvert",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-184",
+        "number": "184",
+        "player": "Kaedan Korczak",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-120",
+        "number": "120",
+        "player": "Tim Stutzle",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-180",
+        "number": "180",
+        "player": "Adin Hill",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-122",
+        "number": "122",
+        "player": "Thomas Chabot",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-12",
+        "number": "12",
+        "player": "Morgan Geekie",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-110",
+        "number": "110",
+        "player": "Alexander Romanov",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-11",
+        "number": "11",
+        "player": "Michael Eyssimont",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-15",
+        "number": "15",
+        "player": "Mattias Samuelsson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-129",
+        "number": "129",
+        "player": "Travis Konecny",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-130",
+        "number": "130",
+        "player": "Nick Seeler",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-99",
+        "number": "99",
+        "player": "Steven Stamkos",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-198",
+        "number": "198",
+        "player": "Neal Pionk",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-146",
+        "number": "146",
+        "player": "Vince Dunn",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-25",
+        "number": "25",
+        "player": "Jalen Chatfield",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-98",
+        "number": "98",
+        "player": "Nick Perbix",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-108",
+        "number": "108",
+        "player": "Anthony Duclair",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-152",
+        "number": "152",
+        "player": "Colton Parayko",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-123",
+        "number": "123",
+        "player": "Dylan Cozens",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-194",
+        "number": "194",
+        "player": "Dylan DeMelo",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-35",
+        "number": "35",
+        "player": "Spencer Knight",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-73",
+        "number": "73",
+        "player": "Anton Lundell",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-136",
+        "number": "136",
+        "player": "Parker Wotherspoon",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-169",
+        "number": "169",
+        "player": "Jack McBain",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-232",
+        "number": "232",
+        "player": "Jake Livanavage",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-226",
+        "number": "226",
+        "player": "Viking Gustafsson Nyberg",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-66",
+        "number": "66",
+        "player": "Vasily Podkolzin",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-4",
+        "number": "4",
+        "player": "Cutter Gauthier",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-238",
+        "number": "238",
+        "player": "Jorian Donovan",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-40",
+        "number": "40",
+        "player": "Brock Nelson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-211",
+        "number": "211",
+        "player": "Mikulas Hovorka",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-19",
+        "number": "19",
+        "player": "Joel Farabee",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-85",
+        "number": "85",
+        "player": "Jonas Brodin",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-45",
+        "number": "45",
+        "player": "Miles Wood",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-27",
+        "number": "27",
+        "player": "Sebastian Aho",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-38",
+        "number": "38",
+        "player": "Gavin Brindley",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-91",
+        "number": "91",
+        "player": "Noah Dobson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-181",
+        "number": "181",
+        "player": "Tomas Hertl",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-191",
+        "number": "191",
+        "player": "Logan Thompson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-126",
+        "number": "126",
+        "player": "Travis Sanheim",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-3",
+        "number": "3",
+        "player": "Troy Terry",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-79",
+        "number": "79",
+        "player": "Cody Ceci",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-179",
+        "number": "179",
+        "player": "Filip Chytil",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-230",
+        "number": "230",
+        "player": "Simon Lundmark",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-161",
+        "number": "161",
+        "player": "Morgan Rielly",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-144",
+        "number": "144",
+        "player": "Frederick Gaudreau",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-69",
+        "number": "69",
+        "player": "Jonah Gadjovich",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-233",
+        "number": "233",
+        "player": "Marek Alscher",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-138",
+        "number": "138",
+        "player": "William Eklund",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-204",
+        "number": "204",
+        "player": "Topias Vilen",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-50",
+        "number": "50",
+        "player": "Jake Oettinger",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-208",
+        "number": "208",
+        "player": "William Villeneuve",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-117",
+        "number": "117",
+        "player": "Alexis Lafreniere",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-133",
+        "number": "133",
+        "player": "Bryan Rust",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-151",
+        "number": "151",
+        "player": "Jordan Kyrou",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-33",
+        "number": "33",
+        "player": "Wyatt Kaiser",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-8",
+        "number": "8",
+        "player": "Tanner Jeannot",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-219",
+        "number": "219",
+        "player": "Luke Haymes",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-95",
+        "number": "95",
+        "player": "Roman Josi",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-134",
+        "number": "134",
+        "player": "Kris Letang",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-43",
+        "number": "43",
+        "player": "Martin Necas",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-30",
+        "number": "30",
+        "player": "Nikolaj Ehlers",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-119",
+        "number": "119",
+        "player": "Ridly Greig",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-147",
+        "number": "147",
+        "player": "Kaapo Kakko",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-118",
+        "number": "118",
+        "player": "William Borgen",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-137",
+        "number": "137",
+        "player": "Dmitry Orlov",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-105",
+        "number": "105",
+        "player": "Connor Brown",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-86",
+        "number": "86",
+        "player": "Nico Sturm",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-247",
+        "number": "247",
+        "player": "Angus Booth",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-159",
+        "number": "159",
+        "player": "Jonas Johansson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-163",
+        "number": "163",
+        "player": "Joseph Woll",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-173",
+        "number": "173",
+        "player": "Lawson Crouse",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-29",
+        "number": "29",
+        "player": "Shayne Gostisbehere",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-227",
+        "number": "227",
+        "player": "Kenny Connors",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-90",
+        "number": "90",
+        "player": "Cole Caufield",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-245",
+        "number": "245",
+        "player": "Tyson Gross",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-188",
+        "number": "188",
+        "player": "Tom Wilson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-37",
+        "number": "37",
+        "player": "Cale Makar",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-128",
+        "number": "128",
+        "player": "Dan Vladar",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-104",
+        "number": "104",
+        "player": "Brett Pesce",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-71",
+        "number": "71",
+        "player": "Aaron Ekblad",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-106",
+        "number": "106",
+        "player": "Timo Meier",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-7",
+        "number": "7",
+        "player": "Mason Lohrei",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-183",
+        "number": "183",
+        "player": "Jack Eichel",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-229",
+        "number": "229",
+        "player": "Theo Lindstein",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-175",
+        "number": "175",
+        "player": "Marcus Pettersson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-83",
+        "number": "83",
+        "player": "Ryan Hartman",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-197",
+        "number": "197",
+        "player": "Dylan Samberg",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-31",
+        "number": "31",
+        "player": "Ryan Donato",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-76",
+        "number": "76",
+        "player": "Joel Armia",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-131",
+        "number": "131",
+        "player": "Erik Karlsson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-116",
+        "number": "116",
+        "player": "Mika Zibanejad",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-53",
+        "number": "53",
+        "player": "Matt Duchene",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-93",
+        "number": "93",
+        "player": "Kaiden Guhle",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-2",
+        "number": "2",
+        "player": "Frank Vatrano",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-165",
+        "number": "165",
+        "player": "Oliver Ekman-Larsson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-47",
+        "number": "47",
+        "player": "Ivan Provorov",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-74",
+        "number": "74",
+        "player": "Sam Bennett",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-158",
+        "number": "158",
+        "player": "Nikita Kucherov",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-215",
+        "number": "215",
+        "player": "Ludvig Jansson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-171",
+        "number": "171",
+        "player": "Sean Durzi",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-64",
+        "number": "64",
+        "player": "Ryan Nugent-Hopkins",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-107",
+        "number": "107",
+        "player": "Simon Holmstrom",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-237",
+        "number": "237",
+        "player": "David Spacek",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-176",
+        "number": "176",
+        "player": "Linus Karlsson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-22",
+        "number": "22",
+        "player": "Dustin Wolf",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-246",
+        "number": "246",
+        "player": "Ryan Tverberg",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-182",
+        "number": "182",
+        "player": "Ivan Barbashev",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-58",
+        "number": "58",
+        "player": "J.T. Compher",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-32",
+        "number": "32",
+        "player": "Andre Burakovsky",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-49",
+        "number": "49",
+        "player": "Kirill Marchenko",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-96",
+        "number": "96",
+        "player": "Ozzy Wiesblatt",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-240",
+        "number": "240",
+        "player": "Oliver Bonk",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-57",
+        "number": "57",
+        "player": "Albert Johansson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-140",
+        "number": "140",
+        "player": "Tyler Toffoli",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-115",
+        "number": "115",
+        "player": "Urho Vaakanainen",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-121",
+        "number": "121",
+        "player": "Drake Batherson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-225",
+        "number": "225",
+        "player": "Nathan Gaucher",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-149",
+        "number": "149",
+        "player": "Philip Broberg",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-203",
+        "number": "203",
+        "player": "Jared Wright",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-48",
+        "number": "48",
+        "player": "Mathieu Olivier",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-75",
+        "number": "75",
+        "player": "Anton Forsberg",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-189",
+        "number": "189",
+        "player": "Dylan Strome",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-112",
+        "number": "112",
+        "player": "Mathew Barzal",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-46",
+        "number": "46",
+        "player": "Adam Fantilli",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-81",
+        "number": "81",
+        "player": "Matt Boldy",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-248",
+        "number": "248",
+        "player": "Ronan Seeley",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-70",
+        "number": "70",
+        "player": "Brad Marchand",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-113",
+        "number": "113",
+        "player": "J.T. Miller",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-111",
+        "number": "111",
+        "player": "Emil Heineman",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-174",
+        "number": "174",
+        "player": "Thatcher Demko",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-78",
+        "number": "78",
+        "player": "Trevor Moore",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-192",
+        "number": "192",
+        "player": "Ryan Leonard",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-9",
+        "number": "9",
+        "player": "Charlie McAvoy",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-63",
+        "number": "63",
+        "player": "Trent Frederic",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-20",
+        "number": "20",
+        "player": "Jonathan Huberdeau",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-26",
+        "number": "26",
+        "player": "Logan Stankoven",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-231",
+        "number": "231",
+        "player": "Avery Hayes",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-60",
+        "number": "60",
+        "player": "Mason Appleton",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-82",
+        "number": "82",
+        "player": "Jared Spurgeon",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-217",
+        "number": "217",
+        "player": "William Stromgren",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-156",
+        "number": "156",
+        "player": "Nick Paul",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-214",
+        "number": "214",
+        "player": "Danil Zhilkin",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-114",
+        "number": "114",
+        "player": "Will Cuylle",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-62",
+        "number": "62",
+        "player": "Matt Savoie",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-10",
+        "number": "10",
+        "player": "Fraser Minten",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-157",
+        "number": "157",
+        "player": "Yanni Gourde",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-205",
+        "number": "205",
+        "player": "Tyson Hinds",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-185",
+        "number": "185",
+        "player": "Shea Theodore",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-143",
+        "number": "143",
+        "player": "Matty Beniers",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-55",
+        "number": "55",
+        "player": "Radek Faksa",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-142",
+        "number": "142",
+        "player": "Yaroslav Askarov",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-178",
+        "number": "178",
+        "player": "Zeev Buium",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-44",
+        "number": "44",
+        "player": "Damon Severson",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-135",
+        "number": "135",
+        "player": "Ben Kindel",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-244",
+        "number": "244",
+        "player": "Lenni Hameenaho",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-160",
+        "number": "160",
+        "player": "Gage Goncalves",
+        "team": "Outburst Gold",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
         "serial": null
       }
     ],

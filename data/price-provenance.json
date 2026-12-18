@@ -35,10 +35,6 @@
     1,
     "base exact SCP $1.18 listing-floor adjusted"
   ],
-  "2026-topps-series-2-baseball-hobby-Base-910-8": [
-    1,
-    "base exact SCP $7.37 special in common slot 5% weight"
-  ],
   "2026-topps-series-2-baseball-hobby-Base-626": [
     1,
     "base exact SCP $1.00 listing-floor adjusted"
@@ -251,10 +247,6 @@
     1,
     "base exact SCP $1.65 listing-floor adjusted"
   ],
-  "2026-topps-series-2-baseball-hobby-Base-910-1": [
-    1,
-    "base exact SCP $34.63 special in common slot 5% weight"
-  ],
   "2026-topps-series-2-baseball-hobby-Base-357": [
     1,
     "base exact SCP $0.50 listing-floor adjusted"
@@ -421,43 +413,43 @@
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-MUR": [
     1,
-    "1991-autograph exact SCP $354.51 mixed slot 50% auto 50% relic median"
+    "1991-autograph exact SCP $354.51"
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KMC": [
     1,
-    "1991-autograph exact SCP $212.50 mixed slot 50% auto 50% relic median"
+    "1991-autograph exact SCP $212.50"
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JM": [
     1,
-    "1991-autograph exact SCP $400.00 mixed slot 50% auto 50% relic median"
+    "1991-autograph exact SCP $400.00"
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-SS": [
     1,
-    "1991-autograph exact SCP $80.00 mixed slot 50% auto 50% relic median"
+    "1991-autograph exact SCP $80.00"
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CS": [
     36,
-    "1991-autograph SCP median fallback $22.62 mixed slot 50% auto 50% relic median"
+    "1991-autograph SCP median fallback $22.62"
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JMA": [
     1,
-    "1991-autograph exact SCP $4.00 mixed slot 50% auto 50% relic median"
+    "1991-autograph exact SCP $4.00"
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KAZ": [
     1,
-    "1991-autograph exact SCP $140.00 mixed slot 50% auto 50% relic median"
+    "1991-autograph exact SCP $140.00"
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JC": [
     1,
-    "1991-autograph exact SCP $59.50 mixed slot 50% auto 50% relic median"
+    "1991-autograph exact SCP $59.50"
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KGI": [
     1,
-    "1991-autograph exact SCP $160.00 mixed slot 50% auto 50% relic median"
+    "1991-autograph exact SCP $160.00"
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JCA": [
     1,
-    "1991-autograph exact SCP $100.47 mixed slot 50% auto 50% relic median"
+    "1991-autograph exact SCP $100.47"
   ],
   "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-FT": [
     1,
@@ -691,17 +683,9 @@
     1,
     "base exact SCP $0.99 listing-floor adjusted"
   ],
-  "2026-topps-series-2-baseball-hobby-Base-910-11": [
-    1,
-    "base exact SCP $2.54 listing-floor adjusted special in common slot 5% weight"
-  ],
   "2026-topps-series-2-baseball-hobby-Base-385": [
     1,
     "base exact SCP $1.00 listing-floor adjusted"
-  ],
-  "2026-topps-series-2-baseball-hobby-Base-910-12": [
-    1,
-    "base exact SCP $5.50 special in common slot 5% weight"
   ],
   "2026-topps-series-2-baseball-hobby-Base-430": [
     1,
@@ -4861,123 +4845,123 @@
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CC": [
     1,
-    "autograph-relic exact SCP $43.90 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $43.90"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-MSI": [
     1,
-    "autograph-relic exact SCP $14.75 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $14.75"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-JM": [
     1,
-    "autograph-relic exact SCP $485.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $485.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-AK": [
     1,
-    "autograph-relic exact SCP $27.17 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $27.17"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-AM": [
     46,
-    "autograph-relic SCP median fallback $44.20 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic SCP median fallback $44.20"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-AP": [
     1,
-    "autograph-relic exact SCP $202.50 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $202.50"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-BB": [
     1,
-    "autograph-relic exact SCP $625.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $625.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-BH": [
     1,
-    "autograph-relic exact SCP $15.58 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $15.58"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-BW": [
     46,
-    "autograph-relic SCP median fallback $44.20 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic SCP median fallback $44.20"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CAG": [
     1,
-    "autograph-relic exact SCP $154.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $154.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CCA": [
     1,
-    "autograph-relic exact SCP $51.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $51.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CM": [
     1,
-    "autograph-relic exact SCP $53.01 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $53.01"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CMO": [
     46,
-    "autograph-relic SCP median fallback $44.20 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic SCP median fallback $44.20"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CRJ": [
     1,
-    "autograph-relic exact SCP $150.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $150.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CS": [
     1,
-    "autograph-relic exact SCP $37.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $37.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CSM": [
     46,
-    "autograph-relic SCP median fallback $44.20 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic SCP median fallback $44.20"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CY": [
     1,
-    "autograph-relic exact SCP $46.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $46.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-DB": [
     1,
-    "autograph-relic exact SCP $49.72 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $49.72"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-DBE": [
     1,
-    "autograph-relic exact SCP $35.94 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $35.94"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-DJ": [
     1,
-    "autograph-relic exact SCP $400.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $400.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-EL": [
     46,
-    "autograph-relic SCP median fallback $44.20 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic SCP median fallback $44.20"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-FH": [
     1,
-    "autograph-relic exact SCP $38.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $38.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-FL": [
     1,
-    "autograph-relic exact SCP $76.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $76.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-FT": [
     1,
-    "autograph-relic exact SCP $94.95 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $94.95"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-GS": [
     46,
-    "autograph-relic SCP median fallback $44.20 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic SCP median fallback $44.20"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-GSP": [
     1,
-    "autograph-relic exact SCP $47.00 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $47.00"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-I": [
     46,
-    "autograph-relic SCP median fallback $44.20 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic SCP median fallback $44.20"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-IH": [
     46,
-    "autograph-relic SCP median fallback $44.20 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic SCP median fallback $44.20"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-JAR": [
     1,
-    "autograph-relic exact SCP $20.06 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $20.06"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-JC": [
     1,
-    "autograph-relic exact SCP $89.02 mixed slot 20% auto 80% relic median $4.25"
+    "autograph-relic exact SCP $89.02"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Base-78": [
     1,
@@ -9295,10 +9279,6 @@
     71,
     "base SCP median fallback $1.79 listing-floor adjusted"
   ],
-  "2026-27-upper-deck-series-1-hockey-hobby-Base-SP-1": [
-    1,
-    "base exact SCP $80.00 special in common slot 5% weight"
-  ],
   "2026-27-upper-deck-series-1-hockey-hobby-Base-67": [
     1,
     "base exact SCP $1.61 listing-floor adjusted"
@@ -9705,223 +9685,223 @@
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-206": [
     1,
-    "Outburst Silver exact SCP $262.50 checklist mix x0.1650"
+    "Outburst Silver exact SCP $262.50"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-201": [
     1,
-    "Outburst Silver exact SCP $140.37 checklist mix x0.1650"
+    "Outburst Silver exact SCP $140.37"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-223": [
     1,
-    "Outburst Silver exact SCP $256.45 checklist mix x0.1650"
+    "Outburst Silver exact SCP $256.45"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-209": [
     1,
-    "Outburst Silver exact SCP $197.56 checklist mix x0.1650"
+    "Outburst Silver exact SCP $197.56"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-109": [
     1,
-    "Outburst Silver exact SCP $41.20 checklist mix x0.1650"
+    "Outburst Silver exact SCP $41.20"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-242": [
     1,
-    "Outburst Silver exact SCP $24.85 checklist mix x0.1650"
+    "Outburst Silver exact SCP $24.85"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-224": [
     1,
-    "Outburst Silver exact SCP $8.75 checklist mix x0.1650"
+    "Outburst Silver exact SCP $8.75"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-220": [
     1,
-    "Outburst Silver exact SCP $75.86 checklist mix x0.1650"
+    "Outburst Silver exact SCP $75.86"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-67": [
     1,
-    "Outburst Silver exact SCP $18.00 checklist mix x0.1650"
+    "Outburst Silver exact SCP $18.00"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-222": [
     1,
-    "Outburst Silver exact SCP $50.50 checklist mix x0.1650"
+    "Outburst Silver exact SCP $50.50"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-250": [
     1,
-    "Outburst Silver exact SCP $32.55 checklist mix x0.1650"
+    "Outburst Silver exact SCP $32.55"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-54": [
     1,
-    "Outburst Silver exact SCP $2.49 checklist mix x0.1650"
+    "Outburst Silver exact SCP $2.49"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-210": [
     1,
-    "Outburst Silver exact SCP $45.00 checklist mix x0.1650"
+    "Outburst Silver exact SCP $45.00"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-94": [
     1,
-    "Outburst Silver exact SCP $18.27 checklist mix x0.1650"
+    "Outburst Silver exact SCP $18.27"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-218": [
     1,
-    "Outburst Silver exact SCP $39.50 checklist mix x0.1650"
+    "Outburst Silver exact SCP $39.50"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-34": [
     1,
-    "Outburst Silver exact SCP $11.41 checklist mix x0.1650"
+    "Outburst Silver exact SCP $11.41"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-103": [
     1,
-    "Outburst Silver exact SCP $2.99 checklist mix x0.1650"
+    "Outburst Silver exact SCP $2.99"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-249": [
     1,
-    "Outburst Silver exact SCP $22.92 checklist mix x0.1650"
+    "Outburst Silver exact SCP $22.92"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-207": [
     1,
-    "Outburst Silver exact SCP $13.08 checklist mix x0.1650"
+    "Outburst Silver exact SCP $13.08"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-213": [
     1,
-    "Outburst Silver exact SCP $10.72 checklist mix x0.1650"
+    "Outburst Silver exact SCP $10.72"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-84": [
     1,
-    "Outburst Silver exact SCP $15.48 checklist mix x0.1650"
+    "Outburst Silver exact SCP $15.48"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-228": [
     1,
-    "Outburst Silver exact SCP $14.99 checklist mix x0.1650"
+    "Outburst Silver exact SCP $14.99"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-164": [
     1,
-    "Outburst Silver exact SCP $9.39 checklist mix x0.1650"
+    "Outburst Silver exact SCP $9.39"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-139": [
     1,
-    "Outburst Silver exact SCP $15.99 checklist mix x0.1650"
+    "Outburst Silver exact SCP $15.99"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-24": [
     1,
-    "Outburst Silver exact SCP $0.98 checklist mix x0.1650"
+    "Outburst Silver exact SCP $0.98"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-23": [
     1,
-    "ud-canvas exact SCP $38.91 checklist mix x0.3683"
+    "ud-canvas exact SCP $38.91"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-109": [
     1,
-    "ud-canvas exact SCP $51.13 checklist mix x0.3683"
+    "ud-canvas exact SCP $51.13"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-99": [
     1,
-    "ud-canvas exact SCP $69.41 checklist mix x0.3683"
+    "ud-canvas exact SCP $69.41"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-97": [
     1,
-    "ud-canvas exact SCP $92.92 checklist mix x0.3683"
+    "ud-canvas exact SCP $92.92"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-107": [
     1,
-    "ud-canvas exact SCP $11.76 checklist mix x0.3683"
+    "ud-canvas exact SCP $11.76"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-120": [
     1,
-    "ud-canvas exact SCP $14.10 checklist mix x0.3683"
+    "ud-canvas exact SCP $14.10"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-90": [
     1,
-    "ud-canvas exact SCP $3.91 checklist mix x0.3683"
+    "ud-canvas exact SCP $3.91"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-101": [
     1,
-    "ud-canvas exact SCP $5.11 checklist mix x0.3683"
+    "ud-canvas exact SCP $5.11"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-106": [
     1,
-    "ud-canvas exact SCP $10.25 checklist mix x0.3683"
+    "ud-canvas exact SCP $10.25"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-98": [
     1,
-    "ud-canvas exact SCP $3.48 checklist mix x0.3683"
+    "ud-canvas exact SCP $3.48"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-13": [
     1,
-    "ud-canvas exact SCP $2.36 checklist mix x0.3683"
+    "ud-canvas exact SCP $2.36"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-5": [
     1,
-    "ud-canvas exact SCP $3.93 checklist mix x0.3683"
+    "ud-canvas exact SCP $3.93"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-61": [
     1,
-    "ud-canvas exact SCP $3.32 checklist mix x0.3683"
+    "ud-canvas exact SCP $3.32"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-103": [
     1,
-    "ud-canvas exact SCP $3.69 checklist mix x0.3683"
+    "ud-canvas exact SCP $3.69"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-39": [
     1,
-    "ud-canvas exact SCP $2.64 checklist mix x0.3683"
+    "ud-canvas exact SCP $2.64"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-78": [
     1,
-    "ud-canvas exact SCP $2.09 checklist mix x0.3683"
+    "ud-canvas exact SCP $2.09"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-63": [
     1,
-    "ud-canvas exact SCP $3.92 checklist mix x0.3683"
+    "ud-canvas exact SCP $3.92"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-91": [
     1,
-    "ud-canvas exact SCP $5.00 checklist mix x0.3683"
+    "ud-canvas exact SCP $5.00"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-115": [
     1,
-    "ud-canvas exact SCP $1.34 bulk adjusted checklist mix x0.3683"
+    "ud-canvas exact SCP $1.34 bulk adjusted"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-69": [
     1,
-    "ud-canvas exact SCP $2.97 checklist mix x0.3683"
+    "ud-canvas exact SCP $2.97"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-118": [
     1,
-    "ud-canvas exact SCP $3.00 checklist mix x0.3683"
+    "ud-canvas exact SCP $3.00"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-9": [
     1,
-    "ud-canvas exact SCP $2.07 checklist mix x0.3683"
+    "ud-canvas exact SCP $2.07"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-18": [
     1,
-    "ud-canvas exact SCP $1.49 bulk adjusted checklist mix x0.3683"
+    "ud-canvas exact SCP $1.49 bulk adjusted"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-21": [
     1,
-    "ud-canvas exact SCP $1.20 bulk adjusted checklist mix x0.3683"
+    "ud-canvas exact SCP $1.20 bulk adjusted"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-102": [
     1,
-    "ud-canvas exact SCP $6.41 checklist mix x0.3683"
+    "ud-canvas exact SCP $6.41"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-104": [
     1,
-    "ud-canvas exact SCP $2.93 checklist mix x0.3683"
+    "ud-canvas exact SCP $2.93"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-11": [
     1,
-    "ud-canvas exact SCP $2.22 checklist mix x0.3683"
+    "ud-canvas exact SCP $2.22"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-105": [
     1,
-    "ud-canvas exact SCP $3.99 checklist mix x0.3683"
+    "ud-canvas exact SCP $3.99"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-113": [
     1,
-    "ud-canvas exact SCP $3.52 checklist mix x0.3683"
+    "ud-canvas exact SCP $3.52"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-16": [
     1,
-    "ud-canvas exact SCP $1.30 bulk adjusted checklist mix x0.3683"
+    "ud-canvas exact SCP $1.30 bulk adjusted"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Base-51": [
     202,
@@ -10310,5 +10290,2261 @@
   "2026-27-upper-deck-series-1-hockey-hobby-Base-119": [
     1,
     "base exact SCP $1.87 listing-floor adjusted"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TM": [
+    1,
+    "chrome-update-autograph exact SCP $10.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JBE": [
+    1,
+    "chrome-update-autograph exact SCP $19.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-FR": [
+    1,
+    "chrome-update-autograph exact SCP $12.49"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SB": [
+    1,
+    "chrome-update-autograph exact SCP $8.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RWS": [
+    1,
+    "chrome-update-autograph exact SCP $7.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CC": [
+    1,
+    "chrome-update-autograph exact SCP $12.50"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-ERO": [
+    1,
+    "chrome-update-autograph exact SCP $17.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TMR": [
+    1,
+    "chrome-update-autograph exact SCP $3.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TU": [
+    1,
+    "chrome-update-autograph exact SCP $7.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TS": [
+    1,
+    "chrome-update-autograph exact SCP $3.25"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RWA": [
+    1,
+    "chrome-update-autograph exact SCP $7.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JE": [
+    1,
+    "chrome-update-autograph exact SCP $5.51"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-WU": [
+    1,
+    "chrome-update-autograph exact SCP $26.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JJ": [
+    1,
+    "chrome-update-autograph exact SCP $16.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-ER": [
+    1,
+    "chrome-update-autograph exact SCP $9.31"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RW": [
+    1,
+    "chrome-update-autograph exact SCP $7.50"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JFR": [
+    1,
+    "chrome-update-autograph exact SCP $1.90"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CSE": [
+    1,
+    "chrome-update-autograph exact SCP $7.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RD": [
+    1,
+    "chrome-update-autograph exact SCP $4.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CB": [
+    1,
+    "chrome-update-autograph exact SCP $19.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DDT": [
+    1,
+    "chrome-update-autograph exact SCP $5.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SM": [
+    1,
+    "chrome-update-autograph exact SCP $10.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DMY": [
+    1,
+    "chrome-update-autograph exact SCP $5.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-WD": [
+    1,
+    "chrome-update-autograph exact SCP $3.25"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-MP": [
+    1,
+    "chrome-update-autograph exact SCP $8.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DD": [
+    1,
+    "chrome-update-autograph exact SCP $2.25"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JF": [
+    1,
+    "chrome-update-autograph exact SCP $16.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-LAC": [
+    1,
+    "chrome-update-autograph exact SCP $2.75"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-ND": [
+    1,
+    "chrome-update-autograph exact SCP $19.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-RH": [
+    1,
+    "chrome-update-autograph exact SCP $14.50"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SS": [
+    1,
+    "chrome-update-autograph exact SCP $7.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-DS": [
+    1,
+    "chrome-update-autograph exact SCP $8.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-CF": [
+    1,
+    "chrome-update-autograph exact SCP $6.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-TSG": [
+    1,
+    "chrome-update-autograph exact SCP $6.50"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-SA": [
+    1,
+    "chrome-update-autograph exact SCP $22.50"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-JB": [
+    1,
+    "chrome-update-autograph exact SCP $1.63"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-AC-GC": [
+    1,
+    "chrome-update-autograph exact SCP $3.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-RA-TG": [
+    1,
+    "chrome-update-rookie-autograph exact SCP $45.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-RA-YP": [
+    1,
+    "chrome-update-rookie-autograph exact SCP $3.50"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KG": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $1.84"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-CC": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $30.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MMI": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $65.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SMS": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $10.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-BR": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $60.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KS": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $75.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-TY": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $51.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MM": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $343.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-KM": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $2.12"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-OA": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $20.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-JW": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $15.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-AB": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $0.62"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-CE": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $1.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-NS": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $20.50"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SO": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $3.84"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-SS": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $131.38"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-PS": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $200.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-91CUA-MW": [
+    1,
+    "chrome-update-1991-topps-autograph exact SCP $11.25"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-RRAU-MM": [
+    1,
+    "chrome-update-radiating-rookies-autograph exact SCP $862.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-RRAU-JM": [
+    1,
+    "chrome-update-radiating-rookies-autograph exact SCP $38.00"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-TA-SLM": [
+    1,
+    "chrome-update-triple-autograph exact SCP $899.99"
+  ],
+  "2026-topps-chrome-update-baseball-hobby-Autograph-TA-MHS": [
+    1,
+    "chrome-update-triple-autograph exact SCP $90.00"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-LP": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $63.00"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-SK": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $108.50"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-JT": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $55.00"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-TB": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $155.47"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-CJ": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $500.00"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-DG": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $18.50"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-SS": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $304.51"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-CD": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $130.00"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-EH": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $235.50"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-CM": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $83.91"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-JC": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $419.00"
+  ],
+  "2026-bowman-chrome-baseball-hobby-Autograph-BBA-AF": [
+    1,
+    "bowman-chrome-big-break-autograph exact SCP $31.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BW": [
+    1,
+    "full-size-relic-a exact SCP $10.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-TT": [
+    1,
+    "full-size-relic-a exact SCP $2.03"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JRA": [
+    1,
+    "full-size-relic-a exact SCP $2.95"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-XB": [
+    1,
+    "full-size-relic-a exact SCP $1.77"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JA": [
+    1,
+    "full-size-relic-a exact SCP $4.17"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ARO": [
+    1,
+    "full-size-relic-a exact SCP $5.25"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DS": [
+    1,
+    "full-size-relic-a exact SCP $1.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-WS": [
+    1,
+    "full-size-relic-a exact SCP $3.63"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-FF": [
+    1,
+    "full-size-relic-a exact SCP $12.75"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JB": [
+    1,
+    "full-size-relic-a exact SCP $1.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JW": [
+    1,
+    "full-size-relic-a exact SCP $3.67"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JT": [
+    1,
+    "full-size-relic-a exact SCP $2.75"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ZW": [
+    1,
+    "full-size-relic-a exact SCP $1.71"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-WA": [
+    1,
+    "full-size-relic-a exact SCP $2.13"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JDU": [
+    1,
+    "full-size-relic-a exact SCP $4.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MT": [
+    1,
+    "full-size-relic-a exact SCP $11.38"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-SO": [
+    1,
+    "full-size-relic-a exact SCP $48.84"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JH": [
+    1,
+    "full-size-relic-a exact SCP $2.64"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-GST": [
+    1,
+    "full-size-relic-a exact SCP $2.27"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DCR": [
+    1,
+    "full-size-relic-a exact SCP $1.88"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JC": [
+    1,
+    "full-size-relic-a exact SCP $5.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MBA": [
+    1,
+    "full-size-relic-a exact SCP $1.26"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MO": [
+    1,
+    "full-size-relic-a exact SCP $4.97"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-KS": [
+    1,
+    "full-size-relic-a exact SCP $1.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-SI": [
+    1,
+    "full-size-relic-a exact SCP $3.03"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AW": [
+    1,
+    "full-size-relic-a exact SCP $4.25"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CR": [
+    1,
+    "full-size-relic-a exact SCP $2.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-KSC": [
+    1,
+    "full-size-relic-a exact SCP $3.43"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-FT": [
+    1,
+    "full-size-relic-a exact SCP $3.49"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MH": [
+    1,
+    "full-size-relic-a exact SCP $4.90"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JM": [
+    1,
+    "full-size-relic-a exact SCP $3.12"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ZG": [
+    1,
+    "full-size-relic-a exact SCP $1.88"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CC": [
+    1,
+    "full-size-relic-a exact SCP $2.60"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-GS": [
+    1,
+    "full-size-relic-a exact SCP $2.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BH": [
+    1,
+    "full-size-relic-a exact SCP $13.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-PC": [
+    1,
+    "full-size-relic-a exact SCP $19.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MMA": [
+    1,
+    "full-size-relic-a exact SCP $3.01"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JV": [
+    1,
+    "full-size-relic-a exact SCP $5.82"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-FL": [
+    1,
+    "full-size-relic-a exact SCP $5.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JDO": [
+    1,
+    "full-size-relic-a exact SCP $3.37"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JP": [
+    1,
+    "full-size-relic-a exact SCP $1.74"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JR": [
+    1,
+    "full-size-relic-a exact SCP $4.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DC": [
+    1,
+    "full-size-relic-a exact SCP $2.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JAV": [
+    1,
+    "full-size-relic-a exact SCP $3.54"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CSA": [
+    1,
+    "full-size-relic-a exact SCP $3.25"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MB": [
+    1,
+    "full-size-relic-a exact SCP $13.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JCJ": [
+    1,
+    "full-size-relic-a exact SCP $3.81"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-PS": [
+    1,
+    "full-size-relic-a exact SCP $7.25"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JSO": [
+    1,
+    "full-size-relic-a exact SCP $1.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-YY": [
+    1,
+    "full-size-relic-a exact SCP $15.72"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ST": [
+    1,
+    "full-size-relic-a exact SCP $2.26"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-JHO": [
+    1,
+    "full-size-relic-a exact SCP $3.39"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-NK": [
+    1,
+    "full-size-relic-a exact SCP $7.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-DB": [
+    1,
+    "full-size-relic-a exact SCP $4.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-OA": [
+    1,
+    "full-size-relic-a exact SCP $2.05"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-RAJ": [
+    1,
+    "full-size-relic-a exact SCP $6.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-TS": [
+    1,
+    "full-size-relic-a exact SCP $4.54"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AR": [
+    1,
+    "full-size-relic-a exact SCP $2.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-RG": [
+    1,
+    "full-size-relic-a exact SCP $2.12"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CSE": [
+    1,
+    "full-size-relic-a exact SCP $2.44"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AJ": [
+    1,
+    "full-size-relic-a exact SCP $20.62"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-GP": [
+    1,
+    "full-size-relic-a exact SCP $1.29"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-MG": [
+    1,
+    "full-size-relic-a exact SCP $6.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-AV": [
+    1,
+    "full-size-relic-a exact SCP $2.42"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-YA": [
+    1,
+    "full-size-relic-a exact SCP $3.13"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-ED": [
+    1,
+    "full-size-relic-a exact SCP $13.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CY": [
+    1,
+    "full-size-relic-a exact SCP $3.08"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-RD": [
+    1,
+    "full-size-relic-a exact SCP $3.11"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BR": [
+    1,
+    "full-size-relic-a exact SCP $1.80"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-VG": [
+    1,
+    "full-size-relic-a exact SCP $4.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-BRI": [
+    1,
+    "full-size-relic-a exact SCP $8.09"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CSM": [
+    1,
+    "full-size-relic-a exact SCP $3.25"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRA-CB": [
+    1,
+    "full-size-relic-a exact SCP $3.13"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-GM": [
+    1,
+    "full-size-relic-b exact SCP $7.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-RC": [
+    1,
+    "full-size-relic-b exact SCP $96.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-CS": [
+    1,
+    "full-size-relic-b exact SCP $4.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-AR": [
+    1,
+    "full-size-relic-b exact SCP $2.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JT": [
+    1,
+    "full-size-relic-b exact SCP $4.29"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TP": [
+    1,
+    "full-size-relic-b exact SCP $7.13"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DW": [
+    1,
+    "full-size-relic-b exact SCP $4.37"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-FM": [
+    1,
+    "full-size-relic-b exact SCP $2.75"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-CR": [
+    1,
+    "full-size-relic-b exact SCP $9.49"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-SSZ": [
+    1,
+    "full-size-relic-b exact SCP $4.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-AN": [
+    1,
+    "full-size-relic-b exact SCP $1.46"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JMA": [
+    1,
+    "full-size-relic-b exact SCP $2.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-MS": [
+    1,
+    "full-size-relic-b exact SCP $1.56"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DP": [
+    1,
+    "full-size-relic-b exact SCP $3.25"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-HA": [
+    1,
+    "full-size-relic-b exact SCP $39.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JCA": [
+    1,
+    "full-size-relic-b exact SCP $10.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JS": [
+    1,
+    "full-size-relic-b exact SCP $3.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TH": [
+    1,
+    "full-size-relic-b exact SCP $4.91"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-KT": [
+    1,
+    "full-size-relic-b exact SCP $5.32"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DGI": [
+    1,
+    "full-size-relic-b exact SCP $4.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DO": [
+    1,
+    "full-size-relic-b exact SCP $6.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-OH": [
+    1,
+    "full-size-relic-b exact SCP $5.70"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DJ": [
+    1,
+    "full-size-relic-b exact SCP $45.02"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-SC": [
+    1,
+    "full-size-relic-b exact SCP $7.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TM": [
+    1,
+    "full-size-relic-b exact SCP $17.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-OCR": [
+    1,
+    "full-size-relic-b exact SCP $2.84"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TGV": [
+    1,
+    "full-size-relic-b exact SCP $6.51"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-THU": [
+    1,
+    "full-size-relic-b exact SCP $2.94"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JR": [
+    1,
+    "full-size-relic-b exact SCP $1.87"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-DL": [
+    1,
+    "full-size-relic-b exact SCP $4.33"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-XZ": [
+    1,
+    "full-size-relic-b exact SCP $3.71"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-CW": [
+    1,
+    "full-size-relic-b exact SCP $4.48"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TGW": [
+    1,
+    "full-size-relic-b exact SCP $8.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-ET": [
+    1,
+    "full-size-relic-b exact SCP $2.52"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-TS": [
+    1,
+    "full-size-relic-b exact SCP $1.36"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-JC": [
+    1,
+    "full-size-relic-b exact SCP $1.86"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-BBN": [
+    1,
+    "full-size-relic-b exact SCP $2.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-SN": [
+    1,
+    "full-size-relic-b exact SCP $3.60"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FSRB-KO": [
+    1,
+    "full-size-relic-b exact SCP $9.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-IR": [
+    1,
+    "framed-mini-relic exact SCP $3.73"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-LW": [
+    1,
+    "framed-mini-relic exact SCP $6.46"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CF": [
+    1,
+    "framed-mini-relic exact SCP $6.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CV": [
+    1,
+    "framed-mini-relic exact SCP $8.98"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-DS": [
+    1,
+    "framed-mini-relic exact SCP $3.49"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-TA": [
+    1,
+    "framed-mini-relic exact SCP $10.39"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JMU": [
+    1,
+    "framed-mini-relic exact SCP $5.31"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-WC": [
+    1,
+    "framed-mini-relic exact SCP $4.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MT": [
+    1,
+    "framed-mini-relic exact SCP $13.71"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-YA": [
+    1,
+    "framed-mini-relic exact SCP $6.75"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-TT": [
+    1,
+    "framed-mini-relic exact SCP $3.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-SI": [
+    1,
+    "framed-mini-relic exact SCP $3.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-PF": [
+    1,
+    "framed-mini-relic exact SCP $2.85"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JT": [
+    1,
+    "framed-mini-relic exact SCP $4.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JML": [
+    1,
+    "framed-mini-relic exact SCP $3.47"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-LN": [
+    1,
+    "framed-mini-relic exact SCP $1.84"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BJ": [
+    1,
+    "framed-mini-relic exact SCP $8.21"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-AP": [
+    1,
+    "framed-mini-relic exact SCP $6.11"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BR": [
+    1,
+    "framed-mini-relic exact SCP $2.10"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JMO": [
+    1,
+    "framed-mini-relic exact SCP $3.62"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JRI": [
+    1,
+    "framed-mini-relic exact SCP $7.01"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BD": [
+    1,
+    "framed-mini-relic exact SCP $4.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MB": [
+    1,
+    "framed-mini-relic exact SCP $4.25"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-DC": [
+    1,
+    "framed-mini-relic exact SCP $3.58"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JCR": [
+    1,
+    "framed-mini-relic exact SCP $2.62"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CYO": [
+    1,
+    "framed-mini-relic exact SCP $9.69"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-SR": [
+    1,
+    "framed-mini-relic exact SCP $4.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BWI": [
+    1,
+    "framed-mini-relic exact SCP $5.89"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-HG": [
+    1,
+    "framed-mini-relic exact SCP $2.49"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-AB": [
+    1,
+    "framed-mini-relic exact SCP $3.24"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JTO": [
+    1,
+    "framed-mini-relic exact SCP $4.73"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MSA": [
+    1,
+    "framed-mini-relic exact SCP $3.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-MS": [
+    1,
+    "framed-mini-relic exact SCP $2.25"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-DB": [
+    1,
+    "framed-mini-relic exact SCP $5.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JRO": [
+    1,
+    "framed-mini-relic exact SCP $4.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-BRO": [
+    1,
+    "framed-mini-relic exact SCP $2.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-CWI": [
+    1,
+    "framed-mini-relic exact SCP $1.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-RR": [
+    1,
+    "framed-mini-relic exact SCP $4.96"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-FMR-JM": [
+    1,
+    "framed-mini-relic exact SCP $8.25"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-19": [
+    1,
+    "rip-card exact SCP $180.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-139": [
+    1,
+    "rip-card exact SCP $190.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-11": [
+    1,
+    "rip-card exact SCP $100.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-91": [
+    1,
+    "rip-card exact SCP $1.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-177": [
+    1,
+    "rip-card exact SCP $4.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-39": [
+    1,
+    "rip-card exact SCP $107.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-87": [
+    1,
+    "rip-card exact SCP $85.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-155": [
+    1,
+    "rip-card exact SCP $145.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-162": [
+    1,
+    "rip-card exact SCP $110.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-33": [
+    1,
+    "rip-card exact SCP $114.95"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-32": [
+    1,
+    "rip-card exact SCP $108.75"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-154": [
+    1,
+    "rip-card exact SCP $80.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-99": [
+    1,
+    "rip-card exact SCP $10.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-23": [
+    1,
+    "rip-card exact SCP $139.32"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-157": [
+    1,
+    "rip-card exact SCP $0.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-84": [
+    1,
+    "rip-card exact SCP $13.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-136": [
+    1,
+    "rip-card exact SCP $185.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-156": [
+    1,
+    "rip-card exact SCP $100.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-65": [
+    1,
+    "rip-card exact SCP $19.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-10": [
+    1,
+    "rip-card exact SCP $63.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-102": [
+    1,
+    "rip-card exact SCP $94.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-51": [
+    1,
+    "rip-card exact SCP $131.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-46": [
+    1,
+    "rip-card exact SCP $30.86"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-132": [
+    1,
+    "rip-card exact SCP $125.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-124": [
+    1,
+    "rip-card exact SCP $120.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-168": [
+    1,
+    "rip-card exact SCP $187.50"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-110": [
+    1,
+    "rip-card exact SCP $99.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-44": [
+    1,
+    "rip-card exact SCP $105.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-170": [
+    1,
+    "rip-card exact SCP $110.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-96": [
+    1,
+    "rip-card exact SCP $242.10"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-187": [
+    1,
+    "rip-card exact SCP $25.00"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-125": [
+    1,
+    "rip-card exact SCP $99.99"
+  ],
+  "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-94": [
+    1,
+    "rip-card exact SCP $119.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-28": [
+    1,
+    "ud-canvas exact SCP $1.75 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-47": [
+    1,
+    "ud-canvas exact SCP $1.88 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-30": [
+    1,
+    "ud-canvas exact SCP $1.99 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-52": [
+    1,
+    "ud-canvas exact SCP $1.89 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-25": [
+    1,
+    "ud-canvas exact SCP $1.48 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-94": [
+    1,
+    "ud-canvas exact SCP $3.47"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-83": [
+    1,
+    "ud-canvas exact SCP $0.99 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-93": [
+    1,
+    "ud-canvas exact SCP $2.12"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-33": [
+    1,
+    "ud-canvas exact SCP $1.53 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-57": [
+    1,
+    "ud-canvas exact SCP $1.99 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-7": [
+    1,
+    "ud-canvas exact SCP $1.87 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-14": [
+    1,
+    "ud-canvas exact SCP $1.75 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-71": [
+    1,
+    "ud-canvas exact SCP $2.32"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-24": [
+    1,
+    "ud-canvas exact SCP $1.43 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-66": [
+    1,
+    "ud-canvas exact SCP $1.57 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-85": [
+    1,
+    "ud-canvas exact SCP $1.73 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-81": [
+    1,
+    "ud-canvas exact SCP $1.25 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-112": [
+    1,
+    "ud-canvas exact SCP $3.11"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-111": [
+    1,
+    "ud-canvas exact SCP $2.95"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-27": [
+    1,
+    "ud-canvas exact SCP $1.57 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-8": [
+    1,
+    "ud-canvas exact SCP $1.37 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-110": [
+    1,
+    "ud-canvas exact SCP $3.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-108": [
+    1,
+    "ud-canvas exact SCP $4.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-84": [
+    1,
+    "ud-canvas exact SCP $1.94 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-76": [
+    1,
+    "ud-canvas exact SCP $1.74 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-41": [
+    1,
+    "ud-canvas exact SCP $1.02 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-117": [
+    1,
+    "ud-canvas exact SCP $3.23"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-36": [
+    1,
+    "ud-canvas exact SCP $1.40 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-17": [
+    1,
+    "ud-canvas exact SCP $1.52 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-19": [
+    1,
+    "ud-canvas exact SCP $2.01"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-82": [
+    1,
+    "ud-canvas exact SCP $1.99 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-119": [
+    1,
+    "ud-canvas exact SCP $4.56"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-2": [
+    1,
+    "ud-canvas exact SCP $1.24 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-45": [
+    1,
+    "ud-canvas exact SCP $2.30"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-79": [
+    1,
+    "ud-canvas exact SCP $2.17"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-58": [
+    1,
+    "ud-canvas exact SCP $2.04"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-55": [
+    1,
+    "ud-canvas exact SCP $2.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-6": [
+    1,
+    "ud-canvas exact SCP $1.85 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-53": [
+    1,
+    "ud-canvas exact SCP $1.55 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-50": [
+    1,
+    "ud-canvas exact SCP $1.25 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-12": [
+    1,
+    "ud-canvas exact SCP $1.99 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-70": [
+    1,
+    "ud-canvas exact SCP $1.63 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-72": [
+    1,
+    "ud-canvas exact SCP $1.40 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-29": [
+    1,
+    "ud-canvas exact SCP $1.73 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-74": [
+    1,
+    "ud-canvas exact SCP $1.98 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-49": [
+    1,
+    "ud-canvas exact SCP $1.77 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-87": [
+    1,
+    "ud-canvas exact SCP $1.91 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-40": [
+    1,
+    "ud-canvas exact SCP $1.66 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-92": [
+    1,
+    "ud-canvas exact SCP $2.49"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-114": [
+    1,
+    "ud-canvas exact SCP $2.80"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-77": [
+    1,
+    "ud-canvas exact SCP $2.03"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-64": [
+    1,
+    "ud-canvas exact SCP $1.99 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-38": [
+    1,
+    "ud-canvas exact SCP $1.50 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-35": [
+    1,
+    "ud-canvas exact SCP $1.36 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-75": [
+    1,
+    "ud-canvas exact SCP $1.53 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-26": [
+    1,
+    "ud-canvas exact SCP $1.64 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-48": [
+    1,
+    "ud-canvas exact SCP $1.25 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-37": [
+    1,
+    "ud-canvas exact SCP $1.56 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-42": [
+    1,
+    "ud-canvas exact SCP $1.49 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-59": [
+    1,
+    "ud-canvas exact SCP $1.59 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-100": [
+    1,
+    "ud-canvas exact SCP $2.97"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-116": [
+    1,
+    "ud-canvas exact SCP $1.87 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-46": [
+    1,
+    "ud-canvas exact SCP $1.84 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-95": [
+    1,
+    "ud-canvas exact SCP $2.31"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-67": [
+    1,
+    "ud-canvas exact SCP $1.42 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-65": [
+    1,
+    "ud-canvas exact SCP $1.99 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-54": [
+    1,
+    "ud-canvas exact SCP $1.25 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-96": [
+    1,
+    "ud-canvas exact SCP $2.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-73": [
+    1,
+    "ud-canvas exact SCP $1.88 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-1": [
+    1,
+    "ud-canvas exact SCP $1.25 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-3": [
+    1,
+    "ud-canvas exact SCP $1.50 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-10": [
+    1,
+    "ud-canvas exact SCP $1.99 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-31": [
+    1,
+    "ud-canvas exact SCP $1.25 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-56": [
+    1,
+    "ud-canvas exact SCP $1.75 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-4": [
+    1,
+    "ud-canvas exact SCP $1.50 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-34": [
+    1,
+    "ud-canvas exact SCP $1.50 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-44": [
+    1,
+    "ud-canvas exact SCP $1.95 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-86": [
+    1,
+    "ud-canvas exact SCP $1.44 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-20": [
+    1,
+    "ud-canvas exact SCP $1.40 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-22": [
+    1,
+    "ud-canvas exact SCP $1.63 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-43": [
+    1,
+    "ud-canvas exact SCP $1.00 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-89": [
+    1,
+    "ud-canvas exact SCP $1.65 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-32": [
+    1,
+    "ud-canvas exact SCP $1.74 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-51": [
+    1,
+    "ud-canvas exact SCP $2.95"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-15": [
+    1,
+    "ud-canvas exact SCP $1.40 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-68": [
+    1,
+    "ud-canvas exact SCP $2.12"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-80": [
+    1,
+    "ud-canvas exact SCP $1.74 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-88": [
+    1,
+    "ud-canvas exact SCP $1.40 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-60": [
+    1,
+    "ud-canvas exact SCP $1.82 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-UD-Canvas-C-62": [
+    1,
+    "ud-canvas exact SCP $1.40 bulk adjusted"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-101": [
+    1,
+    "Outburst Silver exact SCP $2.90"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-51": [
+    1,
+    "Outburst Silver exact SCP $1.52"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-241": [
+    1,
+    "Outburst Silver exact SCP $5.55"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-172": [
+    1,
+    "Outburst Silver exact SCP $3.54"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-127": [
+    1,
+    "Outburst Silver exact SCP $1.42"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-87": [
+    1,
+    "Outburst Silver exact SCP $18.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-39": [
+    1,
+    "Outburst Silver exact SCP $3.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-100": [
+    1,
+    "Outburst Silver exact SCP $0.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-190": [
+    1,
+    "Outburst Silver exact SCP $1.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-80": [
+    1,
+    "Outburst Silver exact SCP $2.10"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-239": [
+    1,
+    "Outburst Silver exact SCP $8.09"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-18": [
+    1,
+    "Outburst Silver exact SCP $1.37"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-65": [
+    1,
+    "Outburst Silver exact SCP $1.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-28": [
+    1,
+    "Outburst Silver exact SCP $1.37"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-187": [
+    1,
+    "Outburst Silver exact SCP $3.34"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-153": [
+    1,
+    "Outburst Silver exact SCP $6.88"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-59": [
+    1,
+    "Outburst Silver exact SCP $3.92"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-125": [
+    1,
+    "Outburst Silver exact SCP $1.32"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-1": [
+    1,
+    "Outburst Silver exact SCP $1.82"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-168": [
+    1,
+    "Outburst Silver exact SCP $3.71"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-195": [
+    1,
+    "Outburst Silver exact SCP $1.02"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-102": [
+    1,
+    "Outburst Silver exact SCP $4.63"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-97": [
+    1,
+    "Outburst Silver exact SCP $0.86"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-166": [
+    1,
+    "Outburst Silver exact SCP $7.27"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-196": [
+    1,
+    "Outburst Silver exact SCP $3.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-89": [
+    1,
+    "Outburst Silver exact SCP $4.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-13": [
+    1,
+    "Outburst Silver exact SCP $2.74"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-23": [
+    1,
+    "Outburst Silver exact SCP $1.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-186": [
+    1,
+    "Outburst Silver exact SCP $2.10"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-41": [
+    1,
+    "Outburst Silver exact SCP $3.45"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-148": [
+    1,
+    "Outburst Silver exact SCP $2.66"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-21": [
+    1,
+    "Outburst Silver exact SCP $1.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-200": [
+    1,
+    "Outburst Silver exact SCP $8.63"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-16": [
+    1,
+    "Outburst Silver exact SCP $3.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-5": [
+    1,
+    "Outburst Silver exact SCP $3.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-234": [
+    1,
+    "Outburst Silver exact SCP $6.28"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-124": [
+    1,
+    "Outburst Silver exact SCP $1.54"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-36": [
+    1,
+    "Outburst Silver exact SCP $4.56"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-235": [
+    1,
+    "Outburst Silver exact SCP $13.29"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-56": [
+    1,
+    "Outburst Silver exact SCP $2.93"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-141": [
+    1,
+    "Outburst Silver exact SCP $2.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-92": [
+    1,
+    "Outburst Silver exact SCP $5.58"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-68": [
+    1,
+    "Outburst Silver exact SCP $5.38"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-14": [
+    1,
+    "Outburst Silver exact SCP $0.70"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-236": [
+    1,
+    "Outburst Silver exact SCP $8.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-154": [
+    1,
+    "Outburst Silver exact SCP $3.86"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-193": [
+    1,
+    "Outburst Silver exact SCP $3.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-155": [
+    1,
+    "Outburst Silver exact SCP $2.55"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-52": [
+    1,
+    "Outburst Silver exact SCP $0.70"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-42": [
+    1,
+    "Outburst Silver exact SCP $5.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-216": [
+    1,
+    "Outburst Silver exact SCP $4.89"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-202": [
+    1,
+    "Outburst Silver exact SCP $4.40"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-88": [
+    1,
+    "Outburst Silver exact SCP $4.97"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-221": [
+    1,
+    "Outburst Silver exact SCP $5.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-212": [
+    1,
+    "Outburst Silver exact SCP $5.55"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-6": [
+    1,
+    "Outburst Silver exact SCP $4.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-61": [
+    1,
+    "Outburst Silver exact SCP $1.76"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-150": [
+    1,
+    "Outburst Silver exact SCP $6.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-162": [
+    1,
+    "Outburst Silver exact SCP $1.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-145": [
+    1,
+    "Outburst Silver exact SCP $2.83"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-243": [
+    1,
+    "Outburst Silver exact SCP $23.36"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-184": [
+    1,
+    "Outburst Silver exact SCP $3.48"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-120": [
+    1,
+    "Outburst Silver exact SCP $4.60"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-180": [
+    1,
+    "Outburst Silver exact SCP $2.79"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-122": [
+    1,
+    "Outburst Silver exact SCP $1.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-12": [
+    1,
+    "Outburst Silver exact SCP $2.45"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-110": [
+    1,
+    "Outburst Silver exact SCP $0.88"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-11": [
+    1,
+    "Outburst Silver exact SCP $1.60"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-15": [
+    1,
+    "Outburst Silver exact SCP $1.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-129": [
+    1,
+    "Outburst Silver exact SCP $7.69"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-130": [
+    1,
+    "Outburst Silver exact SCP $0.70"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-99": [
+    1,
+    "Outburst Silver exact SCP $1.88"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-198": [
+    1,
+    "Outburst Silver exact SCP $2.97"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-146": [
+    1,
+    "Outburst Silver exact SCP $2.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-25": [
+    1,
+    "Outburst Silver exact SCP $1.29"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-98": [
+    1,
+    "Outburst Silver exact SCP $1.38"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-108": [
+    1,
+    "Outburst Silver exact SCP $2.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-152": [
+    1,
+    "Outburst Silver exact SCP $1.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-123": [
+    1,
+    "Outburst Silver exact SCP $0.60"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-194": [
+    1,
+    "Outburst Silver exact SCP $0.97"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-35": [
+    1,
+    "Outburst Silver exact SCP $3.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-73": [
+    1,
+    "Outburst Silver exact SCP $3.26"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-136": [
+    1,
+    "Outburst Silver exact SCP $2.20"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-169": [
+    1,
+    "Outburst Silver exact SCP $3.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-232": [
+    1,
+    "Outburst Silver exact SCP $9.39"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-226": [
+    1,
+    "Outburst Silver exact SCP $9.05"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-66": [
+    1,
+    "Outburst Silver exact SCP $2.49"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-4": [
+    1,
+    "Outburst Silver exact SCP $5.02"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-238": [
+    1,
+    "Outburst Silver exact SCP $7.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-40": [
+    1,
+    "Outburst Silver exact SCP $2.26"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-211": [
+    1,
+    "Outburst Silver exact SCP $3.75"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-19": [
+    1,
+    "Outburst Silver exact SCP $1.05"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-85": [
+    1,
+    "Outburst Silver exact SCP $2.77"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-45": [
+    1,
+    "Outburst Silver exact SCP $3.60"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-27": [
+    1,
+    "Outburst Silver exact SCP $4.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-38": [
+    1,
+    "Outburst Silver exact SCP $2.61"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-91": [
+    1,
+    "Outburst Silver exact SCP $6.08"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-181": [
+    1,
+    "Outburst Silver exact SCP $1.80"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-191": [
+    1,
+    "Outburst Silver exact SCP $2.42"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-126": [
+    1,
+    "Outburst Silver exact SCP $3.97"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-3": [
+    1,
+    "Outburst Silver exact SCP $2.89"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-79": [
+    1,
+    "Outburst Silver exact SCP $2.55"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-179": [
+    1,
+    "Outburst Silver exact SCP $0.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-230": [
+    1,
+    "Outburst Silver exact SCP $2.68"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-161": [
+    1,
+    "Outburst Silver exact SCP $0.69"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-144": [
+    1,
+    "Outburst Silver exact SCP $1.44"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-69": [
+    1,
+    "Outburst Silver exact SCP $1.80"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-233": [
+    1,
+    "Outburst Silver exact SCP $4.76"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-138": [
+    1,
+    "Outburst Silver exact SCP $3.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-204": [
+    1,
+    "Outburst Silver exact SCP $6.13"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-50": [
+    1,
+    "Outburst Silver exact SCP $3.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-208": [
+    1,
+    "Outburst Silver exact SCP $12.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-117": [
+    1,
+    "Outburst Silver exact SCP $0.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-133": [
+    1,
+    "Outburst Silver exact SCP $4.65"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-151": [
+    1,
+    "Outburst Silver exact SCP $0.71"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-33": [
+    1,
+    "Outburst Silver exact SCP $0.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-8": [
+    1,
+    "Outburst Silver exact SCP $1.91"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-219": [
+    1,
+    "Outburst Silver exact SCP $6.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-95": [
+    1,
+    "Outburst Silver exact SCP $1.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-134": [
+    1,
+    "Outburst Silver exact SCP $4.07"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-43": [
+    1,
+    "Outburst Silver exact SCP $4.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-30": [
+    1,
+    "Outburst Silver exact SCP $4.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-119": [
+    1,
+    "Outburst Silver exact SCP $2.40"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-147": [
+    1,
+    "Outburst Silver exact SCP $1.70"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-118": [
+    1,
+    "Outburst Silver exact SCP $2.12"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-137": [
+    1,
+    "Outburst Silver exact SCP $2.15"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-105": [
+    1,
+    "Outburst Silver exact SCP $1.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-86": [
+    1,
+    "Outburst Silver exact SCP $1.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-247": [
+    1,
+    "Outburst Silver exact SCP $4.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-159": [
+    1,
+    "Outburst Silver exact SCP $0.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-163": [
+    1,
+    "Outburst Silver exact SCP $3.63"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-173": [
+    1,
+    "Outburst Silver exact SCP $3.24"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-29": [
+    1,
+    "Outburst Silver exact SCP $2.06"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-227": [
+    1,
+    "Outburst Silver exact SCP $3.96"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-90": [
+    1,
+    "Outburst Silver exact SCP $7.02"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-245": [
+    1,
+    "Outburst Silver exact SCP $7.55"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-188": [
+    1,
+    "Outburst Silver exact SCP $2.75"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-37": [
+    1,
+    "Outburst Silver exact SCP $6.06"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-128": [
+    1,
+    "Outburst Silver exact SCP $3.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-104": [
+    1,
+    "Outburst Silver exact SCP $1.72"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-71": [
+    1,
+    "Outburst Silver exact SCP $1.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-106": [
+    1,
+    "Outburst Silver exact SCP $1.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-7": [
+    1,
+    "Outburst Silver exact SCP $2.49"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-183": [
+    1,
+    "Outburst Silver exact SCP $2.51"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-229": [
+    1,
+    "Outburst Silver exact SCP $9.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-175": [
+    1,
+    "Outburst Silver exact SCP $1.84"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-83": [
+    1,
+    "Outburst Silver exact SCP $3.38"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-197": [
+    1,
+    "Outburst Silver exact SCP $0.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-31": [
+    1,
+    "Outburst Silver exact SCP $1.49"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-76": [
+    1,
+    "Outburst Silver exact SCP $1.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-131": [
+    1,
+    "Outburst Silver exact SCP $3.34"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-116": [
+    1,
+    "Outburst Silver exact SCP $0.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-53": [
+    1,
+    "Outburst Silver exact SCP $0.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-93": [
+    1,
+    "Outburst Silver exact SCP $2.10"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-2": [
+    1,
+    "Outburst Silver exact SCP $2.09"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-165": [
+    1,
+    "Outburst Silver exact SCP $0.70"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-47": [
+    1,
+    "Outburst Silver exact SCP $3.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-74": [
+    1,
+    "Outburst Silver exact SCP $1.75"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-158": [
+    1,
+    "Outburst Silver exact SCP $6.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-215": [
+    1,
+    "Outburst Silver exact SCP $4.19"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-171": [
+    1,
+    "Outburst Silver exact SCP $1.55"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-64": [
+    1,
+    "Outburst Silver exact SCP $3.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-107": [
+    1,
+    "Outburst Silver exact SCP $2.69"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-237": [
+    1,
+    "Outburst Silver exact SCP $17.94"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-176": [
+    1,
+    "Outburst Silver exact SCP $1.52"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-22": [
+    1,
+    "Outburst Silver exact SCP $2.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-246": [
+    1,
+    "Outburst Silver exact SCP $5.43"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-182": [
+    1,
+    "Outburst Silver exact SCP $2.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-58": [
+    1,
+    "Outburst Silver exact SCP $3.49"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-32": [
+    1,
+    "Outburst Silver exact SCP $2.14"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-49": [
+    1,
+    "Outburst Silver exact SCP $2.29"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-96": [
+    1,
+    "Outburst Silver exact SCP $2.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-240": [
+    1,
+    "Outburst Silver exact SCP $26.86"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-57": [
+    1,
+    "Outburst Silver exact SCP $1.87"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-140": [
+    1,
+    "Outburst Silver exact SCP $0.97"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-115": [
+    1,
+    "Outburst Silver exact SCP $1.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-121": [
+    1,
+    "Outburst Silver exact SCP $2.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-225": [
+    1,
+    "Outburst Silver exact SCP $5.63"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-149": [
+    1,
+    "Outburst Silver exact SCP $1.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-203": [
+    1,
+    "Outburst Silver exact SCP $5.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-48": [
+    1,
+    "Outburst Silver exact SCP $2.01"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-75": [
+    1,
+    "Outburst Silver exact SCP $1.02"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-189": [
+    1,
+    "Outburst Silver exact SCP $1.53"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-112": [
+    1,
+    "Outburst Silver exact SCP $3.81"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-46": [
+    1,
+    "Outburst Silver exact SCP $0.70"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-81": [
+    1,
+    "Outburst Silver exact SCP $4.62"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-248": [
+    1,
+    "Outburst Silver exact SCP $3.51"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-70": [
+    1,
+    "Outburst Silver exact SCP $5.75"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-113": [
+    1,
+    "Outburst Silver exact SCP $2.00"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-111": [
+    1,
+    "Outburst Silver exact SCP $2.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-174": [
+    1,
+    "Outburst Silver exact SCP $2.02"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-78": [
+    1,
+    "Outburst Silver exact SCP $1.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-192": [
+    1,
+    "Outburst Silver exact SCP $5.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-9": [
+    1,
+    "Outburst Silver exact SCP $3.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-63": [
+    1,
+    "Outburst Silver exact SCP $0.69"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-20": [
+    1,
+    "Outburst Silver exact SCP $0.69"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-26": [
+    1,
+    "Outburst Silver exact SCP $4.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-231": [
+    1,
+    "Outburst Silver exact SCP $7.89"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-60": [
+    1,
+    "Outburst Silver exact SCP $1.50"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-82": [
+    1,
+    "Outburst Silver exact SCP $2.98"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-217": [
+    1,
+    "Outburst Silver exact SCP $7.79"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-156": [
+    1,
+    "Outburst Silver exact SCP $1.76"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-214": [
+    1,
+    "Outburst Silver exact SCP $3.93"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-114": [
+    1,
+    "Outburst Silver exact SCP $3.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-62": [
+    1,
+    "Outburst Silver exact SCP $1.43"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-10": [
+    1,
+    "Outburst Silver exact SCP $15.28"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-157": [
+    1,
+    "Outburst Silver exact SCP $2.15"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-205": [
+    1,
+    "Outburst Silver exact SCP $4.41"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-185": [
+    1,
+    "Outburst Silver exact SCP $1.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-143": [
+    1,
+    "Outburst Silver exact SCP $2.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-55": [
+    1,
+    "Outburst Silver exact SCP $2.25"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-142": [
+    1,
+    "Outburst Silver exact SCP $4.99"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-178": [
+    1,
+    "Outburst Silver exact SCP $2.21"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-44": [
+    1,
+    "Outburst Silver exact SCP $0.71"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-135": [
+    1,
+    "Outburst Silver exact SCP $7.05"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-244": [
+    1,
+    "Outburst Silver exact SCP $12.96"
+  ],
+  "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-160": [
+    1,
+    "Outburst Silver exact SCP $2.25"
   ]
 }
