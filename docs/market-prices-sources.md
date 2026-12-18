@@ -9,30 +9,29 @@ For the other ten products, use the supplied December 18 [SportsCardsPro](https:
 - Below $3, base commons receive $0.10 below $1, $0.15 below $1.50, $0.25 below $2 and $0.35 otherwise. Selected stars and key rookies including Ohtani, Judge, Mendoza, Dart, Flagg and McDavid retain 65% with a $0.50 minimum. Ordinary bases at $3 or higher retain their quotes.
 - Below $2, halve Rainbow Foil, Silver Pack, Silver Portrait, Rainbow, Pixel Burst, Canvas, Prizm inserts, Base Prizm and plain Refractor quotes for bulk liquidity.
 
-## Pool composition
+## Hobby hit pools
 
-Draws remain uniform within each parallel. The changes below affect selection frequency. Individual quotes retain the source value subject to the bulk rules above.
+The simulator samples uniformly within each parallel. Counts approximate shares derived from Checklist Insider hobby odds, including parallel lines. Those lines may overlap, especially for Ginter. Values use plain raw quotes even when the available photo illustrates a numbered or colored version. For example, McGonigle CRA-KM shows a numbered card. Photos do not imply a parallel premium.
 
-- Allen & Ginter keeps 30 autograph relics including Barry Bonds at $625 and Jacob Misiorowski at $485. Add 73 full-size A, 39 full-size B, 39 framed mini relics and 33 rip cards. [Checklist Insider](https://www.checklistinsider.com/2026-topps-allen-ginter-baseball) lists hobby odds of 1 in 37, 70, 70 and 81 packs respectively. The added counts follow those relative rates among available priced photos. Across two hits per box, 70.6% of draws are relics, 15.4% rips and 14.0% autograph relics. The last group represents the remaining hits including autos and plates. This overstates literal AGLC frequency (1 in 927 packs, about 1.3% of hits in 24 packs). No separate plates or rip contents are simulated.
-- Series 2 retains 10 autos and 14 relics at their own quotes or disclosed medians. Exclude four 910 numbers from ordinary hobby base. [Oversized topper sales](https://www.sportscardspro.com/game/baseball-cards-2026-topps-series-2/jumbo-box) include #910-1 at $4.25. The $34.63 listing combines incompatible versions. Exclude hockey McKenna SP-1 because uniform rotation would give a short print the frequency of a common. Neither pool has a dedicated slot for these cards.
-- Hockey adds 217 Outburst Silver and 90 Canvas cards for 242 and 120 respectively, spanning the priced checklist with SCP images. Canvas retains the below-$2 rule.
-- Chrome Update adds 37 standard, 2 rookie, 18 1991, 2 Radiating Rookies and 2 triple autographs. Bowman Chrome adds 12 Big Break autos. These samples restore upside without assuming a published distribution of autograph types. Scarce designs can be overrepresented. Existing unpriced matches still use disclosed medians. SCP photos identify checklist subjects and may show a different finish. Price rows use the specified version.
-- Results are model estimates. Update Jumbo still had no net wins in this run. Bowman Chrome, Prizm and Series 1 each had fewer than 1% net wins. Series 2 gross remains above 80% of cost.
+- [Bowman Chrome](https://www.checklistinsider.com/2026-bowman-chrome-baseball) has 100 of 104 prospect autos, three rookie autos and one jumbo autograph relic. Match names as well as numbers because multiple players share codes. Omit CPA-LH and CPA-JCI redemption images, unclear CPA-AR and CPA-DT photos, Bowman-only entries and very rare Big Break autos.
+- [Chrome Update](https://www.checklistinsider.com/2026-topps-chrome-update-series-baseball) has 11 Rookie Debut, nine regular hobby, four rookie, one Chromeography and one 1991 autograph. Only 11 usable Rookie Debut photos constrain the sample. Luis Morales uses the $9.50 median of 11 priced plain checklist entries. Exclude retail exclusives, suspect comps, Radiating Rookies and triples. Signature Style and Autumn Ascension are unrepresented.
+- [Allen & Ginter](https://www.checklistinsider.com/2026-topps-allen-ginter-baseball) has 61 full-size A, 31 B and 30 framed mini relics, 60 framed mini autos, 28 rips and four auto-relics including Bonds and Misiorowski. This approximates 57%, 28%, 13% and 2% respectively. Plates are too rare to represent here.
+- [Series 2](https://www.checklistinsider.com/2026-topps-series-2-baseball) expands both sides of the mixed slot to 33 autos and 49 relics. This roughly preserves the former 10 to 14 ratio while reducing chase selection bias. Three redemption images were removed. Club Super Box oversized 91O cards remain outside base, as does the [rare McKenna insert](https://puckjunk.com/2026/10/15/gavin-mckenna-surprise-draft-pick-card-found-in-upper-deck-series-one/) in hockey.
 
-## PR #12 compared with expanded pools
+## Returns compared with PR #13
 
-Each pair shows PR #12 → revised values in USD or percent. Each box ran 1,000 times with seed 12345. Net proceeds deduct 12% plus $1 per sale with zero proceeds below $2. ROI subtracts sealed cost and divides by cost. Wins require strictly exceeding cost.
+Each product ran 1,000 boxes with seed 12345 at default costs. Net proceeds are after selling costs and before box cost. A net win exceeds box cost. Rare parallel upside is incomplete. Neither Chrome baseball box reached 30% gross recovery and neither recorded a net win. These estimates describe the simulator only.
 
-|Box|Cost|Mean gross|Mean net proceeds|Gross ROI|Net ROI|Net wins|Gross wins|New max gross|
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-|Series 1|239.94|82.51 → 82.51|19.79 → 19.79|-65.6% → -65.6%|-91.8% → -91.8%|0.6% → 0.6%|1.0% → 1.0%|483.72|
-|Series 2|149.95|98.91 → 129.95|44.06 → 73.32|-34.0% → -13.3%|-70.6% → -51.1%|8.0% → 16.4%|15.1% → 27.4%|468.75|
-|Update Jumbo|374.95|168.82 → 168.82|74.25 → 74.25|-55.0% → -55.0%|-80.2% → -80.2%|0.0% → 0.0%|5.6% → 5.6%|467.62|
-|Chrome Update|444.95|102.53 → 142.80|59.00 → 94.43|-77.0% → -67.9%|-86.7% → -78.8%|0.0% → 2.9%|0.0% → 3.2%|1045.93|
-|Bowman Chrome|579.95|109.09 → 192.71|78.58 → 152.16|-81.2% → -66.8%|-86.5% → -73.8%|0.0% → 0.3%|0.0% → 2.1%|936.87|
-|Allen & Ginter|189.95|110.65 → 126.28|53.66 → 67.33|-41.8% → -33.5%|-71.8% → -64.6%|0.4% → 6.0%|7.6% → 15.0%|802.94|
-|Chrome Football|509.95|224.72 → 224.72|168.68 → 168.68|-55.9% → -55.9%|-66.9% → -66.9%|13.5% → 13.5%|13.5% → 13.5%|783.47|
-|Prizm Football|749.95|516.03 → 516.03|410.97 → 410.97|-31.2% → -31.2%|-45.2% → -45.2%|0.6% → 0.6%|5.4% → 5.4%|1101.42|
-|Bowman Football|364.95|196.21 → 196.21|145.16 → 145.16|-46.2% → -46.2%|-60.2% → -60.2%|6.2% → 6.2%|7.9% → 7.9%|762.46|
-|Hoops|189.95|148.11 → 148.11|80.25 → 80.25|-22.0% → -22.0%|-57.8% → -57.8%|3.9% → 3.9%|8.4% → 8.4%|335.28|
-|UD Series 1|139.95|100.72 → 95.41|52.61 → 49.14|-28.0% → -31.8%|-62.4% → -64.9%|2.6% → 3.5%|20.0% → 20.1%|450.90|
+|Box|Cost USD|Mean gross USD|Mean net USD|Net wins|New max gross USD|
+|---|---:|---:|---:|---:|---:|
+|Series 1|239.94|82.51 → 82.51|19.79 → 19.79|0.6% → 0.6%|483.72|
+|Series 2|149.95|129.95 → 89.52|73.32 → 37.73|16.4% → 7.3%|465.06|
+|Update Jumbo|374.95|168.82 → 168.82|74.25 → 74.25|0.0% → 0.0%|467.62|
+|Chrome Update|444.95|142.80 → 116.16|94.43 → 70.97|2.9% → 0.0%|256.11|
+|Bowman Chrome|579.95|192.71 → 52.43|152.16 → 28.72|0.3% → 0.0%|259.05|
+|Allen & Ginter|189.95|126.28 → 138.01|67.33 → 77.68|6.0% → 8.8%|816.96|
+|Chrome Football|509.95|224.72 → 224.72|168.68 → 168.68|13.5% → 13.5%|783.47|
+|Prizm Football|749.95|516.03 → 516.03|410.97 → 410.97|0.6% → 0.6%|1101.42|
+|Bowman Football|364.95|196.21 → 196.21|145.16 → 145.16|6.2% → 6.2%|762.46|
+|Hoops|189.95|148.11 → 148.11|80.25 → 80.25|3.9% → 3.9%|335.28|
+|UD Series 1|139.95|95.41 → 95.41|49.14 → 49.14|3.5% → 3.5%|450.90|

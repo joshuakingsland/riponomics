@@ -39,3 +39,26 @@ for (const box of catalog.boxes) {
     }
   });
 }
+
+test("hobby hit pools preserve the reviewed subset counts", () => {
+  const mixes = {
+    "series-2": { "91B2": 33, "91R2": 49 },
+    "chrome-update": { AC: 9, RA: 4, CRDA: 11, CHRU: 1, "91CUA": 1 },
+    "bowman-chrome": { CPA: 100, CRA: 3, JCAR: 1 },
+    "allen-ginter": { FSRA: 61, FSRB: 31, FMR: 30, MA: 60, RIP: 28, AGLC: 4 },
+  };
+  for (const [product, expected] of Object.entries(mixes)) {
+    const box = catalog.boxes.find((entry) => entry.id.includes(product))!;
+    const counts: Record<string, number> = {};
+    for (const card of box.model.cards) {
+      if (!card.parallel.startsWith("Autograph")) continue;
+      const prefix = card.number.split("-")[0];
+      counts[prefix] = (counts[prefix] ?? 0) + 1;
+      if (product === "chrome-update")
+        assert.doesNotMatch(card.number, /^AC-(BF|SB|RWS|TMR|RWA|JE|CSE|CB|DDT|MP|CF|TSG|GC)$/);
+      if (card.number === "CPA-JS") assert.equal(card.player, "Jaider Suarez");
+      if (card.number === "CPA-WA") assert.equal(card.player, "Wandy Asigen");
+    }
+    assert.deepEqual(counts, expected, product);
+  }
+});

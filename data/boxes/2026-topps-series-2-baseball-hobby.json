@@ -1054,15 +1054,6 @@
         "serial": null
       },
       {
-        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-MUR",
-        "number": "91B2-MUR",
-        "player": "Munetaka Murakami",
-        "team": "2026 Topps Series 2 Baseball",
-        "subset": "Autograph or relic",
-        "parallel": "Autograph or relic",
-        "serial": null
-      },
-      {
         "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KMC",
         "number": "91B2-KMC",
         "player": "Kevin McGonigle",
@@ -1090,27 +1081,9 @@
         "serial": null
       },
       {
-        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CS",
-        "number": "91B2-CS",
-        "player": "Cam Schlittler",
-        "team": "2026 Topps Series 2 Baseball",
-        "subset": "Autograph or relic",
-        "parallel": "Autograph or relic",
-        "serial": null
-      },
-      {
         "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JMA",
         "number": "91B2-JMA",
         "player": "Jakob Marsee",
-        "team": "2026 Topps Series 2 Baseball",
-        "subset": "Autograph or relic",
-        "parallel": "Autograph or relic",
-        "serial": null
-      },
-      {
-        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KAZ",
-        "number": "91B2-KAZ",
-        "player": "Kazuma Okamoto",
         "team": "2026 Topps Series 2 Baseball",
         "subset": "Autograph or relic",
         "parallel": "Autograph or relic",
@@ -3094,6 +3067,555 @@
         "team": "2026 Topps Series 2 Baseball",
         "subset": "Base",
         "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CB",
+        "number": "91B2-CB",
+        "player": "Chase Burns",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-RA",
+        "number": "91B2-RA",
+        "player": "Roman Anthony",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-AG",
+        "number": "91B2-AG",
+        "player": "Andre Granillo",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-AGA",
+        "number": "91B2-AGA",
+        "player": "Andres Galarraga",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-BC",
+        "number": "91B2-BC",
+        "player": "Bubba Chandler",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-BG",
+        "number": "91B2-BG",
+        "player": "Brandyn Garcia",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-BH",
+        "number": "91B2-BH",
+        "player": "Brady House",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-BSA",
+        "number": "91B2-BSA",
+        "player": "Bret Saberhagen",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CBL",
+        "number": "91B2-CBL",
+        "player": "Charlie Blackmon",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CD",
+        "number": "91B2-CD",
+        "player": "Chase DeLauter",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CK",
+        "number": "91B2-CK",
+        "player": "C.J. Kayfus",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CLE",
+        "number": "91B2-CLE",
+        "player": "Cliff Lee",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CMO",
+        "number": "91B2-CMO",
+        "player": "Christian Moore",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CO",
+        "number": "91B2-CO",
+        "player": "Jose Corniell",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CT",
+        "number": "91B2-CT",
+        "player": "Colby Thomas",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-GUZ",
+        "number": "91B2-GUZ",
+        "player": "Denzer Guzman",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-IP",
+        "number": "91B2-IP",
+        "player": "Isaac Paredes",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JJ",
+        "number": "91B2-JJ",
+        "player": "Jeremiah Jackson",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JR",
+        "number": "91B2-JR",
+        "player": "Jim Rice",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JT",
+        "number": "91B2-JT",
+        "player": "Jonah Tong",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KG",
+        "number": "91B2-KG",
+        "player": "Kirk Gibson",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-NC",
+        "number": "91B2-NC",
+        "player": "Nathan Church",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-NM",
+        "number": "91B2-NM",
+        "player": "Nolan McLean",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-TO",
+        "number": "91B2-TO",
+        "player": "Tony Oliva",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-TP",
+        "number": "91B2-TP",
+        "player": "Tony Perez",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-ZC",
+        "number": "91B2-ZC",
+        "player": "Zach Cole",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CS",
+        "number": "91R2-CS",
+        "player": "Cam Schlittler",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JC",
+        "number": "91R2-JC",
+        "player": "Jac Caglianone",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-RA",
+        "number": "91R2-RA",
+        "player": "Roman Anthony",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-SST",
+        "number": "91R2-SST",
+        "player": "Sal Stewart",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-AF",
+        "number": "91R2-AF",
+        "player": "Alex Freeland",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-AV",
+        "number": "91R2-AV",
+        "player": "Anthony Volpe",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-BC",
+        "number": "91R2-BC",
+        "player": "Bubba Chandler",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-BH",
+        "number": "91R2-BH",
+        "player": "Brady House",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CB",
+        "number": "91R2-CB",
+        "player": "Chase Burns",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CBE",
+        "number": "91R2-CBE",
+        "player": "Cody Bellinger",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CH",
+        "number": "91R2-CH",
+        "player": "Cade Horton",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CK",
+        "number": "91R2-CK",
+        "player": "C.J. Kayfus",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CM",
+        "number": "91R2-CM",
+        "player": "Colson Montgomery",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CMO",
+        "number": "91R2-CMO",
+        "player": "Christian Moore",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CW",
+        "number": "91R2-CW",
+        "player": "Carson Williams",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JM",
+        "number": "91R2-JM",
+        "player": "Jakob Marsee",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JP",
+        "number": "91R2-JP",
+        "player": "Jeremy Pena",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JS",
+        "number": "91R2-JS",
+        "player": "Juan Soto",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JT",
+        "number": "91R2-JT",
+        "player": "Jonah Tong",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-JW",
+        "number": "91R2-JW",
+        "player": "Jacob Wilson",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-KT",
+        "number": "91R2-KT",
+        "player": "Kyle Teel",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-MF",
+        "number": "91R2-MF",
+        "player": "Max Fried",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-MM",
+        "number": "91R2-MM",
+        "player": "Manny Machado",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-MMU",
+        "number": "91R2-MMU",
+        "player": "Max Muncy",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-MT",
+        "number": "91R2-MT",
+        "player": "Mike Trout",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-PA",
+        "number": "91R2-PA",
+        "player": "Pete Alonso",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-RAJ",
+        "number": "91R2-RAJ",
+        "player": "Ronald Acuna Jr.",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-RL",
+        "number": "91R2-RL",
+        "player": "Royce Lewis",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-RS",
+        "number": "91R2-RS",
+        "player": "Roki Sasaki",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-SB",
+        "number": "91R2-SB",
+        "player": "Samuel Basallo",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-SS",
+        "number": "91R2-SS",
+        "player": "Seiya Suzuki",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-SSC",
+        "number": "91R2-SSC",
+        "player": "Spencer Schwellenbach",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-TS",
+        "number": "91R2-TS",
+        "player": "Trevor Story",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-WS",
+        "number": "91R2-WS",
+        "player": "Will Smith",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-YD",
+        "number": "91R2-YD",
+        "player": "Yu Darvish",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
         "serial": null
       }
     ],
