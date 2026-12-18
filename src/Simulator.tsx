@@ -48,10 +48,10 @@ import {
   usd,
   seed,
 } from "./Common";
-import { Pack, PlayerCard } from "./Artwork";
+import { ArtworkCoverage, Pack, PlayerCard } from "./Artwork";
 import { Fees, PricesPanel } from "./Settings";
 import { Batch, Chase } from "./Experiments";
-import { Score, OpeningResult, resultText } from "./Results";
+import { BonusTag, Score, OpeningResult, resultText } from "./Results";
 
 const preference = "riponomics/selected-sku";
 const titles = {
@@ -206,10 +206,12 @@ function Workspace({
     summaryText(s);
     show("Share summary");
   }
-  const hasBonus = boxLayout(m).length > m.packs;
+  const bonusPerBox = boxLayout(m).length - m.packs;
   const isBox = unit === "box",
     covered = Object.keys(prices).length;
   const pack = latest?.packs[packIndex];
+  const source = latest?.sources[packIndex];
+  const beforeBonus = latest?.sources[packIndex + 1]?.kind === "bonus";
   const exp = { costs, prices, share, model: m };
   return (
     <main className={"width " + (db.motion ? "reduced" : "")}>
@@ -333,7 +335,11 @@ function Workspace({
               (active ? (
                 <div className="reveal">
                   <button className="primary" onClick={() => advance(1)}>
-                    {offset === pack.length ? "Next pack" : "Next card"}{" "}
+                    {offset < pack.length
+                      ? "Next card"
+                      : beforeBonus
+                        ? "Open bonus pack"
+                        : "Next pack"}{" "}
                     <ArrowRight />
                   </button>
                   <div className="line">
@@ -370,24 +376,30 @@ function Workspace({
         ) : (
           <section className="stage" aria-label="Card reveal">
             <div className="stageTop">
-              <span>
-                <Layers />
-                {opening
-                  ? (latest.sources[packIndex].kind === "bonus"
-                      ? latest.sources[packIndex].bonusPackId
-                        ? latest.sources[packIndex].label
-                        : "Bonus"
-                      : isBox
-                        ? "Pack " + (packIndex + 1)
-                        : "Card") +
-                    " · " +
+              {opening && source?.kind === "bonus" ? (
+                <span className="bonus">
+                  <BonusTag />
+                  {(source.bonusPackId ? source.label + " · " : "") +
                     offset +
                     " / " +
-                    pack.length
-                  : isBox
-                    ? m.packs + (hasBonus ? " packs + bonus" : " packs")
-                    : m.regular.length + " cards"}
-              </span>
+                    pack.length}
+                </span>
+              ) : (
+                <span>
+                  <Layers />
+                  {opening
+                    ? (isBox ? "Pack " + (packIndex + 1) : "Card") +
+                      " · " +
+                      offset +
+                      " / " +
+                      pack.length
+                    : isBox
+                      ? m.packs +
+                        " packs" +
+                        (bonusPerBox ? " + " + bonusPerBox + " bonus" : "")
+                      : m.regular.length + " cards"}
+                </span>
+              )}
               <button
                 aria-label="Reduce motion"
                 aria-pressed={db.motion}
@@ -471,6 +483,7 @@ function Workspace({
           </a>
         </div>
       )}
+      {isReal && <ArtworkCoverage cards={knownCards} />}
       <AdSlot />
       <div className="dataFoot">
         <button onClick={() => show("Price data")}>

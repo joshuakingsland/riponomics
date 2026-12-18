@@ -2,9 +2,15 @@ import { useEffect, useRef, useState } from "react";
 import { ChartColumn, Crosshair, Share2 } from "lucide-react";
 import { product, hobby, knownCards, rateIndex, type Model } from "./model";
 import { type Costs, type Prices, total, cents } from "./pricing";
-import { type Summary, type Job } from "./stats";
+import {
+  bonusText,
+  type Summary,
+  type HobbySummary,
+  type BonusStats,
+  type Job,
+} from "./stats";
 import { Select, Money, usd, pct, seed } from "./Common";
-import { describe, snapshot } from "./Results";
+import { BonusBreakdown, describe, snapshot } from "./Results";
 import { makeWorker } from "./makeWorker";
 import { engine, chase } from "./engine";
 
@@ -14,20 +20,22 @@ type Inputs = {
   prices: Prices;
   share: (text: string) => void;
 };
+const bonusLine = (bonus: BonusStats) =>
+  bonus.packs ? "\nAll boxes: " + bonusText(bonus) : "";
 export function Batch({ costs, prices, share, model }: Inputs) {
   const worker = useRef<Worker | null>(null);
   const [done, setDone] = useState(0);
   const [warning, warn] = useState("");
   const [job, setJob] = useState<Job | null>(null);
   const [result, setResult] = useState<Summary | null>(null);
-  const [counts, setCounts] = useState<Record<string, number> | null>(null);
-  const running = !!job && !result && !counts;
+  const [pulls, setPulls] = useState<HobbySummary | null>(null);
+  const running = !!job && !result && !pulls;
   useEffect(() => () => worker.current?.terminate(), []);
   function cancel() {
     worker.current?.terminate();
     worker.current = null;
     setJob(null);
-    setCounts(null);
+    setPulls(null);
     setResult(null);
     setDone(0);
   }
@@ -36,15 +44,15 @@ export function Batch({ costs, prices, share, model }: Inputs) {
     const task = { costs, prices, n, seed: seed(), sku: model.sku };
     warn("");
     setJob(task);
-    setCounts(null);
+    setPulls(null);
     setResult(null);
     setDone(0);
     const w = makeWorker();
     worker.current = w;
     w.onmessage = (e) => {
       if (worker.current !== w) return;
-      if (e.data.summary || e.data.counts) {
-        if (e.data.counts) setCounts(e.data.counts);
+      if (e.data.summary || e.data.hobby) {
+        if (e.data.hobby) setPulls(e.data.hobby);
         else setResult(e.data.summary);
         w.terminate();
         worker.current = null;
@@ -116,15 +124,13 @@ export function Batch({ costs, prices, share, model }: Inputs) {
         </div>
       )}
       {warning && <p role="alert">{warning}</p>}
-      {job && counts && JSON.stringify(costs) !== JSON.stringify(job.costs) && (
+      {job && pulls && JSON.stringify(costs) !== JSON.stringify(job.costs) && (
         <p className="warning">
           Purchase inputs changed. The summary retains the cost used for this
           run.
         </p>
       )}
-      {job && counts && (
-        <HobbyResults job={job} counts={counts} share={share} />
-      )}
+      {job && pulls && <HobbyResults job={job} pulls={pulls} share={share} />}
       {job && r && (
         <>
           <div className="line">
@@ -147,7 +153,8 @@ export function Batch({ costs, prices, share, model }: Inputs) {
                     " • " +
                     metrics.map(([k, v]) => k + " " + v).join(" • ") +
                     "\n" +
-                    uncertainty,
+                    uncertainty +
+                    bonusLine(r.bonus),
                 )
               }
             >
@@ -174,6 +181,7 @@ export function Batch({ costs, prices, share, model }: Inputs) {
               </div>
             ))}
           </div>
+          <BonusBreakdown stats={r.bonus} perBox />
           <h3>Net proceeds per box</h3>
           <div
             className="chart"
@@ -215,11 +223,11 @@ export function Batch({ costs, prices, share, model }: Inputs) {
 }
 function HobbyResults({
   job,
-  counts,
+  pulls: { counts, bonus },
   share,
 }: {
   job: Job;
-  counts: Record<string, number>;
+  pulls: HobbySummary;
   share: Inputs["share"];
 }) {
   const rows = Object.entries(counts).sort((a, b) => b[1] - a[1]);
@@ -248,7 +256,8 @@ function HobbyResults({
                 " • Share of boxes with ≥1 pull (approx. 95% sampling margin up to " +
                 error +
                 " points, rare pulls uncertain)\n" +
-                rows.map(([name, k]) => name + " " + pct(k / n)).join(" • "),
+                rows.map(([name, k]) => name + " " + pct(k / n)).join(" • ") +
+                bonusLine(bonus),
             )
           }
         >
@@ -260,6 +269,7 @@ function HobbyResults({
         margin up to ±{error} of trials per row. Fewer than 20 observations are
         marked as rare. Zero observations do not establish impossibility.
       </p>
+      <BonusBreakdown stats={bonus} perBox />
       {rows.map(([name, k]) => (
         <div className="rate" key={name}>
           <div className="line">

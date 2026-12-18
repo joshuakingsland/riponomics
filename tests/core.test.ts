@@ -32,10 +32,9 @@ test("replay ordered pulls, totals and entire batch stream", () => {
     assert.deepEqual(box, replay("box"));
     return box.result.net;
   });
-  assert.deepEqual(
-    runBatch({ prices, costs, n: 1000, seed: 92 }),
-    summarize(samples, costs.price, true),
-  );
+  const { bonus, ...batch } = runBatch({ prices, costs, n: 1000, seed: 92 });
+  assert.equal(bonus.openings, 1000);
+  assert.deepEqual(batch, summarize(samples, costs.price, true));
 });
 test("one exclusive slot, fixed replacement and bonus, average is not guaranteed", () => {
   const rng = random(881);

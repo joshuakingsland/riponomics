@@ -2,13 +2,21 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import {
+  artworkCoverage,
   artworkSamples,
   artworkSrc,
   createArtworkLookup,
   resolveArtwork,
+  variantFinish,
   variantKind,
 } from "../src/artworkLookup";
-import { hobby, product, unresolved, type Card } from "../src/model";
+import {
+  hobby,
+  knownCards,
+  product,
+  unresolved,
+  type Card,
+} from "../src/model";
 
 const sample = (id: string, player: string) => ({
   id,
@@ -92,4 +100,83 @@ test("the original renderer is used when no image applies", () => {
   const unknown = hobby.cards.find((c) => c.parallel === unresolved)!;
   assert.deepEqual(resolveArtwork(unknown), svg);
   for (const c of product.cards) assert.deepEqual(resolveArtwork(c), svg);
+});
+
+test("simulated frames follow the variant name", () => {
+  for (const [name, finish] of [
+    ["Rainbow Foil", "rainbow"],
+    ["Gold Rainbow Foil", "rainbow"],
+    ["Purple Rainbow Holo", "rainbow"],
+    ["Gold", "gold"],
+    ["Gold /2026", "gold"],
+    ["Royal Blue", "royal"],
+    ["Foilboard", "foilboard"],
+    ["Independence Day", "independence"],
+    ["1991 Topps", "insert"],
+    ["1991 Autograph", "autograph"],
+    ["Independence Day Autograph", "autograph"],
+    ["City Connect Relic", "relic"],
+  ] as const)
+    assert.equal(variantFinish(name), finish, name);
+  const shown = (patch: Partial<Card>) => {
+    const art = lookup(card(patch));
+    assert(art.kind === "simulated");
+    return [art.label, art.serial, art.variant];
+  };
+  assert.deepEqual(shown({}), ["Gold", 2026, "parallel"]);
+  assert.deepEqual(shown({ parallel: "Gold /2026" }), [
+    "Gold",
+    2026,
+    "parallel",
+  ]);
+  assert.deepEqual(shown({ parallel: "Independence Day", serial: 76 }), [
+    "Independence Day",
+    76,
+    "parallel",
+  ]);
+  assert.deepEqual(shown({ parallel: "Rainbow Foil" }), [
+    "Rainbow Foil",
+    null,
+    "parallel",
+  ]);
+});
+test("artwork coverage grows with the catalog and skips unknown hits", () => {
+  const base = (number: string, player: string) =>
+    card({ id: "T1-Base-" + number, number, player, parallel: "Base" });
+  const cards = [
+    base("7", "José Example"),
+    base("9", "Nobody"),
+    card({}),
+    card({ id: "T1-Gold-9", number: "9", player: "Nobody" }),
+    card({ id: "T1-Insert-X-1", number: "X-1", player: "Insert Only" }),
+    card({ id: "T1-unknown", parallel: unresolved }),
+  ];
+  assert.deepEqual(artworkCoverage(cards, lookup), {
+    base: { total: 2, exact: 1, simulated: 0, svg: 1 },
+    variants: { total: 3, exact: 1, simulated: 1, svg: 1 },
+  });
+  const more = createArtworkLookup([
+    sample("T1-Base-7", "José Example"),
+    sample("T1-Base-9", "Nobody"),
+    sample("box", "Not a card"),
+  ]);
+  assert.deepEqual(artworkCoverage(cards, more), {
+    base: { total: 2, exact: 2, simulated: 0, svg: 0 },
+    variants: { total: 3, exact: 0, simulated: 2, svg: 1 },
+  });
+  assert.deepEqual(artworkCoverage([], lookup).base.total, 0);
+});
+test("live coverage is derived from the data files", () => {
+  const ids = new Set(artworkSamples.map((s) => s.id));
+  const { base, variants } = artworkCoverage(knownCards);
+  const bases = knownCards.filter((c) => c.parallel === "Base");
+  assert.equal(base.total, bases.length);
+  assert.equal(base.exact, bases.filter((c) => ids.has(c.id)).length);
+  assert.equal(
+    base.exact + variants.exact,
+    knownCards.filter((c) => ids.has(c.id)).length,
+  );
+  for (const g of [base, variants])
+    assert.equal(g.exact + g.simulated + g.svg, g.total);
+  assert.equal(base.total + variants.total, knownCards.length);
 });

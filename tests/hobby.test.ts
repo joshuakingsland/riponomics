@@ -84,13 +84,16 @@ test("Box chance agrees with checklist sampling and published marginal mapping",
   );
 });
 test("10,000 seeded Hobby boxes match implied box rates within five binomial standard deviations", () => {
-  const counts = hobbyBatch({
+  const { counts, bonus } = hobbyBatch({
     n: 10000,
     seed: 100,
     prices: {},
     costs: defaultCosts,
     sku: hobby.sku,
   });
+  // The Silver Pack is not modeled, so no bonus results may appear.
+  assert.equal(bonus.openings, 10000);
+  assert.equal(bonus.packs, 0);
   for (const row of real.rates) {
     const p = model.chance((c) => c.parallel === row.name);
     assert(

@@ -2,6 +2,7 @@ import type { Unit } from "./engine";
 import { opener } from "./engine";
 import { catalog, product } from "./model";
 import type { Costs, Prices } from "./pricing";
+import { bonusStats } from "./stats";
 export function purchase(
   unit: Unit,
   costs: Costs,
@@ -42,6 +43,7 @@ export function totals(history: Opening[]) {
     missing: 0,
     highest: -1,
     best: null as Opening["result"]["best"],
+    bonus: bonusStats(history),
   };
   for (const { result: r } of history) {
     for (const k of ["gross", "net", "spend", "count", "missing"] as const)

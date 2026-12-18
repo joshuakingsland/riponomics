@@ -7,6 +7,7 @@ import {
   flags,
   cents,
 } from "./pricing";
+import { Download } from "lucide-react";
 import { Money } from "./Common";
 import { snapshot } from "./Results";
 import { hobby, knownCards, type Model } from "./model";
@@ -122,9 +123,27 @@ export function PricesPanel({
           ? "No resale prices are supplied. Full-product return projections are disabled."
           : "Default prices are invented, with zero sales."}
       </p>
+      {real && (
+        <div className="template">
+          <a
+            className="outline"
+            href="/topps-prices-template.csv"
+            download="topps-prices-template.csv"
+          >
+            <Download />
+            Download Topps price template
+          </a>
+          <p>
+            A short placeholder file, not market data. Replace every $0.00
+            price, date, source and sales count with real market prices before
+            you import it. Delete rows you can’t price, or they import as $0.00.
+          </p>
+        </div>
+      )}
       <p>
         Import only data you have permission to use. Use raw USD prices for
-        exact variant IDs in the{" "}
+        exact variant IDs
+        {real ? ". To price other cards, use the " : " in the "}
         <a
           href={
             real
@@ -135,9 +154,9 @@ export function PricesPanel({
                 )
               : "/prices.csv"
           }
-          download="prices.csv"
+          download={real ? "topps-card-ids.csv" : "prices.csv"}
         >
-          CSV template
+          {real ? "full card ID list" : "CSV template"}
         </a>
         . Remove rows to mark unknown prices. Graded cards are excluded.
       </p>
