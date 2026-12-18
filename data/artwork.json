@@ -7,8 +7,8 @@
   "licensing": "https://www.topps.com/support/topps-partners",
   "contact": "partnerships@collectfanatics.com",
   "exclusions": [
-    "The Max Fried sample is labeled #130 in the article, conflicting with the checklist. No match assigned.",
-    "The Guerrero Jr. file name mentions Gold but its pictured finish is ambiguous. No match assigned."
+    "Opening Day labels Fried #130, a League Leaders card with Garrett Crochet and Carlos Rodón (us-list p. 3). Solo Fried is #270 (p. 5). Front not independently identified.",
+    "Vladimir Guerrero Jr. is #20. Prior review noted Gold in the filename. Original finish and caption could not be reverified. Neither Base nor Gold assigned."
   ],
   "samples": [
     {
@@ -114,6 +114,24 @@
       "asset": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/26653691c86e0be02edb70aca648ed59eaac1348_12BPC_26TBB1_FGC6544H_BOX.png?v=1770883556",
       "ext": "png",
       "landscape": false
+    },
+    {
+      "id": "S126-Base-69",
+      "player": "Logan Webb",
+      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-collectors-guide/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1186_FR-700x980.webp",
+      "ext": "webp",
+      "landscape": false,
+      "alternate": true
+    },
+    {
+      "id": "S126-Real-One-Auto-314",
+      "player": "Corbin Carroll",
+      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-collectors-guide/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_3550_FR28-1.webp",
+      "ext": "webp",
+      "landscape": false,
+      "alternate": true
     }
   ]
 }
