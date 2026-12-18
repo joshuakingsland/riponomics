@@ -1,4 +1,11 @@
-import type { Card, Model } from "./model";
+import {
+  boxLayout,
+  isBaseSlot,
+  type Card,
+  type Model,
+  type PackPlan,
+  type PackSource,
+} from "./model";
 import { priceCards, type Prices, type Costs } from "./pricing";
 export type Unit = "pack" | "box";
 export function random(seed: number) {
@@ -13,6 +20,7 @@ export function random(seed: number) {
   };
 }
 export function engine(m: Model) {
+  const layout = boxLayout(m);
   const pools: Record<string, Card[]> = Object.create(null);
   for (const c of m.cards) (pools[c.parallel] ??= []).push(c);
   const slots = Object.fromEntries(
@@ -36,78 +44,109 @@ export function engine(m: Model) {
     const group = pools[variant];
     return group[Math.floor(rng() * group.length)];
   }
+  // Rules consume random numbers only when configured, so models without them
+  // replay existing seeds unchanged.
+  function applyRules({ slots: layout, rules }: PackPlan, rng: () => number) {
+    const filled = [...layout];
+    for (const rule of rules) {
+      if (rng() >= rule.probability) continue;
+      if (rule.replacement === "dedicated") filled.push(rule.slot);
+      else {
+        const index = filled.findLastIndex((slot) => isBaseSlot(m, slot));
+        if (index < 0) throw Error("No base slot to replace");
+        filled[index] = rule.slot;
+      }
+    }
+    return filled;
+  }
   function open(unit: Unit, rng: () => number) {
-    const plan = Array.from({ length: m.packs }, () => [...m.regular]);
-    const indexes = plan.map((_, i) => i);
+    const plan = layout.map((pack) => ({ ...pack, slots: [...pack.slots] }));
+    const indexes = Array.from({ length: m.packs }, (_, i) => i);
     const g = m.guarantee;
     for (let i = 0; i < g.count; i++) {
       const pick = indexes.splice(Math.floor(rng() * indexes.length), 1)[0];
-      plan[pick][g.index] = g.slot;
+      plan[pick].slots[g.index] = g.slot;
     }
-    plan.push(...m.bonus);
     const packs = unit === "pack" ? [plan[Math.floor(rng() * m.packs)]] : plan;
     const base = m.uniqueBase ? pools.Base.slice() : undefined;
-    return packs.map((pack) => pack.map((slot) => draw(slot, rng, base)));
+    return packs.map((pack) =>
+      applyRules(pack, rng).map((slot) => draw(slot, rng, base)),
+    );
+  }
+  /** Where each pack returned by open(unit) came from, in the same order. */
+  function sources(unit: Unit): PackSource[] {
+    return (unit === "pack" ? layout.slice(0, 1) : layout).map((p) => p.source);
+  }
+  // Every possible guaranteed-slot layout has the same multiset of positions.
+  // A position lists the slots it may use and how likely each one is. A
+  // dedicated rule's position is empty whenever the rule does not trigger.
+  function positions() {
+    const g = m.guarantee;
+    return layout.flatMap(({ slots: regular, rules }, i) => {
+      const result: [slot: string, probability: number][][] = regular.map(
+        (slot, j) => [[i < g.count && j === g.index ? g.slot : slot, 1]],
+      );
+      const replaceable = result.filter(([[slot]]) => isBaseSlot(m, slot));
+      for (const { slot, probability, replacement } of rules) {
+        if (replacement === "dedicated") result.push([[slot, probability]]);
+        else {
+          const position = replaceable.pop()!;
+          position[0][1] = 1 - probability;
+          position.push([slot, probability]);
+        }
+      }
+      return result;
+    });
   }
   function chance(match: (card: Card) => boolean) {
-    // Every possible guaranteed-slot layout has the same multiset of slots.
-    const g = m.guarantee;
+    const rate = Object.fromEntries(
+      Object.entries(pools).map(([variant, cards]) => [
+        variant,
+        cards.filter(match).length / cards.length,
+      ]),
+    );
+    const clamp = (p: number) => Math.min(1, Math.max(0, p));
+    // Probability that one draw from a slot matches, skipping base cards when
+    // they are tracked separately below.
+    const hit = (slot: string, skipBase: boolean) =>
+      slots[slot].reduce(
+        (p, [v, w]) => (skipBase && v === "Base" ? p : p + w * rate[v]),
+        0,
+      );
+    if (!m.uniqueBase) {
+      let none = 1;
+      for (const position of positions())
+        none *=
+          1 -
+          position.reduce((sum, [slot, p]) => sum + p * hit(slot, false), 0);
+      return clamp(1 - none);
+    }
     // Track no-hit probability by number of distinct base cards already
-    // consumed. A mixed slot can consume either zero or one base card.
-    if (m.uniqueBase) {
-      const available = pools.Base.length,
-        wanted = pools.Base.filter(match).length;
-      const misses = Object.fromEntries(
-        Object.entries(slots).map(([slot, options]) => [
-          slot,
-          options.reduce(
-            (p, [v, w]) =>
-              v === "Base"
-                ? p
-                : p + w * (1 - pools[v].filter(match).length / pools[v].length),
-            0,
-          ),
-        ]),
+    // consumed. A mixed position can consume either zero or one base card.
+    const available = pools.Base.length,
+      wanted = pools.Base.filter(match).length;
+    let states = [1];
+    for (const position of positions()) {
+      const weight = position.reduce(
+        (sum, [slot, p]) => sum + p * (m.slots[slot].Base ?? 0),
+        0,
       );
-      let states = [1];
-      function step(slot: string) {
-        const weight = m.slots[slot].Base ?? 0;
-        const next = Array(states.length + 1).fill(0);
-        states.forEach((p, k) => {
-          if (!p) return;
-          next[k] += p * misses[slot];
-          if (weight && k < available)
-            next[k + 1] +=
-              p * weight * Math.max(0, 1 - wanted / (available - k));
-        });
-        states = next;
-      }
-      for (let i = 0; i < m.packs; i++)
-        m.regular.forEach((s, j) =>
-          step(i < g.count && j === g.index ? g.slot : s),
-        );
-      m.bonus.flat().forEach(step);
-      return Math.min(1, Math.max(0, 1 - states.reduce((a, b) => a + b, 0)));
-    }
-    function miss(s: string) {
-      return (
+      const miss =
         1 -
-        slots[s].reduce(
-          (p, [v, w]) =>
-            p + (w * pools[v].filter(match).length) / pools[v].length,
-          0,
-        )
-      );
+        weight -
+        position.reduce((sum, [slot, p]) => sum + p * hit(slot, true), 0);
+      const next = Array<number>(states.length + 1).fill(0);
+      states.forEach((p, k) => {
+        if (!p) return;
+        next[k] += p * miss;
+        if (weight && k < available)
+          next[k + 1] += p * weight * Math.max(0, 1 - wanted / (available - k));
+      });
+      states = next;
     }
-    let none = 1;
-    for (let i = 0; i < m.packs; i++)
-      m.regular.forEach(
-        (s, j) => (none *= miss(i < g.count && j === g.index ? g.slot : s)),
-      );
-    for (const s of m.bonus.flat()) none *= miss(s);
-    return Math.max(0, Math.min(1, 1 - none));
+    return clamp(1 - states.reduce((a, b) => a + b, 0));
   }
-  return { open, chance };
+  return { open, chance, sources };
 }
 export function chase(p: number, n: number, cost: number) {
   if (
@@ -126,10 +165,14 @@ export function chase(p: number, n: number, cost: number) {
   };
 }
 export function opener(m: Model, prices: Prices, c: Costs, seed: number) {
-  const { open } = engine(m),
+  const { open, sources } = engine(m),
     rng = random(seed);
   return (unit: Unit) => {
     const packs = open(unit, rng);
-    return { packs, result: priceCards(packs.flat(), prices, c) };
+    return {
+      packs,
+      sources: sources(unit),
+      result: priceCards(packs.flat(), prices, c),
+    };
   };
 }

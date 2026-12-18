@@ -80,7 +80,7 @@ export function hobbyBatch(job: Job, progress?: (n: number) => void) {
     const seen = new Set<string>();
     for (const pack of open("box").packs)
       for (const c of pack) if (c.parallel !== "Base") seen.add(c.parallel);
-    for (const name of seen) counts[name]++;
+    for (const name of seen) counts[name] = (counts[name] ?? 0) + 1;
     if (i % (n / 50) === 0) progress?.(i);
   }
   return counts;

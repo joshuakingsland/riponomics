@@ -1,4 +1,6 @@
+import { type CSSProperties, useState } from "react";
 import { type Card, rateIndex, unresolved } from "./model";
+import { type Artwork, resolveArtwork } from "./artworkLookup";
 export function Pack({ isReal = false }: { isReal?: boolean }) {
   return (
     <svg
@@ -203,7 +205,66 @@ export function Pack({ isReal = false }: { isReal?: boolean }) {
     </svg>
   );
 }
+// Border colors for simulated parallels, matched on the first color in the name.
+const finishes: [RegExp, string][] = [
+  [/yellow/i, "#f4d51f"],
+  [/purple/i, "#7d3fb0"],
+  [/blue/i, "#1f62c4"],
+  [/green/i, "#1f8a4c"],
+  [/aqua/i, "#19b3b8"],
+  [/orange/i, "#ee7a1c"],
+  [/black/i, "#23262d"],
+  [/red/i, "#c92a2a"],
+  [/gold/i, "#d9a521"],
+];
+const kindLabels = {
+  parallel: "Parallel",
+  insert: "Insert",
+  autograph: "Autograph",
+  relic: "Relic",
+};
+function PhotoCard({
+  art,
+  failed,
+}: {
+  art: Exclude<Artwork, { kind: "svg" }>;
+  failed: () => void;
+}) {
+  const image = (
+    // Plain img keeps the standalone HTML build free of the Next image server.
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src={art.src} alt={art.alt} draggable={false} onError={failed} />
+  );
+  const shape = art.landscape ? " landscape" : "";
+  if (art.kind === "exact")
+    return <div className={"playerCard photo" + shape}>{image}</div>;
+  const finish =
+    art.variant === "parallel" &&
+    finishes.find(([pattern]) => pattern.test(art.label))?.[1];
+  return (
+    <div
+      className={"playerCard photo simulated " + art.variant + shape}
+      style={finish ? ({ "--frame": finish } as CSSProperties) : undefined}
+    >
+      <div>
+        {image}
+        <mark>Simulated</mark>
+        <footer>
+          <b>{art.label}</b>
+          <small>{kindLabels[art.variant]}</small>
+        </footer>
+      </div>
+    </div>
+  );
+}
 export function PlayerCard({ card }: { card: Card }) {
+  const [failedSrc, fail] = useState<string | null>(null);
+  const art = resolveArtwork(card);
+  if (art.kind === "svg" || art.src === failedSrc)
+    return <OriginalCard card={card} />;
+  return <PhotoCard key={art.src} art={art} failed={() => fail(art.src)} />;
+}
+function OriginalCard({ card }: { card: Card }) {
   if (card.id.startsWith("S126-")) {
     const multi = card.player.includes(" / ");
     const category = rateIndex.get(card.parallel)?.group || "Base";

@@ -9,7 +9,7 @@ export function purchase(
   seed: number,
   model = product,
 ) {
-  const { packs, result } = opener(model, prices, costs, seed)(unit);
+  const { packs, sources, result } = opener(model, prices, costs, seed)(unit);
   return {
     seed,
     unit,
@@ -19,6 +19,7 @@ export function purchase(
     at: Date.now(),
     prices,
     packs,
+    sources,
     result,
   };
 }

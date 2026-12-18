@@ -325,7 +325,12 @@ export function OpeningResult({
         <summary>View all {r.count} cards and price sources</summary>
         {o.packs.map((pack, i) => (
           <div key={i}>
-            <h3>{i >= model.packs ? "Bonus pack" : "Pack " + (i + 1)}</h3>
+            <h3>
+              {o.sources[i].label}
+              {o.sources[i].bonusPackId && (
+                <span className="bonusTag">Bonus pack</span>
+              )}
+            </h3>
             {pack.map((c, j) => {
               const price = o.prices[c.id];
               return (

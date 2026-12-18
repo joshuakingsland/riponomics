@@ -4,6 +4,30 @@ import manifest from "../data/sources.json";
 import checklist from "../data/hobby-checklist.json";
 
 const str = z.string().trim().min(1);
+/**
+ * An independent per-pack draw that triggers with `probability` and then picks
+ * a card from `slot`.
+ * - "replace-base": the card takes a plain base position, so pack size is fixed.
+ * - "dedicated": the card gets its own extra position, so a triggered pack is
+ *   one card longer.
+ */
+const slotRule = z.strictObject({
+  name: str,
+  slot: str,
+  probability: z.number().positive().max(1),
+  replacement: z.enum(["replace-base", "dedicated"]),
+});
+/** A separate pack type supplied with the box, such as a Silver Pack. */
+const bonusPack = z.strictObject({
+  id: str,
+  name: str,
+  packsPerBox: z.int().positive().max(100),
+  cardsPerPack: z.int().positive().max(100),
+  slots: z.array(str).min(1).max(100),
+  rules: z.array(slotRule).max(100).optional(),
+  /** When false the configuration is kept but box openings leave it out. */
+  includedInBox: z.boolean(),
+});
 const schema = z.strictObject({
   name: str,
   sport: str,
@@ -16,6 +40,8 @@ const schema = z.strictObject({
   packs: z.int().positive().max(100),
   regular: z.array(str).min(1).max(100),
   bonus: z.array(z.array(str).min(1).max(100)).max(20),
+  bonusPacks: z.array(bonusPack).max(20).optional(),
+  rules: z.array(slotRule).max(100).optional(),
   guarantee: z.strictObject({
     index: z.int().nonnegative(),
     count: z.int().nonnegative(),
@@ -38,12 +64,68 @@ const schema = z.strictObject({
 });
 export type Model = z.infer<typeof schema>;
 export type Card = Model["cards"][number];
+export type SlotRule = z.infer<typeof slotRule>;
+export type BonusPack = z.infer<typeof bonusPack>;
+export type PackSource = {
+  kind: "regular" | "bonus";
+  label: string;
+  /** Set for packs that come from a `bonusPacks` entry. */
+  bonusPackId?: string;
+};
+export type PackPlan = {
+  source: PackSource;
+  slots: string[];
+  rules: SlotRule[];
+};
+
+/** Every pack in a box in opening order, before guaranteed replacements. */
+export function boxLayout(m: Model): PackPlan[] {
+  return [
+    ...Array.from({ length: m.packs }, (_, i): PackPlan => ({
+      source: { kind: "regular", label: "Pack " + (i + 1) },
+      slots: m.regular,
+      rules: m.rules ?? [],
+    })),
+    ...m.bonus.map((slots): PackPlan => ({
+      source: { kind: "bonus", label: "Bonus pack" },
+      slots,
+      rules: [],
+    })),
+    ...(m.bonusPacks ?? [])
+      .filter((b) => b.includedInBox)
+      .flatMap((b) =>
+        Array.from({ length: b.packsPerBox }, (_, i): PackPlan => ({
+          source: {
+            kind: "bonus",
+            label: b.name + (b.packsPerBox > 1 ? " " + (i + 1) : ""),
+            bonusPackId: b.id,
+          },
+          slots: b.slots,
+          rules: b.rules ?? [],
+        })),
+      ),
+  ];
+}
+/** A position that always yields a base card, and so can be replaced. */
+export const isBaseSlot = (m: Pick<Model, "slots">, slot: string) =>
+  Object.keys(m.slots[slot]).every((variant) => variant === "Base");
 export const demo = "Demo · fictional data";
 export function validate(input: unknown) {
   const m = schema.parse(input),
     g = m.guarantee;
   const variants = new Set(m.cards.map((c) => c.parallel));
-  const slots = new Set([...m.regular, ...m.bonus.flat(), g.slot]);
+  const bonusPacks = m.bonusPacks ?? [];
+  const rules = [
+    ...(m.rules ?? []),
+    ...bonusPacks.flatMap((b) => b.rules ?? []),
+  ];
+  const slots = new Set([
+    ...m.regular,
+    ...m.bonus.flat(),
+    ...bonusPacks.flatMap((b) => b.slots),
+    ...rules.map((r) => r.slot),
+    g.slot,
+  ]);
   if (
     !(m.source === manifest.demo.id && m.version === manifest.demo.version) &&
     !(
@@ -59,6 +141,25 @@ export function validate(input: unknown) {
     throw Error("Invalid replacement");
   for (const s of slots)
     if (!Object.hasOwn(m.slots, s)) throw Error("Unknown slot");
+  if (new Set(bonusPacks.map((b) => b.id)).size !== bonusPacks.length)
+    throw Error("Duplicate bonus pack ID");
+  if (bonusPacks.some((b) => b.slots.length !== b.cardsPerPack))
+    throw Error("Bonus pack slots must match cardsPerPack");
+  if (rules.some((r) => Object.hasOwn(m.slots[r.slot], "Base")))
+    throw Error("Rule slots cannot contain base cards");
+  // Every rule can trigger in the same pack. Reserving a base position for each
+  // one keeps the configured probabilities exact.
+  const guaranteed = m.regular.with(g.index, g.slot);
+  for (const [layout, packRules] of [
+    ...(g.count < m.packs ? [[m.regular, m.rules] as const] : []),
+    ...(g.count > 0 ? [[guaranteed, m.rules] as const] : []),
+    ...bonusPacks.map((b) => [b.slots, b.rules] as const),
+  ])
+    if (
+      (packRules ?? []).filter((r) => r.replacement === "replace-base").length >
+      layout.filter((s) => isBaseSlot(m, s)).length
+    )
+      throw Error("Not enough base slots to replace");
   const eligible = new Set<string>();
   for (const [s, weights] of Object.entries(m.slots)) {
     if (
@@ -76,7 +177,7 @@ export function validate(input: unknown) {
   if (
     m.uniqueBase &&
     m.cards.filter((c) => c.parallel === "Base").length <
-      m.packs * m.regular.length + m.bonus.flat().length
+      boxLayout(m).reduce((sum, pack) => sum + pack.slots.length, 0)
   )
     throw Error("Insufficient base pool");
   return m;
