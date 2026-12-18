@@ -5,6 +5,7 @@ import {
   type Finish,
   artworkCoverage,
   artworkFor,
+  artworkSrc,
 } from "./artworkLookup";
 
 type PatternKind =
@@ -588,6 +589,19 @@ function PackBackdrop({ t, id }: { t: BoxTheme; id: string }) {
 }
 
 export function Pack({ box }: { box: Box }) {
+  const boxSample = box.artwork.samples.find((s) => s.id === "box");
+  if (boxSample) {
+    return (
+      // Plain img keeps the standalone HTML build free of the Next image server.
+      // eslint-disable-next-line @next/next/no-img-element
+      <img
+        className="packet packetPhoto"
+        src={artworkSrc(boxSample, box.artwork.path)}
+        alt={box.name + " sealed hobby box"}
+        draggable={false}
+      />
+    );
+  }
   const { title, subtitle } = box.artwork.wrapper;
   const t = themeFor(box);
   const uid = "pk-" + box.id.replace(/[^a-z0-9]/gi, "");
@@ -883,8 +897,10 @@ export function ArtworkCoverage({ box }: { box: Box }) {
       <p>
         Of {n(variants.total)} variants, {n(variants.exact)} have their own
         photo and {n(variants.simulated)} show the base photo in a simulated
-        frame. The other {n(base.svg + variants.svg)} cards use our original
-        design.
+        frame.
+        {base.svg + variants.svg === 0
+          ? " 100% real card photos — 0 SVG fallbacks."
+          : ` The other ${n(base.svg + variants.svg)} cards use our original design.`}
       </p>
     </div>
   );

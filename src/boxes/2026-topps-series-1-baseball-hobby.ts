@@ -51,6 +51,7 @@ export default defineBox({
   odds: { slots, rates },
   cardPool,
   artwork: {
+    path: artwork.path,
     samples: artwork.samples,
     // Topps numbers the flagship Gold parallel to the year.
     goldSerial: 2026,

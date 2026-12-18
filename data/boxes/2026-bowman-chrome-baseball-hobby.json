@@ -108,30 +108,1263 @@
     },
     "cards": [
       {
-        "id": "2026-bowman-chrome-baseball-hobby-base",
-        "number": "Unspecified",
-        "player": "Generic Base slot",
-        "team": "Unspecified",
+        "id": "2026-bowman-chrome-baseball-hobby-Base-65",
+        "number": "65",
+        "player": "Jacob Misiorowski",
+        "team": "2026 Bowman Chrome Baseball",
         "subset": "Base",
         "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-autograph",
-        "number": "Unspecified",
-        "player": "Generic Autograph slot",
-        "team": "Unspecified",
+        "id": "2026-bowman-chrome-baseball-hobby-Base-100",
+        "number": "100",
+        "player": "Shohei Ohtani",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-29",
+        "number": "29",
+        "player": "Cam Schlittler",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-6",
+        "number": "6",
+        "player": "Kevin McGonigle",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-1",
+        "number": "1",
+        "player": "Konnor Griffin",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-91",
+        "number": "91",
+        "player": "Pete Crow-Armstrong",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-48",
+        "number": "48",
+        "player": "Sal Stewart",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-76",
+        "number": "76",
+        "player": "Munetaka Murakami",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-60",
+        "number": "60",
+        "player": "Paul Skenes",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-79",
+        "number": "79",
+        "player": "Jac Caglianone",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-5",
+        "number": "5",
+        "player": "Bobby Witt Jr.",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-20",
+        "number": "20",
+        "player": "Andrew Painter",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-13",
+        "number": "13",
+        "player": "Jacob Wilson",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-3",
+        "number": "3",
+        "player": "Parker Messick",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-15",
+        "number": "15",
+        "player": "Travis Bazzana",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-27",
+        "number": "27",
+        "player": "Chase Burns",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-43",
+        "number": "43",
+        "player": "Roman Anthony",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-75",
+        "number": "75",
+        "player": "Mike Trout",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-25",
+        "number": "25",
+        "player": "Cole Young",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-52",
+        "number": "52",
+        "player": "JJ Wetherholt",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-80",
+        "number": "80",
+        "player": "Nolan McLean",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-66",
+        "number": "66",
+        "player": "Aaron Judge",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-93",
+        "number": "93",
+        "player": "Trey Yesavage",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-96",
+        "number": "96",
+        "player": "Carson Benge",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-23",
+        "number": "23",
+        "player": "Fernando Tatis Jr.",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-38",
+        "number": "38",
+        "player": "Bubba Chandler",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-54",
+        "number": "54",
+        "player": "Justin Crawford",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-55",
+        "number": "55",
+        "player": "Elmer Rodriguez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-68",
+        "number": "68",
+        "player": "Yordan Alvarez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-94",
+        "number": "94",
+        "player": "Kazuma Okamoto",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-95",
+        "number": "95",
+        "player": "Carter Jensen",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-28",
+        "number": "28",
+        "player": "Tatsuya Imai",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-47",
+        "number": "47",
+        "player": "Sung-Mun Song",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-61",
+        "number": "61",
+        "player": "Samuel Basallo",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-78",
+        "number": "78",
+        "player": "Bryce Eldridge",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-88",
+        "number": "88",
+        "player": "Nathan Church",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-97",
+        "number": "97",
+        "player": "Elly De La Cruz",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-18",
+        "number": "18",
+        "player": "Nick Kurtz",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-24",
+        "number": "24",
+        "player": "Chase DeLauter",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-2",
+        "number": "2",
+        "player": "Mookie Betts",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-4",
+        "number": "4",
+        "player": "Byron Buxton",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-7",
+        "number": "7",
+        "player": "Didier Fuentes",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-8",
+        "number": "8",
+        "player": "Jose Ramirez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-9",
+        "number": "9",
+        "player": "Cody Bellinger",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-10",
+        "number": "10",
+        "player": "Luis Robert Jr.",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-11",
+        "number": "11",
+        "player": "Noah Schultz",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-12",
+        "number": "12",
+        "player": "Alex Bregman",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-14",
+        "number": "14",
+        "player": "Justin Verlander",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-1",
+        "number": "BCP-1",
+        "player": "Ethan Holliday",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-145",
+        "number": "BCP-145",
+        "player": "Kevin McGonigle",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-149",
+        "number": "BCP-149",
+        "player": "Andrew Fischer",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-248",
+        "number": "BCP-248",
+        "player": "Cooper Pratt",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-96",
+        "number": "BCP-96",
+        "player": "Jesus Made",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-115",
+        "number": "BCP-115",
+        "player": "JJ Wetherholt",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-200",
+        "number": "BCP-200",
+        "player": "Luis Hernandez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-83",
+        "number": "BCP-83",
+        "player": "Josue De Paula",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-190",
+        "number": "BCP-190",
+        "player": "Sebastian Dos Santos",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-119",
+        "number": "BCP-119",
+        "player": "Mathias Lacombe",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-244",
+        "number": "BCP-244",
+        "player": "Jesus Made",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-87",
+        "number": "BCP-87",
+        "player": "Jean Carlos Sio",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-94",
+        "number": "BCP-94",
+        "player": "Ricardo Cova",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-49",
+        "number": "BCP-49",
+        "player": "Aidan Miller",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-89",
+        "number": "BCP-89",
+        "player": "Kendry Martinez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-68",
+        "number": "BCP-68",
+        "player": "Ike Irish",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-34",
+        "number": "BCP-34",
+        "player": "Cristopher Polanco",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-62",
+        "number": "BCP-62",
+        "player": "Josh Owens",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-8",
+        "number": "BCP-8",
+        "player": "Anderson Araujo",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-123",
+        "number": "BCP-123",
+        "player": "JR Ritchie",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-135",
+        "number": "BCP-135",
+        "player": "Wehiwa Aloy",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-147",
+        "number": "BCP-147",
+        "player": "JoJo Parker",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-71",
+        "number": "BCP-71",
+        "player": "Enyervert Perez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-100",
+        "number": "BCP-100",
+        "player": "Marconi German",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-120",
+        "number": "BCP-120",
+        "player": "Luis Pena",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-152",
+        "number": "BCP-152",
+        "player": "Wandy Asigen",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-179",
+        "number": "BCP-179",
+        "player": "Samil Serrano",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-194",
+        "number": "BCP-194",
+        "player": "Angeibel Gomez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-3",
+        "number": "BCP-3",
+        "player": "Yojancel Cabrera",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-48",
+        "number": "BCP-48",
+        "player": "Shotaro Morii",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-53",
+        "number": "BCP-53",
+        "player": "Braden Montgomery",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-57",
+        "number": "BCP-57",
+        "player": "Felnin Celesten",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-29",
+        "number": "29",
+        "player": "Cam Schlittler",
+        "team": "Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-65",
+        "number": "65",
+        "player": "Jacob Misiorowski",
+        "team": "Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-100",
+        "number": "100",
+        "player": "Shohei Ohtani",
+        "team": "Gold Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-91",
+        "number": "91",
+        "player": "Pete Crow-Armstrong",
+        "team": "Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-79",
+        "number": "79",
+        "player": "Jac Caglianone",
+        "team": "Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-60",
+        "number": "60",
+        "player": "Paul Skenes",
+        "team": "Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-63",
+        "number": "63",
+        "player": "Bryce Harper",
+        "team": "Black Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-6",
+        "number": "6",
+        "player": "Kevin McGonigle",
+        "team": "Fuchsia Mojo Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-76",
+        "number": "76",
+        "player": "Munetaka Murakami",
+        "team": "Red Mojo Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-75",
+        "number": "75",
+        "player": "Mike Trout",
+        "team": "Red Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-1",
+        "number": "1",
+        "player": "Konnor Griffin",
+        "team": "Red Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-3",
+        "number": "3",
+        "player": "Parker Messick",
+        "team": "Red Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-43",
+        "number": "43",
+        "player": "Roman Anthony",
+        "team": "Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-84",
+        "number": "84",
+        "player": "Yoshinobu Yamamoto",
+        "team": "Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-66",
+        "number": "66",
+        "player": "Aaron Judge",
+        "team": "Wave Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-94",
+        "number": "94",
+        "player": "Kazuma Okamoto",
+        "team": "Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-48",
+        "number": "48",
+        "player": "Sal Stewart",
+        "team": "Orange Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-52",
+        "number": "52",
+        "player": "JJ Wetherholt",
+        "team": "Red Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-78",
+        "number": "78",
+        "player": "Bryce Eldridge",
+        "team": "Red Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-15",
+        "number": "15",
+        "player": "Travis Bazzana",
+        "team": "Red Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-98",
+        "number": "98",
+        "player": "Junior Caminero",
+        "team": "Aqua Mojo Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-50",
+        "number": "50",
+        "player": "Vinnie Pasquantino",
+        "team": "Gold Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-2",
+        "number": "2",
+        "player": "Mookie Betts",
+        "team": "Geometric Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-4",
+        "number": "4",
+        "player": "Byron Buxton",
+        "team": "Geometric Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-5",
+        "number": "5",
+        "player": "Bobby Witt Jr.",
+        "team": "Aqua Mojo Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-7",
+        "number": "7",
+        "player": "Didier Fuentes",
+        "team": "Geometric Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-8",
+        "number": "8",
+        "player": "Jose Ramirez",
+        "team": "Geometric Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-9",
+        "number": "9",
+        "player": "Cody Bellinger",
+        "team": "Geometric Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-10",
+        "number": "10",
+        "player": "Luis Robert Jr.",
+        "team": "Geometric Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-11",
+        "number": "11",
+        "player": "Noah Schultz",
+        "team": "Red Refractor",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": 499
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-EH",
+        "number": "CPA-EH",
+        "player": "Ethan Holliday",
+        "team": "2026 Bowman Chrome Baseball",
         "subset": "Autograph",
         "parallel": "Autograph",
         "serial": null
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-refractor-499",
-        "number": "Unspecified",
-        "player": "Generic Refractor /499 slot",
-        "team": "Unspecified",
-        "subset": "Refractor /499",
-        "parallel": "Refractor /499",
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-LH",
+        "number": "CPA-LH",
+        "player": "Luis Hernandez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AF",
+        "number": "CPA-AF",
+        "player": "Andrew Fischer",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-GP",
+        "number": "CPA-GP",
+        "player": "Gregory Pio",
+        "team": "Blue Raywave Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-CZ",
+        "number": "CPA-CZ",
+        "player": "Christian Zazueta",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-KMC",
+        "number": "CPA-KMC",
+        "player": "Kevin McGonigle",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-OA",
+        "number": "CPA-OA",
+        "player": "Owen Ayers",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JS",
+        "number": "CPA-JS",
+        "player": "Juan Sanchez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WG",
+        "number": "CPA-WG",
+        "player": "Wilton Guerrero Jr.",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AG",
+        "number": "CPA-AG",
+        "player": "Angeibel Gomez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AT",
+        "number": "CPA-AT",
+        "player": "Andrew Tess",
+        "team": "Green Reptilian Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-AA",
+        "number": "CPA-AA",
+        "player": "Aiva Arquette",
+        "team": "LogoFractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WA",
+        "number": "CPA-WA",
+        "player": "Wandy Asigen",
+        "team": "Blue Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-GL",
+        "number": "CPA-GL",
+        "player": "George Lombard Jr.",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-GJ",
+        "number": "CPA-GJ",
+        "player": "Gage Jump",
+        "team": "Gold Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-RM",
+        "number": "CPA-RM",
+        "player": "Ricky Moneys",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-CGU",
+        "number": "CPA-CGU",
+        "player": "Carlos Gutierrez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WS",
+        "number": "CPA-WS",
+        "player": "Wyatt Sanford",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-KG",
+        "number": "CPA-KG",
+        "player": "Konnor Griffin",
+        "team": "Blue Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-EF",
+        "number": "CPA-EF",
+        "player": "Edward Florentino",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JJ",
+        "number": "CPA-JJ",
+        "player": "Jared Jones",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-JS-2",
+        "number": "CPA-JS",
+        "player": "Jaider Suarez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-BC",
+        "number": "CPA-BC",
+        "player": "Brandon Clarke",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-CC",
+        "number": "CPA-CC",
+        "player": "Charlie Condon",
+        "team": "Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-FA",
+        "number": "CPA-FA",
+        "player": "Franklin Arias",
+        "team": "Green Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-HL",
+        "number": "CPA-HL",
+        "player": "Hyun Seung Lee",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-WA-2",
+        "number": "CPA-WA",
+        "player": "Wehiwa Aloy",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-DF",
+        "number": "CPA-DF",
+        "player": "Diego Frontado",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-DSH",
+        "number": "CPA-DSH",
+        "player": "David Shields",
+        "team": "Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Autograph-CPA-HE",
+        "number": "CPA-HE",
+        "player": "Handelfry Encarnacion",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
         "serial": null
       }
     ]

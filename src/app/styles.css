@@ -433,6 +433,10 @@ label,
   filter: blur(10px);
   z-index: -1;
 }
+.packetPhoto {
+  object-fit: contain;
+  border-radius: 10px;
+}
 .packet {
   height: 81%;
   width: auto;

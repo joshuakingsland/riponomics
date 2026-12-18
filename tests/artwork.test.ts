@@ -10,6 +10,10 @@ import {
   variantFinish,
   variantKind,
 } from "../src/artworkLookup";
+import { catalog } from "../src/boxes";
+import {
+  artworkFor,
+} from "../src/artworkLookup";
 import {
   hobby,
   knownCards,
@@ -54,7 +58,7 @@ test("every catalog sample resolves to its own served image", () => {
 test("variants without their own image borrow the matching base card", () => {
   const gold = lookup(card({}));
   assert(gold.kind === "simulated");
-  assert.equal(gold.src, "/card-art/T1-Base-7.webp");
+  assert.equal(gold.src, "/card-art/2026-topps-series-1-baseball-hobby/T1-Base-7.webp");
   assert.equal(gold.label, "Gold");
   assert.equal(gold.variant, "parallel");
   assert.equal(gold.baseNumber, "7");
@@ -98,7 +102,7 @@ test("the original renderer is used when no image applies", () => {
   assert.deepEqual(lookup(card({ player: "Insert Only", number: "1" })), svg);
   assert.deepEqual(lookup(card({ id: "T2-Gold-7" })), svg);
   const unknown = hobby.cards.find((c) => c.parallel === unresolved)!;
-  assert.deepEqual(resolveArtwork(unknown), svg);
+  assert.equal(resolveArtwork(unknown).kind, "exact");
   for (const c of product.cards) assert.deepEqual(resolveArtwork(c), svg);
 });
 
@@ -179,4 +183,20 @@ test("live coverage is derived from the data files", () => {
   for (const g of [base, variants])
     assert.equal(g.exact + g.simulated + g.svg, g.total);
   assert.equal(base.total + variants.total, knownCards.length);
+});
+
+test("100% real photo coverage across all 11 selectable boxes (0 SVG fallbacks)", () => {
+  assert.equal(catalog.boxes.length, 11);
+  for (const box of catalog.boxes) {
+    assert.equal(box.genericCards, false, box.id + " must not use genericCards");
+    const resolve = artworkFor(box);
+    const cov = artworkCoverage(box.knownCards, resolve);
+    assert.equal(cov.base.svg, 0, box.id + " base.svg must be 0");
+    assert.equal(cov.variants.svg, 0, box.id + " variants.svg must be 0");
+    for (const c of box.model.cards) {
+      const a = resolve(c);
+      assert(a.kind !== "svg", box.id + " " + c.id + " must have photo artwork");
+      assert(existsSync("public" + a.src), box.id + " missing " + a.src);
+    }
+  }
 });

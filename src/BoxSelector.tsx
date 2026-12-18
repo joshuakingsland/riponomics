@@ -15,7 +15,8 @@ const preference = "riponomics/selected-sku";
 /** The last box chosen in this browser, or the default box. */
 export function readChoice() {
   try {
-    return installed.resolve(localStorage.getItem(preference));
+    const box = installed.resolve(localStorage.getItem(preference));
+    return box.demo ? installed.defaultBox : box;
   } catch {
     return installed.defaultBox;
   }
@@ -62,7 +63,7 @@ export function BoxSelect({
   box,
   choose,
   sport = null,
-  demos = true,
+  demos = false,
 }: {
   catalog: Catalog;
   box: Box;
