@@ -1,11 +1,19 @@
 import { useState } from "react";
 import { PlayerCard } from "./Artwork";
 import { Modal } from "./Common";
-import { Activity, RotateCcw, Share2, Star } from "lucide-react";
+import { Activity, Gift, RotateCcw, Share2, Star } from "lucide-react";
 import { type Session, totals, type Opening } from "./session";
 import { usd, pct } from "./Common";
 import { roi, flags } from "./pricing";
 import {
+  bonusStats,
+  bonusText,
+  bonusVariants,
+  plural,
+  type BonusStats,
+} from "./stats";
+import {
+  boxLayout,
   demo,
   product,
   hobby,
@@ -73,9 +81,61 @@ export function snapshot(prices: Opening["prices"]) {
     (hash >>> 0).toString(16)
   );
 }
+export const BonusTag = () => (
+  <span className="bonusTag">
+    <Gift />
+    Bonus pack
+  </span>
+);
+/** Pack count and hits from bonus packs. `perBox` shows simulation averages. */
+export function BonusBreakdown({
+  stats,
+  perBox = false,
+}: {
+  stats: BonusStats;
+  perBox?: boolean;
+}) {
+  if (!stats.packs) return null;
+  const count = (n: number) =>
+    perBox ? (n / stats.openings).toFixed(2) : n.toLocaleString("en-US");
+  const metrics = [
+    ["Packs", count(stats.packs)],
+    ["Cards", count(stats.cards)],
+    ["Hits", count(stats.hits)],
+    perBox
+      ? ["Boxes with a hit", pct(stats.withHit / stats.openings)]
+      : ["Known value", stats.priced ? usd(stats.gross) : "—"],
+  ];
+  return (
+    <section className="bonusBreakdown" aria-label="Bonus packs">
+      <div className="line">
+        <BonusTag />
+        <small>{perBox ? "Average per box" : "Included in totals"}</small>
+      </div>
+      <dl>
+        {metrics.map(([k, v]) => (
+          <div key={k}>
+            <dt>{k}</dt>
+            <dd>{v}</dd>
+          </div>
+        ))}
+      </dl>
+      <p>
+        {stats.hits
+          ? "Hits: " +
+            bonusVariants(stats)
+              .map(([name, n]) => count(n) + " " + name)
+              .join(" · ")
+          : "No hits, base cards only."}
+      </p>
+    </section>
+  );
+}
 export function resultText(o: Opening) {
   const r = o.result,
-    model = catalog(o.sku);
+    model = catalog(o.sku),
+    bonus = bonusText(bonusStats([o])),
+    bonusLine = bonus && "\n" + bonus;
   if (model === hobby) {
     const pulls = o.packs
       .flat()
@@ -96,7 +156,8 @@ export function resultText(o: Opening) {
       " • " +
       r.missing +
       " unpriced.\n" +
-      (pulls.join(" | ") || "All base cards")
+      (pulls.join(" | ") || "All base cards") +
+      bonusLine
     );
   }
   return (
@@ -121,7 +182,8 @@ export function resultText(o: Opening) {
         r.best.parallel +
         " " +
         usd(r.highest)
-      : "")
+      : "") +
+    bonusLine
   );
 }
 export function Score({
@@ -136,6 +198,7 @@ export function Score({
   const r = totals(history),
     gain = r.net - r.spend;
   const real = model === hobby;
+  const bonusPerBox = boxLayout(model).length - model.packs;
   const groups: Record<string, number> = { Insert: 0, Parallel: 0, Hit: 0 };
   if (real)
     for (const o of history)
@@ -194,6 +257,15 @@ export function Score({
           </div>
         ))}
       </div>
+      {bonusPerBox > 0 && (
+        <div className="bonusSession">
+          <BonusTag />
+          <span>
+            {bonusText(r.bonus) ||
+              "None opened yet. Each box includes " + bonusPerBox + "."}
+          </span>
+        </div>
+      )}
       {!!r.count && (
         <p>
           {r.count - r.missing} of {r.count} priced{" "}
@@ -225,7 +297,8 @@ export function OpeningResult({
     real = model === hobby,
     noPrices = real && o.result.count === o.result.missing;
   const r = o.result,
-    ratio = roi(r.net - r.spend, r.spend);
+    ratio = roi(r.net - r.spend, r.spend),
+    bonus = bonusStats([o]);
   return (
     <section className="panel latest">
       <div className="line">
@@ -236,9 +309,13 @@ export function OpeningResult({
         </button>
       </div>
       <p>
-        {o.unit === "box" ? "Full box" : "Single pack"} · {r.count - r.missing}/
-        {r.count} priced · {r.missing + " unpriced"} · Seed {o.seed} · v
-        {o.version}
+        {o.unit === "box"
+          ? "Full box · " +
+            plural(o.packs.length - bonus.packs, "pack") +
+            (bonus.packs ? " + " + bonus.packs + " bonus" : "")
+          : "Single pack"}{" "}
+        · {r.count - r.missing}/{r.count} priced · {r.missing + " unpriced"} ·
+        Seed {o.seed} · v{o.version}
       </p>
       <div className="metrics">
         {[
@@ -295,6 +372,7 @@ export function OpeningResult({
           {usd(r.highest)}
         </p>
       )}
+      <BonusBreakdown stats={bonus} />
       {view && (
         <Modal
           title="Card details"
@@ -325,12 +403,21 @@ export function OpeningResult({
         <summary>View all {r.count} cards and price sources</summary>
         {o.packs.map((pack, i) => (
           <div key={i}>
-            <h3>
-              {o.sources[i].label}
-              {o.sources[i].bonusPackId && (
-                <span className="bonusTag">Bonus pack</span>
-              )}
-            </h3>
+            {o.sources[i].kind === "bonus" ? (
+              <h3 className="bonusHeader">
+                <BonusTag />
+                {o.sources[i].bonusPackId && o.sources[i].label}
+                <small>
+                  {plural(pack.length, "card")} ·{" "}
+                  {plural(
+                    pack.filter((c) => c.parallel !== "Base").length,
+                    "hit",
+                  )}
+                </small>
+              </h3>
+            ) : (
+              <h3>{o.sources[i].label}</h3>
+            )}
             {pack.map((c, j) => {
               const price = o.prices[c.id];
               return (

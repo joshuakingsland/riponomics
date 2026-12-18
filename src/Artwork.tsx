@@ -1,6 +1,11 @@
-import { type CSSProperties, useState } from "react";
+import { type CSSProperties, useMemo, useState } from "react";
 import { type Card, rateIndex, unresolved } from "./model";
-import { type Artwork, resolveArtwork } from "./artworkLookup";
+import {
+  type Artwork,
+  type Finish,
+  artworkCoverage,
+  resolveArtwork,
+} from "./artworkLookup";
 export function Pack({ isReal = false }: { isReal?: boolean }) {
   return (
     <svg
@@ -205,8 +210,9 @@ export function Pack({ isReal = false }: { isReal?: boolean }) {
     </svg>
   );
 }
-// Border colors for simulated parallels, matched on the first color in the name.
-const finishes: [RegExp, string][] = [
+// Finishes whose frame takes its color from the parallel name.
+const tinted = new Set<Finish>(["rainbow", "foilboard", "color"]);
+const tints: [RegExp, string][] = [
   [/yellow/i, "#f4d51f"],
   [/purple/i, "#7d3fb0"],
   [/blue/i, "#1f62c4"],
@@ -238,22 +244,52 @@ function PhotoCard({
   const shape = art.landscape ? " landscape" : "";
   if (art.kind === "exact")
     return <div className={"playerCard photo" + shape}>{image}</div>;
-  const finish =
-    art.variant === "parallel" &&
-    finishes.find(([pattern]) => pattern.test(art.label))?.[1];
+  const tint = tints.find(([pattern]) => pattern.test(art.label))?.[1];
   return (
     <div
-      className={"playerCard photo simulated " + art.variant + shape}
-      style={finish ? ({ "--frame": finish } as CSSProperties) : undefined}
+      className={"playerCard photo simulated " + art.finish + shape}
+      style={
+        tint && tinted.has(art.finish)
+          ? ({ "--frame": tint } as CSSProperties)
+          : undefined
+      }
     >
       <div>
+        <header>
+          <mark>Simulated</mark>
+          <small>{kindLabels[art.variant]}</small>
+        </header>
         {image}
-        <mark>Simulated</mark>
         <footer>
           <b>{art.label}</b>
-          <small>{kindLabels[art.variant]}</small>
+          {art.serial && <i>/{art.serial}</i>}
         </footer>
       </div>
+    </div>
+  );
+}
+export function ArtworkCoverage({ cards }: { cards: readonly Card[] }) {
+  const { base, variants } = useMemo(() => artworkCoverage(cards), [cards]);
+  const n = (x: number) => x.toLocaleString("en-US");
+  return (
+    <div className="artCoverage">
+      <div className="line">
+        <b>Artwork coverage</b>
+        <span>
+          {n(base.exact)} / {n(base.total)} base photos
+        </span>
+      </div>
+      <progress
+        aria-label="Base cards with photo artwork"
+        value={base.exact}
+        max={base.total || 1}
+      />
+      <p>
+        Of {n(variants.total)} variants, {n(variants.exact)} have their own
+        photo and {n(variants.simulated)} show the base photo in a simulated
+        frame. The other {n(base.svg + variants.svg)} cards use our original
+        design.
+      </p>
     </div>
   );
 }

@@ -8,6 +8,15 @@ export type ArtworkSample = {
   landscape: boolean;
 };
 export type VariantKind = "parallel" | "insert" | "autograph" | "relic";
+/** Frame style for a simulated variant. */
+export type Finish =
+  | "rainbow"
+  | "gold"
+  | "royal"
+  | "foilboard"
+  | "independence"
+  | "color"
+  | Exclude<VariantKind, "parallel">;
 export type Artwork =
   | { kind: "exact"; src: string; landscape: boolean; alt: string }
   | {
@@ -17,6 +26,9 @@ export type Artwork =
       alt: string;
       variant: VariantKind;
       label: string;
+      finish: Finish;
+      /** Print run shown on the frame, when known. */
+      serial: number | null;
       /** Number of the base card whose image is shown. */
       baseNumber: string;
     }
@@ -33,6 +45,9 @@ const normalize = (name: string) =>
     .trim()
     .toLowerCase();
 
+const isKind = (finish: Finish): finish is Exclude<VariantKind, "parallel"> =>
+  finish === "insert" || finish === "autograph" || finish === "relic";
+
 export function variantKind(name: string): VariantKind {
   const group = rateIndex.get(name)?.group;
   if (group === "Parallel") return "parallel";
@@ -40,6 +55,18 @@ export function variantKind(name: string): VariantKind {
   if (/\bauto(graph)?s?\b/i.test(name)) return "autograph";
   if (group === "Hit" || /relic|material|swatch/i.test(name)) return "relic";
   return /foil|holo|refractor/i.test(name) ? "parallel" : "insert";
+}
+
+export function variantFinish(name: string): Finish {
+  const kind = variantKind(name);
+  if (kind === "autograph" || kind === "relic") return kind;
+  // Names of known parallels decide the frame even before odds are published.
+  if (/independence day/i.test(name)) return "independence";
+  if (/foilboard/i.test(name)) return "foilboard";
+  if (/^royal blue\b/i.test(name)) return "royal";
+  if (/^gold( ?\/ ?\d+)?$/i.test(name)) return "gold";
+  if (kind !== "parallel") return kind;
+  return /rainbow|holo|foil|refractor/i.test(name) ? "rainbow" : "color";
 }
 
 export function createArtworkLookup(samples: readonly ArtworkSample[]) {
@@ -79,13 +106,21 @@ export function createArtworkLookup(samples: readonly ArtworkSample[]) {
       return { kind: "svg" };
     const base = findBase(card);
     if (!base) return { kind: "svg" };
+    const finish = variantFinish(card.parallel);
+    const printed = /^(.*?) ?\/ ?(\d+)$/.exec(card.parallel);
     return {
       kind: "simulated",
       src: artworkSrc(base.sample),
       landscape: base.sample.landscape,
       alt: `Simulated ${card.player} #${card.number} · ${card.parallel}, shown with base card #${base.number} artwork`,
-      variant: variantKind(card.parallel),
-      label: card.parallel,
+      // A named parallel finish is never an insert, whatever the rate table has.
+      variant: isKind(finish) ? finish : "parallel",
+      label: printed?.[1] ?? card.parallel,
+      finish,
+      // Topps numbers the flagship Gold parallel to the year.
+      serial:
+        card.serial ??
+        (printed ? Number(printed[2]) : finish === "gold" ? 2026 : null),
       baseNumber: base.number,
     };
   };
@@ -93,3 +128,20 @@ export function createArtworkLookup(samples: readonly ArtworkSample[]) {
 
 export const artworkSamples: readonly ArtworkSample[] = file.samples;
 export const resolveArtwork = createArtworkLookup(artworkSamples);
+
+/** Counts how each card in a checklist is drawn, using the live lookup rules. */
+export function artworkCoverage(
+  cards: readonly Card[],
+  resolve: (card: Card) => Artwork = resolveArtwork,
+) {
+  const count = () => ({ total: 0, exact: 0, simulated: 0, svg: 0 });
+  const base = count(),
+    variants = count();
+  for (const card of cards) {
+    if (card.parallel === unresolved) continue;
+    const group = card.parallel === "Base" ? base : variants;
+    group.total++;
+    group[resolve(card).kind]++;
+  }
+  return { base, variants };
+}

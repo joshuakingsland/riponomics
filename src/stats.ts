@@ -1,5 +1,12 @@
 import { opener } from "./engine";
-import { product, hobby, rateIndex, unresolved } from "./model";
+import {
+  product,
+  hobby,
+  rateIndex,
+  unresolved,
+  type Card,
+  type PackSource,
+} from "./model";
 import { type Prices, type Costs, total, settings } from "./pricing";
 export type Job = {
   sku?: string;
@@ -8,6 +15,80 @@ export type Job = {
   seed: number;
   n: 1000 | 10000;
 };
+/** Bonus-pack results across one or more openings. A hit is any non-base card. */
+export type BonusStats = {
+  openings: number;
+  /** Openings with at least one bonus-pack hit. */
+  withHit: number;
+  packs: number;
+  cards: number;
+  hits: number;
+  priced: number;
+  /** Known value of priced bonus cards, in cents. */
+  gross: number;
+  /** Hits by variant name. */
+  variants: Record<string, number>;
+};
+type Opened = { packs: Card[][]; sources: PackSource[]; prices: Prices };
+export const emptyBonus = (): BonusStats => ({
+  openings: 0,
+  withHit: 0,
+  packs: 0,
+  cards: 0,
+  hits: 0,
+  priced: 0,
+  gross: 0,
+  variants: {},
+});
+function addBonus(stats: BonusStats, { packs, sources, prices }: Opened) {
+  const before = stats.hits;
+  stats.openings++;
+  packs.forEach((pack, i) => {
+    if (sources[i].kind !== "bonus") return;
+    stats.packs++;
+    stats.cards += pack.length;
+    for (const card of pack) {
+      const quote = prices[card.id];
+      if (quote) {
+        stats.priced++;
+        stats.gross += quote.cents;
+      }
+      if (card.parallel === "Base") continue;
+      stats.hits++;
+      stats.variants[card.parallel] = (stats.variants[card.parallel] ?? 0) + 1;
+    }
+  });
+  if (stats.hits > before) stats.withHit++;
+}
+export function bonusStats(openings: readonly Opened[]) {
+  const stats = emptyBonus();
+  for (const opening of openings) addBonus(stats, opening);
+  return stats;
+}
+/** Variant counts, most frequent first. */
+export const bonusVariants = (stats: BonusStats) =>
+  Object.entries(stats.variants).sort(
+    ([a, x], [b, y]) => y - x || a.localeCompare(b),
+  );
+export const plural = (n: number, word: string) =>
+  n.toLocaleString("en-US") + " " + word + (n === 1 ? "" : "s");
+/** One-line summary, or an empty string when no bonus pack was opened. */
+export function bonusText(stats: BonusStats) {
+  if (!stats.packs) return "";
+  return (
+    [
+      plural(stats.packs, "bonus pack"),
+      plural(stats.cards, "card"),
+      plural(stats.hits, "hit"),
+    ].join(" · ") +
+    (stats.hits
+      ? ": " +
+        bonusVariants(stats)
+          .map(([name, n]) => n.toLocaleString("en-US") + " " + name)
+          .join(", ")
+      : "")
+  );
+}
 export function summarize(input: number[], cost: number, complete: boolean) {
   const values = [...input].sort((a, b) => a - b),
     n = values.length;
@@ -53,35 +134,53 @@ export function summarize(input: number[], cost: number, complete: boolean) {
         mean * n * 0.2,
   };
 }
-export type Summary = ReturnType<typeof summarize>;
-export function runBatch(job: Job, progress?: (n: number) => void) {
+export type Summary = ReturnType<typeof runBatch>;
+export function runBatch(
+  job: Job,
+  progress?: (n: number) => void,
+  model = product,
+) {
   const { seed, prices, costs, n } = job;
   if (n !== 1000 && n !== 10000) throw Error("Invalid batch size");
-  const open = opener(product, prices, settings.parse(costs), seed);
+  const open = opener(model, prices, settings.parse(costs), seed);
   const net = [];
+  const bonus = emptyBonus();
   for (let i = 1; i <= n; i++) {
-    net.push(open("box").result.net);
+    const { packs, sources, result } = open("box");
+    net.push(result.net);
+    addBonus(bonus, { packs, sources, prices });
     if (i % (n / 50) === 0) progress?.(i);
   }
-  return summarize(
-    net,
-    total(costs),
-    product.cards.every((c) => !!prices[c.id]),
-  );
+  return {
+    ...summarize(
+      net,
+      total(costs),
+      model.cards.every((c) => !!prices[c.id]),
+    ),
+    bonus,
+  };
 }
 
-export function hobbyBatch(job: Job, progress?: (n: number) => void) {
+export function hobbyBatch(
+  job: Job,
+  progress?: (n: number) => void,
+  model = hobby,
+) {
   const { seed, n } = job;
   if (n !== 1000 && n !== 10000) throw Error("Invalid trial count");
-  const open = opener(hobby, {}, settings.parse(job.costs), seed);
+  const open = opener(model, {}, settings.parse(job.costs), seed);
   const counts: Record<string, number> = {};
+  const bonus = emptyBonus();
   for (const key of [...rateIndex.keys(), unresolved]) counts[key] = 0;
   for (let i = 1; i <= n; i++) {
     const seen = new Set<string>();
-    for (const pack of open("box").packs)
+    const { packs, sources } = open("box");
+    addBonus(bonus, { packs, sources, prices: {} });
+    for (const pack of packs)
       for (const c of pack) if (c.parallel !== "Base") seen.add(c.parallel);
     for (const name of seen) counts[name] = (counts[name] ?? 0) + 1;
     if (i % (n / 50) === 0) progress?.(i);
   }
-  return counts;
+  return { counts, bonus };
 }
+export type HobbySummary = ReturnType<typeof hobbyBatch>;
