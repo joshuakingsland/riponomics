@@ -1311,7 +1311,908 @@
         "subset": "Autograph",
         "parallel": "Autograph",
         "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-103",
+        "number": "103",
+        "player": "Malachi Lawrence",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-63",
+        "number": "63",
+        "player": "Puka Nacua",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-128",
+        "number": "128",
+        "player": "Omar Cooper Jr.",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-88",
+        "number": "88",
+        "player": "Christian McCaffrey",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-6",
+        "number": "6",
+        "player": "Drake London",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-188",
+        "number": "188",
+        "player": "Jake Golday",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-40",
+        "number": "40",
+        "player": "CJ Stroud",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-195",
+        "number": "195",
+        "player": "Caleb Downs",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-156",
+        "number": "156",
+        "player": "Sam Roush",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-140",
+        "number": "140",
+        "player": "Zavion Thomas",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-141",
+        "number": "141",
+        "player": "De'Zhaun Stribling",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-5",
+        "number": "5",
+        "player": "Kyle Pitts",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-170",
+        "number": "170",
+        "player": "Caleb Lomu",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-16",
+        "number": "16",
+        "player": "Rome Odunze",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-13",
+        "number": "13",
+        "player": "Bryce Young",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-190",
+        "number": "190",
+        "player": "Brandon Cisse",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-24",
+        "number": "24",
+        "player": "Myles Garrett",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-34",
+        "number": "34",
+        "player": "RJ Harvey",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-49",
+        "number": "49",
+        "player": "Cam Little",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-35",
+        "number": "35",
+        "player": "Courtland Sutton",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-87",
+        "number": "87",
+        "player": "Brock Purdy",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-55",
+        "number": "55",
+        "player": "Travis Kelce",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-111",
+        "number": "111",
+        "player": "Emmanuel McNeil-Warren",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-121",
+        "number": "121",
+        "player": "Jordyn Tyson",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-158",
+        "number": "158",
+        "player": "Kenyon Sadiq",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-142",
+        "number": "142",
+        "player": "Caleb Douglas",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-176",
+        "number": "176",
+        "player": "T.J. Parker",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-199",
+        "number": "199",
+        "player": "Caleb Banks",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-191",
+        "number": "191",
+        "player": "Jermod McCoy",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-185",
+        "number": "185",
+        "player": "Anthony Hill Jr.",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-8",
+        "number": "8",
+        "player": "Lamar Jackson",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-19",
+        "number": "19",
+        "player": "Chase Brown",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-7",
+        "number": "7",
+        "player": "Bijan Robinson",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-23",
+        "number": "23",
+        "player": "Isaiah Bond",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-26",
+        "number": "26",
+        "player": "Dak Prescott",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-48",
+        "number": "48",
+        "player": "Travis Hunter",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-37",
+        "number": "37",
+        "player": "Jordan Love",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-53",
+        "number": "53",
+        "player": "J.J. McCarthy",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-84",
+        "number": "84",
+        "player": "Aaron Rodgers",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-134",
+        "number": "134",
+        "player": "Ted Hurst",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-125",
+        "number": "125",
+        "player": "Elijah Sarratt",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-129",
+        "number": "129",
+        "player": "Malachi Fields",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-112",
+        "number": "112",
+        "player": "Cole Payton",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-152",
+        "number": "152",
+        "player": "Chris Johnson",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-151",
+        "number": "151",
+        "player": "LT Overton",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-186",
+        "number": "186",
+        "player": "Jacob Rodriguez",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-171",
+        "number": "171",
+        "player": "Max Iheanachor",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-1",
+        "number": "1",
+        "player": "Trey McBride",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-12",
+        "number": "12",
+        "player": "James Cook",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-194",
+        "number": "194",
+        "player": "Colton Hood",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-193",
+        "number": "193",
+        "player": "Avieon Terrell",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-98",
+        "number": "98",
+        "player": "Kenneth Walker III",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-119",
+        "number": "119",
+        "player": "Makai Lemon",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-123",
+        "number": "123",
+        "player": "Skyler Bell",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-174",
+        "number": "174",
+        "player": "Rueben Bain Jr.",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-178",
+        "number": "178",
+        "player": "Keldric Faulk",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-29",
+        "number": "29",
+        "player": "Michael Pittman Jr.",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-31",
+        "number": "31",
+        "player": "Jared Goff",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-32",
+        "number": "32",
+        "player": "Amon-Ra St. Brown",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-36",
+        "number": "36",
+        "player": "Pat Surtain II",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-42",
+        "number": "42",
+        "player": "Will Anderson Jr.",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-58",
+        "number": "58",
+        "player": "Maxx Crosby",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-41",
+        "number": "41",
+        "player": "Malik Willis",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-56",
+        "number": "56",
+        "player": "Xavier Worthy",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-43",
+        "number": "43",
+        "player": "Nico Collins",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-50",
+        "number": "50",
+        "player": "Brian Thomas Jr.",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-44",
+        "number": "44",
+        "player": "Tyler Warren",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-60",
+        "number": "60",
+        "player": "Justin Herbert",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-61",
+        "number": "61",
+        "player": "Keenan Allen",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-59",
+        "number": "59",
+        "player": "Brock Bowers",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-64",
+        "number": "64",
+        "player": "Matthew Stafford",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-69",
+        "number": "69",
+        "player": "Justin Jefferson",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-66",
+        "number": "66",
+        "player": "Tua Tagovailoa",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-62",
+        "number": "62",
+        "player": "Ladd McConkey",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-71",
+        "number": "71",
+        "player": "Christian Gonzalez",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-67",
+        "number": "67",
+        "player": "De'Von Achane",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-75",
+        "number": "75",
+        "player": "Chris Olave",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-83",
+        "number": "83",
+        "player": "Saquon Barkley",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-79",
+        "number": "79",
+        "player": "Garrett Wilson",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-91",
+        "number": "91",
+        "player": "Sam Darnold",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-80",
+        "number": "80",
+        "player": "Breece Hall",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-89",
+        "number": "89",
+        "player": "George Kittle",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-90",
+        "number": "90",
+        "player": "Cooper Kupp",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-97",
+        "number": "97",
+        "player": "Tony Pollard",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-104",
+        "number": "104",
+        "player": "Garrett Nussmeier",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-107",
+        "number": "107",
+        "player": "Cade Klubnik",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-85",
+        "number": "85",
+        "player": "DK Metcalf",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-113",
+        "number": "113",
+        "player": "Taylen Green",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-110",
+        "number": "110",
+        "player": "Anthony Smith",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-114",
+        "number": "114",
+        "player": "Adam Randall",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-109",
+        "number": "109",
+        "player": "Behren Morton",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-108",
+        "number": "108",
+        "player": "Athan Kaliakmanis",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-115",
+        "number": "115",
+        "player": "Kaytron Allen",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-131",
+        "number": "131",
+        "player": "KC Concepcion",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-120",
+        "number": "120",
+        "player": "Chris Brazzell II",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-147",
+        "number": "147",
+        "player": "Nick Singleton",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-136",
+        "number": "136",
+        "player": "Brenen Thompson",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-154",
+        "number": "154",
+        "player": "Seth McGowan",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-150",
+        "number": "150",
+        "player": "Romello Height",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-132",
+        "number": "132",
+        "player": "Dallen Bentley",
+        "team": "2026 Bowman Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
       }
-    ]
+    ],
+    "uniquePools": true
   }
 }

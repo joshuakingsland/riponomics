@@ -29,16 +29,34 @@ export function engine(m: Model) {
       Object.entries(weights),
     ]),
   );
-  function draw(slot: string, rng: () => number, base?: Card[]) {
+  function draw(
+    slot: string,
+    rng: () => number,
+    base?: Card[],
+    remaining?: Record<string, Card[]>,
+  ) {
     let left = rng();
     const options = slots[slot];
     const [variant] =
       options.find(([, w]) => (left -= w) < 0) ?? options[options.length - 1];
     if (base && variant === "Base") {
+      if (base.length === 0) base.push(...pools.Base);
       const index = Math.floor(rng() * base.length);
       const card = base[index];
       base[index] = base[base.length - 1];
       base.pop();
+      return card;
+    }
+    if (remaining) {
+      let deck = remaining[variant];
+      if (!deck || deck.length === 0) {
+        deck = pools[variant].slice();
+        remaining[variant] = deck;
+      }
+      const index = Math.floor(rng() * deck.length);
+      const card = deck[index];
+      deck[index] = deck[deck.length - 1];
+      deck.pop();
       return card;
     }
     const group = pools[variant];
@@ -69,8 +87,11 @@ export function engine(m: Model) {
     }
     const packs = unit === "pack" ? [plan[Math.floor(rng() * m.packs)]] : plan;
     const base = m.uniqueBase ? pools.Base.slice() : undefined;
+    const remaining: Record<string, Card[]> | undefined = m.uniquePools
+      ? Object.create(null)
+      : undefined;
     return packs.map((pack) =>
-      applyRules(pack, rng).map((slot) => draw(slot, rng, base)),
+      applyRules(pack, rng).map((slot) => draw(slot, rng, base, remaining)),
     );
   }
   /** Where each pack returned by open(unit) came from, in the same order. */

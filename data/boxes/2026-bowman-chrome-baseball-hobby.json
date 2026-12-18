@@ -1366,7 +1366,188 @@
         "subset": "Autograph",
         "parallel": "Autograph",
         "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-30",
+        "number": "30",
+        "player": "Ketel Marte",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-21",
+        "number": "21",
+        "player": "James Wood",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-19",
+        "number": "19",
+        "player": "Jackson Chourio",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-26",
+        "number": "26",
+        "player": "Ezequiel Tovar",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-16",
+        "number": "16",
+        "player": "Bo Bichette",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-17",
+        "number": "17",
+        "player": "Francisco Lindor",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-31",
+        "number": "31",
+        "player": "Alex Freeland",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-22",
+        "number": "22",
+        "player": "Geraldo Perdomo",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-36",
+        "number": "36",
+        "player": "MacKenzie Gore",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-32",
+        "number": "32",
+        "player": "JR Ritchie",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-34",
+        "number": "34",
+        "player": "Vladimir Guerrero Jr.",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-35",
+        "number": "35",
+        "player": "Julio Rodriguez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-33",
+        "number": "33",
+        "player": "Connelly Early",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-37",
+        "number": "37",
+        "player": "Owen Caissie",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-39",
+        "number": "39",
+        "player": "Freddie Freeman",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-40",
+        "number": "40",
+        "player": "Jose Fernandez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-44",
+        "number": "44",
+        "player": "Christian Moore",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-42",
+        "number": "42",
+        "player": "Jeferson Quero",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-41",
+        "number": "41",
+        "player": "Framber Valdez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-46",
+        "number": "46",
+        "player": "Kyle Tucker",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
       }
-    ]
+    ],
+    "uniquePools": true
   }
 }

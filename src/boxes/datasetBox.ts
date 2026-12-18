@@ -107,6 +107,7 @@ export function datasetBox(
       guarantee: m.guarantee,
       rules: m.rules,
       uniqueBase: m.uniqueBase,
+      uniquePools: m.uniquePools,
       plainBonus: m.bonus,
     },
     odds: {

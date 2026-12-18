@@ -59,6 +59,7 @@ const modelSchema = z.strictObject({
   version: str,
   source: str,
   uniqueBase: z.boolean().optional(),
+  uniquePools: z.boolean().optional(),
   packs,
   regular: slotNames,
   bonus: plainBonus,
@@ -322,6 +323,7 @@ const boxSchema = z.strictObject({
     guarantee: guarantee.optional(),
     rules: rules.optional(),
     uniqueBase: z.boolean().optional(),
+    uniquePools: z.boolean().optional(),
     plainBonus: plainBonus.optional(),
   }),
   odds: z.strictObject({
@@ -406,6 +408,7 @@ function build(d: z.output<typeof boxSchema>) {
     version: d.version,
     source,
     ...(p.uniqueBase === undefined ? {} : { uniqueBase: p.uniqueBase }),
+    ...(p.uniquePools === undefined ? {} : { uniquePools: p.uniquePools }),
     packs: d.packsPerBox,
     regular: p.slots,
     bonus: p.plainBonus ?? [],
