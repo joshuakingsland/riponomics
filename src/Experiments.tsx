@@ -1,0 +1,517 @@
+import { useEffect, useRef, useState } from "react";
+import { ChartColumn, Crosshair, Share2 } from "lucide-react";
+import { product, hobby, knownCards, rateIndex, type Model } from "./model";
+import { type Costs, type Prices, total, cents } from "./pricing";
+import { type Summary, type Job } from "./stats";
+import { Select, Money, usd, pct, seed } from "./Common";
+import { describe, snapshot } from "./Results";
+import { makeWorker } from "./makeWorker";
+import { engine, chase } from "./engine";
+
+type Inputs = {
+  model: Model;
+  costs: Costs | null;
+  prices: Prices;
+  share: (text: string) => void;
+};
+export function Batch({ costs, prices, share, model }: Inputs) {
+  const worker = useRef<Worker | null>(null);
+  const [done, setDone] = useState(0);
+  const [warning, warn] = useState("");
+  const [job, setJob] = useState<Job | null>(null);
+  const [result, setResult] = useState<Summary | null>(null);
+  const [counts, setCounts] = useState<Record<string, number> | null>(null);
+  const running = !!job && !result && !counts;
+  useEffect(() => () => worker.current?.terminate(), []);
+  function cancel() {
+    worker.current?.terminate();
+    worker.current = null;
+    setJob(null);
+    setCounts(null);
+    setResult(null);
+    setDone(0);
+  }
+  function run(n: Job["n"]) {
+    if (!costs || worker.current) return;
+    const task = { costs, prices, n, seed: seed(), sku: model.sku };
+    warn("");
+    setJob(task);
+    setCounts(null);
+    setResult(null);
+    setDone(0);
+    const w = makeWorker();
+    worker.current = w;
+    w.onmessage = (e) => {
+      if (worker.current !== w) return;
+      if (e.data.summary || e.data.counts) {
+        if (e.data.counts) setCounts(e.data.counts);
+        else setResult(e.data.summary);
+        w.terminate();
+        worker.current = null;
+      } else setDone(e.data.done);
+    };
+    w.onerror = () => {
+      cancel();
+      warn("Simulation stopped. Please try again.");
+    };
+    w.postMessage(task);
+  }
+  const r = result,
+    cost = job ? total(job.costs) : 0;
+  const metrics = r
+    ? [
+        ["Median", usd(r.median)],
+        ["Mean", usd(r.mean)],
+        ["10th percentile", usd(r.p10)],
+        ["90th percentile", usd(r.p90)],
+        ["Break-even", r.rate ? pct(r.rate.p) : "Unavailable"],
+      ]
+    : [];
+  const uncertainty = r
+    ? "Mean ± " +
+      usd(Math.ceil(1.96 * r.se)) +
+      " (approx. 95% CI)" +
+      (r.rate
+        ? " · Break-even 95% interval " +
+          pct(r.rate.lo) +
+          " – " +
+          pct(r.rate.hi)
+        : "")
+    : "";
+  return (
+    <section className="panel experiment">
+      <h2>
+        <ChartColumn />
+        Box simulations
+      </h2>
+      <p>
+        {model === hobby
+          ? "Estimate how many boxes contain each parallel, insert or hit. No resale or break-even projections. Your session stays unchanged."
+          : "Test net proceeds across independent boxes without changing your session."}
+      </p>
+      {running ? (
+        <>
+          <progress aria-label="Boxes simulated" max={job.n} value={done} />
+          <div className="line">
+            <span>
+              {done} / {job.n} boxes
+            </span>
+            <button className="outline" onClick={cancel}>
+              Cancel
+            </button>
+          </div>
+        </>
+      ) : (
+        <div className="actions">
+          {([1000, 10000] as const).map((n) => (
+            <button
+              key={n}
+              disabled={!costs}
+              onClick={() => run(n)}
+              className="primary"
+            >
+              Simulate {n.toLocaleString("en-US")} boxes
+            </button>
+          ))}
+        </div>
+      )}
+      {warning && <p role="alert">{warning}</p>}
+      {job && counts && JSON.stringify(costs) !== JSON.stringify(job.costs) && (
+        <p className="warning">
+          Purchase inputs changed. The summary retains the cost used for this
+          run.
+        </p>
+      )}
+      {job && counts && (
+        <HobbyResults job={job} counts={counts} share={share} />
+      )}
+      {job && r && (
+        <>
+          <div className="line">
+            <h3>
+              {r.n.toLocaleString("en-US")} boxes · {usd(cost)} each
+            </h3>
+            <button
+              className="link"
+              onClick={() =>
+                share(
+                  describe("Box simulation", job.costs, snapshot(job.prices)) +
+                    "\n" +
+                    r.n +
+                    " trials • seed " +
+                    job.seed +
+                    " • cost " +
+                    usd(cost) +
+                    "\n" +
+                    (r.rate ? "Net proceeds" : "Partial net only") +
+                    " • " +
+                    metrics.map(([k, v]) => k + " " + v).join(" • ") +
+                    "\n" +
+                    uncertainty,
+                )
+              }
+            >
+              <Share2 /> Share
+            </button>
+          </div>
+          {(prices !== job.prices ||
+            JSON.stringify(costs) !== JSON.stringify(job.costs)) && (
+            <p className="warning">
+              Inputs changed. Run again for updated results.
+            </p>
+          )}
+          {!r.rate && (
+            <p className="warning">
+              Partial net only. Unpriced cards are kept. Break-even and full
+              profit estimates are unavailable.
+            </p>
+          )}
+          <div className="metrics">
+            {metrics.map(([k, v]) => (
+              <div key={k}>
+                <small>{k}</small>
+                <strong>{v}</strong>
+              </div>
+            ))}
+          </div>
+          <h3>Net proceeds per box</h3>
+          <div
+            className="chart"
+            role="img"
+            aria-label={
+              "Histogram of net proceeds. Red marker at cost " + usd(cost)
+            }
+          >
+            {r.bins.map((value, i) => (
+              <span
+                key={i}
+                title={value + " boxes"}
+                style={{ height: (100 * value) / Math.max(...r.bins) + "%" }}
+              />
+            ))}
+            <i
+              style={{ left: ((cost - r.min) * 100) / (r.max - r.min) + "%" }}
+            />
+          </div>
+          <div className="line axis">
+            <span>{usd(r.min)}</span>
+            <b>Cost {usd(cost)}</b>
+            <span>{usd(r.max)}</span>
+          </div>
+          <p>
+            Seed {job.seed} · {uncertainty}
+          </p>
+          <p>
+            {r.skew ? "Rare hits dominate the mean. " : ""}
+            {r.sparse
+              ? "Too few outcomes on one side of break-even to estimate that tail reliably. "
+              : ""}
+            A missing outcome in a sample can still happen.
+          </p>
+        </>
+      )}
+    </section>
+  );
+}
+function HobbyResults({
+  job,
+  counts,
+  share,
+}: {
+  job: Job;
+  counts: Record<string, number>;
+  share: Inputs["share"];
+}) {
+  const rows = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+  const n = job.n;
+  const error = pct(0.98 / Math.sqrt(n));
+  return (
+    <section className="pullRates">
+      <div className="line">
+        <h3>
+          {n.toLocaleString("en-US")} boxes · {usd(total(job.costs))} each
+        </h3>
+        <button
+          className="link"
+          onClick={() =>
+            share(
+              describe(
+                "Box simulation",
+                job.costs,
+                snapshot(job.prices),
+                hobby,
+              ) +
+                "\n" +
+                n +
+                " boxes • seed " +
+                job.seed +
+                " • Share of boxes with ≥1 pull (approx. 95% sampling margin up to " +
+                error +
+                " points, rare pulls uncertain)\n" +
+                rows.map(([name, k]) => name + " " + pct(k / n)).join(" • "),
+            )
+          }
+        >
+          <Share2 /> Share
+        </button>
+      </div>
+      <p>
+        Boxes with at least one pull · Seed {job.seed}. Approximate 95% sampling
+        margin up to ±{error} of trials per row. Fewer than 20 observations are
+        marked as rare. Zero observations do not establish impossibility.
+      </p>
+      {rows.map(([name, k]) => (
+        <div className="rate" key={name}>
+          <div className="line">
+            <b>{name}</b>
+            <span>
+              {k < 20 ? "Rare · " : ""}
+              {k} · {pct(k / n)}
+            </span>
+          </div>
+          <div>
+            <i style={{ width: pct(k / n) }} />
+          </div>
+        </div>
+      ))}
+    </section>
+  );
+}
+const engines = new Map([product, hobby].map((m) => [m, engine(m)]));
+type Kind = "Exact card" | "Player" | "Parallel";
+export function Chase({ prices, costs, share, model }: Inputs) {
+  const real = model === hobby,
+    cards = real ? knownCards : model.cards;
+  const [kind, setKind] = useState<Kind>(real ? "Player" : "Exact card");
+  const [target, choose] = useState(real ? "Shohei Ohtani" : cards[2].id);
+  const [qty, count] = useState("10");
+  const [manual, price] = useState<string | null>(null);
+  const [filter, search] = useState("");
+  const players = [
+    ...new Set(
+      cards
+        .filter((c) => c.subset !== "Team Card")
+        .flatMap((c) => c.player.split(" / ")),
+    ),
+  ];
+  if (real) players.sort();
+  const choices = {
+    Player: players,
+    "Exact card": cards.map((c) => c.id),
+    Parallel: [...new Set(cards.map((c) => c.parallel))],
+  };
+  const matches = cards.filter((c) =>
+    kind === "Player"
+      ? c.subset !== "Team Card" && c.player.split(" / ").includes(target)
+      : kind === "Parallel"
+        ? c.parallel === target
+        : c.id === target,
+  );
+  const keys = new Set(matches.map((c) => c.id));
+  const p = engines.get(model)!.chance((c) => keys.has(c.id));
+  const byId = new Map(cards.map((c) => [c.id, c]));
+  const name = (id: string) => {
+    const c = byId.get(id);
+    return c ? "#" + c.number + " " + c.player + " · " + c.parallel : id;
+  };
+  const normalize = (s: string) =>
+    s
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+  const options = choices[kind].filter((id) =>
+    normalize(name(id)).includes(normalize(filter.trim())),
+  );
+  const rate =
+    kind === "Player" ? undefined : rateIndex.get(matches[0]?.parallel);
+  const n = +qty;
+  const valid = /^\d+$/.test(qty) && n > 0 && n <= 10000;
+  const amount = chase(p, valid ? n : 1, costs ? total(costs) : 0);
+  const probability = (x: number) =>
+    x > 0 && x < 0.00005
+      ? (100 * x).toPrecision(3) + "%"
+      : x > 0.99995 && x < 1
+        ? ">99.99%"
+        : pct(x);
+  const quotes = matches
+    .map((c) => prices[c.id]?.cents)
+    .filter((v) => v !== undefined);
+  const value =
+    manual ?? (quotes.length ? (Math.min(...quotes) / 100).toFixed(2) : "");
+  let single: number | null = null;
+  try {
+    single = cents(value);
+  } catch {}
+  const expected =
+    costs && (!real || total(costs) > 0) ? amount.expected : null;
+  const rule =
+    "At least one " +
+    name(target) +
+    (real
+      ? " among modeled regular packs ("
+      : " in any regular or bonus slot (") +
+    matches.length +
+    " eligible " +
+    (matches.length === 1 ? "variant" : "variants") +
+    ").";
+  return (
+    <section className="panel experiment">
+      <h2>
+        <Crosshair />
+        Choose your chase
+      </h2>
+      <div className="pair">
+        <Select
+          label="Chase by"
+          value={kind}
+          change={(s) => {
+            setKind(s as Kind);
+            search("");
+            choose(choices[s as Kind][0]);
+            price(null);
+          }}
+        >
+          {Object.keys(choices).map((k) => (
+            <option key={k} value={k}>
+              {real && k === "Parallel" ? "Parallel or insert" : k}
+            </option>
+          ))}
+        </Select>
+        {real && (
+          <label>
+            Find {kind.toLowerCase()}
+            <span className="field">
+              <input
+                type="search"
+                placeholder="Name or number"
+                value={filter}
+                onChange={(e) => {
+                  const text = e.target.value;
+                  search(text);
+                  const id = choices[kind].find((id) =>
+                    normalize(name(id)).includes(normalize(text.trim())),
+                  );
+                  if (id) {
+                    choose(id);
+                    price(null);
+                  }
+                }}
+              />
+            </span>
+          </label>
+        )}
+      </div>
+      <div className="pair">
+        <Select
+          label="Target"
+          value={target}
+          change={(s) => {
+            choose(s);
+            price(null);
+          }}
+        >
+          {(options.length ? options : [target]).map((k) => (
+            <option key={k} value={k}>
+              {name(k)}
+            </option>
+          ))}
+        </Select>
+      </div>
+      {!options.length && (
+        <p role="alert">No matches. Showing the previous target.</p>
+      )}
+      <p>
+        {rule}{" "}
+        {rate &&
+          "Published Hobby rate for the whole " +
+            rate.name +
+            " group is 1:" +
+            rate.denominator.toLocaleString("en-US") +
+            " per pack."}
+      </p>
+      <div className="pair">
+        <label>
+          Boxes
+          <span className="field">
+            <input
+              inputMode="numeric"
+              value={qty}
+              onChange={(e) => count(e.target.value)}
+            />
+          </span>
+        </label>
+        <Money label="Single price (USD)" value={value} change={price} />
+      </div>
+      {!valid && <p role="alert">Enter 1 to 10,000 whole boxes.</p>}
+      {single === null && value !== "" && (
+        <p role="alert">Enter a valid single price.</p>
+      )}
+      <p>
+        {real
+          ? "Enter the all-in single price to compare. Any default uses your lowest matching imported price."
+          : "Single defaults to the lowest known raw price among matches. Edit to include purchase costs."}
+      </p>
+      <div className="metrics">
+        <div>
+          <small>One box</small>
+          <strong>{probability(p)}</strong>
+        </div>
+        <div>
+          <small>{valid ? qty : "—"} boxes</small>
+          <strong>{valid ? probability(amount.probability) : "—"}</strong>
+        </div>
+        <div>
+          <small>Expected spend to hit</small>
+          <strong>{expected !== null ? usd(expected) : "—"}</strong>
+        </div>
+      </div>
+      {real && costs && total(costs) === 0 && (
+        <p>Enter a box price for the spending comparison.</p>
+      )}
+      {costs && valid && (!real || total(costs) > 0) && (
+        <p>
+          {qty} boxes cost {usd(n * total(costs))}.{" "}
+          {real
+            ? "Estimated odds assume independent boxes, equal weights within each checklist and the modeled slots only. Silver Packs and uncovered variants are excluded."
+            : "Exact model odds assume independent boxes."}{" "}
+          Expected spend is an average, never a guarantee.
+        </p>
+      )}
+      {expected !== null && (!real || expected > 0) && single !== null && (
+        <h3>
+          {expected === single
+            ? "Same cost on average"
+            : (expected > single ? "Buying the single" : "Chasing") +
+              " costs " +
+              usd(Math.abs(expected - single)) +
+              " less on average."}
+        </h3>
+      )}
+      <button
+        className="outline"
+        disabled={!valid || expected === null || single === null}
+        onClick={() =>
+          share(
+            describe("Box chase", costs!, snapshot(prices), model) +
+              "\n" +
+              rule +
+              " One box " +
+              probability(p) +
+              ", " +
+              qty +
+              " independent boxes " +
+              probability(amount.probability) +
+              ". Expected spend " +
+              usd(expected!) +
+              " (no guarantee). Single " +
+              usd(single!) +
+              ".",
+          )
+        }
+      >
+        <Share2 />
+        Share chase
+      </button>
+    </section>
+  );
+}

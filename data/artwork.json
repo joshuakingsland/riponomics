@@ -1,0 +1,119 @@
+{
+  "credit": "Topps",
+  "sku": "FGC006544-DB",
+  "reviewed": "2026-12-18",
+  "status": "Reference samples for private review only. No commercial display or redistribution rights confirmed.",
+  "terms": "https://www.topps.com/pages/terms-of-use",
+  "licensing": "https://www.topps.com/support/topps-partners",
+  "contact": "partnerships@collectfanatics.com",
+  "exclusions": [
+    "The Max Fried sample is labeled #130 in the article, conflicting with the checklist. No match assigned.",
+    "The Guerrero Jr. file name mentions Gold but its pictured finish is ambiguous. No match assigned."
+  ],
+  "samples": [
+    {
+      "id": "S126-Base-1",
+      "player": "Aaron Judge",
+      "source": "https://ripped.topps.com/2026-mlb-opening-day-topps-cards/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1003_FR-3-1-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-189",
+      "player": "Roman Anthony",
+      "source": "https://www.topps.com/products/2026-topps-baseball-series-1-hobby-box",
+      "asset": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/dd10a4eda0d53af3d88db7d0b642c0d5931f64c0_26TBB1_1601_FR_bd43b3dd-5bae-45d9-81a1-4c92acbc0c80.jpg?v=1770883556",
+      "ext": "jpg",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-219",
+      "player": "Rafael Devers",
+      "source": "https://ripped.topps.com/2026-mlb-opening-day-topps-cards/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/03/26TBB1_1012_FR.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-69",
+      "player": "Logan Webb",
+      "source": "https://ripped.topps.com/2026-mlb-opening-day-topps-cards/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/03/26TBB1_1186_FR-2.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-14",
+      "player": "Paul Skenes",
+      "source": "https://ripped.topps.com/ken-griffey-jr-series-1-topps-profiles/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_5314_FR-1-800x1100.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-23",
+      "player": "Roman Anthony",
+      "source": "https://ripped.topps.com/ken-griffey-jr-series-1-topps-profiles/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/03/26TBB1_5323_FR-1-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-9",
+      "player": "José Ramírez",
+      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-checklist/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/01/26TBB1_5009_FR-1024x731.webp",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-20",
+      "player": "Jackson Chourio",
+      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-checklist/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_5150_FR-1024x731.webp",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-All-Aces-AA-9",
+      "player": "Zack Wheeler",
+      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-checklist/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_5059_FR-1-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-16",
+      "player": "Rafael Devers",
+      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-checklist/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_5116_FR-1-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-314",
+      "player": "Corbin Carroll",
+      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-checklist/",
+      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_3550_FR28-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CH",
+      "player": "Cade Horton",
+      "source": "https://www.topps.com/products/2026-topps-baseball-series-1-hobby-box",
+      "asset": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/3b200185f8929cd403257932c7f5ff9bdb7d032c_26TBB1_3140_FR_2bfbb0f6-844e-4296-82bc-e20780fb67ad.jpg?v=1770883556",
+      "ext": "jpg",
+      "landscape": false
+    },
+    {
+      "id": "box",
+      "player": "2026 Topps Series 1 Baseball",
+      "source": "https://www.topps.com/products/2026-topps-baseball-series-1-hobby-box",
+      "asset": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/26653691c86e0be02edb70aca648ed59eaac1348_12BPC_26TBB1_FGC6544H_BOX.png?v=1770883556",
+      "ext": "png",
+      "landscape": false
+    }
+  ]
+}

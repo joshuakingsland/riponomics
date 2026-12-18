@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dfdfd4"/><stop offset=".55" stop-color="#fff5d9"/><stop offset="1" stop-color="#e5dac0"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#fff9e7"/><stop offset="1" stop-color="#fff8de" stop-opacity="0"/></radialGradient>
+ <pattern id="screen" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="1" cy="1" r=".7" fill="#494838" opacity=".24"/></pattern>
+ <pattern id="shade" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0" stroke="#465261" stroke-width=".7"/></pattern>
+ <pattern id="seats" width="13" height="6" patternUnits="userSpaceOnUse"><path d="M0 1h3m2 0h2m1 0h4M2 4h2m2 0h4m1 0h2" stroke="#faf4dd" stroke-width="1.6"/></pattern>
+ <pattern id="lamps" width="7" height="7" patternUnits="userSpaceOnUse"><rect fill="#283d4d" width="7" height="7"/><circle cx="3.5" cy="3.5" r="2.4" fill="#fff7da"/></pattern>
+ <g id="mast" stroke="#273e4b" fill="none"><path d="M-6 0L-17 167H17L6 0M-4 2L-13 167M4 2L13 167" stroke-width="2"/><path d="M-6 1L8 21L-9 41L10 61L-11 81L13 101L-14 121L15 141L-16 161M6 1L-8 21L9 41L-10 61L11 81L-13 101L14 121L-15 141L16 161M-8 21H8M-10 61H10M-13 101H13" stroke-width="1.6"/><g transform="translate(-28 -29) skewY(7)"><rect x="-2" y="-2" width="60" height="32" stroke-width="2"/><rect width="56" height="28" fill="url(#lamps)"/><path d="M-5 25V34H63V25M-3 33V25H61V34"/></g></g>
+ <g id="flag"><path d="M0 0v51" stroke="#273e4b" stroke-width="1.6"/><path d="M1 2q8-3 14 0t16 1l-8 6 6 5Q17 15 13 12T1 12" fill="#b53e2d"/></g>
+ <g id="grandstand" fill="#415363">
+  <path d="M0 255L224 326L380 345V410L0 391Z" />
+  <path d="M0 262L224 330L380 348V373L200 357L0 317ZM0 346L200 375L380 382V404L0 382Z" fill="url(#seats)"/>
+  <path d="M0 267L190 325L224 330M0 320L216 362L385 376M0 346L216 376L380 382M0 380L380 402" stroke="#f7ecd3" stroke-width="3" fill="none"/>
+  <path d="M0 338L190 372L380 380M0 389L380 405" stroke="#f7ecd3" stroke-width="1.5" fill="none"/>
+  <path d="M8 256v68m48-51v59m46-44v53m37-43v51m36-39v46m28-39v44m-194-5v24m45-21v26m47-20v22m44-14v17m42-12v14" stroke-width="4" stroke="#35485a"/>
+  <path d="M0 228L216 313V324L0 260Z"/><path d="M0 234L216 317M0 252L216 322" stroke="#f7ecd3" stroke-width="2"/>
+  <path d="M0 245L212 319" stroke="#f7ecd3" stroke-width="7" stroke-dasharray="2 5"/>
+  <use href="#flag" transform="translate(30 195)"/><use href="#flag" transform="translate(87 223) scale(.82)"/><use href="#flag" transform="translate(137 250) scale(.65)"/><use href="#flag" transform="translate(181 273) scale(.54)"/>
+ </g>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<rect width="760" height="500" fill="url(#sky)"/>
+<ellipse cx="380" cy="227" rx="384" ry="316" fill="url(#light)"/>
+<path fill="#fff8e5" opacity=".75" d="M0 158l69-4 25-8 90-4-56-6 88-2-65-7-13-8-36-3-20-14-18 2-19-8-12 4L0 91ZM760 130l-55 1-20 10-45 5-8 6-90 6 115 7-31 6 134 9ZM0 203l218-13-92 12 124-4-78 7L0 210ZM564 222l85-12-21 7 132-9v20Z"/>
+<rect width="760" height="500" fill="url(#screen)" opacity=".52"/>
+<g opacity=".21" fill="#485563"><path d="M0 230H29V196h15v43h55v-20h23v47h28v-22h15v-4h12v33h12v-63h8v-7h8v7h5v59h21v-20h20v45h206v-34h25v16h19v-40h13v-9h5v-18h2v18h5v9h8v36h22v-64h12v-7h3v7h8v47h13v-19h22v28h17v-44h19v49h21v-38h38v47h52v114H0Z"/></g>
+<g opacity=".47"><use href="#mast" transform="translate(103 141) scale(1.05)"/><use href="#mast" transform="translate(655 131) scale(-1.08 1.08)"/><use href="#mast" transform="translate(218 229) scale(.52)"/><use href="#mast" transform="translate(542 229) scale(-.52 .52)"/></g>
+<g opacity=".62"><use href="#grandstand"/><use href="#grandstand" transform="translate(760 0) scale(-1 1)"/></g>
+<path d="M0 390Q380 423 760 390V500H0Z" fill="#adb09a"/>
+<path d="M0 390Q380 423 760 390V500H0Z" fill="url(#shade)" opacity=".26"/>
+<path d="M0 405Q380 435 760 405M0 415Q380 436 760 415M380 528L0 426M380 528L760 426" fill="none" stroke="#fcf2d9" stroke-width="2"/>
+<path d="M50 500L260 441Q380 433 500 441L710 500" fill="#c9ac87"/>
+<path d="M107 500L270 450Q380 442 490 450L653 500" fill="#b2b29a"/>
+<path d="M0 500L109 472L153 476L69 500M760 500L651 472L607 476L691 500" fill="#f8e9c9"/>
+<rect width="760" height="500" fill="#fcf1d7" opacity=".33"/>
+<rect width="100%" height="100%" filter="url(#grain)" opacity=".21" style="mix-blend-mode:multiply"/>
+</svg>

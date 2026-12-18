@@ -1,0 +1,287 @@
+{
+  "name": "2026 Topps Series 1 Baseball",
+  "format": "Hobby Box",
+  "region": "US",
+  "sku": "FGC006544-DB",
+  "version": "0.2.0",
+  "enabled": true,
+  "accessed": "2026-12-18",
+  "contradictions": "No direct conflict found. The US overview omits the Silver Pack described in the checklist. Its configuration is unresolved.",
+  "sources": [
+    {
+      "id": "us-product",
+      "url": "https://www.topps.com/products/2026-topps-baseball-series-1-hobby-box",
+      "location": "Overview, Description & Specs",
+      "denominator": "per pack and per Hobby box",
+      "fact": "SKU FGC006544-DB. 20 packs of 12 cards. One autograph or relic per box. 350 base cards."
+    },
+    {
+      "id": "us-list",
+      "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Series_1_Baseball_Checklist_2-23.pdf?v=1772557808",
+      "location": "Base pp. 1–6, inserts pp. 22–26, Silver Pack pp. 28 & 44, autograph and relic sections pp. 34–51",
+      "denominator": "checklist entries only",
+      "fact": "Base set #1–350. Hobby and Hobby Jumbo list 1991 Topps Baseball Chrome Silver Pack cards and autograph parallels."
+    },
+    {
+      "id": "us-odds",
+      "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Baseball_Series_1_Odds.pdf?v=1771951813",
+      "location": "Column 6544 Hobby, selected rows on pp. 1, 2, 5–7, 9–14 and 15–16",
+      "denominator": "published 1:N ratios, interpreted as packs pending confirmation",
+      "fact": "Gold 1:49 and Rainbow Foil 1:11. These individual rates do not describe which cards replace each other."
+    }
+  ],
+  "derived": "20 × 12 = 240 regular card positions before any bonus cards or exceptions.",
+  "unknown": "Silver Pack count and size, slot replacements, player weighting and how the autograph or relic is allocated. No licensed sold-price feed.",
+  "next": "Obtain a manufacturer collation sheet for US SKU FGC006544-DB covering bonus packs and guaranteed hit placement.",
+  "demo": {
+    "id": "fiction",
+    "version": "1.0.0",
+    "origin": "Original invented checklist, USD prices and rules. No third-party sales or pictures.",
+    "denominator": "per eligible slot unless fixed per box"
+  },
+  "status": "Partial Hobby simulation. Full configuration unverified.",
+  "financialProjections": false,
+  "model": "20 packs with 10 base slots, one exclusive feature or base, and one base position replaced once per box by the guaranteed autograph or relic. Standard base numbers sampled without replacement. Other draws uniform within their checklist. Silver Pack excluded.",
+  "rates": [
+    {
+      "name": "Rainbow Foil",
+      "denominator": 11,
+      "oddsPage": 1,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "Gold",
+      "denominator": 49,
+      "oddsPage": 1,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "Yellow Rainbow Foil",
+      "denominator": 58,
+      "oddsPage": 1,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "Purple Rainbow Holo",
+      "denominator": 93,
+      "oddsPage": 1,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "Blue Rainbow Foil",
+      "denominator": 155,
+      "oddsPage": 1,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "Green Rainbow Foil",
+      "denominator": 237,
+      "oddsPage": 1,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "Aqua Rainbow Foil",
+      "denominator": 251,
+      "oddsPage": 1,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "Gold Rainbow Foil",
+      "denominator": 457,
+      "oddsPage": 2,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "Orange Rainbow Foil",
+      "denominator": 913,
+      "oddsPage": 2,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "Black Rainbow Foil",
+      "denominator": 2284,
+      "oddsPage": 2,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "Red Rainbow Foil",
+      "denominator": 4567,
+      "oddsPage": 2,
+      "group": "Parallel",
+      "checklist": "BASE SET",
+      "checklistPage": 1
+    },
+    {
+      "name": "1991 Topps",
+      "denominator": 4,
+      "oddsPage": 7,
+      "group": "Insert",
+      "checklist": "1991 TOPPS BASEBALL",
+      "checklistPage": 25
+    },
+    {
+      "name": "Topps Profiles",
+      "denominator": 16,
+      "oddsPage": 5,
+      "group": "Insert",
+      "checklist": "TOPPS PROFILES",
+      "checklistPage": 23
+    },
+    {
+      "name": "Big Ticket Players",
+      "denominator": 16,
+      "oddsPage": 6,
+      "group": "Insert",
+      "checklist": "BIG TICKET PLAYERS",
+      "checklistPage": 23
+    },
+    {
+      "name": "2025 Greatest Hits",
+      "denominator": 15,
+      "oddsPage": 6,
+      "group": "Insert",
+      "checklist": "2025 GREATEST HITS",
+      "checklistPage": 23
+    },
+    {
+      "name": "2025 All Topps Team",
+      "denominator": 34,
+      "oddsPage": 5,
+      "group": "Insert",
+      "checklist": "2025 ALL TOPPS TEAM",
+      "checklistPage": 22
+    },
+    {
+      "name": "First Pitch",
+      "denominator": 45,
+      "oddsPage": 7,
+      "group": "Insert",
+      "checklist": "FIRST PITCH",
+      "checklistPage": 24
+    },
+    {
+      "name": "Heavy Lumber",
+      "denominator": 3460,
+      "oddsPage": 9,
+      "group": "Insert",
+      "checklist": "HEAVY LUMBER",
+      "checklistPage": 24
+    },
+    {
+      "name": "Home Field",
+      "denominator": 3460,
+      "oddsPage": 9,
+      "group": "Insert",
+      "checklist": "HOME FIELD",
+      "checklistPage": 24
+    },
+    {
+      "name": "All Aces",
+      "denominator": 13836,
+      "oddsPage": 9,
+      "group": "Insert",
+      "checklist": "ALL ACES",
+      "checklistPage": 25
+    },
+    {
+      "name": "All Kings",
+      "denominator": 9235,
+      "oddsPage": 9,
+      "group": "Insert",
+      "checklist": "ALL KINGS",
+      "checklistPage": 25
+    },
+    {
+      "name": "1991 Autograph",
+      "denominator": 190,
+      "oddsPage": 12,
+      "group": "Hit",
+      "checklist": "1991 TOPPS BASEBALL AUTOGRAPH CARDS",
+      "checklistPage": 39
+    },
+    {
+      "name": "Baseball Stars Auto",
+      "denominator": 439,
+      "oddsPage": 11,
+      "group": "Hit",
+      "checklist": "BASEBALL STARS AUTOGRAPHS",
+      "checklistPage": 38
+    },
+    {
+      "name": "Real One Auto",
+      "denominator": 1246,
+      "oddsPage": 14,
+      "group": "Hit",
+      "checklist": "FLAGSHIP REAL ONE AUTOGRAPH CARDS",
+      "checklistPage": 44
+    },
+    {
+      "name": "75 Years Die Cut Auto",
+      "denominator": 3184,
+      "oddsPage": 13,
+      "group": "Hit",
+      "checklist": "75 YEARS OF TOPPS DIE CUT AUTOGRAPHS",
+      "checklistPage": 42
+    },
+    {
+      "name": "MLM Autograph Relic",
+      "denominator": 2692,
+      "oddsPage": 10,
+      "group": "Hit",
+      "checklist": "MAJOR LEAGUE MATERIAL AUTOGRAPH CARDS",
+      "checklistPage": 34
+    },
+    {
+      "name": "Major League Material",
+      "denominator": 91,
+      "oddsPage": 14,
+      "group": "Hit",
+      "checklist": "MAJOR LEAGUE MATERIAL CARDS",
+      "checklistPage": 47
+    },
+    {
+      "name": "1991 Relic",
+      "denominator": 77,
+      "oddsPage": 16,
+      "group": "Hit",
+      "checklist": "1991 TOPPS BASEBALL RELICS",
+      "checklistPage": 48
+    },
+    {
+      "name": "City Connect Relic",
+      "denominator": 376,
+      "oddsPage": 15,
+      "group": "Hit",
+      "checklist": "CITY CONNECT SWATCH COLLECTION",
+      "checklistPage": 49
+    },
+    {
+      "name": "Real One Relic",
+      "denominator": 1030,
+      "oddsPage": 16,
+      "group": "Hit",
+      "checklist": "REAL ONE RELICS",
+      "checklistPage": 50
+    }
+  ]
+}

@@ -1,0 +1,1345 @@
+{
+  "name": "2026 Pennant League Baseball",
+  "sport": "Baseball",
+  "setId": "PL26",
+  "format": "Hobby Box",
+  "sku": "PL26-H6",
+  "version": "1.0.0",
+  "source": "fiction",
+  "packs": 6,
+  "regular": [
+    "Base",
+    "Base",
+    "Base",
+    "Base",
+    "Base",
+    "Base",
+    "Base",
+    "Foil"
+  ],
+  "bonus": [
+    [
+      "Spotlight",
+      "Spotlight"
+    ]
+  ],
+  "guarantee": {
+    "count": 1,
+    "index": 7,
+    "slot": "Signature"
+  },
+  "slots": {
+    "Base": {
+      "Base": 1
+    },
+    "Foil": {
+      "Silver": 0.8,
+      "Gold": 0.18,
+      "Ruby": 0.02
+    },
+    "Spotlight": {
+      "Spotlight": 1
+    },
+    "Signature": {
+      "Autograph": 1
+    }
+  },
+  "cards": [
+    {
+      "id": "PL26-01-Base",
+      "number": "01",
+      "player": "Nico Reyes",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-01-Silver",
+      "number": "01",
+      "player": "Nico Reyes",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-01-Gold",
+      "number": "01",
+      "player": "Nico Reyes",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-01-Ruby",
+      "number": "01",
+      "player": "Nico Reyes",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-01-Spotlight",
+      "number": "01",
+      "player": "Nico Reyes",
+      "team": "Brooklyn Comets",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-01-Autograph",
+      "number": "01",
+      "player": "Nico Reyes",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-02-Base",
+      "number": "02",
+      "player": "Cal Mercer",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-02-Silver",
+      "number": "02",
+      "player": "Cal Mercer",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-02-Gold",
+      "number": "02",
+      "player": "Cal Mercer",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-02-Ruby",
+      "number": "02",
+      "player": "Cal Mercer",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-02-Spotlight",
+      "number": "02",
+      "player": "Cal Mercer",
+      "team": "Portland Pines",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-02-Autograph",
+      "number": "02",
+      "player": "Cal Mercer",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-03-Base",
+      "number": "03",
+      "player": "Theo West",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-03-Silver",
+      "number": "03",
+      "player": "Theo West",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-03-Gold",
+      "number": "03",
+      "player": "Theo West",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-03-Ruby",
+      "number": "03",
+      "player": "Theo West",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-03-Spotlight",
+      "number": "03",
+      "player": "Theo West",
+      "team": "Austin Outlaws",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-03-Autograph",
+      "number": "03",
+      "player": "Theo West",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-04-Base",
+      "number": "04",
+      "player": "Rafi Cruz",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-04-Silver",
+      "number": "04",
+      "player": "Rafi Cruz",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-04-Gold",
+      "number": "04",
+      "player": "Rafi Cruz",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-04-Ruby",
+      "number": "04",
+      "player": "Rafi Cruz",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-04-Spotlight",
+      "number": "04",
+      "player": "Rafi Cruz",
+      "team": "Seattle Tides",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-04-Autograph",
+      "number": "04",
+      "player": "Rafi Cruz",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-05-Base",
+      "number": "05",
+      "player": "Jack Wilder",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-05-Silver",
+      "number": "05",
+      "player": "Jack Wilder",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-05-Gold",
+      "number": "05",
+      "player": "Jack Wilder",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-05-Ruby",
+      "number": "05",
+      "player": "Jack Wilder",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-05-Spotlight",
+      "number": "05",
+      "player": "Jack Wilder",
+      "team": "Denver Peaks",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-05-Autograph",
+      "number": "05",
+      "player": "Jack Wilder",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-06-Base",
+      "number": "06",
+      "player": "Kenji Mori",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-06-Silver",
+      "number": "06",
+      "player": "Kenji Mori",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-06-Gold",
+      "number": "06",
+      "player": "Kenji Mori",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-06-Ruby",
+      "number": "06",
+      "player": "Kenji Mori",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-06-Spotlight",
+      "number": "06",
+      "player": "Kenji Mori",
+      "team": "Miami Waves",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-06-Autograph",
+      "number": "06",
+      "player": "Kenji Mori",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-07-Base",
+      "number": "07",
+      "player": "Ezra Banks",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-07-Silver",
+      "number": "07",
+      "player": "Ezra Banks",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-07-Gold",
+      "number": "07",
+      "player": "Ezra Banks",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-07-Ruby",
+      "number": "07",
+      "player": "Ezra Banks",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-07-Spotlight",
+      "number": "07",
+      "player": "Ezra Banks",
+      "team": "Brooklyn Comets",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-07-Autograph",
+      "number": "07",
+      "player": "Ezra Banks",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-08-Base",
+      "number": "08",
+      "player": "Luis Palma",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-08-Silver",
+      "number": "08",
+      "player": "Luis Palma",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-08-Gold",
+      "number": "08",
+      "player": "Luis Palma",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-08-Ruby",
+      "number": "08",
+      "player": "Luis Palma",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-08-Spotlight",
+      "number": "08",
+      "player": "Luis Palma",
+      "team": "Portland Pines",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-08-Autograph",
+      "number": "08",
+      "player": "Luis Palma",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-09-Base",
+      "number": "09",
+      "player": "Drew Finch",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-09-Silver",
+      "number": "09",
+      "player": "Drew Finch",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-09-Gold",
+      "number": "09",
+      "player": "Drew Finch",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-09-Ruby",
+      "number": "09",
+      "player": "Drew Finch",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-09-Spotlight",
+      "number": "09",
+      "player": "Drew Finch",
+      "team": "Austin Outlaws",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-09-Autograph",
+      "number": "09",
+      "player": "Drew Finch",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-10-Base",
+      "number": "10",
+      "player": "Leo Foster",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-10-Silver",
+      "number": "10",
+      "player": "Leo Foster",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-10-Gold",
+      "number": "10",
+      "player": "Leo Foster",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-10-Ruby",
+      "number": "10",
+      "player": "Leo Foster",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-10-Spotlight",
+      "number": "10",
+      "player": "Leo Foster",
+      "team": "Seattle Tides",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-10-Autograph",
+      "number": "10",
+      "player": "Leo Foster",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-11-Base",
+      "number": "11",
+      "player": "Marcos Vega",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-11-Silver",
+      "number": "11",
+      "player": "Marcos Vega",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-11-Gold",
+      "number": "11",
+      "player": "Marcos Vega",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-11-Ruby",
+      "number": "11",
+      "player": "Marcos Vega",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-11-Spotlight",
+      "number": "11",
+      "player": "Marcos Vega",
+      "team": "Denver Peaks",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-11-Autograph",
+      "number": "11",
+      "player": "Marcos Vega",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-12-Base",
+      "number": "12",
+      "player": "Tate Ellis",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-12-Silver",
+      "number": "12",
+      "player": "Tate Ellis",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-12-Gold",
+      "number": "12",
+      "player": "Tate Ellis",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-12-Ruby",
+      "number": "12",
+      "player": "Tate Ellis",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-12-Spotlight",
+      "number": "12",
+      "player": "Tate Ellis",
+      "team": "Miami Waves",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-12-Autograph",
+      "number": "12",
+      "player": "Tate Ellis",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-13-Base",
+      "number": "13",
+      "player": "Kai Stone",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-13-Silver",
+      "number": "13",
+      "player": "Kai Stone",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-13-Gold",
+      "number": "13",
+      "player": "Kai Stone",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-13-Ruby",
+      "number": "13",
+      "player": "Kai Stone",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-13-Spotlight",
+      "number": "13",
+      "player": "Kai Stone",
+      "team": "Brooklyn Comets",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-13-Autograph",
+      "number": "13",
+      "player": "Kai Stone",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-14-Base",
+      "number": "14",
+      "player": "Cole Lawson",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-14-Silver",
+      "number": "14",
+      "player": "Cole Lawson",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-14-Gold",
+      "number": "14",
+      "player": "Cole Lawson",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-14-Ruby",
+      "number": "14",
+      "player": "Cole Lawson",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-14-Spotlight",
+      "number": "14",
+      "player": "Cole Lawson",
+      "team": "Portland Pines",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-14-Autograph",
+      "number": "14",
+      "player": "Cole Lawson",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-15-Base",
+      "number": "15",
+      "player": "Max Carver",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-15-Silver",
+      "number": "15",
+      "player": "Max Carver",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-15-Gold",
+      "number": "15",
+      "player": "Max Carver",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-15-Ruby",
+      "number": "15",
+      "player": "Max Carver",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-15-Spotlight",
+      "number": "15",
+      "player": "Max Carver",
+      "team": "Austin Outlaws",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-15-Autograph",
+      "number": "15",
+      "player": "Max Carver",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-16-Base",
+      "number": "16",
+      "player": "Sam Rivers",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-16-Silver",
+      "number": "16",
+      "player": "Sam Rivers",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-16-Gold",
+      "number": "16",
+      "player": "Sam Rivers",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-16-Ruby",
+      "number": "16",
+      "player": "Sam Rivers",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-16-Spotlight",
+      "number": "16",
+      "player": "Sam Rivers",
+      "team": "Seattle Tides",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-16-Autograph",
+      "number": "16",
+      "player": "Sam Rivers",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-17-Base",
+      "number": "17",
+      "player": "Hugo Park",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-17-Silver",
+      "number": "17",
+      "player": "Hugo Park",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-17-Gold",
+      "number": "17",
+      "player": "Hugo Park",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-17-Ruby",
+      "number": "17",
+      "player": "Hugo Park",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-17-Spotlight",
+      "number": "17",
+      "player": "Hugo Park",
+      "team": "Denver Peaks",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-17-Autograph",
+      "number": "17",
+      "player": "Hugo Park",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-18-Base",
+      "number": "18",
+      "player": "Finn Hayes",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-18-Silver",
+      "number": "18",
+      "player": "Finn Hayes",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-18-Gold",
+      "number": "18",
+      "player": "Finn Hayes",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-18-Ruby",
+      "number": "18",
+      "player": "Finn Hayes",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-18-Spotlight",
+      "number": "18",
+      "player": "Finn Hayes",
+      "team": "Miami Waves",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-18-Autograph",
+      "number": "18",
+      "player": "Finn Hayes",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-19-Base",
+      "number": "19",
+      "player": "Otis Snow",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-19-Silver",
+      "number": "19",
+      "player": "Otis Snow",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-19-Gold",
+      "number": "19",
+      "player": "Otis Snow",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-19-Ruby",
+      "number": "19",
+      "player": "Otis Snow",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-19-Spotlight",
+      "number": "19",
+      "player": "Otis Snow",
+      "team": "Brooklyn Comets",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-19-Autograph",
+      "number": "19",
+      "player": "Otis Snow",
+      "team": "Brooklyn Comets",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-20-Base",
+      "number": "20",
+      "player": "Ari Webb",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-20-Silver",
+      "number": "20",
+      "player": "Ari Webb",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-20-Gold",
+      "number": "20",
+      "player": "Ari Webb",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-20-Ruby",
+      "number": "20",
+      "player": "Ari Webb",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-20-Spotlight",
+      "number": "20",
+      "player": "Ari Webb",
+      "team": "Portland Pines",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-20-Autograph",
+      "number": "20",
+      "player": "Ari Webb",
+      "team": "Portland Pines",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-21-Base",
+      "number": "21",
+      "player": "Miles Nash",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-21-Silver",
+      "number": "21",
+      "player": "Miles Nash",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-21-Gold",
+      "number": "21",
+      "player": "Miles Nash",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-21-Ruby",
+      "number": "21",
+      "player": "Miles Nash",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-21-Spotlight",
+      "number": "21",
+      "player": "Miles Nash",
+      "team": "Austin Outlaws",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-21-Autograph",
+      "number": "21",
+      "player": "Miles Nash",
+      "team": "Austin Outlaws",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-22-Base",
+      "number": "22",
+      "player": "Ben Rhodes",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-22-Silver",
+      "number": "22",
+      "player": "Ben Rhodes",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-22-Gold",
+      "number": "22",
+      "player": "Ben Rhodes",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-22-Ruby",
+      "number": "22",
+      "player": "Ben Rhodes",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-22-Spotlight",
+      "number": "22",
+      "player": "Ben Rhodes",
+      "team": "Seattle Tides",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-22-Autograph",
+      "number": "22",
+      "player": "Ben Rhodes",
+      "team": "Seattle Tides",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-23-Base",
+      "number": "23",
+      "player": "Jules Ortiz",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-23-Silver",
+      "number": "23",
+      "player": "Jules Ortiz",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-23-Gold",
+      "number": "23",
+      "player": "Jules Ortiz",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-23-Ruby",
+      "number": "23",
+      "player": "Jules Ortiz",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-23-Spotlight",
+      "number": "23",
+      "player": "Jules Ortiz",
+      "team": "Denver Peaks",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-23-Autograph",
+      "number": "23",
+      "player": "Jules Ortiz",
+      "team": "Denver Peaks",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    },
+    {
+      "id": "PL26-24-Base",
+      "number": "24",
+      "player": "Devon Reed",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Base",
+      "serial": null
+    },
+    {
+      "id": "PL26-24-Silver",
+      "number": "24",
+      "player": "Devon Reed",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Silver",
+      "serial": null
+    },
+    {
+      "id": "PL26-24-Gold",
+      "number": "24",
+      "player": "Devon Reed",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Gold",
+      "serial": null
+    },
+    {
+      "id": "PL26-24-Ruby",
+      "number": "24",
+      "player": "Devon Reed",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Ruby",
+      "serial": null
+    },
+    {
+      "id": "PL26-24-Spotlight",
+      "number": "24",
+      "player": "Devon Reed",
+      "team": "Miami Waves",
+      "subset": "Star Power",
+      "parallel": "Spotlight",
+      "serial": null
+    },
+    {
+      "id": "PL26-24-Autograph",
+      "number": "24",
+      "player": "Devon Reed",
+      "team": "Miami Waves",
+      "subset": "First Pitch",
+      "parallel": "Autograph",
+      "serial": null
+    }
+  ]
+}
