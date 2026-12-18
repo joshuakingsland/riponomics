@@ -75,3 +75,9 @@ PL26-01-Base,raw,USD,2026-12-18,Demo,0,Invented,0.70
 The brand is a working name. Domain, trademark, real card image rights and sold-price licenses remain unverified. The Topps images in `public/card-art/` are for private review and would be served publicly by any deployment, so remove them or obtain permission first. Use only manually supplied price data you have permission to use. No marketplaces were scraped. Ad slots after results and at the end of the guide collapse when empty. No deployment, ad network, payment integration, affiliate program or external account changes were made. Traffic and revenue are unknown.
 
 See [PROGRESS.md](PROGRESS.md) for checks, performance and the most important missing manufacturer evidence.
+
+### Topps price worksheet
+
+[Download the CSV template](public/topps-prices-template.csv). All 11 rows are placeholders. Importing unchanged records zero-dollar quotes. Delete unused rows and replace the date, source, sample count, provenance and price with your own evidence. Keep the header and at least one unique catalog ID. Use raw USD, YYYY-MM-DD through today, nonblank source and provenance, 1–8 digits for samples and 0–999999.99 with at most two decimal places for price. Quotes over 90 days old or with fewer than three samples are flagged.
+
+Match year, number, finish, autograph and serial tier. Exclude graded copies and lots. [eBay Product Research](https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853) can show accepted offers. [SportsCardsPro](https://www.sportscardspro.com/api-documentation) offers a paid token-based API. Keep guide values separate from individual sales and confirm licensing before reuse. No feed or scraping is enabled.

@@ -6,7 +6,7 @@
   "version": "0.2.0",
   "enabled": true,
   "accessed": "2026-12-18",
-  "contradictions": "No direct conflict found. The US overview omits the Silver Pack described in the checklist. Its configuration is unresolved.",
+  "contradictions": "US product text omits bonus quantities. Secondary sources give counts consistent with checklist eligibility. Opening Day #130 is a shared card, not the solo Fried number.",
   "sources": [
     {
       "id": "us-product",
@@ -25,13 +25,62 @@
     {
       "id": "us-odds",
       "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Baseball_Series_1_Odds.pdf?v=1771951813",
-      "location": "Column 6544 Hobby, selected rows on pp. 1, 2, 5–7, 9–14 and 15–16",
+      "location": "6544 Hobby column, pp. 1, 2, 5–7 and 9–16",
       "denominator": "published 1:N ratios, interpreted as packs pending confirmation",
       "fact": "Gold 1:49 and Rainbow Foil 1:11. These individual rates do not describe which cards replace each other."
+    },
+    {
+      "id": "pyt",
+      "url": "https://www.pytchecklists.com/2026-topps-series-1-baseball-2/",
+      "location": "Details, Hobby and Hobby Jumbo",
+      "denominator": "per box",
+      "fact": "One Silver Pack in Hobby and two in Jumbo."
+    },
+    {
+      "id": "steel",
+      "url": "https://www.steelcitycollectibles.com/i/2026-topps-series-1-baseball-silver-pack",
+      "location": "Configuration",
+      "denominator": "per Silver Pack",
+      "fact": "Four cards."
+    },
+    {
+      "id": "mojo",
+      "url": "https://www.collectioncount.com/checklists/2026-topps-series-1-baseball/",
+      "location": "Hobby",
+      "denominator": "per box",
+      "fact": "Identifies the bonus pack as 1991 Topps Chrome Mojo."
+    },
+    {
+      "id": "ebay",
+      "url": "https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853",
+      "location": "Product Research",
+      "denominator": "per sale",
+      "fact": "Research includes accepted Best Offer prices."
+    },
+    {
+      "id": "scp",
+      "url": "https://www.sportscardspro.com/api-documentation",
+      "location": "Price API",
+      "denominator": "per product",
+      "fact": "Paid API access requires a token."
+    },
+    {
+      "id": "opening",
+      "url": "https://ripped.topps.com/2026-mlb-opening-day-topps-cards/",
+      "location": "Max Fried heading",
+      "denominator": "article caption",
+      "fact": "Lists Fried at #130. Checklist pp. 3 and 5 distinguish the leaders from #270."
+    },
+    {
+      "id": "guide",
+      "url": "https://ripped.topps.com/2026-topps-series-1-baseball-collectors-guide/",
+      "location": "Base Set and Parallels and autograph gallery",
+      "denominator": "sample fronts",
+      "fact": "Alternate files for designs 1186 and 3550 FR28."
     }
   ],
   "derived": "20 × 12 = 240 regular card positions before any bonus cards or exceptions.",
-  "unknown": "Silver Pack count and size, slot replacements, player weighting and how the autograph or relic is allocated. No licensed sold-price feed.",
+  "unknown": "Manufacturer confirmation of bonus quantities, Silver Pack odds, replacements, player weighting and hit allocation. No licensed sold-price feed.",
   "next": "Obtain a manufacturer collation sheet for US SKU FGC006544-DB covering bonus packs and guaranteed hit placement.",
   "demo": {
     "id": "fiction",
@@ -283,5 +332,556 @@
       "checklist": "REAL ONE RELICS",
       "checklistPage": 50
     }
-  ]
+  ],
+  "silverPack": {
+    "hobby": 1,
+    "jumbo": 2,
+    "cardsPerPack": 4,
+    "quantitySources": [
+      "pyt",
+      "steel"
+    ],
+    "status": "Secondary evidence only. Excluded from simulation.",
+    "checklist": "us-list pp. 28–30 and 44–46, Hobby/Hobby Jumbo Silver Pack Boxloader, 1991 Topps Baseball Chrome Base Cards and Autograph Parallel. Mojo terminology from mojo.",
+    "odds": null,
+    "gap": "No explicit Silver Pack odds identified in us-odds. No assumption of independent parallel or autograph draws."
+  },
+  "replacementRules": {
+    "sources": [
+      "us-product",
+      "us-odds",
+      "us-list"
+    ],
+    "verified": "20 regular packs of 12 and one box autograph or relic.",
+    "gap": "No explicit base displacement, insert stacking or thick-card exception found. See model for assumptions."
+  },
+  "pricingGuidance": "Compare exact raw USD variants manually via ebay. Treat scp product prices as guide values, not individual sales. Confirm reuse rights separately before publishing or importing a feed.",
+  "additionalHitGroups": [
+    {
+      "checklist": "1991 TOPPS BASEBALL AUTOGRAPH CARDS",
+      "checklistPage": 39,
+      "variant": "Blue",
+      "oddsPage": 12,
+      "denominator": 855
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL AUTOGRAPH CARDS",
+      "checklistPage": 39,
+      "variant": "Green",
+      "oddsPage": 12,
+      "denominator": 827
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL AUTOGRAPH CARDS",
+      "checklistPage": 39,
+      "variant": "Gold",
+      "oddsPage": 12,
+      "denominator": 1336
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL AUTOGRAPH CARDS",
+      "checklistPage": 39,
+      "variant": "Orange",
+      "oddsPage": 12,
+      "denominator": 3613
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL AUTOGRAPH CARDS",
+      "checklistPage": 39,
+      "variant": "Black",
+      "oddsPage": 12,
+      "denominator": 10106
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL AUTOGRAPH CARDS",
+      "checklistPage": 39,
+      "variant": "Red",
+      "oddsPage": 13,
+      "denominator": 9049
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL AUTOGRAPH CARDS",
+      "checklistPage": 39,
+      "variant": "Platinum",
+      "oddsPage": 13,
+      "denominator": 43024
+    },
+    {
+      "checklist": "BASEBALL STARS AUTOGRAPHS",
+      "checklistPage": 38,
+      "variant": "Blue",
+      "oddsPage": 11,
+      "denominator": 1317
+    },
+    {
+      "checklist": "BASEBALL STARS AUTOGRAPHS",
+      "checklistPage": 38,
+      "variant": "Green",
+      "oddsPage": 12,
+      "denominator": 2009
+    },
+    {
+      "checklist": "BASEBALL STARS AUTOGRAPHS",
+      "checklistPage": 38,
+      "variant": "Gold",
+      "oddsPage": 12,
+      "denominator": 4332
+    },
+    {
+      "checklist": "BASEBALL STARS AUTOGRAPHS",
+      "checklistPage": 38,
+      "variant": "Orange",
+      "oddsPage": 12,
+      "denominator": 10205
+    },
+    {
+      "checklist": "BASEBALL STARS AUTOGRAPHS",
+      "checklistPage": 38,
+      "variant": "Black",
+      "oddsPage": 12,
+      "denominator": 25614
+    },
+    {
+      "checklist": "BASEBALL STARS AUTOGRAPHS",
+      "checklistPage": 38,
+      "variant": "Red",
+      "oddsPage": 12,
+      "denominator": 50890
+    },
+    {
+      "checklist": "BASEBALL STARS AUTOGRAPHS",
+      "checklistPage": 38,
+      "variant": "Platinum",
+      "oddsPage": 12,
+      "denominator": 168157
+    },
+    {
+      "checklist": "FLAGSHIP REAL ONE AUTOGRAPH CARDS",
+      "checklistPage": 44,
+      "variant": "75th Anniversary",
+      "oddsPage": 14,
+      "denominator": 3861
+    },
+    {
+      "checklist": "FLAGSHIP REAL ONE AUTOGRAPH CARDS",
+      "checklistPage": 44,
+      "variant": "Green Foil",
+      "oddsPage": 14,
+      "denominator": 3542
+    },
+    {
+      "checklist": "FLAGSHIP REAL ONE AUTOGRAPH CARDS",
+      "checklistPage": 44,
+      "variant": "Gold Foil",
+      "oddsPage": 14,
+      "denominator": 6490
+    },
+    {
+      "checklist": "FLAGSHIP REAL ONE AUTOGRAPH CARDS",
+      "checklistPage": 44,
+      "variant": "Orange Foil",
+      "oddsPage": 14,
+      "denominator": 10654
+    },
+    {
+      "checklist": "FLAGSHIP REAL ONE AUTOGRAPH CARDS",
+      "checklistPage": 44,
+      "variant": "Black Foil",
+      "oddsPage": 14,
+      "denominator": 29713
+    },
+    {
+      "checklist": "FLAGSHIP REAL ONE AUTOGRAPH CARDS",
+      "checklistPage": 44,
+      "variant": "Red Foil",
+      "oddsPage": 14,
+      "denominator": 58993
+    },
+    {
+      "checklist": "FLAGSHIP REAL ONE AUTOGRAPH CARDS",
+      "checklistPage": 44,
+      "variant": "Foilfractor",
+      "oddsPage": 14,
+      "denominator": 442306
+    },
+    {
+      "checklist": "75 YEARS OF TOPPS DIE CUT AUTOGRAPHS",
+      "checklistPage": 42,
+      "variant": "Gold Foil",
+      "oddsPage": 13,
+      "denominator": 4764
+    },
+    {
+      "checklist": "75 YEARS OF TOPPS DIE CUT AUTOGRAPHS",
+      "checklistPage": 42,
+      "variant": "Orange Foil",
+      "oddsPage": 13,
+      "denominator": 6870
+    },
+    {
+      "checklist": "75 YEARS OF TOPPS DIE CUT AUTOGRAPHS",
+      "checklistPage": 42,
+      "variant": "Black Foil",
+      "oddsPage": 13,
+      "denominator": 16600
+    },
+    {
+      "checklist": "75 YEARS OF TOPPS DIE CUT AUTOGRAPHS",
+      "checklistPage": 42,
+      "variant": "Red Foil",
+      "oddsPage": 13,
+      "denominator": 37550
+    },
+    {
+      "checklist": "75 YEARS OF TOPPS DIE CUT AUTOGRAPHS",
+      "checklistPage": 42,
+      "variant": "Foilfractor",
+      "oddsPage": 13,
+      "denominator": 241725
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL AUTOGRAPH CARDS",
+      "checklistPage": 34,
+      "variant": "Green",
+      "oddsPage": 10,
+      "denominator": 2906
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL AUTOGRAPH CARDS",
+      "checklistPage": 34,
+      "variant": "Gold",
+      "oddsPage": 10,
+      "denominator": 5284
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL AUTOGRAPH CARDS",
+      "checklistPage": 34,
+      "variant": "Orange",
+      "oddsPage": 10,
+      "denominator": 9917
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL AUTOGRAPH CARDS",
+      "checklistPage": 34,
+      "variant": "Black",
+      "oddsPage": 10,
+      "denominator": 28649
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL AUTOGRAPH CARDS",
+      "checklistPage": 34,
+      "variant": "Red",
+      "oddsPage": 11,
+      "denominator": 57726
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL AUTOGRAPH CARDS",
+      "checklistPage": 34,
+      "variant": "Platinum",
+      "oddsPage": 11,
+      "denominator": 241725
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL CARDS",
+      "checklistPage": 47,
+      "variant": "Blue",
+      "oddsPage": 14,
+      "denominator": 1743
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL CARDS",
+      "checklistPage": 47,
+      "variant": "Green",
+      "oddsPage": 14,
+      "denominator": 2642
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL CARDS",
+      "checklistPage": 47,
+      "variant": "Gold",
+      "oddsPage": 15,
+      "denominator": 5199
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL CARDS",
+      "checklistPage": 47,
+      "variant": "Orange",
+      "oddsPage": 15,
+      "denominator": 10152
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL CARDS",
+      "checklistPage": 47,
+      "variant": "Black",
+      "oddsPage": 15,
+      "denominator": 27047
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL CARDS",
+      "checklistPage": 47,
+      "variant": "Red",
+      "oddsPage": 15,
+      "denominator": 52981
+    },
+    {
+      "checklist": "MAJOR LEAGUE MATERIAL CARDS",
+      "checklistPage": 47,
+      "variant": "Platinum",
+      "oddsPage": 15,
+      "denominator": 96690
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL RELICS",
+      "checklistPage": 48,
+      "variant": "Blue",
+      "oddsPage": 16,
+      "denominator": 1626
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL RELICS",
+      "checklistPage": 48,
+      "variant": "Green",
+      "oddsPage": 16,
+      "denominator": 2459
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL RELICS",
+      "checklistPage": 48,
+      "variant": "Gold",
+      "oddsPage": 16,
+      "denominator": 4805
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL RELICS",
+      "checklistPage": 48,
+      "variant": "Orange",
+      "oddsPage": 16,
+      "denominator": 9598
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL RELICS",
+      "checklistPage": 48,
+      "variant": "Black",
+      "oddsPage": 16,
+      "denominator": 30941
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL RELICS",
+      "checklistPage": 48,
+      "variant": "Red",
+      "oddsPage": 16,
+      "denominator": 61391
+    },
+    {
+      "checklist": "1991 TOPPS BASEBALL RELICS",
+      "checklistPage": 48,
+      "variant": "Platinum",
+      "oddsPage": 16,
+      "denominator": 117200
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION",
+      "checklistPage": 49,
+      "variant": "Blue",
+      "oddsPage": 15,
+      "denominator": 935
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION",
+      "checklistPage": 49,
+      "variant": "Green",
+      "oddsPage": 15,
+      "denominator": 1296
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION",
+      "checklistPage": 49,
+      "variant": "Gold",
+      "oddsPage": 15,
+      "denominator": 2813
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION",
+      "checklistPage": 49,
+      "variant": "Orange",
+      "oddsPage": 15,
+      "denominator": 5433
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION",
+      "checklistPage": 49,
+      "variant": "Black",
+      "oddsPage": 15,
+      "denominator": 13863
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION",
+      "checklistPage": 49,
+      "variant": "Red",
+      "oddsPage": 15,
+      "denominator": 33632
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION",
+      "checklistPage": 49,
+      "variant": "Platinum",
+      "oddsPage": 15,
+      "denominator": 168157
+    },
+    {
+      "checklist": "REAL ONE RELICS",
+      "checklistPage": 50,
+      "variant": "Gold",
+      "oddsPage": 16,
+      "denominator": 4199
+    },
+    {
+      "checklist": "REAL ONE RELICS",
+      "checklistPage": 50,
+      "variant": "Orange",
+      "oddsPage": 16,
+      "denominator": 10903
+    },
+    {
+      "checklist": "REAL ONE RELICS",
+      "checklistPage": 50,
+      "variant": "Black",
+      "oddsPage": 16,
+      "denominator": 29909
+    },
+    {
+      "checklist": "REAL ONE RELICS",
+      "checklistPage": 50,
+      "variant": "Red",
+      "oddsPage": 16,
+      "denominator": 69499
+    },
+    {
+      "checklist": "REAL ONE RELICS",
+      "checklistPage": 50,
+      "variant": "Foilfractor",
+      "oddsPage": 16,
+      "denominator": 308488
+    },
+    {
+      "checklist": "TOPPS FLAGSHIP AUTOGRAPH PATCH CARDS",
+      "checklistPage": 37,
+      "variant": "Bronze",
+      "oddsPage": 10,
+      "denominator": 23583
+    },
+    {
+      "checklist": "TOPPS FLAGSHIP AUTOGRAPH PATCH CARDS",
+      "checklistPage": 37,
+      "variant": "Black",
+      "oddsPage": 10,
+      "denominator": 57726
+    },
+    {
+      "checklist": "TOPPS FLAGSHIP AUTOGRAPH PATCH CARDS",
+      "checklistPage": 37,
+      "variant": "Red",
+      "oddsPage": 10,
+      "denominator": 110503
+    },
+    {
+      "checklist": "TOPPS FLAGSHIP AUTOGRAPH PATCH CARDS",
+      "checklistPage": 37,
+      "variant": "Platinum",
+      "oddsPage": 10,
+      "denominator": 552515
+    },
+    {
+      "checklist": "TOPPS FLAGSHIP AUTOGRAPH PATCH CARDS",
+      "checklistPage": 37,
+      "variant": "Base",
+      "oddsPage": 10,
+      "denominator": 12437
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION AUTOGRAPH RELIC",
+      "checklistPage": 37,
+      "variant": "Gold",
+      "oddsPage": 11,
+      "denominator": 30941
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION AUTOGRAPH RELIC",
+      "checklistPage": 37,
+      "variant": "Orange",
+      "oddsPage": 11,
+      "denominator": 34227
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION AUTOGRAPH RELIC",
+      "checklistPage": 37,
+      "variant": "Black",
+      "oddsPage": 11,
+      "denominator": 96690
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION AUTOGRAPH RELIC",
+      "checklistPage": 37,
+      "variant": "Red",
+      "oddsPage": 11,
+      "denominator": 128920
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION AUTOGRAPH RELIC",
+      "checklistPage": 37,
+      "variant": "Platinum",
+      "oddsPage": 11,
+      "denominator": 966900
+    },
+    {
+      "checklist": "CITY CONNECT SWATCH COLLECTION AUTOGRAPH RELIC",
+      "checklistPage": 37,
+      "variant": "Base",
+      "oddsPage": 11,
+      "denominator": 10834
+    },
+    {
+      "checklist": "HEAVY LUMBER AUTOGRAPH RELICS",
+      "checklistPage": 36,
+      "variant": "Base",
+      "oddsPage": 11,
+      "denominator": 8058
+    },
+    {
+      "checklist": "FIRST PITCH AUTOGRAPH PARALLEL",
+      "checklistPage": 43,
+      "variant": "Gold",
+      "oddsPage": 13,
+      "denominator": 28027
+    },
+    {
+      "checklist": "FIRST PITCH AUTOGRAPH PARALLEL",
+      "checklistPage": 43,
+      "variant": "Orange",
+      "oddsPage": 13,
+      "denominator": 59502
+    },
+    {
+      "checklist": "FIRST PITCH AUTOGRAPH PARALLEL",
+      "checklistPage": 43,
+      "variant": "Black",
+      "oddsPage": 13,
+      "denominator": 241725
+    },
+    {
+      "checklist": "FIRST PITCH AUTOGRAPH PARALLEL",
+      "checklistPage": 43,
+      "variant": "Base",
+      "oddsPage": 13,
+      "denominator": 13291
+    },
+    {
+      "checklist": "IN THE NAME RELICS",
+      "checklistPage": 51,
+      "variant": "Base",
+      "oddsPage": 16,
+      "denominator": 20573
+    }
+  ],
+  "additionalHitMethod": "Research only. Each denominator is N in us-odds 6544 Hobby 1:N, page where row starts. Checklist references use us-list parent sections, not verified parallel rosters. Sum 20/N only as a sensitivity check assuming pack units and distinct mutually exclusive guaranteed hits. Do not normalize."
 }
