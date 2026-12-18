@@ -2,6 +2,7 @@ import { useState } from "react";
 import {
   type Prices,
   type Costs,
+  csvHeader,
   importPrices,
   settings,
   flags,
@@ -10,7 +11,7 @@ import {
 import { Download } from "lucide-react";
 import { Money } from "./Common";
 import { snapshot } from "./Results";
-import { hobby, knownCards, type Model } from "./model";
+import type { Box } from "./boxes";
 
 const fields = {
   tax: "Purchase tax",
@@ -22,6 +23,9 @@ const fields = {
   bulk: "Bulk net per card",
 };
 type Key = keyof typeof fields;
+const csvUrl = (rows: string[]) =>
+  "data:text/csv;charset=utf-8," +
+  encodeURIComponent([csvHeader, ...rows].join("\n"));
 export function Fees({
   costs,
   save,
@@ -95,20 +99,34 @@ export function Fees({
   }
 }
 export function PricesPanel({
-  model,
+  box,
   prices,
   save,
   initial,
 }: {
-  model: Model;
+  box: Box;
   prices: Prices;
   save: (p: Prices) => void;
   initial: Prices;
 }) {
   const [error, message] = useState("");
-  const real = model === hobby,
-    cards = real ? knownCards : model.cards;
+  const real = !box.demo,
+    cards = box.knownCards;
   const quotes = Object.values(prices);
+  // Boxes without a template file offer a few generated placeholder rows.
+  const template =
+    box.priceTemplateUrl ??
+    csvUrl(
+      cards
+        .slice(0, 10)
+        .map(
+          (c) =>
+            c.id +
+            ",raw,USD," +
+            box.reviewed +
+            ",TEMPLATE,0,Placeholder only - replace before use,0.00",
+        ),
+    );
   return (
     <>
       <h3>
@@ -127,11 +145,13 @@ export function PricesPanel({
         <div className="template">
           <a
             className="outline"
-            href="/topps-prices-template.csv"
-            download="topps-prices-template.csv"
+            href={template}
+            download={
+              box.priceTemplateUrl?.slice(1) ?? box.id + "-prices-template.csv"
+            }
           >
             <Download />
-            Download Topps price template
+            Download {box.brand} price template
           </a>
           <p>
             A short placeholder file, not market data. Replace every $0.00
@@ -147,14 +167,10 @@ export function PricesPanel({
         <a
           href={
             real
-              ? "data:text/csv;charset=utf-8," +
-                encodeURIComponent(
-                  "id,condition,currency,date,source,samples,provenance,price\n" +
-                    cards.map((c) => c.id + ",raw,USD,,,,,").join("\n"),
-                )
-              : "/prices.csv"
+              ? csvUrl(cards.map((c) => c.id + ",raw,USD,,,,,"))
+              : box.priceTemplateUrl
           }
-          download={real ? "topps-card-ids.csv" : "prices.csv"}
+          download={real ? box.id + "-card-ids.csv" : "prices.csv"}
         >
           {real ? "full card ID list" : "CSV template"}
         </a>

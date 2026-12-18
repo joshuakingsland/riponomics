@@ -15,6 +15,8 @@ export function cents(value: string) {
   const [whole, fraction = ""] = value.split(".");
   return Number(whole) * 100 + Number(fraction.padEnd(2, "0"));
 }
+export const csvHeader =
+  "id,condition,currency,date,source,samples,provenance,price";
 export function importPrices(
   csv: string,
   cards: Card[],
@@ -26,12 +28,7 @@ export function importPrices(
   );
   const catalog = new Set(cards.map((c) => c.id));
   const prices: Prices = {};
-  if (
-    !data.length ||
-    errors.length ||
-    meta.fields?.join(",") !==
-      "id,condition,currency,date,source,samples,provenance,price"
-  )
+  if (!data.length || errors.length || meta.fields?.join(",") !== csvHeader)
     throw Error("Use the CSV template with at least one price.");
   data.forEach(
     (

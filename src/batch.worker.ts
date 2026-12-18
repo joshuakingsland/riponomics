@@ -1,8 +1,10 @@
 import { runBatch, hobbyBatch, type Job } from "./stats";
-import { hobby } from "./model";
+import { catalog, demoBox } from "./boxes";
 self.onmessage = ({ data }: MessageEvent<Job>) => {
   const progress = (done: number) => self.postMessage({ done });
-  if (data.sku === hobby.sku)
-    self.postMessage({ hobby: hobbyBatch(data, progress) });
-  else self.postMessage({ summary: runBatch(data, progress) });
+  const box = data.sku ? catalog.bySku(data.sku) : demoBox;
+  // Only the demo has a complete price table, so real boxes count pulls.
+  if (box.demo)
+    self.postMessage({ summary: runBatch(data, progress, box.model) });
+  else self.postMessage({ hobby: hobbyBatch(data, progress, box.model) });
 };

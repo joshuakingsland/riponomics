@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ChartColumn, Crosshair, Share2 } from "lucide-react";
-import { product, hobby, knownCards, rateIndex, type Model } from "./model";
+import { bonusPerBox, type Box, type Model } from "./boxes";
 import { type Costs, type Prices, total, cents } from "./pricing";
 import {
   bonusText,
@@ -15,14 +15,15 @@ import { makeWorker } from "./makeWorker";
 import { engine, chase } from "./engine";
 
 type Inputs = {
-  model: Model;
+  box: Box;
   costs: Costs | null;
   prices: Prices;
   share: (text: string) => void;
 };
 const bonusLine = (bonus: BonusStats) =>
   bonus.packs ? "\nAll boxes: " + bonusText(bonus) : "";
-export function Batch({ costs, prices, share, model }: Inputs) {
+export function Batch({ costs, prices, share, box }: Inputs) {
+  const { model } = box;
   const worker = useRef<Worker | null>(null);
   const [done, setDone] = useState(0);
   const [warning, warn] = useState("");
@@ -93,7 +94,7 @@ export function Batch({ costs, prices, share, model }: Inputs) {
         Box simulations
       </h2>
       <p>
-        {model === hobby
+        {!box.demo
           ? "Estimate how many boxes contain each parallel, insert or hit. No resale or break-even projections. Your session stays unchanged."
           : "Test net proceeds across independent boxes without changing your session."}
       </p>
@@ -130,7 +131,9 @@ export function Batch({ costs, prices, share, model }: Inputs) {
           run.
         </p>
       )}
-      {job && pulls && <HobbyResults job={job} pulls={pulls} share={share} />}
+      {job && pulls && (
+        <HobbyResults model={model} job={job} pulls={pulls} share={share} />
+      )}
       {job && r && (
         <>
           <div className="line">
@@ -141,7 +144,12 @@ export function Batch({ costs, prices, share, model }: Inputs) {
               className="link"
               onClick={() =>
                 share(
-                  describe("Box simulation", job.costs, snapshot(job.prices)) +
+                  describe(
+                    "Box simulation",
+                    job.costs,
+                    snapshot(job.prices),
+                    model,
+                  ) +
                     "\n" +
                     r.n +
                     " trials • seed " +
@@ -222,10 +230,12 @@ export function Batch({ costs, prices, share, model }: Inputs) {
   );
 }
 function HobbyResults({
+  model,
   job,
   pulls: { counts, bonus },
   share,
 }: {
+  model: Model;
   job: Job;
   pulls: HobbySummary;
   share: Inputs["share"];
@@ -247,7 +257,7 @@ function HobbyResults({
                 "Box simulation",
                 job.costs,
                 snapshot(job.prices),
-                hobby,
+                model,
               ) +
                 "\n" +
                 n +
@@ -287,13 +297,17 @@ function HobbyResults({
     </section>
   );
 }
-const engines = new Map([product, hobby].map((m) => [m, engine(m)]));
 type Kind = "Exact card" | "Player" | "Parallel";
-export function Chase({ prices, costs, share, model }: Inputs) {
-  const real = model === hobby,
-    cards = real ? knownCards : model.cards;
+export function Chase({ prices, costs, share, box }: Inputs) {
+  const { model, knownCards: cards, rateIndex } = box;
+  const real = !box.demo;
+  const { chance } = useMemo(() => engine(model), [model]);
   const [kind, setKind] = useState<Kind>(real ? "Player" : "Exact card");
-  const [target, choose] = useState(real ? "Shohei Ohtani" : cards[2].id);
+  const [target, choose] = useState(
+    real
+      ? (box.featuredPlayer ?? cards[0].player.split(" / ")[0])
+      : cards[2].id,
+  );
   const [qty, count] = useState("10");
   const [manual, price] = useState<string | null>(null);
   const [filter, search] = useState("");
@@ -318,7 +332,7 @@ export function Chase({ prices, costs, share, model }: Inputs) {
         : c.id === target,
   );
   const keys = new Set(matches.map((c) => c.id));
-  const p = engines.get(model)!.chance((c) => keys.has(c.id));
+  const p = chance((c) => keys.has(c.id));
   const byId = new Map(cards.map((c) => [c.id, c]));
   const name = (id: string) => {
     const c = byId.get(id);
@@ -358,7 +372,7 @@ export function Chase({ prices, costs, share, model }: Inputs) {
     "At least one " +
     name(target) +
     (real
-      ? " among modeled regular packs ("
+      ? " among modeled " + (bonusPerBox(model) ? "" : "regular ") + "packs ("
       : " in any regular or bonus slot (") +
     matches.length +
     " eligible " +
@@ -433,7 +447,9 @@ export function Chase({ prices, costs, share, model }: Inputs) {
       <p>
         {rule}{" "}
         {rate &&
-          "Published Hobby rate for the whole " +
+          "Published " +
+            box.shortFormat +
+            " rate for the whole " +
             rate.name +
             " group is 1:" +
             rate.denominator.toLocaleString("en-US") +
@@ -482,7 +498,8 @@ export function Chase({ prices, costs, share, model }: Inputs) {
         <p>
           {qty} boxes cost {usd(n * total(costs))}.{" "}
           {real
-            ? "Estimated odds assume independent boxes, equal weights within each checklist and the modeled slots only. Silver Packs and uncovered variants are excluded."
+            ? "Estimated odds assume independent boxes, equal weights within each checklist and the modeled slots only. " +
+              box.notes.excluded
             : "Exact model odds assume independent boxes."}{" "}
           Expected spend is an average, never a guarantee.
         </p>
