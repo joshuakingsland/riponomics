@@ -1,0 +1,139 @@
+{
+  "id": "2026-bowman-chrome-baseball-hobby",
+  "name": "2026 Bowman Chrome Baseball Hobby Box",
+  "sport": "Baseball",
+  "format": "Hobby Box",
+  "marketPrice": 579.95,
+  "packsPerBox": 6,
+  "cardsPerPack": 10,
+  "bonusPacksSummary": "None confirmed",
+  "oddsProvenance": "mixed-official-and-guarantee",
+  "priceObservedDate": "2026-12-18",
+  "priceSource": "Dave & Adam's Card World",
+  "baseSetSize": 100,
+  "totalBaseCards": null,
+  "totalCards": 60,
+  "releaseDate": "2026-09-09",
+  "oddsNotes": "Six regular packs total. Chrome Prospects separate. Plain base count unknown after replacements. Generic slots only.",
+  "boxGuarantees": [
+    {
+      "slot": "Autograph",
+      "count": 2,
+      "basis": "box",
+      "meanPerPack": "2/6"
+    }
+  ],
+  "publishedPackOdds": {
+    "Refractor /499": 20
+  },
+  "keyPlayers": [
+    {
+      "name": "Nick Kurtz",
+      "notes": "Topps Ripped Chrome preview"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2026-bowman-chrome-baseball-hobby-0",
+      "url": "https://www.checklistinsider.com/2026-bowman-chrome-baseball",
+      "title": "Bowman Chrome Baseball \u2014 Checklist Insider",
+      "location": "Configuration, box break and checklist",
+      "denominator": "Hobby Box and regular packs",
+      "fact": "Base set, release and hobby odds. Refractor /499 1 in 20"
+    },
+    {
+      "id": "2026-bowman-chrome-baseball-hobby-1",
+      "url": "https://www.topps.com/products/2026-bowman-chrome%C2%AE-baseball-hobby-box",
+      "title": "Bowman Chrome Baseball \u2014 Topps",
+      "location": "Hobby configuration",
+      "denominator": "Box",
+      "fact": "6 packs of 10"
+    },
+    {
+      "id": "2026-bowman-chrome-baseball-hobby-2",
+      "url": "https://ripped.topps.com/2026-bowman-chrome-baseball-box-guide/",
+      "title": "Bowman Chrome Baseball \u2014 Topps Ripped",
+      "location": "Product details",
+      "denominator": "Hobby Box",
+      "fact": "Two autographs and Nick Kurtz preview"
+    }
+  ],
+  "model": {
+    "name": "2026 Bowman Chrome Baseball Hobby Box",
+    "sport": "Baseball",
+    "setId": "2026-bowman-chrome-baseball-hobby",
+    "format": "Hobby Box",
+    "sku": "2026-bowman-chrome-baseball-hobby",
+    "version": "1.0.0",
+    "source": "dacardworld-2026-bowman-chrome-baseball-hobby",
+    "uniqueBase": false,
+    "packs": 6,
+    "regular": [
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base"
+    ],
+    "bonus": [],
+    "bonusPacks": [],
+    "rules": [
+      {
+        "name": "Refractor /499",
+        "slot": "Refractor /499",
+        "probability": 0.05,
+        "replacement": "replace-base"
+      }
+    ],
+    "guarantee": {
+      "index": 0,
+      "count": 2,
+      "slot": "Autograph"
+    },
+    "slots": {
+      "Base": {
+        "Base": 1
+      },
+      "Autograph": {
+        "Autograph": 1
+      },
+      "Refractor /499": {
+        "Refractor /499": 1
+      }
+    },
+    "cards": [
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-base",
+        "number": "Unspecified",
+        "player": "Generic Base slot",
+        "team": "Unspecified",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-autograph",
+        "number": "Unspecified",
+        "player": "Generic Autograph slot",
+        "team": "Unspecified",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-refractor-499",
+        "number": "Unspecified",
+        "player": "Generic Refractor /499 slot",
+        "team": "Unspecified",
+        "subset": "Refractor /499",
+        "parallel": "Refractor /499",
+        "serial": null
+      }
+    ]
+  }
+}

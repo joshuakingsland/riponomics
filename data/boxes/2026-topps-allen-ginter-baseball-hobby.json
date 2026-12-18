@@ -1,0 +1,137 @@
+{
+  "id": "2026-topps-allen-ginter-baseball-hobby",
+  "name": "2026 Topps Allen & Ginter Baseball Hobby Box",
+  "sport": "Baseball",
+  "format": "Hobby Box",
+  "marketPrice": 189.95,
+  "packsPerBox": 24,
+  "cardsPerPack": 8,
+  "bonusPacksSummary": "None confirmed",
+  "oddsProvenance": "mixed-official-and-guarantee",
+  "priceObservedDate": "2026-12-18",
+  "priceSource": "Dave & Adam's Card World",
+  "baseSetSize": 300,
+  "totalBaseCards": null,
+  "totalCards": 192,
+  "releaseDate": "2026-10-07",
+  "oddsNotes": "Topps store lists 18 packs. Topps Ripped and Checklist Insider agree on 24. Use the checklist\u2019s pooled two hits without assuming an autograph and rip in every box. Minis and full-size inserts remain in the residual pool. Plain base count unknown after replacements. Generic slots only.",
+  "boxGuarantees": [
+    {
+      "slot": "Autograph, relic, rip or printing plate",
+      "count": 2,
+      "basis": "box",
+      "meanPerPack": "2/24"
+    }
+  ],
+  "publishedPackOdds": {
+    "Silver Portrait": 5
+  },
+  "keyPlayers": [
+    {
+      "name": "Shohei Ohtani",
+      "notes": "17"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2026-topps-allen-ginter-baseball-hobby-0",
+      "url": "https://www.checklistinsider.com/2026-topps-allen-ginter-baseball",
+      "title": "Topps Allen & Ginter Baseball \u2014 Checklist Insider",
+      "location": "Configuration, box break and checklist",
+      "denominator": "Hobby Box and regular packs",
+      "fact": "2 \u00d7 Autograph, relic, rip or printing plate. Silver Portrait 1 in 5"
+    },
+    {
+      "id": "2026-topps-allen-ginter-baseball-hobby-1",
+      "url": "https://www.topps.com/products/2026-topps-allen-ginter-baseball-hobby-box",
+      "title": "Topps Allen & Ginter Baseball \u2014 Topps",
+      "location": "Hobby configuration",
+      "denominator": "Box",
+      "fact": "18 packs listed, disputed"
+    },
+    {
+      "id": "2026-topps-allen-ginter-baseball-hobby-2",
+      "url": "https://ripped.topps.com/2026-allen-ginter-baseball-hobby-vs-value-box-guide/",
+      "title": "Topps Allen & Ginter Baseball \u2014 Topps Ripped",
+      "location": "Product details",
+      "denominator": "Hobby Box",
+      "fact": "24 packs of eight"
+    }
+  ],
+  "model": {
+    "name": "2026 Topps Allen & Ginter Baseball Hobby Box",
+    "sport": "Baseball",
+    "setId": "2026-topps-allen-ginter-baseball-hobby",
+    "format": "Hobby Box",
+    "sku": "2026-topps-allen-ginter-baseball-hobby",
+    "version": "1.0.0",
+    "source": "dacardworld-2026-topps-allen-ginter-baseball-hobby",
+    "uniqueBase": false,
+    "packs": 24,
+    "regular": [
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base"
+    ],
+    "bonus": [],
+    "bonusPacks": [],
+    "rules": [
+      {
+        "name": "Silver Portrait",
+        "slot": "Silver Portrait",
+        "probability": 0.2,
+        "replacement": "replace-base"
+      }
+    ],
+    "guarantee": {
+      "index": 0,
+      "count": 2,
+      "slot": "Autograph, relic, rip or printing plate"
+    },
+    "slots": {
+      "Base": {
+        "Base": 1
+      },
+      "Autograph, relic, rip or printing plate": {
+        "Autograph, relic, rip or printing plate": 1
+      },
+      "Silver Portrait": {
+        "Silver Portrait": 1
+      }
+    },
+    "cards": [
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-base",
+        "number": "Unspecified",
+        "player": "Generic Base slot",
+        "team": "Unspecified",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-autograph-relic-rip-or-printing-plate",
+        "number": "Unspecified",
+        "player": "Generic Autograph, relic, rip or printing plate slot",
+        "team": "Unspecified",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-silver-portrait",
+        "number": "Unspecified",
+        "player": "Generic Silver Portrait slot",
+        "team": "Unspecified",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "2026-bowman-football-hobby",
+  "name": "2026 Bowman Football Hobby Box",
+  "sport": "Football",
+  "format": "Hobby Box",
+  "marketPrice": 364.95,
+  "packsPerBox": 20,
+  "cardsPerPack": 8,
+  "bonusPacksSummary": "None confirmed",
+  "oddsProvenance": "mixed-official-and-guarantee",
+  "priceObservedDate": "2026-12-18",
+  "priceSource": "Dave & Adam's Card World",
+  "baseSetSize": 200,
+  "totalBaseCards": null,
+  "totalCards": 160,
+  "releaseDate": "2026-09-30",
+  "oddsNotes": "NFL paper base only. Chrome repeats the lineup and college prospects are separate. Plain base count unknown after replacements. Generic slots only.",
+  "boxGuarantees": [
+    {
+      "slot": "Autograph",
+      "count": 2,
+      "basis": "box",
+      "meanPerPack": "2/20"
+    }
+  ],
+  "publishedPackOdds": {
+    "Paper veteran Yellow /275": 354
+  },
+  "keyPlayers": [
+    {
+      "name": "Arch Manning",
+      "notes": "Prospect preview, separate from NFL base"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2026-bowman-football-hobby-0",
+      "url": "https://www.checklistinsider.com/2026-bowman-football",
+      "title": "Bowman Football \u2014 Checklist Insider",
+      "location": "Configuration, box break and checklist",
+      "denominator": "Hobby Box and regular packs",
+      "fact": "2 \u00d7 Autograph. Paper veteran Yellow /275 1 in 354"
+    },
+    {
+      "id": "2026-bowman-football-hobby-2",
+      "url": "https://ripped.topps.com/2026-bowman-football-checklist/",
+      "title": "Bowman Football \u2014 Topps Ripped",
+      "location": "Product details",
+      "denominator": "Hobby Box",
+      "fact": "NFL and college subjects"
+    }
+  ],
+  "model": {
+    "name": "2026 Bowman Football Hobby Box",
+    "sport": "Football",
+    "setId": "2026-bowman-football-hobby",
+    "format": "Hobby Box",
+    "sku": "2026-bowman-football-hobby",
+    "version": "1.0.0",
+    "source": "dacardworld-2026-bowman-football-hobby",
+    "uniqueBase": false,
+    "packs": 20,
+    "regular": [
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base"
+    ],
+    "bonus": [],
+    "bonusPacks": [],
+    "rules": [
+      {
+        "name": "Paper veteran Yellow /275",
+        "slot": "Paper veteran Yellow /275",
+        "probability": 0.002824858757062147,
+        "replacement": "replace-base"
+      }
+    ],
+    "guarantee": {
+      "index": 0,
+      "count": 2,
+      "slot": "Autograph"
+    },
+    "slots": {
+      "Base": {
+        "Base": 1
+      },
+      "Autograph": {
+        "Autograph": 1
+      },
+      "Paper veteran Yellow /275": {
+        "Paper veteran Yellow /275": 1
+      }
+    },
+    "cards": [
+      {
+        "id": "2026-bowman-football-hobby-base",
+        "number": "Unspecified",
+        "player": "Generic Base slot",
+        "team": "Unspecified",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-autograph",
+        "number": "Unspecified",
+        "player": "Generic Autograph slot",
+        "team": "Unspecified",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-paper-veteran-yellow-275",
+        "number": "Unspecified",
+        "player": "Generic Paper veteran Yellow /275 slot",
+        "team": "Unspecified",
+        "subset": "Paper veteran Yellow /275",
+        "parallel": "Paper veteran Yellow /275",
+        "serial": null
+      }
+    ]
+  }
+}

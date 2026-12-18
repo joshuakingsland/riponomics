@@ -1,0 +1,179 @@
+[
+  {
+    "id": "2026-topps-chrome-update-baseball-hobby",
+    "name": "2026 Topps Chrome Update Series Baseball Hobby Box",
+    "sport": "Baseball",
+    "format": "Hobby Box",
+    "marketPrice": 444.95,
+    "packsPerBox": 20,
+    "cardsPerPack": 4,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-topps-chrome-update-baseball-hobby.json",
+    "priceTemplate": "public/price-templates/2026-topps-chrome-update-baseball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-topps-chrome-update-series-baseball",
+      "https://ripped.topps.com/2026-topps-chrome-update-series-baseball-which-box-is-best/"
+    ]
+  },
+  {
+    "id": "2026-topps-update-baseball-hobby-jumbo",
+    "name": "2026 Topps Update Series Baseball Hobby Jumbo Box",
+    "sport": "Baseball",
+    "format": "Hobby Jumbo Box",
+    "marketPrice": 374.95,
+    "packsPerBox": 10,
+    "cardsPerPack": 40,
+    "bonusPacksSummary": "2 \u00d7 4 Silver",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-topps-update-baseball-hobby-jumbo.json",
+    "priceTemplate": "public/price-templates/2026-topps-update-baseball-hobby-jumbo.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-topps-update-series-baseball",
+      "https://www.topps.com/products/2026-topps-update-series-baseball-jumbo-box",
+      "https://danherman.substack.com/p/opening-a-2026-topps-baseball-update-223"
+    ]
+  },
+  {
+    "id": "2026-topps-series-2-baseball-hobby",
+    "name": "2026 Topps Series 2 Baseball Hobby Box",
+    "sport": "Baseball",
+    "format": "Hobby Box",
+    "marketPrice": 149.95,
+    "packsPerBox": 20,
+    "cardsPerPack": 12,
+    "bonusPacksSummary": "1 \u00d7 4 Silver",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-topps-series-2-baseball-hobby.json",
+    "priceTemplate": "public/price-templates/2026-topps-series-2-baseball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-topps-series-2-baseball",
+      "https://www.topps.com/products/2026-topps-series-2-baseball-hobby-box",
+      "https://www.steelcitycollectibles.com/i/2026-topps-series-2-baseball-silver-pack"
+    ]
+  },
+  {
+    "id": "2026-bowman-chrome-baseball-hobby",
+    "name": "2026 Bowman Chrome Baseball Hobby Box",
+    "sport": "Baseball",
+    "format": "Hobby Box",
+    "marketPrice": 579.95,
+    "packsPerBox": 6,
+    "cardsPerPack": 10,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-bowman-chrome-baseball-hobby.json",
+    "priceTemplate": "public/price-templates/2026-bowman-chrome-baseball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-bowman-chrome-baseball",
+      "https://www.topps.com/products/2026-bowman-chrome%C2%AE-baseball-hobby-box",
+      "https://ripped.topps.com/2026-bowman-chrome-baseball-box-guide/"
+    ]
+  },
+  {
+    "id": "2026-topps-allen-ginter-baseball-hobby",
+    "name": "2026 Topps Allen & Ginter Baseball Hobby Box",
+    "sport": "Baseball",
+    "format": "Hobby Box",
+    "marketPrice": 189.95,
+    "packsPerBox": 24,
+    "cardsPerPack": 8,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-topps-allen-ginter-baseball-hobby.json",
+    "priceTemplate": "public/price-templates/2026-topps-allen-ginter-baseball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-topps-allen-ginter-baseball",
+      "https://www.topps.com/products/2026-topps-allen-ginter-baseball-hobby-box",
+      "https://ripped.topps.com/2026-allen-ginter-baseball-hobby-vs-value-box-guide/"
+    ]
+  },
+  {
+    "id": "2026-topps-chrome-football-hobby",
+    "name": "2026 Topps Chrome Football Hobby Box",
+    "sport": "Football",
+    "format": "Hobby Box",
+    "marketPrice": 509.95,
+    "packsPerBox": 20,
+    "cardsPerPack": 4,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-topps-chrome-football-hobby.json",
+    "priceTemplate": "public/price-templates/2026-topps-chrome-football-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-topps-Chrome-football",
+      "https://launches.topps.com/en-US/launch/2026-topps-chrome-football-hobby-box",
+      "https://ripped.topps.com/2026-topps-chrome-football-collector-guide-top-cards/",
+      "https://xcdn.checklistinsider.com/public/2026/11/2026-Topps-Chrome-Football-Checklist-Downloads-Odds-Checklist-Insider.pdf#page=1"
+    ]
+  },
+  {
+    "id": "2025-panini-prizm-football-hobby",
+    "name": "2025 Panini Prizm Football Hobby Box",
+    "sport": "Football",
+    "format": "Hobby Box",
+    "marketPrice": 749.95,
+    "packsPerBox": 12,
+    "cardsPerPack": 12,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "box-guarantee-derived",
+    "file": "data/boxes/2025-panini-prizm-football-hobby.json",
+    "priceTemplate": "public/price-templates/2025-panini-prizm-football-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2025-panini-prizm-football",
+      "https://www.blowoutcards.net/images/ss/25pnprizmFB.pdf#page=5"
+    ]
+  },
+  {
+    "id": "2026-bowman-football-hobby",
+    "name": "2026 Bowman Football Hobby Box",
+    "sport": "Football",
+    "format": "Hobby Box",
+    "marketPrice": 364.95,
+    "packsPerBox": 20,
+    "cardsPerPack": 8,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-bowman-football-hobby.json",
+    "priceTemplate": "public/price-templates/2026-bowman-football-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-bowman-football",
+      "https://ripped.topps.com/2026-bowman-football-checklist/"
+    ]
+  },
+  {
+    "id": "2026-27-topps-hoops-basketball-hobby",
+    "name": "2026/27 Topps Hoops Basketball Hobby Box",
+    "sport": "Basketball",
+    "format": "Hobby Box",
+    "marketPrice": 189.95,
+    "packsPerBox": 20,
+    "cardsPerPack": 6,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-27-topps-hoops-basketball-hobby.json",
+    "priceTemplate": "public/price-templates/2026-27-topps-hoops-basketball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-27-topps-nba-hoops-basketball",
+      "https://www.topps.com/products/2026-27-topps-hoops-basketball-hobby-box"
+    ]
+  },
+  {
+    "id": "2026-27-upper-deck-series-1-hockey-hobby",
+    "name": "2026/27 Upper Deck Series 1 Hockey Hobby Box",
+    "sport": "Hockey",
+    "format": "Hobby Box",
+    "marketPrice": 139.95,
+    "packsPerBox": 12,
+    "cardsPerPack": 12,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-27-upper-deck-series-1-hockey-hobby.json",
+    "priceTemplate": "public/price-templates/2026-27-upper-deck-series-1-hockey-hobby.csv",
+    "sourceUrls": [
+      "https://upperdeck.com/2026-27-upper-deck-series-one/",
+      "https://www.checklistcenter.com/2026-27-upper-deck-series-1-hockey-card-checklist/",
+      "https://upperdeck.com/checklist/2026-27-upper-deck-series-1-checklist/"
+    ]
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "id": "2026-topps-chrome-update-baseball-hobby",
+  "name": "2026 Topps Chrome Update Series Baseball Hobby Box",
+  "sport": "Baseball",
+  "format": "Hobby Box",
+  "marketPrice": 444.95,
+  "packsPerBox": 20,
+  "cardsPerPack": 4,
+  "bonusPacksSummary": "None confirmed",
+  "oddsProvenance": "mixed-official-and-guarantee",
+  "priceObservedDate": "2026-12-18",
+  "priceSource": "Dave & Adam's Card World",
+  "baseSetSize": 200,
+  "totalBaseCards": null,
+  "totalCards": 80,
+  "releaseDate": "2026-12-09",
+  "oddsNotes": "Standard Hobby only. Plain base count unknown after replacements. Generic slots only.",
+  "boxGuarantees": [
+    {
+      "slot": "Autograph",
+      "count": 1,
+      "basis": "box",
+      "meanPerPack": "1/20"
+    }
+  ],
+  "publishedPackOdds": {
+    "Refractor": 3
+  },
+  "keyPlayers": [
+    {
+      "name": "Juan Soto",
+      "notes": "USC14"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2026-topps-chrome-update-baseball-hobby-0",
+      "url": "https://www.checklistinsider.com/2026-topps-chrome-update-series-baseball",
+      "title": "Topps Chrome Update Series Baseball \u2014 Checklist Insider",
+      "location": "Configuration, box break and checklist",
+      "denominator": "Hobby Box and regular packs",
+      "fact": "1 \u00d7 Autograph. Refractor 1 in 3"
+    },
+    {
+      "id": "2026-topps-chrome-update-baseball-hobby-1",
+      "url": "https://ripped.topps.com/2026-topps-chrome-update-series-baseball-which-box-is-best/",
+      "title": "Topps Chrome Update Series Baseball \u2014 Topps Ripped",
+      "location": "Hobby configuration",
+      "denominator": "Box",
+      "fact": "20 packs of 4"
+    }
+  ],
+  "model": {
+    "name": "2026 Topps Chrome Update Series Baseball Hobby Box",
+    "sport": "Baseball",
+    "setId": "2026-topps-chrome-update-baseball-hobby",
+    "format": "Hobby Box",
+    "sku": "2026-topps-chrome-update-baseball-hobby",
+    "version": "1.0.0",
+    "source": "dacardworld-2026-topps-chrome-update-baseball-hobby",
+    "uniqueBase": false,
+    "packs": 20,
+    "regular": [
+      "Base",
+      "Base",
+      "Base",
+      "Base"
+    ],
+    "bonus": [],
+    "bonusPacks": [],
+    "rules": [
+      {
+        "name": "Refractor",
+        "slot": "Refractor",
+        "probability": 0.3333333333333333,
+        "replacement": "replace-base"
+      }
+    ],
+    "guarantee": {
+      "index": 0,
+      "count": 1,
+      "slot": "Autograph"
+    },
+    "slots": {
+      "Base": {
+        "Base": 1
+      },
+      "Autograph": {
+        "Autograph": 1
+      },
+      "Refractor": {
+        "Refractor": 1
+      }
+    },
+    "cards": [
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-base",
+        "number": "Unspecified",
+        "player": "Generic Base slot",
+        "team": "Unspecified",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-autograph",
+        "number": "Unspecified",
+        "player": "Generic Autograph slot",
+        "team": "Unspecified",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-refractor",
+        "number": "Unspecified",
+        "player": "Generic Refractor slot",
+        "team": "Unspecified",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      }
+    ]
+  }
+}

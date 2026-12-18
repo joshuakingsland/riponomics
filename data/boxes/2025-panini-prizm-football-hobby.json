@@ -1,0 +1,215 @@
+{
+  "id": "2025-panini-prizm-football-hobby",
+  "name": "2025 Panini Prizm Football Hobby Box",
+  "sport": "Football",
+  "format": "Hobby Box",
+  "marketPrice": 749.95,
+  "packsPerBox": 12,
+  "cardsPerPack": 12,
+  "bonusPacksSummary": "None confirmed",
+  "oddsProvenance": "box-guarantee-derived",
+  "priceObservedDate": "2026-12-18",
+  "priceSource": "Dave & Adam's Card World",
+  "baseSetSize": 400,
+  "totalBaseCards": null,
+  "totalCards": 144,
+  "releaseDate": "2026-02-02",
+  "oddsNotes": "Box averages only. No exact manufacturer pack odds verified. Plain base count unknown after replacements. Generic slots only.",
+  "boxGuarantees": [
+    {
+      "slot": "Autograph",
+      "count": 2,
+      "basis": "average",
+      "meanPerPack": "2/12"
+    },
+    {
+      "slot": "Numbered Prizm",
+      "count": 10,
+      "basis": "average",
+      "meanPerPack": "10/12"
+    },
+    {
+      "slot": "Base Prizm",
+      "count": 3,
+      "basis": "average",
+      "meanPerPack": "3/12"
+    },
+    {
+      "slot": "Rookie Prizm",
+      "count": 1,
+      "basis": "average",
+      "meanPerPack": "1/12"
+    },
+    {
+      "slot": "Insert or insert parallel",
+      "count": 5,
+      "basis": "average",
+      "meanPerPack": "5/12"
+    }
+  ],
+  "publishedPackOdds": {},
+  "keyPlayers": [
+    {
+      "name": "Patrick Mahomes II",
+      "notes": "26"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2025-panini-prizm-football-hobby-0",
+      "url": "https://www.checklistinsider.com/2025-panini-prizm-football",
+      "title": "Panini Prizm Football \u2014 Checklist Insider",
+      "location": "Configuration, box break and checklist",
+      "denominator": "Hobby Box and regular packs",
+      "fact": "2 \u00d7 Autograph, 10 \u00d7 Numbered Prizm, 3 \u00d7 Base Prizm, 1 \u00d7 Rookie Prizm, 5 \u00d7 Insert or insert parallel on average. None verified"
+    },
+    {
+      "id": "2025-panini-prizm-football-hobby-1",
+      "url": "https://www.blowoutcards.net/images/ss/25pnprizmFB.pdf#page=5",
+      "title": "Panini Prizm Football \u2014 Panini sell sheet",
+      "location": "Hobby configuration",
+      "denominator": "Box",
+      "fact": "12 packs of 12"
+    }
+  ],
+  "model": {
+    "name": "2025 Panini Prizm Football Hobby Box",
+    "sport": "Football",
+    "setId": "2025-panini-prizm-football-hobby",
+    "format": "Hobby Box",
+    "sku": "2025-panini-prizm-football-hobby",
+    "version": "1.0.0",
+    "source": "dacardworld-2025-panini-prizm-football-hobby",
+    "uniqueBase": false,
+    "packs": 12,
+    "regular": [
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base"
+    ],
+    "bonus": [],
+    "bonusPacks": [],
+    "rules": [
+      {
+        "name": "Autograph",
+        "slot": "Autograph",
+        "probability": 0.16666666666666666,
+        "replacement": "replace-base"
+      },
+      {
+        "name": "Numbered Prizm",
+        "slot": "Numbered Prizm",
+        "probability": 0.8333333333333334,
+        "replacement": "replace-base"
+      },
+      {
+        "name": "Base Prizm",
+        "slot": "Base Prizm",
+        "probability": 0.25,
+        "replacement": "replace-base"
+      },
+      {
+        "name": "Rookie Prizm",
+        "slot": "Rookie Prizm",
+        "probability": 0.08333333333333333,
+        "replacement": "replace-base"
+      },
+      {
+        "name": "Insert or insert parallel",
+        "slot": "Insert or insert parallel",
+        "probability": 0.4166666666666667,
+        "replacement": "replace-base"
+      }
+    ],
+    "guarantee": {
+      "index": 0,
+      "count": 0,
+      "slot": "Autograph"
+    },
+    "slots": {
+      "Base": {
+        "Base": 1
+      },
+      "Autograph": {
+        "Autograph": 1
+      },
+      "Numbered Prizm": {
+        "Numbered Prizm": 1
+      },
+      "Base Prizm": {
+        "Base Prizm": 1
+      },
+      "Rookie Prizm": {
+        "Rookie Prizm": 1
+      },
+      "Insert or insert parallel": {
+        "Insert or insert parallel": 1
+      }
+    },
+    "cards": [
+      {
+        "id": "2025-panini-prizm-football-hobby-base",
+        "number": "Unspecified",
+        "player": "Generic Base slot",
+        "team": "Unspecified",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-autograph",
+        "number": "Unspecified",
+        "player": "Generic Autograph slot",
+        "team": "Unspecified",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-numbered-prizm",
+        "number": "Unspecified",
+        "player": "Generic Numbered Prizm slot",
+        "team": "Unspecified",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-base-prizm",
+        "number": "Unspecified",
+        "player": "Generic Base Prizm slot",
+        "team": "Unspecified",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-rookie-prizm",
+        "number": "Unspecified",
+        "player": "Generic Rookie Prizm slot",
+        "team": "Unspecified",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-insert-or-insert-parallel",
+        "number": "Unspecified",
+        "player": "Generic Insert or insert parallel slot",
+        "team": "Unspecified",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      }
+    ]
+  }
+}
