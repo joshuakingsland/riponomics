@@ -1,3 +1,4 @@
+import realBoxPrices from "../../data/box-prices.json";
 import type { Box } from "./types";
 import type { Prices, Quote } from "../pricing";
 
@@ -175,6 +176,23 @@ const s1TierAverages: Record<string, [cents: number, samples: number]> = {
  */
 export function defaultBoxPrices(box: Box): Prices {
   if (box.demo) return {};
+  const realMap = (realBoxPrices as Record<string, Record<string, number>>)[
+    box.id
+  ];
+  if (realMap) {
+    const out: Prices = {};
+    for (const card of box.knownCards) {
+      const usdVal = realMap[card.id];
+      if (typeof usdVal === "number" && usdVal > 0) {
+        out[card.id] = quote(
+          Math.round(usdVal * 100),
+          10,
+          `SportsCardsPro Dec 2026 raw market comp (${card.player} #${card.number})`,
+        );
+      }
+    }
+    return out;
+  }
   const direct = genericBoxPrices[box.id];
   if (direct) return { ...direct };
 

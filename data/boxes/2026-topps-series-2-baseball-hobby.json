@@ -127,37 +127,1387 @@
     },
     "cards": [
       {
-        "id": "2026-topps-series-2-baseball-hobby-base",
-        "number": "Unspecified",
-        "player": "Generic Base slot",
-        "team": "Unspecified",
+        "id": "2026-topps-series-2-baseball-hobby-Base-503",
+        "number": "503",
+        "player": "Munetaka Murakami",
+        "team": "2026 Topps Series 2 Baseball",
         "subset": "Base",
         "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2026-topps-series-2-baseball-hobby-autograph-or-relic",
-        "number": "Unspecified",
-        "player": "Generic Autograph or relic slot",
-        "team": "Unspecified",
-        "subset": "Autograph or relic",
-        "parallel": "Autograph or relic",
+        "id": "2026-topps-series-2-baseball-hobby-Base-500",
+        "number": "500",
+        "player": "Shohei Ohtani",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2026-topps-series-2-baseball-hobby-rainbow-foil",
-        "number": "Unspecified",
-        "player": "Generic Rainbow Foil slot",
-        "team": "Unspecified",
+        "id": "2026-topps-series-2-baseball-hobby-Base-372",
+        "number": "372",
+        "player": "Sal Stewart",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-642",
+        "number": "642",
+        "player": "Risen Sons",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-620",
+        "number": "620",
+        "player": "Trey Yesavage",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-406",
+        "number": "406",
+        "player": "Bryce Eldridge",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-443",
+        "number": "443",
+        "player": "Kazuma Okamoto",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-468",
+        "number": "468",
+        "player": "Yordan Alvarez",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-458",
+        "number": "458",
+        "player": "Chase DeLauter",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-910-8",
+        "number": "910-8",
+        "player": "Pete Crow Armstrong",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-626",
+        "number": "626",
+        "player": "Max Muncy",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-448",
+        "number": "448",
+        "player": "Jackson Chourio",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-530",
+        "number": "530",
+        "player": "Carter Jensen",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-600",
+        "number": "600",
+        "player": "Juan Soto",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-369",
+        "number": "369",
+        "player": "Belting Bros",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-399",
+        "number": "399",
+        "player": "Javier Sanoja",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-625",
+        "number": "625",
+        "player": "Yoan Moncada",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-513",
+        "number": "513",
+        "player": "Tatsuya Imai",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-668",
+        "number": "668",
+        "player": "Petey Halpin",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-417",
+        "number": "417",
+        "player": "Eduardo Rodriguez",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-576",
+        "number": "576",
+        "player": "Beantown Buds",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-366",
+        "number": "366",
+        "player": "Isaac Paredes",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-412",
+        "number": "412",
+        "player": "Robert Stephenson",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-419",
+        "number": "419",
+        "player": "Jared Jones",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-528",
+        "number": "528",
+        "player": "Jared Triolo",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-374",
+        "number": "374",
+        "player": "Kevin Alcantara",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-415",
+        "number": "415",
+        "player": "Justin Verlander",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-452",
+        "number": "452",
+        "player": "Nick Loftin",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-632",
+        "number": "632",
+        "player": "Cade Horton",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-641",
+        "number": "641",
+        "player": "Slade Cecconi",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-607",
+        "number": "607",
+        "player": "Cody Bellinger",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-617",
+        "number": "617",
+        "player": "Caden Dana",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-432",
+        "number": "432",
+        "player": "Ryan Feltner",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-509",
+        "number": "509",
+        "player": "Pablo Lopez",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-519",
+        "number": "519",
+        "player": "Ramon Laureano",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-700",
+        "number": "700",
+        "player": "Freddie Freeman",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-418",
+        "number": "418",
+        "player": "Cade Cavalli",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-612",
+        "number": "612",
+        "player": "Jose Fermin",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-675",
+        "number": "675",
+        "player": "Steven Kwan",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-523",
+        "number": "523",
+        "player": "Heston Kjerstad",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-359",
+        "number": "359",
+        "player": "Adael Amador",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-378",
+        "number": "378",
+        "player": "Kyren Paris",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-586",
+        "number": "586",
+        "player": "Marcus Semien",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-664",
+        "number": "664",
+        "player": "Jayden Murray",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-680",
+        "number": "680",
+        "player": "Carlos Correa",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-692",
+        "number": "692",
+        "player": "Drake Baldwin",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-375",
+        "number": "375",
+        "player": "Denzel Clarke",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-377",
+        "number": "377",
+        "player": "Alec Bohm",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-431",
+        "number": "431",
+        "player": "Randy Arozarena",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-479",
+        "number": "479",
+        "player": "Muscle Men",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-526",
+        "number": "526",
+        "player": "Masyn Winn",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-611",
+        "number": "611",
+        "player": "Paul Gervase",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-371",
+        "number": "371",
+        "player": "Brent Rooker",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-400",
+        "number": "400",
+        "player": "Pete Alonso",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-534",
+        "number": "534",
+        "player": "Brandon Sproat",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-540",
+        "number": "540",
+        "player": "Ryan Walker",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-543",
+        "number": "543",
+        "player": "Jonny DeLuca",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-573",
+        "number": "573",
+        "player": "Alec Burleson",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-653",
+        "number": "653",
+        "player": "Andruw Monasterio",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-686",
+        "number": "686",
+        "player": "Carson Kelly",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-473",
+        "number": "473",
+        "player": "Bo Bichette",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-516",
+        "number": "516",
+        "player": "Korey Lee",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-557",
+        "number": "557",
+        "player": "Kyle Higashioka",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-910-1",
+        "number": "910-1",
+        "player": "Shohei Ohtani",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-357",
+        "number": "357",
+        "player": "Gavin Lux",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-425",
+        "number": "425",
+        "player": "Trent Grisham",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-427",
+        "number": "427",
+        "player": "Chris Sale",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-463",
+        "number": "463",
+        "player": "Aaron Nola",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-493",
+        "number": "493",
+        "player": "George Kirby",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-507",
+        "number": "507",
+        "player": "Luis Castillo",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-525",
+        "number": "525",
+        "player": "Seattle Mariners",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-537",
+        "number": "537",
+        "player": "Jameson Taillon",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-674",
+        "number": "674",
+        "player": "Andre Granillo",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-370",
+        "number": "370",
+        "player": "Brayan Rocchio",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-382",
+        "number": "382",
+        "player": "Hunter Greene",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-409",
+        "number": "409",
+        "player": "Logan Henderson",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-485",
+        "number": "485",
+        "player": "Jake Mangum",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-506",
+        "number": "506",
+        "player": "Edwin Diaz",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-511",
+        "number": "511",
+        "player": "Jayvien Sandridge",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-517",
+        "number": "517",
+        "player": "Stars Align",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-500",
+        "number": "500",
+        "player": "Shohei Ohtani",
+        "team": "Holo Foil Orange",
         "subset": "Rainbow Foil",
         "parallel": "Rainbow Foil",
         "serial": null
       },
       {
-        "id": "2026-topps-series-2-baseball-hobby-silver-pack",
-        "number": "Unspecified",
-        "player": "Generic Silver Pack slot",
-        "team": "Unspecified",
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-395",
+        "number": "395",
+        "player": "Josh Naylor",
+        "team": "Foilfractor",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-503",
+        "number": "503",
+        "player": "Munetaka Murakami",
+        "team": "Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-517",
+        "number": "517",
+        "player": "Stars Align",
+        "team": "Rainbow Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-597",
+        "number": "597",
+        "player": "Paul Goldschmidt",
+        "team": "Black Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-409",
+        "number": "409",
+        "player": "Logan Henderson",
+        "team": "Red Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-600",
+        "number": "600",
+        "player": "Juan Soto",
+        "team": "Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-351",
+        "number": "351",
+        "player": "Dillon Dingler",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-607",
+        "number": "607",
+        "player": "Cody Bellinger",
+        "team": "Silver Crackle Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-700",
+        "number": "700",
+        "player": "Freddie Freeman",
+        "team": "Orange Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-441",
+        "number": "441",
+        "player": "Lars Nootbaar",
+        "team": "Red Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-400",
+        "number": "400",
+        "player": "Pete Alonso",
+        "team": "Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-620",
+        "number": "620",
+        "player": "Trey Yesavage",
+        "team": "Gold Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-642",
+        "number": "642",
+        "player": "Risen Sons",
+        "team": "Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-443",
+        "number": "443",
+        "player": "Kazuma Okamoto",
+        "team": "Red Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-374",
+        "number": "374",
+        "player": "Kevin Alcantara",
+        "team": "Rainbow Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-501",
+        "number": "501",
+        "player": "Connelly Early",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-697",
+        "number": "697",
+        "player": "Bryan Reynolds",
+        "team": "Rainbow Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-533",
+        "number": "533",
+        "player": "Jasson Dominguez",
+        "team": "Holo Foil Aqua",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-571",
+        "number": "571",
+        "player": "Kike Hernandez",
+        "team": "Holo Foil Blue",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-593",
+        "number": "593",
+        "player": "Sal Frelick",
+        "team": "Foilfractor",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-458",
+        "number": "458",
+        "player": "Chase DeLauter",
+        "team": "Orange Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-468",
+        "number": "468",
+        "player": "Yordan Alvarez",
+        "team": "Holo Foil Yellow",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-520",
+        "number": "520",
+        "player": "Andrew Alvarez",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-542",
+        "number": "542",
+        "player": "Joey Ortiz",
+        "team": "Rainbow Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-MUR",
+        "number": "91B2-MUR",
+        "player": "Munetaka Murakami",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KMC",
+        "number": "91B2-KMC",
+        "player": "Kevin McGonigle",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JM",
+        "number": "91B2-JM",
+        "player": "Jacob Misiorowski",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-SS",
+        "number": "91B2-SS",
+        "player": "Sal Stewart",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-CS",
+        "number": "91B2-CS",
+        "player": "Cam Schlittler",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JMA",
+        "number": "91B2-JMA",
+        "player": "Jakob Marsee",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KAZ",
+        "number": "91B2-KAZ",
+        "player": "Kazuma Okamoto",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JC",
+        "number": "91B2-JC",
+        "player": "Justin Crawford",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-KGI",
+        "number": "91B2-KGI",
+        "player": "Kirk Gibson",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91B2-JCA",
+        "number": "91B2-JCA",
+        "player": "Jac Caglianone",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-FT",
+        "number": "91R2-FT",
+        "player": "Fernando Tatis Jr.",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-ZW",
+        "number": "91R2-ZW",
+        "player": "Zack Wheeler",
+        "team": "Green",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-PS",
+        "number": "91R2-PS",
+        "player": "Paul Skenes",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CD",
+        "number": "91R2-CD",
+        "player": "Chase DeLauter",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-GSP",
+        "number": "91R2-GSP",
+        "player": "George Springer",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-TY",
+        "number": "91R2-TY",
+        "player": "Trey Yesavage",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-DB",
+        "number": "91R2-DB",
+        "player": "Dylan Beavers",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-NK",
+        "number": "91R2-NK",
+        "player": "Nick Kurtz",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-PT",
+        "number": "91R2-PT",
+        "player": "Payton Tolle",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-AJ",
+        "number": "91R2-AJ",
+        "player": "Aaron Judge",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-GS",
+        "number": "91R2-GS",
+        "player": "Giancarlo Stanton",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-NM",
+        "number": "91R2-NM",
+        "player": "Nolan McLean",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-BE",
+        "number": "91R2-BE",
+        "player": "Bryce Eldridge",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Autograph-or-relic-91R2-CJ",
+        "number": "91R2-CJ",
+        "player": "Carter Jensen",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-20",
+        "number": "91C2-20",
+        "player": "Munetaka Murakami",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-32",
+        "number": "91C2-32",
+        "player": "Bryce Eldridge",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-9",
+        "number": "91C2-9",
+        "player": "Rafael Flores",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-15",
+        "number": "91C2-15",
+        "player": "Connelly Early",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-46",
+        "number": "91C2-46",
+        "player": "Trey Yesavage",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-34",
+        "number": "91C2-34",
+        "player": "Chase Burns",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-43",
+        "number": "91C2-43",
+        "player": "Kazuma Okamoto",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-49",
+        "number": "91C2-49",
+        "player": "Nolan Ryan",
+        "team": "Autograph",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-13",
+        "number": "91C2-13",
+        "player": "Chase DeLauter",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-22",
+        "number": "91C2-22",
+        "player": "Zach Neto",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-24",
+        "number": "91C2-24",
+        "player": "Jac Caglianone",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-45",
+        "number": "91C2-45",
+        "player": "Roman Anthony",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-27",
+        "number": "91C2-27",
+        "player": "Sal Stewart",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-31",
+        "number": "91C2-31",
+        "player": "Payton Tolle",
+        "team": "Autograph",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-5",
+        "number": "91C2-5",
+        "player": "Jakob Marsee",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-3",
+        "number": "91C2-3",
+        "player": "Cam Schlittler",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-50",
+        "number": "91C2-50",
+        "player": "Nick Kurtz",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-12",
+        "number": "91C2-12",
+        "player": "Colson Montgomery",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-14",
+        "number": "91C2-14",
+        "player": "Blake Snell",
+        "team": "Autograph",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-8",
+        "number": "91C2-8",
+        "player": "Bo Bichette",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-11",
+        "number": "91C2-11",
+        "player": "Kyle Schwarber",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-1",
+        "number": "91C2-1",
+        "player": "Pete Alonso",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-10",
+        "number": "91C2-10",
+        "player": "Alex Freeland",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-16",
+        "number": "91C2-16",
+        "player": "Brandon Sproat",
+        "team": "2026 Topps Series 2 Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Silver-Pack-91C2-17",
+        "number": "91C2-17",
+        "player": "Seiya Suzuki",
+        "team": "2026 Topps Series 2 Baseball",
         "subset": "Silver Pack",
         "parallel": "Silver Pack",
         "serial": null

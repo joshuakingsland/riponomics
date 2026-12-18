@@ -1,5 +1,149 @@
 id,condition,currency,date,source,samples,provenance,price
-2026-27-topps-hoops-basketball-hobby-base,raw,USD,2026-12-18,SportsCardsPro,63,SportsCardsPro Dec 2026 Hoops comps (checklist tier avg),0.25
-2026-27-topps-hoops-basketball-hobby-autograph,raw,USD,2026-12-18,SportsCardsPro,8,SportsCardsPro Dec 2026 Hoops comps (checklist tier avg),18.00
-2026-27-topps-hoops-basketball-hobby-rainbow,raw,USD,2026-12-18,SportsCardsPro,22,SportsCardsPro Dec 2026 Rainbow comps (checklist tier avg),3.00
-2026-27-topps-hoops-basketball-hobby-pixel-burst,raw,USD,2026-12-18,SportsCardsPro,5,SportsCardsPro Dec 2026 Pixel Burst comps (checklist tier avg),4.50
+2026-27-topps-hoops-basketball-hobby-Base-264,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cooper Flagg #264),3.49
+2026-27-topps-hoops-basketball-hobby-Base-266,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Victor Wembanyama #266),3.10
+2026-27-topps-hoops-basketball-hobby-Base-211,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (AJ Dybantsa #211),2.96
+2026-27-topps-hoops-basketball-hobby-Base-205,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cooper Flagg #205),3.00
+2026-27-topps-hoops-basketball-hobby-Base-214,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Caleb Wilson #214),3.98
+2026-27-topps-hoops-basketball-hobby-Base-2,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Stephon Castle #2),1.02
+2026-27-topps-hoops-basketball-hobby-Base-6,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tidjane Salaun #6),0.25
+2026-27-topps-hoops-basketball-hobby-Base-7,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Quinten Post #7),1.00
+2026-27-topps-hoops-basketball-hobby-Base-10,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Joel Embiid #10),0.25
+2026-27-topps-hoops-basketball-hobby-Base-15,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Nikola Vucevic #15),0.99
+2026-27-topps-hoops-basketball-hobby-Base-21,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Giannis Antetokounmpo #21),0.99
+2026-27-topps-hoops-basketball-hobby-Base-22,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Maxime Raynaud #22),0.99
+2026-27-topps-hoops-basketball-hobby-Base-24,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Donovan Mitchell #24),0.25
+2026-27-topps-hoops-basketball-hobby-Base-28,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jrue Holiday #28),0.25
+2026-27-topps-hoops-basketball-hobby-Base-31,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jaylen Brown #31),1.19
+2026-27-topps-hoops-basketball-hobby-Base-32,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Derrick White #32),0.99
+2026-27-topps-hoops-basketball-hobby-Base-34,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ivica Zubac #34),0.99
+2026-27-topps-hoops-basketball-hobby-Base-37,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Paul George #37),0.99
+2026-27-topps-hoops-basketball-hobby-Base-46,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Lauri Markkanen #46),0.25
+2026-27-topps-hoops-basketball-hobby-Base-48,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Mark Williams #48),0.25
+2026-27-topps-hoops-basketball-hobby-Base-49,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brandon Miller #49),0.25
+2026-27-topps-hoops-basketball-hobby-Base-50,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Miles Bridges #50),0.25
+2026-27-topps-hoops-basketball-hobby-Base-51,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (LaMelo Ball #51),0.25
+2026-27-topps-hoops-basketball-hobby-Base-55,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jaime Jaquez Jr. #55),0.50
+2026-27-topps-hoops-basketball-hobby-Base-56,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Dejounte Murray #56),0.25
+2026-27-topps-hoops-basketball-hobby-Base-58,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Clint Capela #58),0.99
+2026-27-topps-hoops-basketball-hobby-Base-64,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (LeBron James #64),1.25
+2026-27-topps-hoops-basketball-hobby-Base-65,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Franz Wagner #65),1.25
+2026-27-topps-hoops-basketball-hobby-Base-70,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jalen Brunson #70),0.25
+2026-27-topps-hoops-basketball-hobby-Base-245,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Trevon Brazile #245),5.00
+2026-27-topps-hoops-basketball-hobby-Base-232,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Labaron Philon Jr. #232),5.00
+2026-27-topps-hoops-basketball-hobby-Base-236,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tarris Reed Jr. #236),3.38
+2026-27-topps-hoops-basketball-hobby-Base-277,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jalen Brunson #277),3.05
+2026-27-topps-hoops-basketball-hobby-Base-234,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cameron Carr #234),3.00
+2026-27-topps-hoops-basketball-hobby-Base-202,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Dylan Harper #202),3.00
+2026-27-topps-hoops-basketball-hobby-Base-212,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Darryn Peterson #212),2.99
+2026-27-topps-hoops-basketball-hobby-Base-297,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Keshad Johnson #297),2.99
+2026-27-topps-hoops-basketball-hobby-Base-262,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jayson Tatum #262),2.99
+2026-27-topps-hoops-basketball-hobby-Base-289,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Shai Gilgeous-Alexander #289),2.99
+2026-27-topps-hoops-basketball-hobby-Base-282,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Victor Wembanyama #282),2.99
+2026-27-topps-hoops-basketball-hobby-Base-222,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Yaxel Lendeborg #222),2.85
+2026-27-topps-hoops-basketball-hobby-Base-290,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Stephen Curry #290),2.85
+2026-27-topps-hoops-basketball-hobby-Base-104,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Victor Wembanyama #104),2.50
+2026-27-topps-hoops-basketball-hobby-Base-247,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ryan Conwell #247),2.50
+2026-27-topps-hoops-basketball-hobby-Base-216,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Darius Acuff Jr. #216),2.49
+2026-27-topps-hoops-basketball-hobby-Base-223,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Aday Mara #223),2.25
+2026-27-topps-hoops-basketball-hobby-Base-278,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Luka Doncic #278),2.04
+2026-27-topps-hoops-basketball-hobby-Base-215,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Keaton Wagler #215),2.00
+2026-27-topps-hoops-basketball-hobby-Base-253,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tyler Bilodeau #253),2.00
+2026-27-topps-hoops-basketball-hobby-Base-224,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Hannes Steinbach #224),2.00
+2026-27-topps-hoops-basketball-hobby-Base-220,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Mikel Brown Jr. #220),2.00
+2026-27-topps-hoops-basketball-hobby-Base-252,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ja'Kobi Gillespie #252),2.00
+2026-27-topps-hoops-basketball-hobby-Base-213,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cameron Boozer #213),2.00
+2026-27-topps-hoops-basketball-hobby-Base-273,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jaylen Brown #273),1.99
+2026-27-topps-hoops-basketball-hobby-Base-228,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Christian Anderson Jr. #228),1.99
+2026-27-topps-hoops-basketball-hobby-Base-248,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Braden Smith #248),1.99
+2026-27-topps-hoops-basketball-hobby-Base-250,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Dillon Mitchell #250),1.99
+2026-27-topps-hoops-basketball-hobby-Base-221,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Morez Johnson Jr. #221),1.92
+2026-27-topps-hoops-basketball-hobby-Base-244,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Meleek Thomas #244),1.89
+2026-27-topps-hoops-basketball-hobby-Base-261,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bam Adebayo #261),1.79
+2026-27-topps-hoops-basketball-hobby-Base-84,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ausar Thompson #84),1.75
+2026-27-topps-hoops-basketball-hobby-Base-82,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jalen Duren #82),1.75
+2026-27-topps-hoops-basketball-hobby-Base-276,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (LeBron James #276),1.75
+2026-27-topps-hoops-basketball-hobby-Base-194,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Luke Kennard #194),1.62
+2026-27-topps-hoops-basketball-hobby-Base-263,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kon Knueppel #263),1.50
+2026-27-topps-hoops-basketball-hobby-Base-257,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tyler Nickel #257),1.50
+2026-27-topps-hoops-basketball-hobby-Base-291,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Nikola Jokic #291),1.50
+2026-27-topps-hoops-basketball-hobby-Base-75,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Austin Reaves #75),1.42
+2026-27-topps-hoops-basketball-hobby-Base-287,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Anthony Edwards #287),1.35
+2026-27-topps-hoops-basketball-hobby-Base-237,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Chris Cenac Jr. #237),1.34
+2026-27-topps-hoops-basketball-hobby-Rainbow-7,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Quinten Post #7),1.47
+2026-27-topps-hoops-basketball-hobby-Rainbow-9,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tyrese Maxey #9),3.99
+2026-27-topps-hoops-basketball-hobby-Rainbow-12,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Payton Pritchard #12),1.39
+2026-27-topps-hoops-basketball-hobby-Rainbow-15,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Nikola Vucevic #15),3.00
+2026-27-topps-hoops-basketball-hobby-Rainbow-42,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Malik Monk #42),3.00
+2026-27-topps-hoops-basketball-hobby-Rainbow-64,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (LeBron James #64),4.01
+2026-27-topps-hoops-basketball-hobby-Rainbow-222,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Yaxel Lendeborg #222),10.50
+2026-27-topps-hoops-basketball-hobby-Rainbow-216,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Darius Acuff Jr. #216),10.50
+2026-27-topps-hoops-basketball-hobby-Rainbow-211,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (AJ Dybantsa #211),7.94
+2026-27-topps-hoops-basketball-hobby-Rainbow-282,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Victor Wembanyama #282),5.00
+2026-27-topps-hoops-basketball-hobby-Rainbow-264,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cooper Flagg #264),5.00
+2026-27-topps-hoops-basketball-hobby-Rainbow-226,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bennett Stirtz #226),4.99
+2026-27-topps-hoops-basketball-hobby-Rainbow-223,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Aday Mara #223),4.00
+2026-27-topps-hoops-basketball-hobby-Rainbow-276,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (LeBron James #276),3.99
+2026-27-topps-hoops-basketball-hobby-Rainbow-227,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ebuka Okorie #227),2.99
+2026-27-topps-hoops-basketball-hobby-Rainbow-237,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Chris Cenac Jr. #237),2.99
+2026-27-topps-hoops-basketball-hobby-Rainbow-221,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Morez Johnson Jr. #221),2.63
+2026-27-topps-hoops-basketball-hobby-Rainbow-231,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Karim Lopez #231),2.49
+2026-27-topps-hoops-basketball-hobby-Rainbow-248,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Braden Smith #248),2.47
+2026-27-topps-hoops-basketball-hobby-Rainbow-240,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Koa Peat #240),1.99
+2026-27-topps-hoops-basketball-hobby-Rainbow-202,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Dylan Harper #202),1.99
+2026-27-topps-hoops-basketball-hobby-Rainbow-260,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jaden Bradley #260),1.99
+2026-27-topps-hoops-basketball-hobby-Rainbow-164,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cam Spencer #164),1.99
+2026-27-topps-hoops-basketball-hobby-Rainbow-262,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jayson Tatum #262),1.95
+2026-27-topps-hoops-basketball-hobby-Rainbow-200,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Javonte Green #200),1.00
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-2,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Stephon Castle #2),45.00
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-264,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cooper Flagg #264),45.00
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-269,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Luka Doncic #269),23.50
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-1,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Alex Sarr #1),4.50
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-5,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Rob Dillingham #5),19.99
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-4,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Reed Sheppard #4),10.50
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-7,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Quinten Post #7),2.99
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-8,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kelly Oubre Jr. #8),9.99
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-10,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Joel Embiid #10),5.50
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-34,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ivica Zubac #34),6.27
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-41,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ja Morant #41),4.50
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-46,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Lauri Markkanen #46),3.25
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-53,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tyler Herro #53),0.99
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-54,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bam Adebayo #54),4.50
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-58,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Clint Capela #58),3.00
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-62,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Derrick Jones Jr. #62),2.25
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-64,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (LeBron James #64),0.99
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-65,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Franz Wagner #65),2.50
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-66,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Paolo Banchero #66),2.25
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-67,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Anthony Black #67),4.50
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-70,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jalen Brunson #70),6.00
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-211,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (AJ Dybantsa #211),45.00
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-214,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Caleb Wilson #214),45.00
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-291,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Nikola Jokic #291),45.00
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-159,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jared McCain #159),44.99
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-240,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Koa Peat #240),40.00
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-253,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tyler Bilodeau #253),36.00
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-212,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Darryn Peterson #212),34.99
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-209,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cedric Coward #209),19.99
+2026-27-topps-hoops-basketball-hobby-Pixel-Burst-122,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Anthony Edwards #122),18.50
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-AE,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Anthony Edwards #HS-AE),175.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-DH,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Dylan Harper #HS-DH),175.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-KAT,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Karl-Anthony Towns #HS-KAT),155.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-TH,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tyrese Haliburton #HS-TH),99.95
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-PB,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Paolo Banchero #HS-PB),55.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-JW,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jalen Williams #HS-JW),50.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-AB,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ace Bailey #HS-AB),45.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-CCO,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cedric Coward #HS-CCO),29.99
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-SN,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Steve Nash #HS-SN),29.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-DW,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Derrick White #HS-DW),15.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-SH,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Scoot Henderson #HS-SH),14.99
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-KKU,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kyle Kuzma #HS-KKU),12.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-KW,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kel'el Ware #HS-KW),7.49
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-ABL,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Anthony Black #HS-ABL),7.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-JA,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jarrett Allen #HS-JA),5.99
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-JM,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jamal Murray #HS-JM),4.26
+2026-27-topps-hoops-basketball-hobby-Autograph-HS-CB,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Chris Bosh #HS-CB),18.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HPS-BSM,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Braden Smith #HPS-BSM),175.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HPS-AM,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Aday Mara #HPS-AM),150.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HPS-JG,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ja'Kobi Gillespie #HPS-JG),88.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HPS-TB,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Trevon Brazile #HPS-TB),25.00
+2026-27-topps-hoops-basketball-hobby-Autograph-HPS-DS,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Dailyn Swain #HPS-DS),19.49
+2026-27-topps-hoops-basketball-hobby-Autograph-HPS-CW,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Caleb Wilson #HPS-CW),18.00

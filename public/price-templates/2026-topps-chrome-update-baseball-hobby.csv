@@ -1,4 +1,64 @@
 id,condition,currency,date,source,samples,provenance,price
-2026-topps-chrome-update-baseball-hobby-base,raw,USD,2026-12-18,SportsCardsPro,12,SportsCardsPro Dec 2026 sold comps (checklist tier avg),0.65
-2026-topps-chrome-update-baseball-hobby-autograph,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 Chrome Auto comps (checklist tier avg),32.00
-2026-topps-chrome-update-baseball-hobby-refractor,raw,USD,2026-12-18,SportsCardsPro,24,SportsCardsPro Dec 2026 Refractor comps (checklist tier avg),3.50
+2026-topps-chrome-update-baseball-hobby-Base-USC176,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Sal Stewart #USC176),1.99
+2026-topps-chrome-update-baseball-hobby-Base-USC1,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Munetaka Murakami #USC1),4.23
+2026-topps-chrome-update-baseball-hobby-Base-USC150,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kevin McGonigle #USC150),3.50
+2026-topps-chrome-update-baseball-hobby-Base-USC55,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Roman Anthony #USC55),3.00
+2026-topps-chrome-update-baseball-hobby-Base-USC88,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Shohei Ohtani #USC88),2.81
+2026-topps-chrome-update-baseball-hobby-Base-USC81,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Foster Griffin #USC81),1.75
+2026-topps-chrome-update-baseball-hobby-Base-USC159,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ceddanne Rafaela #USC159),3.00
+2026-topps-chrome-update-baseball-hobby-Base-USC154,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Sal Stewart #USC154),4.99
+2026-topps-chrome-update-baseball-hobby-Base-USC194,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Trey Yesavage #USC194),0.65
+2026-topps-chrome-update-baseball-hobby-Base-USC26,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cam Schlittler #USC26),4.49
+2026-topps-chrome-update-baseball-hobby-Base-USC10,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Max Muncy #USC10),0.65
+2026-topps-chrome-update-baseball-hobby-Base-USC100,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Carson Benge #USC100),2.17
+2026-topps-chrome-update-baseball-hobby-Base-USC101,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Otto Lopez #USC101),0.65
+2026-topps-chrome-update-baseball-hobby-Base-USC102,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Andrew Abbott #USC102),5.00
+2026-topps-chrome-update-baseball-hobby-Base-USC103,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bradgley Rodriguez #USC103),0.65
+2026-topps-chrome-update-baseball-hobby-Base-USC104,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Deyvison De Los Santos #USC104),1.99
+2026-topps-chrome-update-baseball-hobby-Base-USC105,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (JJ Bleday #USC105),0.65
+2026-topps-chrome-update-baseball-hobby-Base-USC106,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cedric Mullins #USC106),0.65
+2026-topps-chrome-update-baseball-hobby-Base-USC107,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Parker Messick #USC107),2.49
+2026-topps-chrome-update-baseball-hobby-Base-USC108,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Spencer Miles #USC108),1.99
+2026-topps-chrome-update-baseball-hobby-Base-USC109,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Nolan McLean #USC109),1.50
+2026-topps-chrome-update-baseball-hobby-Refractor-USC73,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Mike Trout #USC73),5.49
+2026-topps-chrome-update-baseball-hobby-Refractor-USC88,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Shohei Ohtani #USC88),7.99
+2026-topps-chrome-update-baseball-hobby-Refractor-USC15,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jacob Misiorowski #USC15),8.50
+2026-topps-chrome-update-baseball-hobby-Refractor-USC178,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Payton Tolle #USC178),35.00
+2026-topps-chrome-update-baseball-hobby-Refractor-USC1,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Munetaka Murakami #USC1),4.86
+2026-topps-chrome-update-baseball-hobby-Refractor-USC60,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jac Caglianone #USC60),2.99
+2026-topps-chrome-update-baseball-hobby-Refractor-USC10,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Max Muncy #USC10),3.50
+2026-topps-chrome-update-baseball-hobby-Refractor-USC100,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Carson Benge #USC100),2.25
+2026-topps-chrome-update-baseball-hobby-Refractor-USC101,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Otto Lopez #USC101),3.50
+2026-topps-chrome-update-baseball-hobby-Refractor-USC102,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Andrew Abbott #USC102),2.49
+2026-topps-chrome-update-baseball-hobby-Refractor-USC103,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bradgley Rodriguez #USC103),3.50
+2026-topps-chrome-update-baseball-hobby-Refractor-USC104,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Deyvison De Los Santos #USC104),3.50
+2026-topps-chrome-update-baseball-hobby-Refractor-USC105,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (JJ Bleday #USC105),0.99
+2026-topps-chrome-update-baseball-hobby-Refractor-USC106,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cedric Mullins #USC106),3.50
+2026-topps-chrome-update-baseball-hobby-Refractor-USC107,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Parker Messick #USC107),2.30
+2026-topps-chrome-update-baseball-hobby-Refractor-USC108,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Spencer Miles #USC108),3.45
+2026-topps-chrome-update-baseball-hobby-Refractor-USC109,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Nolan McLean #USC109),3.50
+2026-topps-chrome-update-baseball-hobby-Autograph-AC-AG,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Adolis Garcia #AC-AG),9.50
+2026-topps-chrome-update-baseball-hobby-Autograph-AC-AR,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Austin Riley #AC-AR),1.90
+2026-topps-chrome-update-baseball-hobby-Autograph-AC-AV,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Anthony Volpe #AC-AV),10.00
+2026-topps-chrome-update-baseball-hobby-Autograph-AC-BA,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Braxton Ashcraft #AC-BA),32.00
+2026-topps-chrome-update-baseball-hobby-Autograph-AC-BB,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Byron Buxton #AC-BB),34.99
+2026-topps-chrome-update-baseball-hobby-Autograph-AC-BD,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brendan Donovan #AC-BD),9.50
+2026-topps-chrome-update-baseball-hobby-Autograph-AC-BF,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brian Fitzpatrick #AC-BF),15.00
+2026-topps-chrome-update-baseball-hobby-Autograph-AC-BN,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brandon Nimmo #AC-BN),55.00
+2026-topps-chrome-update-baseball-hobby-Autograph-AC-BSE,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Blake Snell #AC-BSE),175.00
+2026-topps-chrome-update-baseball-hobby-Autograph-AC-BV,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brandon Valenzuela #AC-BV),9.99
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-BBE,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brendan Beck #RA-BBE),10.50
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-BM,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brice Matthews #RA-BM),26.00
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-CBE,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Carson Benge #RA-CBE),175.00
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-CP,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Connor Prielipp #RA-CP),1.35
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-CRW,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Justin Crawford #RA-CRW),11.50
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-DF,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Dax Fulton #RA-DF),2.25
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-DGI,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Drew Gilbert #RA-DGI),15.99
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-GE,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (George Valera #RA-GE),32.00
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-GK,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (George Klassen #RA-GK),8.50
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-HL,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Hao-Yu Lee #RA-HL),32.00
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-JQ,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jeferson Quero #RA-JQ),5.27
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-JR,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jesus Rodriguez #RA-JR),3.00
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-KR,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kendry Rojas #RA-KR),6.76
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-MCK,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Joe Mack #RA-MCK),49.00
+2026-topps-chrome-update-baseball-hobby-Autograph-RA-TB,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Travis Bazzana #RA-TB),32.00

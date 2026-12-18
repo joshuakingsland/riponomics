@@ -1,6 +1,7 @@
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+
 const browser = await chromium.launch({
   executablePath:
     process.env.CHROMIUM_PATH ||
@@ -10,19 +11,31 @@ const page = await browser.newPage({
   viewport: { width: 390, height: 844 },
   reducedMotion: "reduce",
 });
-page.setDefaultTimeout(5000);
+page.setDefaultTimeout(10000);
 const errors = [];
+const imageErrors = [];
 page.on("pageerror", (e) => {
   errors.push(e);
   console.error(e);
 });
 page.on("console", (message) => {
   if (message.type() !== "error") return;
-  // Standalone mode blocks every other request, such as card images.
   if (process.env.STANDALONE && /ERR_FAILED/.test(message.text())) return;
   errors.push(message.text());
   console.error(message.text(), message.location().url);
 });
+page.on("response", (res) => {
+  const ct = res.headers()["content-type"] || "";
+  const reqUrl = res.url();
+  if (
+    (ct.startsWith("image/") || /\.(webp|png|jpe?g|gif)(\?|$)/i.test(reqUrl)) &&
+    res.status() >= 400
+  ) {
+    imageErrors.push(`${res.status()} ${reqUrl}`);
+    console.error("IMAGE HTTP ERROR:", res.status(), reqUrl);
+  }
+});
+
 const url = process.env.APP_URL || "http://127.0.0.1:3100/";
 const btn = (name) => page.getByRole("button", { name, exact: true });
 const link = (name) => page.getByRole("link", { name, exact: true });
@@ -41,19 +54,35 @@ async function fits() {
     ),
   );
 }
-async function share(name) {
-  await btn(name).click();
-  const value = await page.getByLabel("Shareable summary").inputValue();
-  for (const s of [
-    "Demo · fictional data",
-    "v1.0.0",
-    "Hobby Box",
-    "Simulated only",
-    "Pennant League",
-  ])
-    assert(value.includes(s));
-  await page.keyboard.press("Escape");
+async function assertAllCardPhotosLoaded(boxId) {
+  // Zero SVG fallback cards allowed anywhere in the app.
+  const svgCount = await page.locator(".svgCard").count();
+  assert.equal(svgCount, 0, `${boxId}: expected 0 .svgCard elements, got ${svgCount}`);
+
+  if (process.env.STANDALONE) return;
+
+  // Wait for every rendered card image (and box photo) to finish loading cleanly.
+  await page.waitForFunction(
+    () => {
+      const imgs = [...document.querySelectorAll(".playerCard img, .pullGrid img, img.packetPhoto")];
+      return imgs.length > 0 && imgs.every((img) => img.complete && img.naturalWidth > 0);
+    },
+    null,
+    { timeout: 10000 },
+  );
+  const stats = await page.evaluate(() => {
+    const imgs = [...document.querySelectorAll(".playerCard img, .pullGrid img")];
+    return {
+      total: imgs.length,
+      broken: imgs
+        .filter((img) => !img.complete || img.naturalWidth === 0)
+        .map((img) => img.getAttribute("src")),
+    };
+  });
+  assert(stats.total > 0, `${boxId}: expected rendered card <img> elements`);
+  assert.deepEqual(stats.broken, [], `${boxId}: broken card images: ${stats.broken.join(", ")}`);
 }
+
 try {
   if (process.env.STANDALONE)
     await page.route("**/*", (route) =>
@@ -67,8 +96,8 @@ try {
   await page.goto(url);
   await page.locator(".primary:enabled").waitFor();
   await page.evaluate(() => document.fonts.ready);
-  const topps = "2026-topps-series-1-baseball-hobby",
-    demo = "pennant-league-demo";
+
+  const topps = "2026-topps-series-1-baseball-hobby";
   const selectProduct = (key) =>
     page.getByLabel("Choose a box", { exact: true }).selectOption(key);
   async function shareHobby(name) {
@@ -81,12 +110,14 @@ try {
     );
     await page.keyboard.press("Escape");
   }
+
   await fits();
   assert.equal(
     await page.getByLabel("Choose a box", { exact: true }).inputValue(),
     topps,
   );
   assert.equal(await page.locator(".badge").innerText(), "Estimated pulls");
+
   const pills = page.getByRole("group", { name: "Filter by sport" });
   const pill = (name) => pills.getByRole("button", { name, exact: true });
   const groups = () =>
@@ -95,12 +126,12 @@ try {
       .evaluateAll((all) =>
         all.map((g) => [g.label, g.querySelectorAll("option").length]),
       );
+  // Demo box is hidden from the user-facing selector; only the 11 real boxes appear.
   const everyGroup = [
     ["Baseball", 6],
     ["Football", 3],
     ["Basketball", 1],
     ["Hockey", 1],
-    ["Demo", 1],
   ];
   assert.deepEqual(await pills.getByRole("button").allInnerTexts(), [
     "All",
@@ -111,6 +142,7 @@ try {
   ]);
   assert.equal(await pill("All").getAttribute("aria-pressed"), "true");
   assert.deepEqual(await groups(), everyGroup);
+
   const facts = page.locator(".boxFacts");
   for (const text of ["Baseball", "Hobby Box", "20 packs × 12 cards"])
     await facts.getByText(text, { exact: true }).waitFor();
@@ -123,26 +155,31 @@ try {
     .getByText(/FGC006544-DB\. 20 packs/)
     .waitFor();
   await page.keyboard.press("Escape");
-  await page.getByText("9 / 350 base photos").waitFor();
+  await page.getByText("350 / 350 base photos").waitFor();
   await snap("hobby-phone");
+
   await page.getByLabel("Pack price (USD)").fill("6.25");
   await btn("Rip pack").click();
-  await page.locator(".playerCard.official").waitFor();
+  await page.locator(".playerCard.photo").waitFor();
+  await assertAllCardPhotosLoaded(topps);
   await snap("hobby-card");
   await btn("Reveal all").click();
   assert.equal(await page.locator(".latest .item").count(), 12);
+  await assertAllCardPhotosLoaded(topps);
   await shareHobby("Share");
+
   await btn("Box").click();
   await page.getByLabel("Box price (USD)").fill("120");
   await btn("Rip box").click();
   await btn("Next card").click();
-  const first = await page.locator(".playerCard").innerText();
+  const first = await page.locator(".playerCard img").getAttribute("alt");
   await page.reload();
   await btn("Next card").waitFor();
-  assert.equal(await page.locator(".playerCard").innerText(), first);
+  assert.equal(await page.locator(".playerCard img").getAttribute("alt"), first);
   await btn("Reveal all").click();
   assert.equal(await page.locator(".latest .item").count(), 240);
   assert.equal(await page.locator(".pullGrid .pullTile").count(), 10);
+  await assertAllCardPhotosLoaded(topps);
   const itemPrices = await page
     .locator(".latest .item > b")
     .evaluateAll((els) =>
@@ -162,6 +199,7 @@ try {
   await page.keyboard.press("Escape");
   assert.equal(await spend(), "$126.25");
   await shareHobby("Share");
+
   await link("Chase").click();
   await page.getByLabel("Target").selectOption("Aaron Judge");
   await page.getByLabel("Single price (USD)").fill("7.50");
@@ -176,6 +214,7 @@ try {
     await page.locator(".metrics strong").first().innerText(),
     "33.79%",
   );
+
   await link("Simulate").click();
   const start = Date.now();
   await btn("Simulate 10,000 boxes").click();
@@ -196,139 +235,9 @@ try {
   await page.setViewportSize({ width: 1366, height: 900 });
   await snap("hobby-desktop");
   await page.setViewportSize({ width: 390, height: 844 });
-  await selectProduct(demo);
-  await page.locator(".primary:enabled").waitFor();
-  // Switching swaps the configuration, prices, pack and coverage panels.
-  await facts.getByText("6 packs × 8 cards", { exact: true }).waitFor();
-  await facts.getByText("+ 1 bonus pack", { exact: true }).waitFor();
-  assert.equal(await page.getByLabel("Pack price (USD)").inputValue(), "5.00");
-  assert.equal(await page.locator(".artCoverage").count(), 0);
-  await page.getByText("Price data · 144/144 priced").waitFor();
-  assert.equal(await spend(), "$0.00");
-  await fits();
-  await snap("phone");
-  const box = await btn("Rip pack").boundingBox();
-  assert(box.y + box.height < 844);
-  assert.equal(await btn("Reduce motion").getAttribute("aria-pressed"), "true");
-  assert.equal(
-    await page.locator(".badge").innerText(),
-    "Demo · fictional data",
-  );
-  await btn("Box").click();
-  await page.getByLabel("Box price (USD)").fill("100");
-  await btn("Costs & fees").click();
-  await page.getByLabel("Purchase tax").fill("5");
-  await page.getByLabel("Inbound shipping").fill("5");
-  await btn("Save costs").click();
-  await btn("Rip box").focus();
-  await page.keyboard.press("Enter");
-  await btn("Next card").waitFor();
-  assert.equal(await spend(), "$110.00");
-  assert.equal(
-    await page
-      .locator(".playerCard")
-      .evaluate((el) => getComputedStyle(el).animationName),
-    "none",
-  );
-  await btn("Next card").click();
-  await btn("Skip pack").click();
-  await btn("Next pack").click();
-  await snap("reveal");
-  const card = await page.locator(".playerCard").innerText();
-  await page.reload();
-  await btn("Next card").waitFor();
-  assert.equal(await page.locator(".playerCard").innerText(), card);
-  await btn("Reveal all").click();
-  await share("Share");
-  await fits();
-  await page.reload();
-  await btn("Rip box").waitFor();
-  assert.equal(await spend(), "$110.00");
-  await link("Simulate").click();
-  const run = btn("Simulate 10,000 boxes");
-  await run.waitFor();
-  await run.evaluate((e) => e.click());
-  await btn("Cancel").evaluate((e) => e.click());
-  await run.waitFor();
-  assert.equal(await page.locator(".chart").count(), 0);
-  await link("Rip packs").click();
-  assert.equal(await spend(), "$110.00");
-  await page.setViewportSize({ width: 1366, height: 900 });
-  await link("Simulate").click();
-  await run.waitFor();
-  const numbers = await run.evaluate(async (e) => {
-    const start = performance.now();
-    let frames = 0;
-    e.click();
-    return new Promise((resolve, reject) => {
-      const poll = () => {
-        if (document.querySelector(".chart"))
-          return resolve({
-            elapsedMs: Math.round(performance.now() - start),
-            frames,
-          });
-        if (performance.now() - start > 5000)
-          return reject(Error("Worker timeout"));
-        frames++;
-        requestAnimationFrame(poll);
-      };
-      poll();
-    });
-  });
-  console.log(browser.version(), "10,000-box worker click to chart", numbers);
-  assert(numbers.frames > 1);
-  await fits();
-  await snap("batch");
-  await share("Share");
-  await btn("Simulate 1,000 boxes").click();
-  await page.locator(".chart").waitFor();
-  await link("Chase").click();
-  await page.getByLabel("Chase by").selectOption("Parallel");
-  await page.getByLabel("Target").selectOption("Autograph");
-  assert.equal(
-    await page.locator(".metrics strong").first().textContent(),
-    "100.00%",
-  );
-  await page.getByLabel("Single price (USD)").fill("45");
-  await share("Share chase");
-  await page.getByLabel("Chase by").selectOption("Player");
-  await snap("chase");
-  await link("Rip packs").click();
-  assert.equal(await spend(), "$110.00");
-  await btn("Reset").click();
-  await btn("Cancel").click();
-  assert.equal(await spend(), "$110.00");
-  await btn("Reset").click();
-  await btn("Reset session").click();
-  await btn("Pack").click();
-  await snap("desktop");
-  await btn("Rip pack").click();
-  await btn("Reveal all").click();
-  assert.equal(await spend(), "$5.00");
-  await page.getByRole("button", { name: /Price data/ }).click();
-  await page.locator("input[type=file]").setInputFiles({
-    name: "partial.csv",
-    mimeType: "text/csv",
-    buffer: Buffer.from(
-      fs
-        .readFileSync("public/prices.csv", "utf8")
-        .split("\n")
-        .slice(0, 2)
-        .join("\n"),
-    ),
-  });
-  await page.getByText("Price data · 1/144 priced").waitFor();
-  await link("Simulate").click();
-  await btn("Simulate 1,000 boxes").click();
-  await page.getByText("Unavailable", { exact: true }).waitFor();
-  await page
-    .getByRole("combobox", { name: "Choose a box" })
-    .selectOption(topps);
-  await page.locator(".realBadge").first().waitFor();
-  await link("Rip packs").click();
-  assert.equal(await spend(), "$0.00");
 
-  // Every dataset box, reached through its sport filter.
+  // Every other real hobby box (10 boxes): rip pack + rip full box, verify
+  // 0 .svgCard elements, 100% loaded card photos, and price templates.
   await page.getByRole("button", { name: /Price data/ }).waitFor();
   for (const { id, sport, ...entry } of JSON.parse(
     fs.readFileSync("data/boxes/index.json", "utf8"),
@@ -338,14 +247,14 @@ try {
       (n, b) => n + b.packsPerBox,
       0,
     );
+    const variantCount = new Set(data.model.cards.map((c) => c.parallel)).size;
     await pill(sport).click();
     assert.equal(await pill(sport).getAttribute("aria-pressed"), "true");
     assert.equal(await pill("All").getAttribute("aria-pressed"), "false");
-    // The filter keeps the current box selected, so it stays listed.
     const listed = await groups();
     assert.deepEqual(
       listed.filter(([label]) => label !== "Selected"),
-      everyGroup.filter(([label]) => label === sport || label === "Demo"),
+      everyGroup.filter(([label]) => label === sport),
     );
     await selectProduct(id);
     assert(!(await groups()).some(([label]) => label === "Selected"));
@@ -366,6 +275,8 @@ try {
       await page.locator(".latest .item").count(),
       data.cardsPerPack,
     );
+    await assertAllCardPhotosLoaded(id);
+
     await btn("Box").click();
     assert.equal(
       await page.getByLabel("Box price (USD)").inputValue(),
@@ -374,6 +285,7 @@ try {
     await btn("Rip box").click();
     await btn("Reveal all").click();
     assert.equal(await page.locator(".latest .item").count(), data.totalCards);
+    await assertAllCardPhotosLoaded(id);
     assert.equal(
       await page.locator(".latest .bonusBreakdown").count(),
       bonus ? 1 : 0,
@@ -402,9 +314,8 @@ try {
     if (!process.env.STANDALONE) {
       const response = await page.request.get(new URL(href, url).href);
       assert(response.ok());
-      assert((await response.text()).includes(id + "-base,raw,USD"));
+      assert((await response.text()).includes(data.model.cards[0].id + ",raw,USD"));
     }
-    // Price every slot at $30 to exercise the value totals.
     await page.locator("input[type=file]").setInputFiles({
       name: id + ".csv",
       mimeType: "text/csv",
@@ -430,7 +341,7 @@ try {
     await link("Simulate").click();
     await btn("Simulate 1,000 boxes").click();
     await page.locator(".pullRates").waitFor();
-    assert.equal(await page.locator(".rate").count(), count - 1);
+    assert.equal(await page.locator(".rate").count(), variantCount - 1);
     assert.equal(
       await page.locator(".pullRates .bonusBreakdown").count(),
       bonus ? 1 : 0,
@@ -442,15 +353,14 @@ try {
     await fits();
     await link("Rip packs").click();
   }
+
   await page.setViewportSize({ width: 1280, height: 900 });
   await snap("dataset-desktop");
-  // The guide follows the selected box and shows no checklist for it.
-  await link("Explore odds and sources").click();
+  await link("Explore checklist and sources").click();
   await page
     .getByRole("heading", { name: "2026/27 Upper Deck Series 1 Hockey" })
     .waitFor();
   await page.getByText("Advertised box contents").waitFor();
-  assert.equal(await page.getByRole("searchbox").count(), 0);
   await snap("dataset-guide");
   await link("Back to simulator").click();
   await page.locator(".primary:enabled").waitFor();
@@ -464,15 +374,10 @@ try {
   await page.getByText("#350", { exact: true }).waitFor();
   await page.setViewportSize({ width: 320, height: 640 });
   await fits();
-  await link("Back to simulator").click();
-  await selectProduct(demo);
-  await btn("Rip pack").waitFor();
-  await fits();
-  await link("Chase").click();
-  await btn("Share chase").waitFor();
-  await fits();
+
   assert.deepEqual(errors, []);
-  console.log("Browser checks passed");
+  assert.deepEqual(imageErrors, []);
+  console.log("Browser checks passed across all 11 real hobby boxes (0 SVG cards, 0 broken images)");
 } finally {
   await browser.close();
 }

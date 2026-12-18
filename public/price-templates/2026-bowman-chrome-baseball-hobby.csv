@@ -1,4 +1,141 @@
 id,condition,currency,date,source,samples,provenance,price
-2026-bowman-chrome-baseball-hobby-base,raw,USD,2026-12-18,SportsCardsPro,20,SportsCardsPro Dec 2026 sold comps (checklist tier avg),0.85
-2026-bowman-chrome-baseball-hobby-autograph,raw,USD,2026-12-18,SportsCardsPro,52,SportsCardsPro Dec 2026 Prospect Auto comps (median $21.26 / mean $35.01),28.00
-2026-bowman-chrome-baseball-hobby-refractor-499,raw,USD,2026-12-18,SportsCardsPro,13,SportsCardsPro Dec 2026 Refractor /499 comps (checklist tier avg),6.50
+2026-bowman-chrome-baseball-hobby-Base-65,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jacob Misiorowski #65),2.48
+2026-bowman-chrome-baseball-hobby-Base-100,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Shohei Ohtani #100),1.51
+2026-bowman-chrome-baseball-hobby-Base-29,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cam Schlittler #29),1.69
+2026-bowman-chrome-baseball-hobby-Base-6,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kevin McGonigle #6),1.77
+2026-bowman-chrome-baseball-hobby-Base-1,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Konnor Griffin #1),2.09
+2026-bowman-chrome-baseball-hobby-Base-91,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Pete Crow-Armstrong #91),1.50
+2026-bowman-chrome-baseball-hobby-Base-48,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Sal Stewart #48),1.83
+2026-bowman-chrome-baseball-hobby-Base-76,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Munetaka Murakami #76),1.88
+2026-bowman-chrome-baseball-hobby-Base-60,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Paul Skenes #60),1.49
+2026-bowman-chrome-baseball-hobby-Base-79,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jac Caglianone #79),1.55
+2026-bowman-chrome-baseball-hobby-Base-5,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bobby Witt Jr. #5),1.40
+2026-bowman-chrome-baseball-hobby-Base-20,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Andrew Painter #20),2.24
+2026-bowman-chrome-baseball-hobby-Base-13,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jacob Wilson #13),1.50
+2026-bowman-chrome-baseball-hobby-Base-3,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Parker Messick #3),1.49
+2026-bowman-chrome-baseball-hobby-Base-15,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Travis Bazzana #15),1.87
+2026-bowman-chrome-baseball-hobby-Base-27,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Chase Burns #27),1.20
+2026-bowman-chrome-baseball-hobby-Base-43,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Roman Anthony #43),1.25
+2026-bowman-chrome-baseball-hobby-Base-75,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Mike Trout #75),1.68
+2026-bowman-chrome-baseball-hobby-Base-25,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cole Young #25),1.99
+2026-bowman-chrome-baseball-hobby-Base-52,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (JJ Wetherholt #52),1.00
+2026-bowman-chrome-baseball-hobby-Base-80,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Nolan McLean #80),1.78
+2026-bowman-chrome-baseball-hobby-Base-66,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Aaron Judge #66),1.27
+2026-bowman-chrome-baseball-hobby-Base-93,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Trey Yesavage #93),1.47
+2026-bowman-chrome-baseball-hobby-Base-96,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Carson Benge #96),1.84
+2026-bowman-chrome-baseball-hobby-Base-23,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Fernando Tatis Jr. #23),1.00
+2026-bowman-chrome-baseball-hobby-Base-38,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bubba Chandler #38),1.12
+2026-bowman-chrome-baseball-hobby-Base-54,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Justin Crawford #54),1.25
+2026-bowman-chrome-baseball-hobby-Base-55,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Elmer Rodriguez #55),1.69
+2026-bowman-chrome-baseball-hobby-Base-68,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Yordan Alvarez #68),1.12
+2026-bowman-chrome-baseball-hobby-Base-94,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kazuma Okamoto #94),1.77
+2026-bowman-chrome-baseball-hobby-Base-95,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Carter Jensen #95),1.56
+2026-bowman-chrome-baseball-hobby-Base-28,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tatsuya Imai #28),1.94
+2026-bowman-chrome-baseball-hobby-Base-47,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Sung-Mun Song #47),1.31
+2026-bowman-chrome-baseball-hobby-Base-61,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Samuel Basallo #61),1.06
+2026-bowman-chrome-baseball-hobby-Base-78,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bryce Eldridge #78),1.51
+2026-bowman-chrome-baseball-hobby-Base-88,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Nathan Church #88),1.59
+2026-bowman-chrome-baseball-hobby-Base-97,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Elly De La Cruz #97),1.27
+2026-bowman-chrome-baseball-hobby-Base-18,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Nick Kurtz #18),1.09
+2026-bowman-chrome-baseball-hobby-Base-24,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Chase DeLauter #24),1.68
+2026-bowman-chrome-baseball-hobby-Base-2,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Mookie Betts #2),1.50
+2026-bowman-chrome-baseball-hobby-Base-4,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Byron Buxton #4),1.85
+2026-bowman-chrome-baseball-hobby-Base-7,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Didier Fuentes #7),1.42
+2026-bowman-chrome-baseball-hobby-Base-8,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jose Ramirez #8),1.09
+2026-bowman-chrome-baseball-hobby-Base-9,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cody Bellinger #9),1.27
+2026-bowman-chrome-baseball-hobby-Base-10,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Luis Robert Jr. #10),1.50
+2026-bowman-chrome-baseball-hobby-Base-11,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Noah Schultz #11),0.99
+2026-bowman-chrome-baseball-hobby-Base-12,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Alex Bregman #12),1.57
+2026-bowman-chrome-baseball-hobby-Base-14,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Justin Verlander #14),1.36
+2026-bowman-chrome-baseball-hobby-Base-BCP-1,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ethan Holliday #BCP-1),1.51
+2026-bowman-chrome-baseball-hobby-Base-BCP-145,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kevin McGonigle #BCP-145),1.72
+2026-bowman-chrome-baseball-hobby-Base-BCP-149,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Andrew Fischer #BCP-149),2.01
+2026-bowman-chrome-baseball-hobby-Base-BCP-248,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cooper Pratt #BCP-248),1.99
+2026-bowman-chrome-baseball-hobby-Base-BCP-96,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jesus Made #BCP-96),2.05
+2026-bowman-chrome-baseball-hobby-Base-BCP-115,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (JJ Wetherholt #BCP-115),1.75
+2026-bowman-chrome-baseball-hobby-Base-BCP-200,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Luis Hernandez #BCP-200),1.13
+2026-bowman-chrome-baseball-hobby-Base-BCP-83,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Josue De Paula #BCP-83),1.85
+2026-bowman-chrome-baseball-hobby-Base-BCP-190,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Sebastian Dos Santos #BCP-190),1.43
+2026-bowman-chrome-baseball-hobby-Base-BCP-119,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Mathias Lacombe #BCP-119),1.00
+2026-bowman-chrome-baseball-hobby-Base-BCP-244,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jesus Made #BCP-244),1.82
+2026-bowman-chrome-baseball-hobby-Base-BCP-87,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jean Carlos Sio #BCP-87),3.88
+2026-bowman-chrome-baseball-hobby-Base-BCP-94,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ricardo Cova #BCP-94),1.24
+2026-bowman-chrome-baseball-hobby-Base-BCP-49,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Aidan Miller #BCP-49),1.37
+2026-bowman-chrome-baseball-hobby-Base-BCP-89,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kendry Martinez #BCP-89),1.00
+2026-bowman-chrome-baseball-hobby-Base-BCP-68,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ike Irish #BCP-68),1.25
+2026-bowman-chrome-baseball-hobby-Base-BCP-34,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cristopher Polanco #BCP-34),1.40
+2026-bowman-chrome-baseball-hobby-Base-BCP-62,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Josh Owens #BCP-62),1.50
+2026-bowman-chrome-baseball-hobby-Base-BCP-8,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Anderson Araujo #BCP-8),1.00
+2026-bowman-chrome-baseball-hobby-Base-BCP-123,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (JR Ritchie #BCP-123),1.16
+2026-bowman-chrome-baseball-hobby-Base-BCP-135,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Wehiwa Aloy #BCP-135),1.47
+2026-bowman-chrome-baseball-hobby-Base-BCP-147,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (JoJo Parker #BCP-147),1.50
+2026-bowman-chrome-baseball-hobby-Base-BCP-71,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Enyervert Perez #BCP-71),1.04
+2026-bowman-chrome-baseball-hobby-Base-BCP-100,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Marconi German #BCP-100),1.36
+2026-bowman-chrome-baseball-hobby-Base-BCP-120,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Luis Pena #BCP-120),1.00
+2026-bowman-chrome-baseball-hobby-Base-BCP-152,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Wandy Asigen #BCP-152),1.42
+2026-bowman-chrome-baseball-hobby-Base-BCP-179,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Samil Serrano #BCP-179),4.99
+2026-bowman-chrome-baseball-hobby-Base-BCP-194,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Angeibel Gomez #BCP-194),2.58
+2026-bowman-chrome-baseball-hobby-Base-BCP-3,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Yojancel Cabrera #BCP-3),1.61
+2026-bowman-chrome-baseball-hobby-Base-BCP-48,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Shotaro Morii #BCP-48),1.50
+2026-bowman-chrome-baseball-hobby-Base-BCP-53,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Braden Montgomery #BCP-53),1.05
+2026-bowman-chrome-baseball-hobby-Base-BCP-57,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Felnin Celesten #BCP-57),1.26
+2026-bowman-chrome-baseball-hobby-Refractor-499-29,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cam Schlittler #29),20.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-65,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jacob Misiorowski #65),27.25
+2026-bowman-chrome-baseball-hobby-Refractor-499-100,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Shohei Ohtani #100),60.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-91,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Pete Crow-Armstrong #91),10.63
+2026-bowman-chrome-baseball-hobby-Refractor-499-79,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jac Caglianone #79),9.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-60,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Paul Skenes #60),5.53
+2026-bowman-chrome-baseball-hobby-Refractor-499-63,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bryce Harper #63),60.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-6,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kevin McGonigle #6),2.25
+2026-bowman-chrome-baseball-hobby-Refractor-499-76,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Munetaka Murakami #76),60.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-75,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Mike Trout #75),60.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-1,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Konnor Griffin #1),8.60
+2026-bowman-chrome-baseball-hobby-Refractor-499-3,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Parker Messick #3),3.68
+2026-bowman-chrome-baseball-hobby-Refractor-499-43,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Roman Anthony #43),8.25
+2026-bowman-chrome-baseball-hobby-Refractor-499-84,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Yoshinobu Yamamoto #84),2.48
+2026-bowman-chrome-baseball-hobby-Refractor-499-66,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Aaron Judge #66),25.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-94,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kazuma Okamoto #94),3.87
+2026-bowman-chrome-baseball-hobby-Refractor-499-48,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Sal Stewart #48),60.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-52,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (JJ Wetherholt #52),6.85
+2026-bowman-chrome-baseball-hobby-Refractor-499-78,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bryce Eldridge #78),2.51
+2026-bowman-chrome-baseball-hobby-Refractor-499-15,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Travis Bazzana #15),2.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-98,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Junior Caminero #98),6.12
+2026-bowman-chrome-baseball-hobby-Refractor-499-50,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Vinnie Pasquantino #50),43.50
+2026-bowman-chrome-baseball-hobby-Refractor-499-2,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Mookie Betts #2),1.76
+2026-bowman-chrome-baseball-hobby-Refractor-499-4,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Byron Buxton #4),1.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-5,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bobby Witt Jr. #5),11.38
+2026-bowman-chrome-baseball-hobby-Refractor-499-7,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Didier Fuentes #7),1.62
+2026-bowman-chrome-baseball-hobby-Refractor-499-8,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jose Ramirez #8),4.03
+2026-bowman-chrome-baseball-hobby-Refractor-499-9,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cody Bellinger #9),1.25
+2026-bowman-chrome-baseball-hobby-Refractor-499-10,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Luis Robert Jr. #10),1.00
+2026-bowman-chrome-baseball-hobby-Refractor-499-11,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Noah Schultz #11),1.95
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-EH,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ethan Holliday #CPA-EH),90.00
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-LH,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Luis Hernandez #CPA-LH),115.00
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-AF,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Andrew Fischer #CPA-AF),123.75
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-GP,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Gregory Pio #CPA-GP),25.33
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-CZ,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Christian Zazueta #CPA-CZ),35.53
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-KMC,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kevin McGonigle #CPA-KMC),135.00
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-OA,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Owen Ayers #CPA-OA),18.99
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-JS,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Juan Sanchez #CPA-JS),12.56
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-WG,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Wilton Guerrero Jr. #CPA-WG),8.02
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-AG,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Angeibel Gomez #CPA-AG),100.00
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-AT,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Andrew Tess #CPA-AT),18.98
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-AA,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Aiva Arquette #CPA-AA),175.00
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-WA,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Wandy Asigen #CPA-WA),175.00
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-GL,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (George Lombard Jr. #CPA-GL),126.90
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-GJ,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Gage Jump #CPA-GJ),175.00
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-RM,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ricky Moneys #CPA-RM),26.70
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-CGU,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Carlos Gutierrez #CPA-CGU),4.92
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-WS,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Wyatt Sanford #CPA-WS),32.13
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-KG,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Konnor Griffin #CPA-KG),175.00
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-EF,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Edward Florentino #CPA-EF),68.68
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-JJ,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jared Jones #CPA-JJ),11.75
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-JS-2,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jaider Suarez #CPA-JS),12.09
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-BC,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brandon Clarke #CPA-BC),14.57
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-CC,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Charlie Condon #CPA-CC),41.50
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-FA,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Franklin Arias #CPA-FA),175.00
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-HL,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Hyun Seung Lee #CPA-HL),5.00
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-WA-2,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Wehiwa Aloy #CPA-WA),46.49
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-DF,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Diego Frontado #CPA-DF),15.50
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-DSH,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (David Shields #CPA-DSH),70.05
+2026-bowman-chrome-baseball-hobby-Autograph-CPA-HE,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Handelfry Encarnacion #CPA-HE),13.53

@@ -180,55 +180,1837 @@
     },
     "cards": [
       {
-        "id": "2026-topps-update-baseball-hobby-jumbo-base",
-        "number": "Unspecified",
-        "player": "Generic Base slot",
-        "team": "Unspecified",
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US136",
+        "number": "US136",
+        "player": "Jacob Misiorowski",
+        "team": "2026 Topps Update Series Baseball",
         "subset": "Base",
         "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2026-topps-update-baseball-hobby-jumbo-autograph",
-        "number": "Unspecified",
-        "player": "Generic Autograph slot",
-        "team": "Unspecified",
-        "subset": "Autograph",
-        "parallel": "Autograph",
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US350",
+        "number": "US350",
+        "player": "Munetaka Murakami",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2026-topps-update-baseball-hobby-jumbo-relic",
-        "number": "Unspecified",
-        "player": "Generic Relic slot",
-        "team": "Unspecified",
-        "subset": "Relic",
-        "parallel": "Relic",
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US245",
+        "number": "US245",
+        "player": "JJ Wetherholt",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2026-topps-update-baseball-hobby-jumbo-rainbow-foil",
-        "number": "Unspecified",
-        "player": "Generic Rainbow Foil slot",
-        "team": "Unspecified",
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US246",
+        "number": "US246",
+        "player": "April Showers",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US1",
+        "number": "US1",
+        "player": "Konnor Griffin",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US78",
+        "number": "US78",
+        "player": "Cam Schlittler",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US240",
+        "number": "US240",
+        "player": "Doing it All",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US140",
+        "number": "US140",
+        "player": "Kevin McGonigle",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US7",
+        "number": "US7",
+        "player": "Kevin McGonigle",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US97",
+        "number": "US97",
+        "player": "Sal Stewart",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US102",
+        "number": "US102",
+        "player": "Rare Imports",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US255",
+        "number": "US255",
+        "player": "Konnor Griffin",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US50",
+        "number": "US50",
+        "player": "JJ Wetherholt",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US194",
+        "number": "US194",
+        "player": "Roman Anthony",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US99",
+        "number": "US99",
+        "player": "Happy B-Day!",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US203",
+        "number": "US203",
+        "player": "Bubba Chandler",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US169",
+        "number": "US169",
+        "player": "Slam & Salute",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US113",
+        "number": "US113",
+        "player": "Chase DeLauter",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US21",
+        "number": "US21",
+        "player": "Jac Caglianone",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US250",
+        "number": "US250",
+        "player": "Carson Benge",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US334",
+        "number": "US334",
+        "player": "Bryce Eldridge",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US125",
+        "number": "US125",
+        "player": "Colson Montgomery",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US224",
+        "number": "US224",
+        "player": "Kazuma Okamoto",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US145",
+        "number": "US145",
+        "player": "Chase Burns",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US75",
+        "number": "US75",
+        "player": "Travis Bazzana",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US33",
+        "number": "US33",
+        "player": "PCA's Cycle",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US278",
+        "number": "US278",
+        "player": "Travis Bazzana",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US3",
+        "number": "US3",
+        "player": "Carson Benge",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US63",
+        "number": "US63",
+        "player": "Andrew Painter",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US302",
+        "number": "US302",
+        "player": "Jake Bennett",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US2",
+        "number": "US2",
+        "player": "Justin Crawford",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US310",
+        "number": "US310",
+        "player": "Running a 2.5K",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US323",
+        "number": "US323",
+        "player": "Jakob Marsee",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US190",
+        "number": "US190",
+        "player": "Isn't it Grand?",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US282",
+        "number": "US282",
+        "player": "JR Ritchie",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US133",
+        "number": "US133",
+        "player": "Payton Tolle",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US10",
+        "number": "US10",
+        "player": "Nolan McLean",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US36",
+        "number": "US36",
+        "player": "Trey Gibson",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US41",
+        "number": "US41",
+        "player": "JR Ritchie",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US128",
+        "number": "US128",
+        "player": "Peyton Pallette",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US319",
+        "number": "US319",
+        "player": "So Good, Soto",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US349",
+        "number": "US349",
+        "player": "Tristan Peters",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US339",
+        "number": "US339",
+        "player": "Jim Jarvis",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US61",
+        "number": "US61",
+        "player": "Yohendrick Pinango",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US200",
+        "number": "US200",
+        "player": "Joe Mack",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US26",
+        "number": "US26",
+        "player": "Detroit Duo",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US143",
+        "number": "US143",
+        "player": "Tanner Murray",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US57",
+        "number": "US57",
+        "player": "Andrew Painter",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US296",
+        "number": "US296",
+        "player": "Jonah Tong",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US265",
+        "number": "US265",
+        "player": "Deyvison De Los Santos",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US58",
+        "number": "US58",
+        "player": "Trey Yesavage",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US106",
+        "number": "US106",
+        "player": "Joe Mack",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US6",
+        "number": "US6",
+        "player": "Nick Davila",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US208",
+        "number": "US208",
+        "player": "Ryan Watson",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US206",
+        "number": "US206",
+        "player": "Cole Young",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US64",
+        "number": "US64",
+        "player": "Alex Freeland",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US344",
+        "number": "US344",
+        "player": "Dylan Beavers",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US103",
+        "number": "US103",
+        "player": "Chi-Town Stars",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US134",
+        "number": "US134",
+        "player": "20/20 Vision",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US151",
+        "number": "US151",
+        "player": "John Klein",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US168",
+        "number": "US168",
+        "player": "Brendan Beck",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US130",
+        "number": "US130",
+        "player": "Born Leaders",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US324",
+        "number": "US324",
+        "player": "Eduardo Rivera",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US80",
+        "number": "US80",
+        "player": "The 'Burgh",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US341",
+        "number": "US341",
+        "player": "Jake Bennett",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US19",
+        "number": "US19",
+        "player": "Tatsuya Imai",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US301",
+        "number": "US301",
+        "player": "Sam Antonacci",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US131",
+        "number": "US131",
+        "player": "Cycle Complete",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US219",
+        "number": "US219",
+        "player": "Cameron Foster",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US298",
+        "number": "US298",
+        "player": "Carter Jensen",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US16",
+        "number": "US16",
+        "player": "Walbert Urena",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US212",
+        "number": "US212",
+        "player": "Peyton Gray",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US262",
+        "number": "US262",
+        "player": "350 & Counting",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US15",
+        "number": "US15",
+        "player": "Matt Strahm",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US259",
+        "number": "US259",
+        "player": "Kyle Teel",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US62",
+        "number": "US62",
+        "player": "Ryan Ward",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US121",
+        "number": "US121",
+        "player": "Great in Gotham",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US347",
+        "number": "US347",
+        "player": "Potent Pop",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US68",
+        "number": "US68",
+        "player": "Coleman Crow",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US111",
+        "number": "US111",
+        "player": "Hao-Yu Lee",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US350",
+        "number": "US350",
+        "player": "Munetaka Murakami",
+        "team": "Holo Foil",
         "subset": "Rainbow Foil",
         "parallel": "Rainbow Foil",
         "serial": null
       },
       {
-        "id": "2026-topps-update-baseball-hobby-jumbo-gold-2026",
-        "number": "Unspecified",
-        "player": "Generic Gold /2026 slot",
-        "team": "Unspecified",
-        "subset": "Gold /2026",
-        "parallel": "Gold /2026",
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US68",
+        "number": "US68",
+        "player": "Coleman Crow",
+        "team": "Blue Rainbow",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
         "serial": null
       },
       {
-        "id": "2026-topps-update-baseball-hobby-jumbo-silver-pack",
-        "number": "Unspecified",
-        "player": "Generic Silver Pack slot",
-        "team": "Unspecified",
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US240",
+        "number": "US240",
+        "player": "Doing it All",
+        "team": "Black Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US7",
+        "number": "US7",
+        "player": "Kevin McGonigle",
+        "team": "Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US133",
+        "number": "US133",
+        "player": "Payton Tolle",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US1",
+        "number": "US1",
+        "player": "Konnor Griffin",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US136",
+        "number": "US136",
+        "player": "Jacob Misiorowski",
+        "team": "Rainbow Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US78",
+        "number": "US78",
+        "player": "Cam Schlittler",
+        "team": "Rainbow Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US102",
+        "number": "US102",
+        "player": "Rare Imports",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US21",
+        "number": "US21",
+        "player": "Jac Caglianone",
+        "team": "Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US54",
+        "number": "US54",
+        "player": "Elmer Rodriguez",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US97",
+        "number": "US97",
+        "player": "Sal Stewart",
+        "team": "Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US140",
+        "number": "US140",
+        "player": "Kevin McGonigle",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US58",
+        "number": "US58",
+        "player": "Trey Yesavage",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US70",
+        "number": "US70",
+        "player": "Spencer Miles",
+        "team": "Red Rainbow",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US10",
+        "number": "US10",
+        "player": "Nolan McLean",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US224",
+        "number": "US224",
+        "player": "Kazuma Okamoto",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US245",
+        "number": "US245",
+        "player": "JJ Wetherholt",
+        "team": "Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US294",
+        "number": "US294",
+        "player": "Tyler Schweitzer",
+        "team": "Foilfractor",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US337",
+        "number": "US337",
+        "player": "Young Thunder",
+        "team": "Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US75",
+        "number": "US75",
+        "player": "Travis Bazzana",
+        "team": "Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US106",
+        "number": "US106",
+        "player": "Joe Mack",
+        "team": "Red Rainbow",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US215",
+        "number": "US215",
+        "player": "Elmer Rodriguez",
+        "team": "Holo Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US99",
+        "number": "US99",
+        "player": "Happy B-Day!",
+        "team": "Topps Logo Foil Pattern",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-US181",
+        "number": "US181",
+        "player": "Travis d'Arnaud",
+        "team": "Green Diamante Foil",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US1",
+        "number": "US1",
+        "player": "Konnor Griffin",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US136",
+        "number": "US136",
+        "player": "Jacob Misiorowski",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US7",
+        "number": "US7",
+        "player": "Kevin McGonigle",
+        "team": "Golden Mirror Variation",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US140",
+        "number": "US140",
+        "player": "Kevin McGonigle",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US350",
+        "number": "US350",
+        "player": "Munetaka Murakami",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US255",
+        "number": "US255",
+        "player": "Konnor Griffin",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US194",
+        "number": "US194",
+        "player": "Roman Anthony",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US50",
+        "number": "US50",
+        "player": "JJ Wetherholt",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US102",
+        "number": "US102",
+        "player": "Rare Imports",
+        "team": "Golden Mirror Variation",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US246",
+        "number": "US246",
+        "player": "Happy B-Day!",
+        "team": "Golden Mirror Variation",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US78",
+        "number": "US78",
+        "player": "Cam Schlittler",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US301",
+        "number": "US301",
+        "player": "Sam Antonacci",
+        "team": "Golden Mirror Variation",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US97",
+        "number": "US97",
+        "player": "Sal Stewart",
+        "team": "Golden Mirror Variation",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US46",
+        "number": "US46",
+        "player": "Brandon Valenzuela",
+        "team": "Golden Mirror Variation",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US99",
+        "number": "US99",
+        "player": "Happy B-Day!",
+        "team": "Holo Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US245",
+        "number": "US245",
+        "player": "JJ Wetherholt",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US203",
+        "number": "US203",
+        "player": "Bubba Chandler",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US68",
+        "number": "US68",
+        "player": "Coleman Crow",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US157",
+        "number": "US157",
+        "player": "TJ Rumfield",
+        "team": "Gold Sandglitter",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US75",
+        "number": "US75",
+        "player": "Travis Bazzana",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US262",
+        "number": "US262",
+        "player": "350 & Counting",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US278",
+        "number": "US278",
+        "player": "Travis Bazzana",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US128",
+        "number": "US128",
+        "player": "Peyton Pallette",
+        "team": "Gold Sandglitter",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US103",
+        "number": "US103",
+        "player": "Chi-Town Stars",
+        "team": "Gold Sandglitter",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-US111",
+        "number": "US111",
+        "player": "Hao-Yu Lee",
+        "team": "Gold",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": 2026
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-BV",
+        "number": "BSAU-BV",
+        "player": "Brandon Valenzuela",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-HYL",
+        "number": "BSAU-HYL",
+        "player": "Hao-Yu Lee",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-MM",
+        "number": "BSAU-MM",
+        "player": "Munetaka Murakami",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-ERZ",
+        "number": "BSAU-ERZ",
+        "player": "Elmer Rodriguez",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-JBT",
+        "number": "BSAU-JBT",
+        "player": "Jake Bennett",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-SA",
+        "number": "BSAU-SA",
+        "player": "Sam Antonacci",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-CBE",
+        "number": "BSAU-CBE",
+        "player": "Carson Benge",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSA-BA",
+        "number": "BSA-BA",
+        "player": "Barry Bonds",
+        "team": "Red",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSA-CJ",
+        "number": "BSA-CJ",
+        "player": "Carter Jensen",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSA-DYS",
+        "number": "BSA-DYS",
+        "player": "Dylan Beavers",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSA-NMC",
+        "number": "BSA-NMC",
+        "player": "Nolan McLean",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSA2-BE",
+        "number": "BSA2-BE",
+        "player": "Bryce Eldridge",
+        "team": "Gold",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSA2-CE",
+        "number": "BSA2-CE",
+        "player": "Connelly Early",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSA2-CY",
+        "number": "BSA2-CY",
+        "player": "Cole Young",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSA2-TY",
+        "number": "BSA2-TY",
+        "player": "Trey Yesavage",
+        "team": "Black",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-BAZ",
+        "number": "BSAU-BAZ",
+        "player": "Travis Bazzana",
+        "team": "Orange",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-CP",
+        "number": "BSAU-CP",
+        "player": "Connor Prielipp",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-DD",
+        "number": "BSAU-DD",
+        "player": "Deyvison De Los Santos",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-JB",
+        "number": "BSAU-JB",
+        "player": "Juan Brito",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-JC",
+        "number": "BSAU-JC",
+        "player": "Justin Crawford",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-JF",
+        "number": "BSAU-JF",
+        "player": "Jose Franco",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-JFZ",
+        "number": "BSAU-JFZ",
+        "player": "Jose Fernandez",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-JRO",
+        "number": "BSAU-JRO",
+        "player": "Jesus Rodriguez",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-JW",
+        "number": "BSAU-JW",
+        "player": "JJ Wetherholt",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Autograph-BSAU-KG",
+        "number": "BSAU-KG",
+        "player": "Konnor Griffin",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-JM",
+        "number": "MLMU-JM",
+        "player": "Jacob Misiorowski",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CS",
+        "number": "MLMU-CS",
+        "player": "Cam Schlittler",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CAG",
+        "number": "MLMU-CAG",
+        "player": "Jac Caglianone",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CBU",
+        "number": "MLMU-CBU",
+        "player": "Chase Burns",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-MM",
+        "number": "MLMU-MM",
+        "player": "Munetaka Murakami",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CY",
+        "number": "MLMU-CY",
+        "player": "Cole Young",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-KM",
+        "number": "MLMU-KM",
+        "player": "Kevin McGonigle",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-PT",
+        "number": "MLMU-PT",
+        "player": "Payton Tolle",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-AJ",
+        "number": "MLMU-AJ",
+        "player": "Aaron Judge",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-AP",
+        "number": "MLMU-AP",
+        "player": "Andrew Painter",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-AV",
+        "number": "MLMU-AV",
+        "player": "Anthony Volpe",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-BC",
+        "number": "MLMU-BC",
+        "player": "Bubba Chandler",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-BE",
+        "number": "MLMU-BE",
+        "player": "Bryce Eldridge",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-BH",
+        "number": "MLMU-BH",
+        "player": "Brady House",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-BR",
+        "number": "MLMU-BR",
+        "player": "Ben Rice",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CB",
+        "number": "MLMU-CB",
+        "player": "Carson Benge",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CCL",
+        "number": "MLMU-CCL",
+        "player": "Corbin Carroll",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CD",
+        "number": "MLMU-CD",
+        "player": "Chase DeLauter",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CE",
+        "number": "MLMU-CE",
+        "player": "Connelly Early",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CJ",
+        "number": "MLMU-CJ",
+        "player": "Carter Jensen",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CM",
+        "number": "MLMU-CM",
+        "player": "Colson Montgomery",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CMO",
+        "number": "MLMU-CMO",
+        "player": "Christian Moore",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CRF",
+        "number": "MLMU-CRF",
+        "player": "Ceddanne Rafaela",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-CW",
+        "number": "MLMU-CW",
+        "player": "Carson Williams",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Relic-MLMU-DB",
+        "number": "MLMU-DB",
+        "player": "Dylan Beavers",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-1",
+        "number": "U91C-1",
+        "player": "Konnor Griffin",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-51",
+        "number": "U91C-51",
+        "player": "Shohei Ohtani",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-3",
+        "number": "U91C-3",
+        "player": "Kevin McGonigle",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-21",
+        "number": "U91C-21",
+        "player": "Munetaka Murakami",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-50",
+        "number": "U91C-50",
+        "player": "Aaron Judge",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-2",
+        "number": "U91C-2",
+        "player": "JJ Wetherholt",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-24",
+        "number": "U91C-24",
+        "player": "Barry Bonds",
+        "team": "Autograph Gold",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-30",
+        "number": "U91C-30",
+        "player": "Tatsuya Imai",
+        "team": "Purple",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-32",
+        "number": "U91C-32",
+        "player": "Connor Prielipp",
+        "team": "Orange",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-10",
+        "number": "U91C-10",
+        "player": "Jose Soriano",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-100",
+        "number": "U91C-100",
+        "player": "Jake Bennett",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-11",
+        "number": "U91C-11",
+        "player": "Jose Fernandez",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-12",
+        "number": "U91C-12",
+        "player": "Ozzie Albies",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-13",
+        "number": "U91C-13",
+        "player": "Nolan Arenado",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-14",
+        "number": "U91C-14",
+        "player": "Ketel Marte",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-15",
+        "number": "U91C-15",
+        "player": "Shea Langeliers",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-16",
+        "number": "U91C-16",
+        "player": "Ronald Acuna Jr.",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-17",
+        "number": "U91C-17",
+        "player": "Sonny Gray",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-18",
+        "number": "U91C-18",
+        "player": "Willson Contreras",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-19",
+        "number": "U91C-19",
+        "player": "Alex Bregman",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-20",
+        "number": "U91C-20",
+        "player": "Sam Antonacci",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-22",
+        "number": "U91C-22",
+        "player": "Sal Stewart",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-23",
+        "number": "U91C-23",
+        "player": "Chase DeLauter",
+        "team": "2026 Topps Update Series Baseball",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Silver-Pack-U91C-25",
+        "number": "U91C-25",
+        "player": "Colson Montgomery",
+        "team": "2026 Topps Update Series Baseball",
         "subset": "Silver Pack",
         "parallel": "Silver Pack",
         "serial": null

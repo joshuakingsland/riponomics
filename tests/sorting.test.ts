@@ -47,7 +47,7 @@ test("unpriced cards sort after priced cards with deterministic tie-breaking", (
   const full = defaultBoxPrices(box);
   // Remove base card price to verify unpriced cards sink to the bottom
   const partial = { ...full };
-  delete partial["2025-panini-prizm-football-hobby-base"];
+  for (const c of box.knownCards) if (c.parallel === "Base") delete partial[c.id];
   const costs = { ...defaultCosts, price: box.startingPrices.box };
   const opening = purchase("box", costs, partial, 7, box.model);
 

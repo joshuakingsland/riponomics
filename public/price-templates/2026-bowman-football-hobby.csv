@@ -1,4 +1,136 @@
 id,condition,currency,date,source,samples,provenance,price
-2026-bowman-football-hobby-base,raw,USD,2026-12-18,SportsCardsPro,49,SportsCardsPro Dec 2026 sold comps (checklist tier avg),0.35
-2026-bowman-football-hobby-autograph,raw,USD,2026-12-18,SportsCardsPro,11,SportsCardsPro Dec 2026 Chrome NFL Auto comps (checklist tier avg),45.00
-2026-bowman-football-hobby-paper-veteran-yellow-275,raw,USD,2026-12-18,SportsCardsPro,7,SportsCardsPro Dec 2026 Yellow /275 comps (median $4.99),5.00
+2026-bowman-football-hobby-Base-101,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Fernando Mendoza #101),1.51
+2026-bowman-football-hobby-Base-10,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Josh Allen #10),1.08
+2026-bowman-football-hobby-Base-146,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Emmett Johnson #146),1.33
+2026-bowman-football-hobby-Base-18,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Joe Burrow #18),1.09
+2026-bowman-football-hobby-Base-54,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Patrick Mahomes II #54),1.00
+2026-bowman-football-hobby-Base-15,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Caleb Williams #15),1.19
+2026-bowman-football-hobby-Base-14,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tetairoa McMillan #14),1.00
+2026-bowman-football-hobby-Base-2,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Michael Wilson #2),1.00
+2026-bowman-football-hobby-Base-30,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jahmyr Gibbs #30),1.00
+2026-bowman-football-hobby-Base-93,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Emeka Egbuka #93),1.00
+2026-bowman-football-hobby-Base-45,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jonathan Taylor #45),1.00
+2026-bowman-football-hobby-Base-73,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (TreVeyon Henderson #73),1.00
+2026-bowman-football-hobby-Base-116,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kaelon Black #116),0.35
+2026-bowman-football-hobby-Base-17,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Luther Burden III #17),1.00
+2026-bowman-football-hobby-Base-143,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jeremiyah Love #143),1.00
+2026-bowman-football-hobby-Base-33,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bo Nix #33),1.00
+2026-bowman-football-hobby-Base-94,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Baker Mayfield #94),1.00
+2026-bowman-football-hobby-Base-197,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Dillon Thieneman #197),1.00
+2026-bowman-football-hobby-Base-165,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Justin Joly #165),1.75
+2026-bowman-football-hobby-Base-196,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Keith Abney II #196),1.00
+2026-bowman-football-hobby-Base-27,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (CeeDee Lamb #27),1.00
+2026-bowman-football-hobby-Base-92,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jaxon Smith-Njigba #92),1.00
+2026-bowman-football-hobby-Base-139,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bryce Lance #139),1.00
+2026-bowman-football-hobby-Base-145,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jonah Coleman #145),1.00
+2026-bowman-football-hobby-Base-105,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Carson Beck #105),1.30
+2026-bowman-football-hobby-Base-28,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (George Pickens #28),1.00
+2026-bowman-football-hobby-Base-148,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Demond Claiborne #148),1.04
+2026-bowman-football-hobby-Base-182,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Arvell Reese #182),1.00
+2026-bowman-football-hobby-Base-135,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Lee Hunter #135),1.35
+2026-bowman-football-hobby-Base-52,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jakobi Meyers #52),4.00
+2026-bowman-football-hobby-Base-65,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Davante Adams #65),0.99
+2026-bowman-football-hobby-Base-86,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (T.J. Watt #86),1.00
+2026-bowman-football-hobby-Base-95,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cam Ward #95),1.00
+2026-bowman-football-hobby-Base-51,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Trevor Lawrence #51),1.00
+2026-bowman-football-hobby-Base-144,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jadarian Price #144),1.00
+2026-bowman-football-hobby-Base-20,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ja'Marr Chase #20),1.00
+2026-bowman-football-hobby-Base-25,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Shedeur Sanders #25),1.00
+2026-bowman-football-hobby-Base-47,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Sauce Gardner #47),1.00
+2026-bowman-football-hobby-Base-74,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tyler Shough #74),1.50
+2026-bowman-football-hobby-Base-133,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (CJ Daniels #133),1.00
+2026-bowman-football-hobby-Base-4,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Michael Penix Jr. #4),1.00
+2026-bowman-football-hobby-Base-70,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bucky Irving #70),1.00
+2026-bowman-football-hobby-Base-99,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jayden Daniels #99),1.00
+2026-bowman-football-hobby-Base-39,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Micah Parsons #39),1.00
+2026-bowman-football-hobby-Base-77,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jaxson Dart #77),1.00
+2026-bowman-football-hobby-Base-160,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Max Klare #160),1.50
+2026-bowman-football-hobby-Base-163,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Marlin Klein #163),1.00
+2026-bowman-football-hobby-Base-200,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kayden McDonald #200),1.00
+2026-bowman-football-hobby-Base-46,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Daniel Jones #46),1.00
+2026-bowman-football-hobby-Base-81,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (DeVonta Smith #81),1.00
+2026-bowman-football-hobby-Base-106,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Drew Allar #106),1.00
+2026-bowman-football-hobby-Base-127,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ja'Kobi Lane #127),1.17
+2026-bowman-football-hobby-Base-3,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (DJ Moore #3),1.00
+2026-bowman-football-hobby-Base-21,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tee Higgins #21),1.00
+2026-bowman-football-hobby-Base-22,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Quinshon Judkins #22),1.00
+2026-bowman-football-hobby-Base-76,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Malik Nabers #76),1.00
+2026-bowman-football-hobby-Base-78,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cam Skattebo #78),1.00
+2026-bowman-football-hobby-Base-100,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Mike Evans #100),1.00
+2026-bowman-football-hobby-Base-153,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Colbie Young #153),0.99
+2026-bowman-football-hobby-Base-82,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jalen Hurts #82),1.00
+2026-bowman-football-hobby-Base-149,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Blake Miller #149),1.00
+2026-bowman-football-hobby-Base-157,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Harold Perkins Jr. #157),1.00
+2026-bowman-football-hobby-Base-183,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Sonny Styles #183),1.05
+2026-bowman-football-hobby-Base-11,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Keon Coleman #11),1.00
+2026-bowman-football-hobby-Base-126,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Antonio Williams #126),1.00
+2026-bowman-football-hobby-Base-9,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Derrick Henry #9),1.00
+2026-bowman-football-hobby-Base-38,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Matthew Golden #38),0.99
+2026-bowman-football-hobby-Base-57,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ashton Jeanty #57),1.00
+2026-bowman-football-hobby-Base-68,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jaylen Waddle #68),1.00
+2026-bowman-football-hobby-Base-72,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Drake Maye #72),1.13
+2026-bowman-football-hobby-Base-96,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Calvin Ridley #96),1.00
+2026-bowman-football-hobby-Base-102,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ty Simpson #102),1.15
+2026-bowman-football-hobby-Base-117,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Eli Heidenreich #117),1.05
+2026-bowman-football-hobby-Base-118,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Carnell Tate #118),1.30
+2026-bowman-football-hobby-Base-122,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Chris Bell #122),1.00
+2026-bowman-football-hobby-Base-124,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Germie Bernard #124),1.14
+2026-bowman-football-hobby-Base-130,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Zachariah Branch #130),1.00
+2026-bowman-football-hobby-Base-137,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Denzel Boston #137),1.00
+2026-bowman-football-hobby-Base-161,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Josh Cameron #161),1.00
+2026-bowman-football-hobby-Base-179,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Zion Young #179),1.00
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-101,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Fernando Mendoza #101),45.00
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-2,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Michael Wilson #2),2.25
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-7,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bijan Robinson #7),5.39
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-1,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Trey McBride #1),2.81
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-8,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Lamar Jackson #8),10.00
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-144,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jadarian Price #144),3.92
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-154,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Seth McGowan #154),4.99
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-6,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Drake London #6),1.75
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-12,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (James Cook #12),2.52
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-87,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brock Purdy #87),10.00
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-137,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Denzel Boston #137),5.16
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-3,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (DJ Moore #3),1.22
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-4,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Michael Penix Jr. #4),5.00
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-5,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Kyle Pitts #5),4.00
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-9,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Derrick Henry #9),7.94
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-10,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Josh Allen #10),10.43
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-11,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Keon Coleman #11),0.99
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-13,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bryce Young #13),6.48
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-14,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tetairoa McMillan #14),3.25
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-15,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Caleb Williams #15),15.00
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-16,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Rome Odunze #16),2.75
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-17,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Luther Burden III #17),3.25
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-18,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Joe Burrow #18),7.00
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-19,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Chase Brown #19),1.00
+2026-bowman-football-hobby-Paper-veteran-Yellow-275-20,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ja'Marr Chase #20),1.76
+2026-bowman-football-hobby-Autograph-BCA-DP,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Dak Prescott #BCA-DP),45.00
+2026-bowman-football-hobby-Autograph-BCA-BY,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bryce Young #BCA-BY),75.00
+2026-bowman-football-hobby-Autograph-BCA-JA,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Josh Allen #BCA-JA),175.00
+2026-bowman-football-hobby-Autograph-BCA-JAD,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jayden Daniels #BCA-JAD),169.16
+2026-bowman-football-hobby-Autograph-BCA-ME,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Mike Evans #BCA-ME),75.00
+2026-bowman-football-hobby-Autograph-BCA-GP,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (George Pickens #BCA-GP),35.50
+2026-bowman-football-hobby-Autograph-BCA-JDA,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jaxson Dart #BCA-JDA),117.50
+2026-bowman-football-hobby-Autograph-BCA-AS,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Amon-Ra St. Brown #BCA-AS),152.50
+2026-bowman-football-hobby-Autograph-BCA-MN,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Malik Nabers #BCA-MN),47.75
+2026-bowman-football-hobby-Autograph-BCA-TSH,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Tyler Shough #BCA-TSH),46.01
+2026-bowman-football-hobby-Autograph-BCA-AR,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Aaron Rodgers #BCA-AR),175.00
+2026-bowman-football-hobby-Autograph-BCA-CO,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Chris Olave #BCA-CO),22.50
+2026-bowman-football-hobby-Autograph-BCA-CSK,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cam Skattebo #BCA-CSK),58.50
+2026-bowman-football-hobby-Autograph-BCA-BB,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brock Bowers #BCA-BB),59.00
+2026-bowman-football-hobby-Autograph-BCA-CWI,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Caleb Williams #BCA-CWI),175.00
+2026-bowman-football-hobby-Autograph-BCA-DM,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Drake Maye #BCA-DM),175.00
+2026-bowman-football-hobby-Autograph-BCA-AJ,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Ashton Jeanty #BCA-AJ),61.00
+2026-bowman-football-hobby-Autograph-BCA-BH,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Breece Hall #BCA-BH),16.50
+2026-bowman-football-hobby-Autograph-BCA-BN,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Bo Nix #BCA-BN),45.00
+2026-bowman-football-hobby-Autograph-BCA-BP,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brock Purdy #BCA-BP),17.55
+2026-bowman-football-hobby-Autograph-BCA-BTJ,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Brian Thomas Jr. #BCA-BTJ),19.00
+2026-bowman-football-hobby-Autograph-BCA-CB,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Chase Brown #BCA-CB),9.99
+2026-bowman-football-hobby-Autograph-BCA-CKU,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cooper Kupp #BCA-CKU),41.00
+2026-bowman-football-hobby-Autograph-BCPA-AMA,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Arch Manning #BCPA-AMA),175.00
+2026-bowman-football-hobby-Autograph-BCPA-CBR,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (CharMar Brown #BCPA-CBR),5.14
+2026-bowman-football-hobby-Autograph-BCPA-DM,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Drew Mestemaker #BCPA-DM),175.00
+2026-bowman-football-hobby-Autograph-BCPA-CJC,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (CJ Carr #BCPA-CJC),172.33
+2026-bowman-football-hobby-Autograph-BCPA-CCO,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Cam Cook #BCPA-CCO),50.00
+2026-bowman-football-hobby-Autograph-BCPA-JWI,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (J'Koby Williams #BCPA-JWI),9.78
+2026-bowman-football-hobby-Autograph-BCPA-JRO,raw,USD,2026-12-18,SportsCardsPro,10,SportsCardsPro Dec 2026 raw market comp (Jamal Roberts #BCPA-JRO),14.00

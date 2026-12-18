@@ -106,30 +106,1218 @@
     },
     "cards": [
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-base",
-        "number": "Unspecified",
-        "player": "Generic Base slot",
-        "team": "Unspecified",
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-163",
+        "number": "163",
+        "player": "Jacob Misiorowski",
+        "team": "2026 Topps Allen & Ginter Baseball",
         "subset": "Base",
         "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-autograph-relic-rip-or-printing-plate",
-        "number": "Unspecified",
-        "player": "Generic Autograph, relic, rip or printing plate slot",
-        "team": "Unspecified",
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-17",
+        "number": "17",
+        "player": "Shohei Ohtani",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-134",
+        "number": "134",
+        "player": "Cam Schlittler",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-5",
+        "number": "5",
+        "player": "Munetaka Murakami",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-103",
+        "number": "103",
+        "player": "Konnor Griffin",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-3",
+        "number": "3",
+        "player": "Babe Ruth",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-253",
+        "number": "253",
+        "player": "Gavin McKenna",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-277",
+        "number": "277",
+        "player": "Kirk Gibson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-15",
+        "number": "15",
+        "player": "Pete Crow-Armstrong",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-247",
+        "number": "247",
+        "player": "Walter Johnson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-42",
+        "number": "42",
+        "player": "Jackie Robinson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-100",
+        "number": "100",
+        "player": "Jac Caglianone",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-7",
+        "number": "7",
+        "player": "Mickey Mantle",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-200",
+        "number": "200",
+        "player": "Roman Anthony",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-183",
+        "number": "183",
+        "player": "JJ Wetherholt",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-206",
+        "number": "206",
+        "player": "Kevin McGonigle",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-30",
+        "number": "30",
+        "player": "Paul Skenes",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-99",
+        "number": "99",
+        "player": "Aaron Judge",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-126",
+        "number": "126",
+        "player": "Anne Hathaway",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-98",
+        "number": "98",
+        "player": "Sal Stewart",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-211",
+        "number": "211",
+        "player": "\"Shoeless Joe\" Jackson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-225",
+        "number": "225",
+        "player": "Matt Rife",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-119",
+        "number": "119",
+        "player": "Luke Combs",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-129",
+        "number": "129",
+        "player": "Mark McGwire",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-4",
+        "number": "4",
+        "player": "Lou Gehrig",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-21",
+        "number": "21",
+        "player": "Roberto Clemente",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-51",
+        "number": "51",
+        "player": "Tarik Skubal",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-175",
+        "number": "175",
+        "player": "Payton Tolle",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-2",
+        "number": "2",
+        "player": "Derek Jeter",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-24",
+        "number": "24",
+        "player": "Willie Mays",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-159",
+        "number": "159",
+        "player": "Travis Bazzana",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-290",
+        "number": "290",
+        "player": "Kazuma Okamoto",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-96",
+        "number": "96",
+        "player": "Cal Ripken Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-214",
+        "number": "214",
+        "player": "Jakob Marsee",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-280",
+        "number": "280",
+        "player": "Carson Whisenhunt",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-53",
+        "number": "53",
+        "player": "Carson Benge",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-224",
+        "number": "224",
+        "player": "Ken Griffey Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-1",
+        "number": "1",
+        "player": "Francisco Lindor",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-191",
+        "number": "191",
+        "player": "Steve Aoki",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-26",
+        "number": "26",
+        "player": "Dylan Crews",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-245",
+        "number": "245",
+        "player": "Kyle Karros",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-254",
+        "number": "254",
+        "player": "Matt Olson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-9",
+        "number": "9",
+        "player": "Ted Williams",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-46",
+        "number": "46",
+        "player": "Rob Lowe",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-123",
+        "number": "123",
+        "player": "Nolan McLean",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-136",
+        "number": "136",
+        "player": "Roger Maris",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-62",
+        "number": "62",
+        "player": "Dylan Beavers",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-112",
+        "number": "112",
+        "player": "Tris Speaker",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-181",
+        "number": "181",
+        "player": "Jimmie Foxx",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-27",
+        "number": "27",
+        "player": "Mike Trout",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-45",
+        "number": "45",
+        "player": "Pedro Martinez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-118",
+        "number": "118",
+        "player": "Elly De La Cruz",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-133",
+        "number": "133",
+        "player": "Albert Pujols",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-145",
+        "number": "145",
+        "player": "Roy Campanella",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-156",
+        "number": "156",
+        "player": "Chandler Simpson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-171",
+        "number": "171",
+        "player": "John O'Callaghan",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-198",
+        "number": "198",
+        "player": "Colson Montgomery",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-217",
+        "number": "217",
+        "player": "Chase DeLauter",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-40",
+        "number": "40",
+        "player": "Randy Johnson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-58",
+        "number": "58",
+        "player": "Steve Burns",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-157",
+        "number": "157",
+        "player": "Will Smith",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-300",
+        "number": "300",
+        "player": "Nick Kurtz",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-12",
+        "number": "12",
+        "player": "Jacob Melton",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-14",
+        "number": "14",
+        "player": "Trey Yesavage",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-36",
+        "number": "36",
+        "player": "Junior Caminero",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-60",
+        "number": "60",
+        "player": "Nellie Fox",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-76",
+        "number": "76",
+        "player": "Ty Cobb",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-229",
+        "number": "229",
+        "player": "Christy Mathewson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-279",
+        "number": "279",
+        "player": "Emily Armstrong",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-48",
+        "number": "48",
+        "player": "Parker Messick",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-88",
+        "number": "88",
+        "player": "David Spade",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-146",
+        "number": "146",
+        "player": "Samuel Basallo",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-155",
+        "number": "155",
+        "player": "Rafael Flores",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-165",
+        "number": "165",
+        "player": "Jonah Tong",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-196",
+        "number": "196",
+        "player": "Ben Rice",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-199",
+        "number": "199",
+        "player": "Clayton Kershaw",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-208",
+        "number": "208",
+        "player": "Seiya Suzuki",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-218",
+        "number": "218",
+        "player": "Jose Altuve",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-226",
+        "number": "226",
+        "player": "Harry Ford",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Base-297",
+        "number": "297",
+        "player": "Lori Petty",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-119",
+        "number": "119",
+        "player": "Luke Combs",
+        "team": "Wood Mini",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-17",
+        "number": "17",
+        "player": "Shohei Ohtani",
+        "team": "Tin Type",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-15",
+        "number": "15",
+        "player": "Pete Crow-Armstrong",
+        "team": "Glossy Mini",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-126",
+        "number": "126",
+        "player": "Anne Hathaway",
+        "team": "Printing Plate Framed Mini",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-224",
+        "number": "224",
+        "player": "Ken Griffey Jr.",
+        "team": "Red Mini Chrome",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-163",
+        "number": "163",
+        "player": "Jacob Misiorowski",
+        "team": "Glossy",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-318",
+        "number": "318",
+        "player": "Jacob Misiorowski",
+        "team": "Mini Exclusive",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-5",
+        "number": "5",
+        "player": "Munetaka Murakami",
+        "team": "Mini Stained Glass",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-171",
+        "number": "171",
+        "player": "John O'Callaghan",
+        "team": "Purple Foil Filigree",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-250",
+        "number": "250",
+        "player": "Reggie Jackson",
+        "team": "Wood Mini",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-2",
+        "number": "2",
+        "player": "Derek Jeter",
+        "team": "Wood Mini",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-166",
+        "number": "166",
+        "player": "Satchel Paige",
+        "team": "Daguerreotype",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-169",
+        "number": "169",
+        "player": "Manny Machado",
+        "team": "Daguerreotype",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-183",
+        "number": "183",
+        "player": "JJ Wetherholt",
+        "team": "Glossy",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-81",
+        "number": "81",
+        "player": "Stan Musial",
+        "team": "Wood Mini",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-196",
+        "number": "196",
+        "player": "Ben Rice",
+        "team": "Mini Stained Glass",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-30",
+        "number": "30",
+        "player": "Paul Skenes",
+        "team": "Wood Mini",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-111",
+        "number": "111",
+        "player": "Buster Posey",
+        "team": "Mini Stained Glass",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-206",
+        "number": "206",
+        "player": "Kevin McGonigle",
+        "team": "Black Border Mini",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-37",
+        "number": "37",
+        "player": "Joey Votto",
+        "team": "Mini Stained Glass",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-181",
+        "number": "181",
+        "player": "Jimmie Foxx",
+        "team": "Mini",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-42",
+        "number": "42",
+        "player": "Jackie Robinson",
+        "team": "Mini Metal",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-50",
+        "number": "50",
+        "player": "Yoshinobu Yamamoto",
+        "team": "Black Foil Filigree",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-1",
+        "number": "1",
+        "player": "Francisco Lindor",
+        "team": "No Number Mini",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Silver-Portrait-133",
+        "number": "133",
+        "player": "Albert Pujols",
+        "team": "Superfractor Mini Chrome",
+        "subset": "Silver Portrait",
+        "parallel": "Silver Portrait",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CC",
+        "number": "AGLC-CC",
+        "player": "CC Sabathia",
+        "team": "2026 Topps Allen & Ginter Baseball",
         "subset": "Autograph, relic, rip or printing plate",
         "parallel": "Autograph, relic, rip or printing plate",
         "serial": null
       },
       {
-        "id": "2026-topps-allen-ginter-baseball-hobby-silver-portrait",
-        "number": "Unspecified",
-        "player": "Generic Silver Portrait slot",
-        "team": "Unspecified",
-        "subset": "Silver Portrait",
-        "parallel": "Silver Portrait",
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-MSI",
+        "number": "AGLC-MSI",
+        "player": "Matt Shaw",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-JM",
+        "number": "AGLC-JM",
+        "player": "Jacob Misiorowski",
+        "team": "Red",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-AK",
+        "number": "AGLC-AK",
+        "player": "Alejandro Kirk",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-AM",
+        "number": "AGLC-AM",
+        "player": "Andrew McCutchen",
+        "team": "Orange",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-AP",
+        "number": "AGLC-AP",
+        "player": "Albert Pujols",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-BB",
+        "number": "AGLC-BB",
+        "player": "Barry Bonds",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-BH",
+        "number": "AGLC-BH",
+        "player": "Brady House",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-BW",
+        "number": "AGLC-BW",
+        "player": "Bobby Witt Jr.",
+        "team": "Gold",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CAG",
+        "number": "AGLC-CAG",
+        "player": "Jac Caglianone",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CCA",
+        "number": "AGLC-CCA",
+        "player": "Corbin Carroll",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CM",
+        "number": "AGLC-CM",
+        "player": "Colson Montgomery",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CMO",
+        "number": "AGLC-CMO",
+        "player": "Christian Moore",
+        "team": "Orange",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CRJ",
+        "number": "AGLC-CRJ",
+        "player": "Cal Ripken Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CS",
+        "number": "AGLC-CS",
+        "player": "Chandler Simpson",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CSM",
+        "number": "AGLC-CSM",
+        "player": "Cam Smith",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-CY",
+        "number": "AGLC-CY",
+        "player": "Christian Yelich",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-DB",
+        "number": "AGLC-DB",
+        "player": "Drake Baldwin",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-DBE",
+        "number": "AGLC-DBE",
+        "player": "Dylan Beavers",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-DJ",
+        "number": "AGLC-DJ",
+        "player": "Derek Jeter",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-EL",
+        "number": "AGLC-EL",
+        "player": "Evan Longoria",
+        "team": "Gold",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-FH",
+        "number": "AGLC-FH",
+        "player": "Felix Hernandez",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-FL",
+        "number": "AGLC-FL",
+        "player": "Francisco Lindor",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-FT",
+        "number": "AGLC-FT",
+        "player": "Fernando Tatis Jr.",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-GS",
+        "number": "AGLC-GS",
+        "player": "Gary Sheffield",
+        "team": "Orange",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-GSP",
+        "number": "AGLC-GSP",
+        "player": "George Springer",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-I",
+        "number": "AGLC-I",
+        "player": "Ichiro",
+        "team": "Orange",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-IH",
+        "number": "AGLC-IH",
+        "player": "Ian Happ",
+        "team": "Orange",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-JAR",
+        "number": "AGLC-JAR",
+        "player": "Jonathan Aranda",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-AGLC-JC",
+        "number": "AGLC-JC",
+        "player": "Junior Caminero",
+        "team": "2026 Topps Allen & Ginter Baseball",
+        "subset": "Autograph, relic, rip or printing plate",
+        "parallel": "Autograph, relic, rip or printing plate",
         "serial": null
       }
     ]

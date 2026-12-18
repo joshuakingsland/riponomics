@@ -94,30 +94,570 @@
     },
     "cards": [
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-base",
-        "number": "Unspecified",
-        "player": "Generic Base slot",
-        "team": "Unspecified",
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC176",
+        "number": "USC176",
+        "player": "Sal Stewart",
+        "team": "2026 Topps Chrome Update Series Baseball",
         "subset": "Base",
         "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-autograph",
-        "number": "Unspecified",
-        "player": "Generic Autograph slot",
-        "team": "Unspecified",
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC1",
+        "number": "USC1",
+        "player": "Munetaka Murakami",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC150",
+        "number": "USC150",
+        "player": "Kevin McGonigle",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC55",
+        "number": "USC55",
+        "player": "Roman Anthony",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC88",
+        "number": "USC88",
+        "player": "Shohei Ohtani",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC81",
+        "number": "USC81",
+        "player": "Foster Griffin",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC159",
+        "number": "USC159",
+        "player": "Ceddanne Rafaela",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC154",
+        "number": "USC154",
+        "player": "Sal Stewart",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC194",
+        "number": "USC194",
+        "player": "Trey Yesavage",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC26",
+        "number": "USC26",
+        "player": "Cam Schlittler",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC10",
+        "number": "USC10",
+        "player": "Max Muncy",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC100",
+        "number": "USC100",
+        "player": "Carson Benge",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC101",
+        "number": "USC101",
+        "player": "Otto Lopez",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC102",
+        "number": "USC102",
+        "player": "Andrew Abbott",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC103",
+        "number": "USC103",
+        "player": "Bradgley Rodriguez",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC104",
+        "number": "USC104",
+        "player": "Deyvison De Los Santos",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC105",
+        "number": "USC105",
+        "player": "JJ Bleday",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC106",
+        "number": "USC106",
+        "player": "Cedric Mullins",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC107",
+        "number": "USC107",
+        "player": "Parker Messick",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC108",
+        "number": "USC108",
+        "player": "Spencer Miles",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC109",
+        "number": "USC109",
+        "player": "Nolan McLean",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC73",
+        "number": "USC73",
+        "player": "Mike Trout",
+        "team": "Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC88",
+        "number": "USC88",
+        "player": "Shohei Ohtani",
+        "team": "Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC15",
+        "number": "USC15",
+        "player": "Jacob Misiorowski",
+        "team": "Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC178",
+        "number": "USC178",
+        "player": "Payton Tolle",
+        "team": "Lightboard Logo Variation",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC1",
+        "number": "USC1",
+        "player": "Munetaka Murakami",
+        "team": "Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC60",
+        "number": "USC60",
+        "player": "Jac Caglianone",
+        "team": "Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC10",
+        "number": "USC10",
+        "player": "Max Muncy",
+        "team": "Red White Blue Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC100",
+        "number": "USC100",
+        "player": "Carson Benge",
+        "team": "Geometric Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC101",
+        "number": "USC101",
+        "player": "Otto Lopez",
+        "team": "Baseball Seams Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC102",
+        "number": "USC102",
+        "player": "Andrew Abbott",
+        "team": "Baseball Seams Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC103",
+        "number": "USC103",
+        "player": "Bradgley Rodriguez",
+        "team": "Baseball Seams Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC104",
+        "number": "USC104",
+        "player": "Deyvison De Los Santos",
+        "team": "Baseball Seams Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC105",
+        "number": "USC105",
+        "player": "JJ Bleday",
+        "team": "Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC106",
+        "number": "USC106",
+        "player": "Cedric Mullins",
+        "team": "Geometric Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC107",
+        "number": "USC107",
+        "player": "Parker Messick",
+        "team": "Geometric Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC108",
+        "number": "USC108",
+        "player": "Spencer Miles",
+        "team": "Baseball Seams Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Refractor-USC109",
+        "number": "USC109",
+        "player": "Nolan McLean",
+        "team": "Geometric Refractor",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-AG",
+        "number": "AC-AG",
+        "player": "Adolis Garcia",
+        "team": "Green Refractor",
         "subset": "Autograph",
         "parallel": "Autograph",
         "serial": null
       },
       {
-        "id": "2026-topps-chrome-update-baseball-hobby-refractor",
-        "number": "Unspecified",
-        "player": "Generic Refractor slot",
-        "team": "Unspecified",
-        "subset": "Refractor",
-        "parallel": "Refractor",
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-AR",
+        "number": "AC-AR",
+        "player": "Austin Riley",
+        "team": "Purple Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-AV",
+        "number": "AC-AV",
+        "player": "Anthony Volpe",
+        "team": "Pink Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BA",
+        "number": "AC-BA",
+        "player": "Braxton Ashcraft",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BB",
+        "number": "AC-BB",
+        "player": "Byron Buxton",
+        "team": "Orange RayWave Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BD",
+        "number": "AC-BD",
+        "player": "Brendan Donovan",
+        "team": "Teal Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BF",
+        "number": "AC-BF",
+        "player": "Brian Fitzpatrick",
+        "team": "Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BN",
+        "number": "AC-BN",
+        "player": "Brandon Nimmo",
+        "team": "White Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BSE",
+        "number": "AC-BSE",
+        "player": "Blake Snell",
+        "team": "Superfractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-AC-BV",
+        "number": "AC-BV",
+        "player": "Brandon Valenzuela",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-BBE",
+        "number": "RA-BBE",
+        "player": "Brendan Beck",
+        "team": "Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-BM",
+        "number": "RA-BM",
+        "player": "Brice Matthews",
+        "team": "Orange Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-CBE",
+        "number": "RA-CBE",
+        "player": "Carson Benge",
+        "team": "Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-CP",
+        "number": "RA-CP",
+        "player": "Connor Prielipp",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-CRW",
+        "number": "RA-CRW",
+        "player": "Justin Crawford",
+        "team": "Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-DF",
+        "number": "RA-DF",
+        "player": "Dax Fulton",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-DGI",
+        "number": "RA-DGI",
+        "player": "Drew Gilbert",
+        "team": "Aqua Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-GE",
+        "number": "RA-GE",
+        "player": "George Valera",
+        "team": "Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-GK",
+        "number": "RA-GK",
+        "player": "George Klassen",
+        "team": "Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-HL",
+        "number": "RA-HL",
+        "player": "Hao-Yu Lee",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-JQ",
+        "number": "RA-JQ",
+        "player": "Jeferson Quero",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-JR",
+        "number": "RA-JR",
+        "player": "Jesus Rodriguez",
+        "team": "2026 Topps Chrome Update Series Baseball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-KR",
+        "number": "RA-KR",
+        "player": "Kendry Rojas",
+        "team": "Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-MCK",
+        "number": "RA-MCK",
+        "player": "Joe Mack",
+        "team": "Blue Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autograph-RA-TB",
+        "number": "RA-TB",
+        "player": "Travis Bazzana",
+        "team": "Pink Refractor",
+        "subset": "Autograph",
+        "parallel": "Autograph",
         "serial": null
       }
     ]

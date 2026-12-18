@@ -106,39 +106,1335 @@
     },
     "cards": [
       {
-        "id": "2026-27-topps-hoops-basketball-hobby-base",
-        "number": "Unspecified",
-        "player": "Generic Base slot",
-        "team": "Unspecified",
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-264",
+        "number": "264",
+        "player": "Cooper Flagg",
+        "team": "2026/27 Topps Hoops Basketball",
         "subset": "Base",
         "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2026-27-topps-hoops-basketball-hobby-autograph",
-        "number": "Unspecified",
-        "player": "Generic Autograph slot",
-        "team": "Unspecified",
-        "subset": "Autograph",
-        "parallel": "Autograph",
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-266",
+        "number": "266",
+        "player": "Victor Wembanyama",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2026-27-topps-hoops-basketball-hobby-rainbow",
-        "number": "Unspecified",
-        "player": "Generic Rainbow slot",
-        "team": "Unspecified",
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-211",
+        "number": "211",
+        "player": "AJ Dybantsa",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-205",
+        "number": "205",
+        "player": "Cooper Flagg",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-214",
+        "number": "214",
+        "player": "Caleb Wilson",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-2",
+        "number": "2",
+        "player": "Stephon Castle",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-6",
+        "number": "6",
+        "player": "Tidjane Salaun",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-7",
+        "number": "7",
+        "player": "Quinten Post",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-10",
+        "number": "10",
+        "player": "Joel Embiid",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-15",
+        "number": "15",
+        "player": "Nikola Vucevic",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-21",
+        "number": "21",
+        "player": "Giannis Antetokounmpo",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-22",
+        "number": "22",
+        "player": "Maxime Raynaud",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-24",
+        "number": "24",
+        "player": "Donovan Mitchell",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-28",
+        "number": "28",
+        "player": "Jrue Holiday",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-31",
+        "number": "31",
+        "player": "Jaylen Brown",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-32",
+        "number": "32",
+        "player": "Derrick White",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-34",
+        "number": "34",
+        "player": "Ivica Zubac",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-37",
+        "number": "37",
+        "player": "Paul George",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-46",
+        "number": "46",
+        "player": "Lauri Markkanen",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-48",
+        "number": "48",
+        "player": "Mark Williams",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-49",
+        "number": "49",
+        "player": "Brandon Miller",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-50",
+        "number": "50",
+        "player": "Miles Bridges",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-51",
+        "number": "51",
+        "player": "LaMelo Ball",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-55",
+        "number": "55",
+        "player": "Jaime Jaquez Jr.",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-56",
+        "number": "56",
+        "player": "Dejounte Murray",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-58",
+        "number": "58",
+        "player": "Clint Capela",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-64",
+        "number": "64",
+        "player": "LeBron James",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-65",
+        "number": "65",
+        "player": "Franz Wagner",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-70",
+        "number": "70",
+        "player": "Jalen Brunson",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-245",
+        "number": "245",
+        "player": "Trevon Brazile",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-232",
+        "number": "232",
+        "player": "Labaron Philon Jr.",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-236",
+        "number": "236",
+        "player": "Tarris Reed Jr.",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-277",
+        "number": "277",
+        "player": "Jalen Brunson",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-234",
+        "number": "234",
+        "player": "Cameron Carr",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-202",
+        "number": "202",
+        "player": "Dylan Harper",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-212",
+        "number": "212",
+        "player": "Darryn Peterson",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-297",
+        "number": "297",
+        "player": "Keshad Johnson",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-262",
+        "number": "262",
+        "player": "Jayson Tatum",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-289",
+        "number": "289",
+        "player": "Shai Gilgeous-Alexander",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-282",
+        "number": "282",
+        "player": "Victor Wembanyama",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-222",
+        "number": "222",
+        "player": "Yaxel Lendeborg",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-290",
+        "number": "290",
+        "player": "Stephen Curry",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-104",
+        "number": "104",
+        "player": "Victor Wembanyama",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-247",
+        "number": "247",
+        "player": "Ryan Conwell",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-216",
+        "number": "216",
+        "player": "Darius Acuff Jr.",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-223",
+        "number": "223",
+        "player": "Aday Mara",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-278",
+        "number": "278",
+        "player": "Luka Doncic",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-215",
+        "number": "215",
+        "player": "Keaton Wagler",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-253",
+        "number": "253",
+        "player": "Tyler Bilodeau",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-224",
+        "number": "224",
+        "player": "Hannes Steinbach",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-220",
+        "number": "220",
+        "player": "Mikel Brown Jr.",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-252",
+        "number": "252",
+        "player": "Ja'Kobi Gillespie",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-213",
+        "number": "213",
+        "player": "Cameron Boozer",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-273",
+        "number": "273",
+        "player": "Jaylen Brown",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-228",
+        "number": "228",
+        "player": "Christian Anderson Jr.",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-248",
+        "number": "248",
+        "player": "Braden Smith",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-250",
+        "number": "250",
+        "player": "Dillon Mitchell",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-221",
+        "number": "221",
+        "player": "Morez Johnson Jr.",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-244",
+        "number": "244",
+        "player": "Meleek Thomas",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-261",
+        "number": "261",
+        "player": "Bam Adebayo",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-84",
+        "number": "84",
+        "player": "Ausar Thompson",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-82",
+        "number": "82",
+        "player": "Jalen Duren",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-276",
+        "number": "276",
+        "player": "LeBron James",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-194",
+        "number": "194",
+        "player": "Luke Kennard",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-263",
+        "number": "263",
+        "player": "Kon Knueppel",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-257",
+        "number": "257",
+        "player": "Tyler Nickel",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-291",
+        "number": "291",
+        "player": "Nikola Jokic",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-75",
+        "number": "75",
+        "player": "Austin Reaves",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-287",
+        "number": "287",
+        "player": "Anthony Edwards",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-237",
+        "number": "237",
+        "player": "Chris Cenac Jr.",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-7",
+        "number": "7",
+        "player": "Quinten Post",
+        "team": "Rainbow",
         "subset": "Rainbow",
         "parallel": "Rainbow",
         "serial": null
       },
       {
-        "id": "2026-27-topps-hoops-basketball-hobby-pixel-burst",
-        "number": "Unspecified",
-        "player": "Generic Pixel Burst slot",
-        "team": "Unspecified",
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-9",
+        "number": "9",
+        "player": "Tyrese Maxey",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-12",
+        "number": "12",
+        "player": "Payton Pritchard",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-15",
+        "number": "15",
+        "player": "Nikola Vucevic",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-42",
+        "number": "42",
+        "player": "Malik Monk",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-64",
+        "number": "64",
+        "player": "LeBron James",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-222",
+        "number": "222",
+        "player": "Yaxel Lendeborg",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-216",
+        "number": "216",
+        "player": "Darius Acuff Jr.",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-211",
+        "number": "211",
+        "player": "AJ Dybantsa",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-282",
+        "number": "282",
+        "player": "Victor Wembanyama",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-264",
+        "number": "264",
+        "player": "Cooper Flagg",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-226",
+        "number": "226",
+        "player": "Bennett Stirtz",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-223",
+        "number": "223",
+        "player": "Aday Mara",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-276",
+        "number": "276",
+        "player": "LeBron James",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-227",
+        "number": "227",
+        "player": "Ebuka Okorie",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-237",
+        "number": "237",
+        "player": "Chris Cenac Jr.",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-221",
+        "number": "221",
+        "player": "Morez Johnson Jr.",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-231",
+        "number": "231",
+        "player": "Karim Lopez",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-248",
+        "number": "248",
+        "player": "Braden Smith",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-240",
+        "number": "240",
+        "player": "Koa Peat",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-202",
+        "number": "202",
+        "player": "Dylan Harper",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-260",
+        "number": "260",
+        "player": "Jaden Bradley",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-164",
+        "number": "164",
+        "player": "Cam Spencer",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-262",
+        "number": "262",
+        "player": "Jayson Tatum",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Rainbow-200",
+        "number": "200",
+        "player": "Javonte Green",
+        "team": "Rainbow",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-2",
+        "number": "2",
+        "player": "Stephon Castle",
+        "team": "Pixel Burst Black",
         "subset": "Pixel Burst",
         "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-264",
+        "number": "264",
+        "player": "Cooper Flagg",
+        "team": "Pixel Burst Yellow",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-269",
+        "number": "269",
+        "player": "Luka Doncic",
+        "team": "Pixel Burst Green",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-1",
+        "number": "1",
+        "player": "Alex Sarr",
+        "team": "Pixel Burst Purple",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-5",
+        "number": "5",
+        "player": "Rob Dillingham",
+        "team": "Pixel Burst Black",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-4",
+        "number": "4",
+        "player": "Reed Sheppard",
+        "team": "Pixel Burst Blue",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-7",
+        "number": "7",
+        "player": "Quinten Post",
+        "team": "Pixel Burst",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-8",
+        "number": "8",
+        "player": "Kelly Oubre Jr.",
+        "team": "Pixel Burst Purple",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-10",
+        "number": "10",
+        "player": "Joel Embiid",
+        "team": "Pixel Burst Gold",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-34",
+        "number": "34",
+        "player": "Ivica Zubac",
+        "team": "Pixel Burst Gold",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-41",
+        "number": "41",
+        "player": "Ja Morant",
+        "team": "Pixel Burst Orange",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-46",
+        "number": "46",
+        "player": "Lauri Markkanen",
+        "team": "Pixel Burst Gold Green",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-53",
+        "number": "53",
+        "player": "Tyler Herro",
+        "team": "Pixel Burst Gold",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-54",
+        "number": "54",
+        "player": "Bam Adebayo",
+        "team": "Pixel Burst Purple",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-58",
+        "number": "58",
+        "player": "Clint Capela",
+        "team": "Pixel Burst",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-62",
+        "number": "62",
+        "player": "Derrick Jones Jr.",
+        "team": "Pixel Burst Yellow",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-64",
+        "number": "64",
+        "player": "LeBron James",
+        "team": "Pixel Burst",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-65",
+        "number": "65",
+        "player": "Franz Wagner",
+        "team": "Pixel Burst Gold Green",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-66",
+        "number": "66",
+        "player": "Paolo Banchero",
+        "team": "Pixel Burst Yellow",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-67",
+        "number": "67",
+        "player": "Anthony Black",
+        "team": "Pixel Burst Yellow",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-70",
+        "number": "70",
+        "player": "Jalen Brunson",
+        "team": "Pixel Burst",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-211",
+        "number": "211",
+        "player": "AJ Dybantsa",
+        "team": "Pixel Burst Green Blue",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-214",
+        "number": "214",
+        "player": "Caleb Wilson",
+        "team": "Pixel Burst Green Blue",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-291",
+        "number": "291",
+        "player": "Nikola Jokic",
+        "team": "Pixel Burst Gold",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-159",
+        "number": "159",
+        "player": "Jared McCain",
+        "team": "Pixel Burst Red",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-240",
+        "number": "240",
+        "player": "Koa Peat",
+        "team": "Pixel Burst Red",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-253",
+        "number": "253",
+        "player": "Tyler Bilodeau",
+        "team": "Pixel Burst Red",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-212",
+        "number": "212",
+        "player": "Darryn Peterson",
+        "team": "Pixel Burst Yellow",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-209",
+        "number": "209",
+        "player": "Cedric Coward",
+        "team": "Pixel Burst Orange",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-122",
+        "number": "122",
+        "player": "Anthony Edwards",
+        "team": "Pixel Burst Yellow",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-AE",
+        "number": "HS-AE",
+        "player": "Anthony Edwards",
+        "team": "Black",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-DH",
+        "number": "HS-DH",
+        "player": "Dylan Harper",
+        "team": "Purple",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-KAT",
+        "number": "HS-KAT",
+        "player": "Karl-Anthony Towns",
+        "team": "Orange",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-TH",
+        "number": "HS-TH",
+        "player": "Tyrese Haliburton",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-PB",
+        "number": "HS-PB",
+        "player": "Paolo Banchero",
+        "team": "Gold",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-JW",
+        "number": "HS-JW",
+        "player": "Jalen Williams",
+        "team": "Black",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-AB",
+        "number": "HS-AB",
+        "player": "Ace Bailey",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-CCO",
+        "number": "HS-CCO",
+        "player": "Cedric Coward",
+        "team": "Purple",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-SN",
+        "number": "HS-SN",
+        "player": "Steve Nash",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-DW",
+        "number": "HS-DW",
+        "player": "Derrick White",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-SH",
+        "number": "HS-SH",
+        "player": "Scoot Henderson",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-KKU",
+        "number": "HS-KKU",
+        "player": "Kyle Kuzma",
+        "team": "Purple",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-KW",
+        "number": "HS-KW",
+        "player": "Kel'el Ware",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-ABL",
+        "number": "HS-ABL",
+        "player": "Anthony Black",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-JA",
+        "number": "HS-JA",
+        "player": "Jarrett Allen",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-JM",
+        "number": "HS-JM",
+        "player": "Jamal Murray",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HS-CB",
+        "number": "HS-CB",
+        "player": "Chris Bosh",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HPS-BSM",
+        "number": "HPS-BSM",
+        "player": "Braden Smith",
+        "team": "Orange",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HPS-AM",
+        "number": "HPS-AM",
+        "player": "Aday Mara",
+        "team": "Green",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HPS-JG",
+        "number": "HPS-JG",
+        "player": "Ja'Kobi Gillespie",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HPS-TB",
+        "number": "HPS-TB",
+        "player": "Trevon Brazile",
+        "team": "2026/27 Topps Hoops Basketball",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HPS-DS",
+        "number": "HPS-DS",
+        "player": "Dailyn Swain",
+        "team": "Purple",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Autograph-HPS-CW",
+        "number": "HPS-CW",
+        "player": "Caleb Wilson",
+        "team": "Purple",
+        "subset": "Autograph",
+        "parallel": "Autograph",
         "serial": null
       }
     ]

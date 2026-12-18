@@ -3,7 +3,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { product, real, hobby, knownCards } from "../src/model";
 import { boxLayout, catalog, sportLabels, validateModel } from "../src/boxes";
 import { engine, random } from "../src/engine";
-import { artworkSrc } from "../src/artworkLookup";
+import { artworkCoverage, artworkFor, artworkSrc } from "../src/artworkLookup";
 import base from "../data/topps-base.json";
 import { importPrices } from "../src/pricing";
 const prices = importPrices(
@@ -29,7 +29,7 @@ console.log(
   real.sku,
   "partial Hobby model, 350 base numbers.",
 );
-assert.equal(knownCards.length, 5252);
+assert.equal(knownCards.length, 5133);
 assert.equal(hobby.packs, 20);
 assert.equal(hobby.regular.length, 12);
 assert.equal(real.financialProjections, false);
@@ -89,14 +89,41 @@ for (const box of catalog.all) {
     importPrices(readFileSync(file, "utf8"), box.knownCards, today);
   }
 
-  // Every card sample needs a matching catalog card and a served image. The
-  // ID "box" is reserved for a product photo, which the app does not show.
-  const byId = new Map(box.knownCards.map((c) => [c.id, c]));
+  // Every card sample needs a matching catalog card and a served image.
+  const byId = new Map(box.model.cards.map((c) => [c.id, c]));
   const samples = box.artwork.samples.filter((s) => s.id !== "box");
   for (const s of samples) {
     assert.equal(byId.get(s.id)?.player, s.player, at("artwork " + s.id));
     const file = "public" + artworkSrc(s, box.artwork.path);
     assert(existsSync(file), at("missing " + file));
+  }
+  const boxPhoto = box.artwork.samples.find((s) => s.id === "box");
+  if (boxPhoto) {
+    const file = "public" + artworkSrc(boxPhoto, box.artwork.path);
+    assert(existsSync(file), at("missing box photo " + file));
+  }
+
+  // HARD GATE: Every selectable (non-demo) box must have 100% real photo
+  // coverage (0 SVG fallbacks, 0 generic slots) and every resolved image file
+  // must exist on disk.
+  if (!box.demo) {
+    assert.equal(box.genericCards, false, at("genericCards must be false"));
+    for (const card of box.knownCards) {
+      assert(!/^Generic /i.test(card.player), at("generic card " + card.id));
+    }
+    const resolve = artworkFor(box);
+    const cov = artworkCoverage(box.knownCards, resolve);
+    assert.equal(
+      cov.base.svg + cov.variants.svg,
+      0,
+      at(`SVG fallbacks not allowed: base.svg=${cov.base.svg}, variants.svg=${cov.variants.svg}`),
+    );
+    for (const card of box.model.cards) {
+      const art = resolve(card);
+      assert(art.kind !== "svg", at("card lacks photo artwork: " + card.id));
+      const file = "public" + art.src;
+      assert(existsSync(file), at("missing resolved photo file " + file));
+    }
   }
   console.log(
     `${box.id}: ${sportLabels[box.sport]}, ${box.packsPerBox} × ${box.cardsPerPack}, ` +

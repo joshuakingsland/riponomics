@@ -7,171 +7,7216 @@
   "licensing": "https://www.topps.com/support/topps-partners",
   "contact": "partnerships@collectfanatics.com",
   "exclusions": [
-    "Opening Day labels Fried #130, a League Leaders card with Garrett Crochet and Carlos Rodón (us-list p. 3). Solo Fried is #270 (p. 5). Front not independently identified.",
+    "Opening Day labels Fried #130, a League Leaders card with Garrett Crochet and Carlos Rod\u00f3n (us-list p. 3). Solo Fried is #270 (p. 5). Front not independently identified.",
     "Vladimir Guerrero Jr. is #20. Prior review noted Gold in the filename. Original finish and caption could not be reverified. Neither Base nor Gold assigned."
   ],
   "samples": [
     {
-      "id": "S126-Base-1",
+      "id": "S126-1991-Autograph-91A-ABB",
+      "player": "Jim Abbott",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-AD",
+      "player": "Andre Dawson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-AF",
+      "player": "Alex Freeland",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-AJ",
       "player": "Aaron Judge",
-      "source": "https://ripped.topps.com/2026-mlb-opening-day-topps-cards/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1003_FR-3-1-731x1024.webp",
       "ext": "webp",
       "landscape": false
     },
     {
-      "id": "S126-Base-189",
-      "player": "Roman Anthony",
-      "source": "https://www.topps.com/products/2026-topps-baseball-series-1-hobby-box",
-      "asset": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/dd10a4eda0d53af3d88db7d0b642c0d5931f64c0_26TBB1_1601_FR_bd43b3dd-5bae-45d9-81a1-4c92acbc0c80.jpg?v=1770883556",
-      "ext": "jpg",
-      "landscape": false
-    },
-    {
-      "id": "S126-Base-219",
-      "player": "Rafael Devers",
-      "source": "https://ripped.topps.com/2026-mlb-opening-day-topps-cards/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/03/26TBB1_1012_FR.webp",
+      "id": "S126-1991-Autograph-91A-ANT",
+      "player": "Anthony Seigler",
       "ext": "webp",
       "landscape": false
     },
     {
-      "id": "S126-Base-69",
-      "player": "Logan Webb",
-      "source": "https://ripped.topps.com/2026-mlb-opening-day-topps-cards/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/03/26TBB1_1186_FR-2.webp",
+      "id": "S126-1991-Autograph-91A-AP",
+      "player": "Albert Pujols",
       "ext": "webp",
       "landscape": false
     },
     {
-      "id": "S126-Topps-Profiles-TP-14",
-      "player": "Paul Skenes",
-      "source": "https://ripped.topps.com/ken-griffey-jr-series-1-topps-profiles/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_5314_FR-1-800x1100.webp",
+      "id": "S126-1991-Autograph-91A-AR",
+      "player": "Adley Rutschman",
       "ext": "webp",
       "landscape": false
     },
     {
-      "id": "S126-Topps-Profiles-TP-23",
-      "player": "Roman Anthony",
-      "source": "https://ripped.topps.com/ken-griffey-jr-series-1-topps-profiles/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/03/26TBB1_5323_FR-1-731x1024.webp",
+      "id": "S126-1991-Autograph-91A-AT",
+      "player": "Alan Trammell",
       "ext": "webp",
       "landscape": false
     },
     {
-      "id": "S126-Big-Ticket-Players-BTP-9",
-      "player": "José Ramírez",
-      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-checklist/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/01/26TBB1_5009_FR-1024x731.webp",
-      "ext": "webp",
-      "landscape": true
-    },
-    {
-      "id": "S126-2025-Greatest-Hits-GH-20",
-      "player": "Jackson Chourio",
-      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-checklist/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_5150_FR-1024x731.webp",
-      "ext": "webp",
-      "landscape": true
-    },
-    {
-      "id": "S126-All-Aces-AA-9",
-      "player": "Zack Wheeler",
-      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-checklist/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_5059_FR-1-731x1024.webp",
+      "id": "S126-1991-Autograph-91A-AV",
+      "player": "Anthony Volpe",
       "ext": "webp",
       "landscape": false
     },
     {
-      "id": "S126-Heavy-Lumber-HL-16",
-      "player": "Rafael Devers",
-      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-checklist/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_5116_FR-1-731x1024.webp",
+      "id": "S126-1991-Autograph-91A-AVS",
+      "player": "Andy Van Slyke",
       "ext": "webp",
       "landscape": false
     },
     {
-      "id": "S126-Real-One-Auto-314",
+      "id": "S126-1991-Autograph-91A-AW",
+      "player": "Austin Wells",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BAR",
+      "player": "Barry Bonds",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BBU",
+      "player": "Byron Buxton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BC",
+      "player": "Bubba Chandler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BER",
+      "player": "Bernie Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BJ",
+      "player": "Bo Jackson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BL",
+      "player": "Barry Larkin",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BLY",
+      "player": "Bert Blyleven",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BM",
+      "player": "Brice Matthews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BP",
+      "player": "Buster Posey",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BR",
+      "player": "Billy Ripken",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BRE",
+      "player": "Bryan Reynolds",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BRO",
+      "player": "Brent Rooker",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BS",
+      "player": "Bryson Stott",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BSN",
+      "player": "Blake Snell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BUE",
+      "player": "Mark Buehrle",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BW",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BWI",
+      "player": "Brian Wilson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BWS",
+      "player": "Billy Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-BZ",
+      "player": "Barry Zito",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CA",
+      "player": "CJ Abrams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CAG",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CAM",
+      "player": "Cam Smith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CAN",
+      "player": "Jose Canseco",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CAS",
+      "player": "Cam Schlittler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CBI",
+      "player": "Craig Biggio",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CBU",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CC",
       "player": "Corbin Carroll",
-      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-checklist/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_3550_FR28-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CEC",
+      "player": "Cecil Fielder",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CF",
+      "player": "Carlton Fisk",
       "ext": "webp",
       "landscape": false
     },
     {
       "id": "S126-1991-Autograph-91A-CH",
       "player": "Cade Horton",
-      "source": "https://www.topps.com/products/2026-topps-baseball-series-1-hobby-box",
-      "asset": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/3b200185f8929cd403257932c7f5ff9bdb7d032c_26TBB1_3140_FR_2bfbb0f6-844e-4296-82bc-e20780fb67ad.jpg?v=1770883556",
-      "ext": "jpg",
-      "landscape": false
-    },
-    {
-      "id": "box",
-      "player": "2026 Topps Series 1 Baseball",
-      "source": "https://www.topps.com/products/2026-topps-baseball-series-1-hobby-box",
-      "asset": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/26653691c86e0be02edb70aca648ed59eaac1348_12BPC_26TBB1_FGC6544H_BOX.png?v=1770883556",
-      "ext": "png",
-      "landscape": false
-    },
-    {
-      "id": "S126-Base-69",
-      "player": "Logan Webb",
-      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-collectors-guide/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1186_FR-700x980.webp",
       "ext": "webp",
-      "landscape": false,
-      "alternate": true
+      "landscape": false
     },
     {
-      "id": "S126-Real-One-Auto-314",
+      "id": "S126-1991-Autograph-91A-CJ",
+      "player": "Chipper Jones",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CM",
+      "player": "Christian Moore",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-COL",
+      "player": "Colby Thomas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-COM",
+      "player": "Colson Montgomery",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-COW",
+      "player": "Colton Cowser",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CSI",
+      "player": "Chandler Simpson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CST",
+      "player": "Chad Stevens",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CU",
+      "player": "Chase Utley",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-CW",
+      "player": "Carson Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-DID",
+      "player": "Didier Fuentes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-DJ",
+      "player": "Derek Jeter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-DM",
+      "player": "Don Mattingly",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-DW",
+      "player": "David Wright",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-EG",
+      "player": "Eric Gagne",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-JC",
+      "player": "Jackson Chourio",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-JOE",
+      "player": "Joe Rock",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-JPA",
+      "player": "Jim Palmer",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-JPE",
+      "player": "Jack Perkins",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-MAS",
+      "player": "Mason Miller",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Autograph-91A-MF",
+      "player": "Max Fried",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-MIS",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-RAN",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-SHIN",
+      "player": "Shinnosuke Ogasawara",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-SMI",
+      "player": "Dylan Smith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-SO",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-TRA",
+      "player": "Travis Adams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-WL",
+      "player": "Wyatt Langford",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Autograph-91A-YY",
+      "player": "Yoshinobu Yamamoto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-AB",
+      "player": "Adrian Beltr\u00e9",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-AF",
+      "player": "Alex Freeland",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-AJ",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-AM",
+      "player": "Andrew McCutchen",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-AP",
+      "player": "Albert Pujols",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Relic-91R-AR",
+      "player": "Alex Rodriguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-ARU",
+      "player": "Adley Rutschman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-BC",
+      "player": "Bubba Chandler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-BE",
+      "player": "Bryce Eldridge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-BH",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-BHO",
+      "player": "Brady House",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-BL",
+      "player": "Barry Larkin",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-BM",
+      "player": "Brice Matthews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-BW",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CAI",
+      "player": "Owen Caissie",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CB",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CC",
       "player": "Corbin Carroll",
-      "source": "https://ripped.topps.com/2026-topps-series-1-baseball-collectors-guide/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_3550_FR28-1.webp",
       "ext": "webp",
-      "landscape": false,
-      "alternate": true
+      "landscape": false
     },
     {
-      "id": "S126-Base-138",
+      "id": "S126-1991-Relic-91R-CJ",
+      "player": "Chipper Jones",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CK",
+      "player": "Clayton Kershaw",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CM",
+      "player": "Christian Moore",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CMO",
+      "player": "Colson Montgomery",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CR",
+      "player": "Cal Ripken Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CS",
+      "player": "CC Sabathia",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CSC",
+      "player": "Cam Schlittler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CSM",
+      "player": "Cam Smith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CT",
+      "player": "Colby Thomas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CW",
+      "player": "Carson Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CWH",
+      "player": "Carson Whisenhunt",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-CYE",
+      "player": "Christian Yelich",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-DC",
+      "player": "Dylan Crews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-DJ",
+      "player": "Derek Jeter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-DO",
+      "player": "David Ortiz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-FF",
+      "player": "Freddie Freeman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-FL",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-FT",
+      "player": "Frank Thomas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-FTJ",
+      "player": "Fernando Tatis Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Relic-91R-GH",
+      "player": "Gunnar Henderson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-I",
+      "player": "Ichiro",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Relic-91R-JA",
+      "player": "Jose Altuve",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JB",
+      "player": "Jeff Bagwell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JC",
+      "player": "Junior Caminero",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JCA",
       "player": "Jac Caglianone",
-      "source": "https://ripped.topps.com/2026-2026-topps-series-1-baseball-rookies/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1602_FR-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JCH",
+      "player": "Jackson Chourio",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JCJ",
+      "player": "Jazz Chisholm Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JME",
+      "player": "Jackson Merrill",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JMI",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JR",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JRA",
+      "player": "Jos\u00e9 Ram\u00edrez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JS",
+      "player": "Juan Soto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JV",
+      "player": "Joey Votto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JW",
+      "player": "James Wood",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-JWI",
+      "player": "Jacob Wilson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-KG",
+      "player": "Ken Griffey Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-KS",
+      "player": "Kyle Schwarber",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-KT",
+      "player": "Kyle Teel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-KTU",
+      "player": "Kyle Tucker",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-LB",
+      "player": "Lawrence Butler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-MB",
+      "player": "Mookie Betts",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-MC",
+      "player": "Miguel Cabrera",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-MCH",
+      "player": "Matt Chapman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-MM",
+      "player": "Manny Machado",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Relic-91R-MO",
+      "player": "Matt Olson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-MP",
+      "player": "Mike Piazza",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-MT",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-MW",
+      "player": "Masyn Winn",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-NA",
+      "player": "Nolan Arenado",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-NK",
+      "player": "Nick Kurtz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-OA",
+      "player": "Ozzie Albies",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-OC",
+      "player": "Oneil Cruz",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Relic-91R-PA",
+      "player": "Pete Alonso",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-PC",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-PS",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Relic-91R-RA",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-RAJ",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-RH",
+      "player": "Rickey Henderson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-RS",
+      "player": "Roki Sasaki",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-SO",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-VG",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Relic-91R-YY",
+      "player": "Yoshinobu Yamamoto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-1",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-10",
+      "player": "Owen Caissie",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-100",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-11",
+      "player": "Will Clark",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-12",
+      "player": "Pete Alonso",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-13",
+      "player": "Chipper Jones",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-14",
+      "player": "Oneil Cruz",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Topps-T91-15",
+      "player": "David Ortiz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-16",
+      "player": "James Wood",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-17",
+      "player": "Jeff Bagwell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-18",
+      "player": "Jackson Chourio",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-19",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-2",
+      "player": "Riley Greene",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-20",
+      "player": "Samuel Basallo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-21",
+      "player": "Mookie Betts",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-22",
+      "player": "Elly De La Cruz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-23",
+      "player": "Manny Machado",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Topps-T91-24",
+      "player": "Dylan Beavers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-25",
+      "player": "Ryne Sandberg",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-26",
+      "player": "Ryan Ritter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-27",
+      "player": "Shoeless Joe Jackson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-28",
+      "player": "Brice Matthews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-29",
+      "player": "Bo Jackson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-3",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-30",
+      "player": "Derek Jeter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-32",
+      "player": "Robin Yount",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-33",
+      "player": "Ichiro",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Topps-T91-34",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-35",
+      "player": "Alex Freeland",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-36",
+      "player": "Yordan Alvarez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-38",
+      "player": "Carson Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-39",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-4",
+      "player": "Colson Montgomery",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-40",
+      "player": "Andrew McCutchen",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-41",
+      "player": "Brady House",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-42",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-43",
+      "player": "Albert Pujols",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Topps-T91-44",
+      "player": "Mark McGwire",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-45",
+      "player": "Ken Griffey Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-47",
+      "player": "Miguel Cabrera",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-48",
+      "player": "Mickey Mantle",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Topps-T91-49",
+      "player": "Gunnar Henderson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-5",
+      "player": "Kyle Schwarber",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-50",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Topps-T91-51",
+      "player": "Bubba Chandler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-52",
+      "player": "Rickey Henderson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-53",
+      "player": "Matt Olson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-54",
+      "player": "Rafael Devers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-55",
+      "player": "Yoshinobu Yamamoto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-56",
+      "player": "Jacob Melton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-57",
+      "player": "Otto Kemp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-58",
+      "player": "Corbin Carroll",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-59",
+      "player": "Adrian Beltr\u00e9",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-6",
+      "player": "Colby Thomas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-60",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-61",
+      "player": "Yanquiel Fern\u00e1ndez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-62",
+      "player": "Junior Caminero",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-63",
+      "player": "Nolan McLean",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-64",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-65",
+      "player": "Corey Seager",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-67",
+      "player": "Randy Johnson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-68",
+      "player": "Don Mattingly",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-69",
+      "player": "Jos\u00e9 Ram\u00edrez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-7",
+      "player": "Jose Altuve",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-70",
+      "player": "Alex Bregman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-71",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-73",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-74",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-75",
+      "player": "Pedro Martinez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-77",
+      "player": "Jacob Wilson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-78",
+      "player": "Jackson Merrill",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-79",
+      "player": "Tarik Skubal",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-8",
+      "player": "Fernando Tatis Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Topps-T91-80",
+      "player": "Matt Chapman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-81",
+      "player": "Barry Larkin",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-82",
+      "player": "Juan Soto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-83",
+      "player": "Christian Yelich",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-84",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-85",
+      "player": "Lawrence Butler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-86",
+      "player": "Cam Schlittler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-87",
+      "player": "Cal Ripken Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-88",
+      "player": "Cal Raleigh",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-1991-Topps-T91-9",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-91",
+      "player": "Kyle Teel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-92",
+      "player": "Byron Buxton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-93",
+      "player": "Vladimir Guerrero",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-94",
+      "player": "Kirby Puckett",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-97",
+      "player": "Nolan Ryan",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-98",
+      "player": "Cole Young",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-1991-Topps-T91-99",
+      "player": "Roberto Clemente",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-1",
+      "player": "Cal Raleigh",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-10",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-11",
+      "player": "Tarik Skubal",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-12",
+      "player": "Aroldis Chapman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-2",
+      "player": "Nick Kurtz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-3",
+      "player": "Jazz Chisholm Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-4",
+      "player": "Jos\u00e9 Ram\u00edrez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-5",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-6",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-7",
+      "player": "Juan Soto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-8",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-All-Topps-Team-ATT-9",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-1",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-10",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-11",
+      "player": "Andrew McCutchen",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-12",
+      "player": "Byron Buxton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-13",
+      "player": "Manny Machado",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-14",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-15",
+      "player": "Cody Bellinger",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-16",
+      "player": "Kyle Schwarber",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-17",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-18",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-19",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-2",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-20",
+      "player": "Jackson Chourio",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-21",
+      "player": "Patrick Bailey",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-22",
+      "player": "Marcus Semien",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-23",
+      "player": "Nick Kurtz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-24",
+      "player": "Max Muncy",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-25",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-26",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-27",
+      "player": "Michael Busch",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-28",
+      "player": "Pete Alonso",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-3",
+      "player": "Ceddanne Rafaela",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-4",
+      "player": "James Wood",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-5",
+      "player": "Christian Yelich",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-6",
+      "player": "Jasson Dom\u00ednguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-7",
+      "player": "Freddie Freeman",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-8",
+      "player": "Cal Raleigh",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-2025-Greatest-Hits-GH-9",
+      "player": "Matt Chapman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-AD",
+      "player": "Andre Dawson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-AJ",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-AJO",
+      "player": "Andruw Jones",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-AM",
+      "player": "Andrew McCutchen",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-APU",
+      "player": "Albert Pujols",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-AR",
+      "player": "Adley Rutschman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-AT",
+      "player": "Alan Trammell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-AV",
+      "player": "Anthony Volpe",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-BBO",
+      "player": "Barry Bonds",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-BH",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-BJ",
+      "player": "Bo Jackson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-BL",
+      "player": "Barry Larkin",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-BW",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-CB",
+      "player": "Craig Biggio",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-CC",
+      "player": "Corbin Carroll",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-CF",
+      "player": "Carlton Fisk",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-CJ",
+      "player": "Chipper Jones",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-CK",
+      "player": "Clayton Kershaw",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-CR",
+      "player": "Cal Ripken Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-CU",
+      "player": "Chase Utley",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-CY",
+      "player": "Christian Yelich",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-DJ",
+      "player": "Derek Jeter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-DM",
+      "player": "Don Mattingly",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-DMU",
+      "player": "Dale Murphy",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-DO",
+      "player": "David Ortiz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-DS",
+      "player": "Darryl Strawberry",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-DW",
+      "player": "David Wright",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-EM",
+      "player": "Eddie Murray",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-FT",
+      "player": "Fernando Tatis Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-FTH",
+      "player": "Frank Thomas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-GB",
+      "player": "George Brett",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-GM",
+      "player": "Greg Maddux",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-GMX",
+      "player": "Greg Maddux",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-I",
+      "player": "Ichiro",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-IR",
+      "player": "Ivan Rodriguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-JA",
+      "player": "Jose Altuve",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-JB",
+      "player": "Jeff Bagwell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-JBE",
+      "player": "Johnny Bench",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-JCA",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-JCH",
+      "player": "Jackson Chourio",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-JCJ",
+      "player": "Jazz Chisholm Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-JRA",
+      "player": "Jos\u00e9 Ram\u00edrez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-JROD",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-JV",
+      "player": "Joey Votto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-JVA",
+      "player": "Jason Varitek",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-KG",
+      "player": "Ken Griffey Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-KT",
+      "player": "Kyle Tucker",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-LW",
+      "player": "Larry Walker",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-MH",
+      "player": "Michael Harris II",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-MMA",
+      "player": "Manny Machado",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-MMC",
+      "player": "Mark McGwire",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-MP",
+      "player": "Mike Piazza",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-MS",
+      "player": "Mike Schmidt",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-MT",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-NA",
+      "player": "Nolan Arenado",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-NG",
+      "player": "Nomar Garciaparra",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-NRY",
+      "player": "Nolan Ryan",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-OS",
+      "player": "Ozzie Smith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-PA",
+      "player": "Pete Alonso",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-PMO",
+      "player": "Paul Molitor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-PO",
+      "player": "Paul O'neill",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-PS",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-RA",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-RAJ",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-RC",
+      "player": "Roger Clemens",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-REG",
+      "player": "Reggie Jackson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-RJ",
+      "player": "Randy Johnson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-RJA",
+      "player": "Reggie Jackson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-RJO",
+      "player": "Randy Johnson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-RY",
+      "player": "Robin Yount",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-SO",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-SSO",
+      "player": "Sammy Sosa",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-TG",
+      "player": "Tom Glavine",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-VG",
+      "player": "Vladimir Guerrero",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-WB",
+      "player": "Wade Boggs",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-WC",
+      "player": "Will Clark",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-75-Years-Die-Cut-Auto-75YA-YY",
+      "player": "Yoshinobu Yamamoto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Aces-AA-1",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Aces-AA-10",
+      "player": "Walter Johnson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Aces-AA-2",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Aces-AA-3",
+      "player": "Nolan Ryan",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Aces-AA-4",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Aces-AA-5",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Aces-AA-6",
+      "player": "Nolan McLean",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Aces-AA-7",
+      "player": "Bubba Chandler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Aces-AA-8",
+      "player": "Tarik Skubal",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Aces-AA-9",
+      "player": "Zack Wheeler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-1",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-10",
+      "player": "Hank Aaron",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-11",
+      "player": "Rickey Henderson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-12",
+      "player": "Barry Bonds",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-13",
+      "player": "Babe Ruth",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-14",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-15",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-2",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-3",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-4",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-5",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-6",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-7",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-8",
+      "player": "Elly De La Cruz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-All-Kings-AK-9",
+      "player": "Cal Ripken Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-1",
+      "player": "Aaron Judge",
       "ext": "webp",
       "landscape": false
     },
     {
       "id": "S126-Base-10",
       "player": "Jacob Misiorowski",
-      "source": "https://ripped.topps.com/2026-2026-topps-series-1-baseball-rookies/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1606_FR-731x1024.webp",
       "ext": "webp",
       "landscape": false
     },
     {
-      "id": "S126-Base-157",
-      "player": "Colson Montgomery",
-      "source": "https://ripped.topps.com/2026-2026-topps-series-1-baseball-rookies/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1613_FR-731x1024.webp",
+      "id": "S126-Base-100",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-101",
+      "player": "Ceddanne Rafaela",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-102",
+      "player": "Juan Burgos",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-103",
+      "player": "Dalton Rushing",
       "ext": "webp",
       "landscape": false
     },
     {
       "id": "S126-Base-104",
       "player": "Samuel Basallo",
-      "source": "https://ripped.topps.com/2026-2026-topps-series-1-baseball-rookies/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1656_FR-1-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-105",
+      "player": "Brice Turang",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-106",
+      "player": "Kyle Freeland",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-107",
+      "player": "Milwaukee Brewers",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-108",
+      "player": "Sawyer Gipson-Long",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-109",
+      "player": "Ben Lively",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-11",
+      "player": "Pete Alonso / Kyle Schwarber / Juan Soto",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-110",
+      "player": "Evan Carter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-111",
+      "player": "Cam Schlittler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-112",
+      "player": "Carson Seymour",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-113",
+      "player": "Toronto Blue Jays",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-114",
+      "player": "Ryne Nelson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-115",
+      "player": "Royce Lewis",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-116",
+      "player": "Yanquiel Fern\u00e1ndez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-117",
+      "player": "Jes\u00fas Luzardo / Freddy Peralta / Logan Webb",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-118",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-119",
+      "player": "Nick Gonzales",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-12",
+      "player": "Jordan Beck",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-120",
+      "player": "Luinder Avila",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-121",
+      "player": "Will Vest",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-122",
+      "player": "Nick Kurtz",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-123",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-124",
+      "player": "Taylor Trammell",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-125",
+      "player": "Kristian Campbell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-126",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-127",
+      "player": "Ke'Bryan Hayes",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-128",
+      "player": "F\u00e9lix Bautista",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-129",
+      "player": "Cole Young",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-13",
+      "player": "Dylan Smith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-130",
+      "player": "Max Fried / Garrett Crochet / Carlos Rod\u00f3n",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-131",
+      "player": "Andrew McCutchen",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-132",
+      "player": "Brice Matthews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-133",
+      "player": "Ben Rice",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-134",
+      "player": "Joe Rock",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-135",
+      "player": "Alex Bregman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-136",
+      "player": "Ezequiel Tovar",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-137",
+      "player": "Sean Burke",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-138",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-139",
+      "player": "Jo Adell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-14",
+      "player": "MacKenzie Gore",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-140",
+      "player": "Cal Raleigh",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-141",
+      "player": "Trevor Megill",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-142",
+      "player": "Luke Raley",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-143",
+      "player": "Zach Maxwell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-144",
+      "player": "Javier B\u00e1ez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-145",
+      "player": "Kenedy Corona",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-146",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-147",
+      "player": "Christian Moore",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-148",
+      "player": "Jacob Melton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-149",
+      "player": "Travis Adams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-15",
+      "player": "Payton Tolle",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-150",
+      "player": "Elly De La Cruz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-151",
+      "player": "Nico Hoerner / Freddie Freeman / Trea Turner",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-152",
+      "player": "CJ Abrams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-153",
+      "player": "J.T. Ginn",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-154",
+      "player": "Christian Yelich",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-155",
+      "player": "Drew Gilbert",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-156",
+      "player": "Dominic Canzone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-157",
+      "player": "Colson Montgomery",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-158",
+      "player": "Daniel Palencia",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-159",
+      "player": "Ronny Mauricio",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-16",
+      "player": "Casey Mize",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-160",
+      "player": "Victor Robles",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-161",
+      "player": "Michael McGreevy",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-162",
+      "player": "Jorge Soler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-163",
+      "player": "Brandyn Garcia",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-164",
+      "player": "Brenton Doyle",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-165",
+      "player": "Ian Seymour",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-166",
+      "player": "Colton Cowser",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-167",
+      "player": "Wikelman Gonz\u00e1lez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-168",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-169",
+      "player": "Josh Smith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-17",
+      "player": "Nick Castellanos",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-170",
+      "player": "Brady House",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-171",
+      "player": "Will Benson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-172",
+      "player": "Maximo Acosta",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-173",
+      "player": "Yusei Kikuchi",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-174",
+      "player": "Tyler Stephenson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-175",
+      "player": "Eric Lauer",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-176",
+      "player": "Will Warren",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-177",
+      "player": "Brayan Bello",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-178",
+      "player": "Shota Imanaga",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-179",
+      "player": "Mason Miller",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-18",
+      "player": "Ryan Ritter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-180",
+      "player": "Willson Contreras",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-181",
+      "player": "Adam Frazier",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-182",
+      "player": "Grant Holmes",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-183",
+      "player": "Josh Lowe",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-184",
+      "player": "Carson Whisenhunt",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-185",
+      "player": "Tomoyuki Sugano",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-186",
+      "player": "Quinn Priester",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-187",
+      "player": "Otto Kemp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-188",
+      "player": "Bo Naylor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-189",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-19",
+      "player": "Dean Kremer",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-190",
+      "player": "Michael Wacha",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-191",
+      "player": "Mauricio Dub\u00f3n",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-192",
+      "player": "William Contreras",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-193",
+      "player": "Nolan Arenado",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-194",
+      "player": "Otto Lopez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-195",
+      "player": "Mickey Moniak",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-196",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-197",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-198",
+      "player": "Boston Red Sox",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-199",
+      "player": "Tyler Freeman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-2",
+      "player": "Daulton Varsho",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-20",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-200",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-201",
+      "player": "Kyle Teel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-202",
+      "player": "Isaac Collins",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-203",
+      "player": "Yoshinobu Yamamoto / Paul Skenes / Cristopher S\u00e1nchez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-204",
+      "player": "Jacob Wilson / Aaron Judge / Bo Bichette",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-205",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-206",
+      "player": "Jack Perkins",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-207",
+      "player": "Joey Bart",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-208",
+      "player": "Jack Leiter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-209",
+      "player": "Riley Greene",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-21",
+      "player": "Kyle Backhus",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-210",
+      "player": "Jacob Young",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-211",
+      "player": "Vinnie Pasquantino / Cal Raleigh / Aaron Judge",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-212",
+      "player": "Troy Melton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-213",
+      "player": "Colby Thomas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-214",
+      "player": "Nolan McLean",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-215",
+      "player": "David Peterson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-216",
+      "player": "Gavin Sheets",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-217",
+      "player": "Chad Patrick",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-218",
+      "player": "Andrew Abbott",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-219",
+      "player": "Rafael Devers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-22",
+      "player": "Clayton Kershaw",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-220",
+      "player": "Austin Wells",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-221",
+      "player": "Victor Scott II",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-222",
+      "player": "Tommy Edman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-223",
+      "player": "Vinnie Pasquantino",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-224",
+      "player": "Cody Freeman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-225",
+      "player": "Max Schuemann",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-226",
+      "player": "Ben Williamson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-227",
+      "player": "Brandon Walter",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-228",
+      "player": "David Bednar",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-229",
+      "player": "Jackson Merrill",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-23",
+      "player": "Zach McKinstry",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-230",
+      "player": "Zach Neto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-231",
+      "player": "Bryan Abreu",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-232",
+      "player": "Chad Stevens",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-233",
+      "player": "Owen Caissie",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-234",
+      "player": "Carlos Est\u00e9vez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-235",
+      "player": "Logan Gilbert",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-236",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-237",
+      "player": "Jonathan India",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-238",
+      "player": "Austin Riley",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-239",
+      "player": "Devin Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-24",
+      "player": "Nathan Church",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-240",
+      "player": "Jacob Wilson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-241",
+      "player": "Addison Barger",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-242",
+      "player": "Mike Yastrzemski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-243",
+      "player": "Didier Fuentes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-244",
+      "player": "Angel Mart\u00ednez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-245",
+      "player": "Keibert Ruiz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-246",
+      "player": "Oneil Cruz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-247",
+      "player": "Will Banfield",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-248",
+      "player": "Ryan McMahon",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-249",
+      "player": "Carlos Cortes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-25",
+      "player": "Carson Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-250",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-251",
+      "player": "Teoscar Hern\u00e1ndez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-252",
+      "player": "Max Muncy",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-253",
+      "player": "Lucas Giolito",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-254",
+      "player": "Gavin Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-255",
+      "player": "Byron Buxton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-256",
+      "player": "Los Angeles Dodgers",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-257",
+      "player": "Geraldo Perdomo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-258",
+      "player": "Texas Rangers",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-259",
+      "player": "Luis Morales",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-26",
+      "player": "Brendan Donovan",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-260",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-261",
+      "player": "Zack Wheeler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-262",
+      "player": "Detroit Tigers",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-263",
+      "player": "Joey Loperfido",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-264",
+      "player": "Hunter Brown",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-265",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-266",
+      "player": "Washington Nationals",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-267",
+      "player": "Willy Adames",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-268",
+      "player": "Cam Devanney",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-269",
+      "player": "Marcelo Mayer",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-27",
+      "player": "Matt Shaw",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-270",
+      "player": "Max Fried",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-271",
+      "player": "Reid Detmers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-272",
+      "player": "Jos\u00e9 Berr\u00edos",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-273",
+      "player": "Mason Barnett",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-274",
+      "player": "Hunter Goodman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-275",
+      "player": "Luisangel Acu\u00f1a",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-276",
+      "player": "Clay Holmes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-277",
+      "player": "Jeremiah Jackson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-278",
+      "player": "Jose Altuve",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-279",
+      "player": "Dane Myers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-28",
+      "player": "Elias D\u00edaz",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-280",
+      "player": "Pedro Pag\u00e9s",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-281",
+      "player": "Davis Martin",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-282",
+      "player": "Brady Singer",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-283",
+      "player": "Bubba Chandler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-284",
+      "player": "Jos\u00e9 Ram\u00edrez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-285",
+      "player": "Eury P\u00e9rez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-286",
+      "player": "Anthony Seigler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-287",
+      "player": "Agust\u00edn Ram\u00edrez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-288",
+      "player": "Edward Cabrera",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-289",
+      "player": "Edmundo Sosa",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-29",
+      "player": "Landen Roupp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-290",
+      "player": "Ronny Henriquez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-291",
+      "player": "New York Mets",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-292",
+      "player": "San Diego Padres",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-293",
+      "player": "Kyle Stowers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-294",
+      "player": "Romy Gonzalez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-295",
+      "player": "Philadelphia Phillies",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-296",
+      "player": "Hayden Birdsong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-297",
+      "player": "Caleb Durbin",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-298",
+      "player": "Matt Strahm",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-299",
+      "player": "Lazaro Estrada",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-3",
+      "player": "Luke Keaschall",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-30",
+      "player": "Sean Murphy",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-300",
+      "player": "Tarik Skubal",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-301",
+      "player": "Alejandro Kirk",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-302",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-303",
+      "player": "Andrew Vaughn",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-304",
+      "player": "Athletics",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-305",
+      "player": "Shea Langeliers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-306",
+      "player": "Spencer Schwellenbach",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-307",
+      "player": "Jeremy Pe\u00f1a",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-308",
+      "player": "Anthony Volpe",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-309",
+      "player": "Kyle Manzardo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-31",
+      "player": "Bailey Ober",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-310",
+      "player": "Michael Harris II",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-311",
+      "player": "Kevin Gausman",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-312",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-313",
+      "player": "Ryan Pepiot",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-314",
+      "player": "Corbin Carroll",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-315",
+      "player": "Ryan Jeffers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-316",
+      "player": "Jhostynxon Garcia",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-317",
+      "player": "Troy Johnston",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-318",
+      "player": "Adolis Garc\u00eda",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-319",
+      "player": "Jos\u00e9 Soriano",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-32",
+      "player": "Shinnosuke Ogasawara",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-320",
+      "player": "Chicago Cubs",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-321",
+      "player": "Pierson Ohl",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-322",
+      "player": "Trea Turner",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-323",
+      "player": "Jake Fraley",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-324",
+      "player": "Lawrence Butler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-325",
+      "player": "Cristopher S\u00e1nchez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-326",
+      "player": "Jonathan Aranda",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-327",
+      "player": "Tarik Skubal / Garrett Crochet / Hunter Brown",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-328",
+      "player": "Junior Caminero",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-329",
+      "player": "Miguel Vargas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-33",
+      "player": "Xander Bogaerts",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-330",
+      "player": "Tristan Peters",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-331",
+      "player": "Bryce Miller",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-332",
+      "player": "Sean Manaea",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-333",
+      "player": "Fernando Tatis Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-334",
+      "player": "Kyle Karros",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-335",
+      "player": "Brandon Marsh",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-336",
+      "player": "Kumar Rocker",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-337",
+      "player": "Francisco Alvarez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-338",
+      "player": "TJ Friedl",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-339",
+      "player": "Dylan Beavers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-34",
+      "player": "Kansas City Royals",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-340",
+      "player": "Blake Snell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-341",
+      "player": "Giancarlo Stanton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-342",
+      "player": "Chandler Simpson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-343",
+      "player": "Ram\u00f3n Ur\u00edas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-344",
+      "player": "Carlos Narv\u00e1ez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-345",
+      "player": "Andrew Benintendi",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-346",
+      "player": "Tristin English",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-347",
+      "player": "Brett Baty",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-348",
+      "player": "Michael Busch",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-349",
+      "player": "James Wood",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-35",
+      "player": "C.J. Kayfus",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-350",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-36",
+      "player": "Andry Lara",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-37",
+      "player": "Jakob Marsee",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-38",
+      "player": "Aaron Judge / Junior Caminero / Cal Raleigh",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-39",
+      "player": "Matt Olson",
       "ext": "webp",
       "landscape": false
     },
     {
       "id": "S126-Base-4",
       "player": "Jonah Tong",
-      "source": "https://ripped.topps.com/2026-2026-topps-series-1-baseball-rookies/",
-      "asset": "https://ripped.topps.com/wp-content/uploads/2026/02/26TBB1_1667_FR-731x1024.webp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-40",
+      "player": "Sonny Gray",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-41",
+      "player": "Mookie Betts",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-42",
+      "player": "Bradgley Rodriguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-43",
+      "player": "Nolan Schanuel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-44",
+      "player": "Shane Smith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-45",
+      "player": "Brandon Pfaadt",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-46",
+      "player": "Gunnar Henderson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-47",
+      "player": "Arizona Diamondbacks",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-48",
+      "player": "Stephen Kolek",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-49",
+      "player": "Grant Taylor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-5",
+      "player": "Nico Hoerner",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-50",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-51",
+      "player": "Matthew Boyd",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-52",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-53",
+      "player": "Garrett Crochet",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-54",
+      "player": "Joe Ryan",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-55",
+      "player": "Warming Bernabel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-56",
+      "player": "Lenyn Sosa",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-57",
+      "player": "Casey Schmitt",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-58",
+      "player": "Kris Bubic",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-59",
+      "player": "Daniel Schneemann",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-6",
+      "player": "Blaze Alexander",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-60",
+      "player": "Rhett Lowder",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-61",
+      "player": "Kerry Carpenter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-62",
+      "player": "Bryan Woo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-63",
+      "player": "Jes\u00fas Luzardo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-64",
+      "player": "Drew Rasmussen",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-65",
+      "player": "Masataka Yoshida",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-66",
+      "player": "Roki Sasaki",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-67",
+      "player": "Parker Messick",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-68",
+      "player": "Trevor Larnach",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-69",
+      "player": "Logan Webb",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-7",
+      "player": "Patrick Bailey",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-70",
+      "player": "Bob Seymour",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-71",
+      "player": "Gabriel Moreno",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-72",
+      "player": "Coby Mayo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-73",
+      "player": "Jimmy Crooks",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-74",
+      "player": "Alex Freeland",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-75",
+      "player": "Camilo Doval",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-76",
+      "player": "Jacob Lopez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-77",
+      "player": "Spencer Horwitz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-78",
+      "player": "Jonah Heim",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-79",
+      "player": "Spencer Strider",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-8",
+      "player": "Heliot Ramos",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-80",
+      "player": "Trevor Rogers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-81",
+      "player": "Matt McLain",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-82",
+      "player": "Carlos Rod\u00f3n",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-83",
+      "player": "Jhoan Duran",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-84",
+      "player": "Shohei Ohtani / Kyle Schwarber / Juan Soto",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-85",
+      "player": "Kody Clemens",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-86",
+      "player": "Dylan Crews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-87",
+      "player": "Jeffrey Springs",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-88",
+      "player": "Jos\u00e9 Caballero",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-89",
+      "player": "Houston Astros",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-9",
+      "player": "Nick Pivetta",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-90",
+      "player": "Yoshinobu Yamamoto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-91",
+      "player": "Jurickson Profar",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-92",
+      "player": "Jackson Holliday",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-93",
+      "player": "Pavin Smith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-94",
+      "player": "Yu Darvish",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Base-95",
+      "player": "C\u00e9sar Prieto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-96",
+      "player": "Corey Seager",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-97",
+      "player": "Nick Kurtz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-98",
+      "player": "Josh Jung",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Base-99",
+      "player": "Jacob deGrom",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-AB",
+      "player": "Alec Burleson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-ABE",
+      "player": "Adrian Beltr\u00e9",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-AFR",
+      "player": "Alex Freeland",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-AJ",
+      "player": "Andruw Jones",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-AL",
+      "player": "Andry Lara",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-AS",
+      "player": "Anthony Seigler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BCH",
+      "player": "Bubba Chandler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BGA",
+      "player": "Brandyn Garcia",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BH",
+      "player": "Brady House",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BM",
+      "player": "Brice Matthews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BMI",
+      "player": "Bryce Miller",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BOS",
+      "player": "Bob Seymour",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BRD",
+      "player": "Brendan Donovan",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BRO",
+      "player": "Brent Rooker",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BS",
+      "player": "Brady Singer",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BSP",
+      "player": "Brandon Sproat",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-BT",
+      "player": "Brice Turang",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CA",
+      "player": "CJ Abrams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CB",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CCO",
+      "player": "Carlos Cortes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CFR",
+      "player": "Cody Freeman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CJK",
+      "player": "C.J. Kayfus",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CK",
+      "player": "Colt Keith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CM",
+      "player": "Colson Montgomery",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CS",
+      "player": "Chad Stevens",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CSC",
+      "player": "Cam Schlittler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CSE",
+      "player": "Carson Seymour",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CT",
+      "player": "Colby Thomas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CWH",
+      "player": "Carson Whisenhunt",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-CWI",
+      "player": "Carson Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-DF",
+      "player": "Didier Fuentes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-DGI",
+      "player": "Drew Gilbert",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-DST",
+      "player": "Darryl Strawberry",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-ES",
+      "player": "Emmet Sheehan",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-ET",
+      "player": "Ezequiel Tovar",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-GS",
+      "player": "George Springer",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-GT",
+      "player": "Grant Taylor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-GV",
+      "player": "George Valera",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-HF",
+      "player": "Harry Ford",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-IC",
+      "player": "Isaac Collins",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-IS",
+      "player": "Ian Seymour",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JA",
+      "player": "Jonathan Aranda",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JBE",
+      "player": "Jordan Beck",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JC",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JCR",
+      "player": "Jimmy Crooks",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JHG",
+      "player": "Jhostynxon Garcia",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JJA",
+      "player": "Jeremiah Jackson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JM",
+      "player": "Jacob Melton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JMA",
+      "player": "Jakob Marsee",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JMI",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JOT",
+      "player": "Jonah Tong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JP",
+      "player": "Jack Perkins",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JR",
+      "player": "Joe Rock",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-JS",
+      "player": "Josh Smith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-KC",
+      "player": "Kenedy Corona",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-KCA",
+      "player": "Kerry Carpenter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-KKA",
+      "player": "Kyle Karros",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-KM",
+      "player": "Kyle Manzardo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-KT",
+      "player": "Kyle Teel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-LMO",
+      "player": "Luis Morales",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-MA",
+      "player": "Maximo Acosta",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-MB",
+      "player": "Mason Barnett",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-MG",
+      "player": "Maikel Garcia",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-MW",
+      "player": "Matt Wallner",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-NC",
+      "player": "Nathan Church",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-OCA",
+      "player": "Owen Caissie",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-OK",
+      "player": "Otto Kemp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-PM",
+      "player": "Parker Messick",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-PT",
+      "player": "Payton Tolle",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-RR",
+      "player": "Ryan Ritter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-RRA",
+      "player": "Robbie Ray",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-SBA",
+      "player": "Samuel Basallo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-SHO",
+      "player": "Shota Imanaga",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-SS",
+      "player": "Sammy Sosa",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-SST",
+      "player": "Sal Stewart",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-TJO",
+      "player": "Troy Johnston",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-TME",
+      "player": "Troy Melton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-TRP",
+      "player": "Tristan Peters",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Baseball-Stars-Auto-BSA-VG",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-1",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-10",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-11",
+      "player": "Juan Soto",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-12",
+      "player": "Jackson Chourio",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-13",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-14",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-15",
+      "player": "James Wood",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-16",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-17",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-18",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-19",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-2",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-20",
+      "player": "Fernando Tatis Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-21",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-22",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-23",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-24",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-25",
+      "player": "Samuel Basallo",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-26",
+      "player": "Kyle Teel",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-3",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-4",
+      "player": "Gunnar Henderson",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-5",
+      "player": "Elly De La Cruz",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-6",
+      "player": "Corbin Carroll",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-7",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-8",
+      "player": "Mookie Betts",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Big-Ticket-Players-BTP-9",
+      "player": "Jos\u00e9 Ram\u00edrez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-AB",
+      "player": "Andrew Benintendi",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-AM",
+      "player": "Andrew McCutchen",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-AR",
+      "player": "Agust\u00edn Ram\u00edrez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-ARI",
+      "player": "Austin Riley",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-BB",
+      "player": "Bo Bichette",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-BL",
+      "player": "Brooks Lee",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-BLO",
+      "player": "Brandon Lowe",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-BN",
+      "player": "Brandon Nimmo",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-CA",
+      "player": "CJ Abrams",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-CC",
+      "player": "Corbin Carroll",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-CCO",
+      "player": "Carlos Correa",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-CM",
+      "player": "Christopher Morel",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-CN",
+      "player": "Connor Norby",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-CP",
+      "player": "Cade Povich",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-CR",
+      "player": "Cal Raleigh",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-CSI",
+      "player": "Chandler Simpson",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-DC",
+      "player": "Dylan Crews",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-DD",
+      "player": "Dillon Dingler",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-FL",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-FT",
+      "player": "Fernando Tatis Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-GS",
+      "player": "George Springer",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-HGR",
+      "player": "Hunter Greene",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-JA",
+      "player": "Jose Altuve",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-JAL",
+      "player": "Jose Altuve",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-JB",
+      "player": "Javier B\u00e1ez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-JC",
+      "player": "Jake Cronenworth",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-JM",
+      "player": "Jake Mangum",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-JMM",
+      "player": "Justyn-Henry Malloy",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-JP",
+      "player": "Jeremy Pe\u00f1a",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-JR",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-KM",
+      "player": "Ketel Marte",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-LA",
+      "player": "Luis Arraez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-LAC",
+      "player": "Luisangel Acu\u00f1a",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-MH",
+      "player": "Michael Harris II",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-MMA",
+      "player": "Manny Machado",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-MO",
+      "player": "Matt Olson",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-MV",
+      "player": "Mark Vientos",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-NA",
+      "player": "Nacho Alvarez Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-NAR",
+      "player": "Nolan Arenado",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-OA",
+      "player": "Ozzie Albies",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-PA",
+      "player": "Pete Alonso",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-RG",
+      "player": "Riley Greene",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-RH",
+      "player": "Rhys Hoskins",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-SO",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-ST",
+      "player": "Spencer Torkelson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-TC",
+      "player": "Triston Casas",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-TH",
+      "player": "Teoscar Hern\u00e1ndez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-TSW",
+      "player": "Trey Sweeney",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-VG",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-City-Connect-Relic-CC-WCO",
+      "player": "William Contreras",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-First-Pitch-FP-1",
+      "player": "Shad Mayfield",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-First-Pitch-FP-2",
+      "player": "Kelvin Sampson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-First-Pitch-FP-3",
+      "player": "Caroline Marks",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-First-Pitch-FP-4",
+      "player": "Kevin Negandhi",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-First-Pitch-FP-5",
+      "player": "Jesse Eisenberg",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-First-Pitch-FP-6",
+      "player": "Tony Hawk",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-First-Pitch-FP-7",
+      "player": "Jackie Hornung",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-First-Pitch-FP-8",
+      "player": "Alysha Newman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-First-Pitch-FP-9",
+      "player": "Mannie Fresh",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-1",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-10",
+      "player": "Fernando Tatis Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-11",
+      "player": "Babe Ruth",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-12",
+      "player": "Ken Griffey Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-13",
+      "player": "Barry Bonds",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-14",
+      "player": "Samuel Basallo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-15",
+      "player": "Cal Raleigh",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-16",
+      "player": "Rafael Devers",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-17",
+      "player": "James Wood",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-18",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-19",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-2",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-20",
+      "player": "Christian Moore",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-3",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-4",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-5",
+      "player": "Elly De La Cruz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-6",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-7",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-8",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Heavy-Lumber-HL-9",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-1",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-10",
+      "player": "Christian Moore",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-11",
+      "player": "Bo Jackson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-12",
+      "player": "Honus Wagner",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-13",
+      "player": "Bubba Chandler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-14",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-15",
+      "player": "Samuel Basallo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-16",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-17",
+      "player": "Nolan McLean",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-18",
+      "player": "Ken Griffey Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-19",
+      "player": "Nolan Ryan",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-2",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-20",
+      "player": "Colson Montgomery",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-3",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-4",
+      "player": "Kyle Teel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-5",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-6",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-7",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-8",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Home-Field-HA-9",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-AN",
+      "player": "Aaron Nola",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-ARI",
+      "player": "Austin Riley",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-AV",
+      "player": "Anthony Volpe",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-BBX",
+      "player": "Byron Buxton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-BC",
+      "player": "Bubba Chandler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-BH",
+      "player": "Brady House",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-BMA",
+      "player": "Brice Matthews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-BN",
+      "player": "Brandon Nimmo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-BW",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-CA",
+      "player": "CJ Abrams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-CB",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-CC",
+      "player": "Corbin Carroll",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-CMO",
+      "player": "Colson Montgomery",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-COL",
+      "player": "Colby Thomas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-CRO",
+      "player": "Carlos Rod\u00f3n",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-CW",
+      "player": "Carson Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-DS",
+      "player": "Dansby Swanson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-FF",
+      "player": "Freddie Freeman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-FRE",
+      "player": "Alex Freeland",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-FT",
+      "player": "Fernando Tatis Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-GS",
+      "player": "George Springer",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-HK",
+      "player": "Hyeseong Kim",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-JA",
+      "player": "Jose Altuve",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-JCA",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-JD",
+      "player": "Jasson Dom\u00ednguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-JHL",
+      "player": "Jung Hoo Lee",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-JM",
+      "player": "Jackson Merrill",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-JMI",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-JR",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-KT",
+      "player": "Kyle Teel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-MM",
+      "player": "Manny Machado",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-MT",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-MW",
+      "player": "Masyn Winn",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-NH",
+      "player": "Nico Hoerner",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-NK",
+      "player": "Nick Kurtz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-OA",
+      "player": "Ozzie Albies",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-PA",
+      "player": "Pete Alonso",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-PS",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-RA",
+      "player": "Randy Arozarena",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-RAJ",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-RG",
+      "player": "Riley Greene",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-RS",
+      "player": "Roki Sasaki",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-RY",
+      "player": "Ryan Ritter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-SI",
+      "player": "Shota Imanaga",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-MLM-Autograph-Relic-MLMA-VG",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-AF",
+      "player": "Alex Freeland",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-AJ",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-AN",
+      "player": "Aaron Nola",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-ARI",
+      "player": "Austin Riley",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-AV",
+      "player": "Anthony Volpe",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-BAS",
+      "player": "Samuel Basallo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-BB",
+      "player": "Byron Buxton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-BC",
+      "player": "Bubba Chandler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-BH",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-BHO",
+      "player": "Brady House",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-BM",
+      "player": "Brice Matthews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-BN",
+      "player": "Brandon Nimmo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-BW",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CA",
+      "player": "CJ Abrams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CAR",
+      "player": "Carson Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CB",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CC",
+      "player": "Corbin Carroll",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CCO",
+      "player": "Carlos Correa",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CM",
+      "player": "Christian Moore",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CMO",
+      "player": "Colson Montgomery",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CR",
+      "player": "Cal Raleigh",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CRO",
+      "player": "Carlos Rod\u00f3n",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CSM",
+      "player": "Cam Smith",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CT",
+      "player": "Colby Thomas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-CYE",
+      "player": "Christian Yelich",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-DC",
+      "player": "Dylan Crews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-DS",
+      "player": "Dansby Swanson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-FF",
+      "player": "Freddie Freeman",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-FL",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-FT",
+      "player": "Fernando Tatis Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-GC",
+      "player": "Gerrit Cole",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-GS",
+      "player": "George Springer",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-HG",
+      "player": "Hunter Greene",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-HK",
+      "player": "Hyeseong Kim",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JA",
+      "player": "Jose Altuve",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JCA",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JD",
+      "player": "Jasson Dom\u00ednguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JDU",
+      "player": "Jarren Duran",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JL",
+      "player": "Jung Hoo Lee",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JM",
+      "player": "Jackson Merrill",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JMI",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JP",
+      "player": "Jeremy Pe\u00f1a",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JR",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JRA",
+      "player": "Jos\u00e9 Ram\u00edrez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JTR",
+      "player": "J.T. Realmuto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JW",
+      "player": "James Wood",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-JWI",
+      "player": "Jacob Wilson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-KC",
+      "player": "Kristian Campbell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-KM",
+      "player": "Ketel Marte",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-KT",
+      "player": "Kyle Teel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-MB",
+      "player": "Mookie Betts",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-MM",
+      "player": "Manny Machado",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-MMA",
+      "player": "Marcelo Mayer",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-MO",
+      "player": "Matt Olson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-MS",
+      "player": "Matt Shaw",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-MT",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-MW",
+      "player": "Masyn Winn",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-NA",
+      "player": "Nolan Arenado",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-NH",
+      "player": "Nico Hoerner",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-NK",
+      "player": "Nick Kurtz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-OA",
+      "player": "Ozzie Albies",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-OC",
+      "player": "Oneil Cruz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-OCA",
+      "player": "Owen Caissie",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-PA",
+      "player": "Pete Alonso",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-PC",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-PS",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-RA",
+      "player": "Randy Arozarena",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-RAJ",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-RAN",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-RG",
+      "player": "Riley Greene",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-RR",
+      "player": "Ryan Ritter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-RS",
+      "player": "Roki Sasaki",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-SI",
+      "player": "Shota Imanaga",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-SO",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-SS",
+      "player": "Seiya Suzuki",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Major-League-Material-MLM-VG",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-1",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-10",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-100",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-104",
+      "player": "Samuel Basallo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-111",
+      "player": "Cam Schlittler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-116",
+      "player": "Yanquiel Fern\u00e1ndez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-123",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-125",
+      "player": "Kristian Campbell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-131",
+      "player": "Andrew McCutchen",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Real-One-Auto-132",
+      "player": "Brice Matthews",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-138",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-140",
+      "player": "Cal Raleigh",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-146",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-147",
+      "player": "Christian Moore",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-148",
+      "player": "Jacob Melton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-15",
+      "player": "Payton Tolle",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-150",
+      "player": "Elly De La Cruz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-155",
+      "player": "Drew Gilbert",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-157",
+      "player": "Colson Montgomery",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Real-One-Auto-170",
+      "player": "Brady House",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-18",
+      "player": "Ryan Ritter",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-187",
+      "player": "Otto Kemp",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-189",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-20",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-200",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-201",
+      "player": "Kyle Teel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-206",
+      "player": "Jack Perkins",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-233",
+      "player": "Owen Caissie",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-24",
+      "player": "Nathan Church",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-243",
+      "player": "Didier Fuentes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-25",
+      "player": "Carson Williams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-283",
+      "player": "Bubba Chandler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-306",
+      "player": "Spencer Schwellenbach",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Real-One-Auto-312",
+      "player": "Chase Burns",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-35",
+      "player": "C.J. Kayfus",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-37",
+      "player": "Jakob Marsee",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-4",
+      "player": "Jonah Tong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-49",
+      "player": "Grant Taylor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-50",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-66",
+      "player": "Roki Sasaki",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-72",
+      "player": "Coby Mayo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-73",
+      "player": "Jimmy Crooks",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-74",
+      "player": "Alex Freeland",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Auto-97",
+      "player": "Nick Kurtz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-1",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-10",
+      "player": "Jacob Misiorowski",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-100",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-101",
+      "player": "Ceddanne Rafaela",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-115",
+      "player": "Royce Lewis",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-116",
+      "player": "Yanquiel Fern\u00e1ndez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-123",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-125",
+      "player": "Kristian Campbell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-129",
+      "player": "Cole Young",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-131",
+      "player": "Andrew McCutchen",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Real-One-Relic-138",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-139",
+      "player": "Jo Adell",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-140",
+      "player": "Cal Raleigh",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-144",
+      "player": "Javier B\u00e1ez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-146",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-147",
+      "player": "Christian Moore",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-148",
+      "player": "Jacob Melton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-152",
+      "player": "CJ Abrams",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-154",
+      "player": "Christian Yelich",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-155",
+      "player": "Drew Gilbert",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-157",
+      "player": "Colson Montgomery",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-16",
+      "player": "Casey Mize",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-166",
+      "player": "Colton Cowser",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-170",
+      "player": "Brady House",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-178",
+      "player": "Shota Imanaga",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-180",
+      "player": "Willson Contreras",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-184",
+      "player": "Carson Whisenhunt",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-189",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-196",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Real-One-Relic-20",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-200",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-205",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Real-One-Relic-209",
+      "player": "Riley Greene",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-213",
+      "player": "Colby Thomas",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-22",
+      "player": "Clayton Kershaw",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-229",
+      "player": "Jackson Merrill",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-238",
+      "player": "Austin Riley",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-240",
+      "player": "Jacob Wilson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-246",
+      "player": "Oneil Cruz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-250",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-255",
+      "player": "Byron Buxton",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-257",
+      "player": "Geraldo Perdomo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-261",
+      "player": "Zack Wheeler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-264",
+      "player": "Hunter Brown",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-270",
+      "player": "Max Fried",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-275",
+      "player": "Luisangel Acu\u00f1a",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-278",
+      "player": "Jose Altuve",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-284",
+      "player": "Jos\u00e9 Ram\u00edrez",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Real-One-Relic-296",
+      "player": "Hayden Birdsong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-300",
+      "player": "Tarik Skubal",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-307",
+      "player": "Jeremy Pe\u00f1a",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-308",
+      "player": "Anthony Volpe",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-310",
+      "player": "Michael Harris II",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-314",
+      "player": "Corbin Carroll",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-322",
+      "player": "Trea Turner",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-324",
+      "player": "Lawrence Butler",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-328",
+      "player": "Junior Caminero",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-33",
+      "player": "Xander Bogaerts",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-35",
+      "player": "C.J. Kayfus",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-39",
+      "player": "Matt Olson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-41",
+      "player": "Mookie Betts",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-43",
+      "player": "Nolan Schanuel",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-46",
+      "player": "Gunnar Henderson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-5",
+      "player": "Nico Hoerner",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-50",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-62",
+      "player": "Bryan Woo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-69",
+      "player": "Logan Webb",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-72",
+      "player": "Coby Mayo",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-73",
+      "player": "Jimmy Crooks",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-74",
+      "player": "Alex Freeland",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-79",
+      "player": "Spencer Strider",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-82",
+      "player": "Carlos Rod\u00f3n",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-92",
+      "player": "Jackson Holliday",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Real-One-Relic-94",
+      "player": "Yu Darvish",
+      "ext": "webp",
+      "landscape": true
+    },
+    {
+      "id": "S126-Real-One-Relic-97",
+      "player": "Nick Kurtz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-1",
+      "player": "Shohei Ohtani",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-10",
+      "player": "Francisco Lindor",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-11",
+      "player": "Juan Soto",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-12",
+      "player": "Ichiro",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-13",
+      "player": "Pete Crow-Armstrong",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-14",
+      "player": "Paul Skenes",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-15",
+      "player": "James Wood",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-16",
+      "player": "Bobby Witt Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-17",
+      "player": "Vladimir Guerrero Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-18",
+      "player": "Aaron Judge",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-19",
+      "player": "Bryce Harper",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-2",
+      "player": "Mike Trout",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-20",
+      "player": "Jackie Robinson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-21",
+      "player": "Julio Rodr\u00edguez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-22",
+      "player": "Jac Caglianone",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-23",
+      "player": "Roman Anthony",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-24",
+      "player": "Cal Raleigh",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-25",
+      "player": "Randy Johnson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-3",
+      "player": "Hank Aaron",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-4",
+      "player": "Gunnar Henderson",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-5",
+      "player": "Elly De La Cruz",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-6",
+      "player": "Corbin Carroll",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-7",
+      "player": "Ronald Acu\u00f1a Jr.",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-8",
+      "player": "Mookie Betts",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-Topps-Profiles-TP-9",
+      "player": "Jos\u00e9 Ram\u00edrez",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "S126-unknown",
+      "player": "Autograph or relic",
+      "ext": "webp",
+      "landscape": false
+    },
+    {
+      "id": "box",
+      "player": "2026 Topps Series 1 Baseball Hobby",
       "ext": "webp",
       "landscape": false
     }
-  ]
+  ],
+  "path": "/card-art/2026-topps-series-1-baseball-hobby/"
 }

@@ -157,57 +157,1866 @@
     },
     "cards": [
       {
-        "id": "2025-panini-prizm-football-hobby-base",
-        "number": "Unspecified",
-        "player": "Generic Base slot",
-        "team": "Unspecified",
+        "id": "2025-panini-prizm-football-hobby-Base-332",
+        "number": "332",
+        "player": "Jaxson Dart",
+        "team": "2025 Panini Prizm Football",
         "subset": "Base",
         "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2025-panini-prizm-football-hobby-autograph",
-        "number": "Unspecified",
-        "player": "Generic Autograph slot",
-        "team": "Unspecified",
-        "subset": "Autograph",
-        "parallel": "Autograph",
+        "id": "2025-panini-prizm-football-hobby-Base-352",
+        "number": "352",
+        "player": "Cam Ward",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2025-panini-prizm-football-hobby-numbered-prizm",
-        "number": "Unspecified",
-        "player": "Generic Numbered Prizm slot",
-        "team": "Unspecified",
-        "subset": "Numbered Prizm",
-        "parallel": "Numbered Prizm",
+        "id": "2025-panini-prizm-football-hobby-Base-302",
+        "number": "302",
+        "player": "Shedeur Sanders",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
         "serial": null
       },
       {
-        "id": "2025-panini-prizm-football-hobby-base-prizm",
-        "number": "Unspecified",
-        "player": "Generic Base Prizm slot",
-        "team": "Unspecified",
+        "id": "2025-panini-prizm-football-hobby-Base-26",
+        "number": "26",
+        "player": "Patrick Mahomes II",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-301",
+        "number": "301",
+        "player": "Travis Hunter",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-363",
+        "number": "363",
+        "player": "Cam Skattebo",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-327",
+        "number": "327",
+        "player": "Tyler Shough",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-315",
+        "number": "315",
+        "player": "Ashton Jeanty",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-228",
+        "number": "228",
+        "player": "Jalen Hurts",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-331",
+        "number": "331",
+        "player": "Luther Burden III",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-167",
+        "number": "167",
+        "player": "Josh Allen",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-255",
+        "number": "255",
+        "player": "Brock Purdy",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-319",
+        "number": "319",
+        "player": "Colston Loveland",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-165",
+        "number": "165",
+        "player": "Drake Maye",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-254",
+        "number": "254",
+        "player": "Jaxon Smith-Njigba",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-137",
+        "number": "137",
+        "player": "KaVontae Turpin",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-74",
+        "number": "74",
+        "player": "Jahmyr Gibbs",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-126",
+        "number": "126",
+        "player": "Isiah Pacheco",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-179",
+        "number": "179",
+        "player": "Troy Aikman",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-355",
+        "number": "355",
+        "player": "Omarion Hampton",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-311",
+        "number": "311",
+        "player": "Tetairoa McMillan",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-351",
+        "number": "351",
+        "player": "Emeka Egbuka",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-142",
+        "number": "142",
+        "player": "Bo Nix",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-124",
+        "number": "124",
+        "player": "Caleb Williams",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-250",
+        "number": "250",
+        "player": "Tyler Nubin",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-348",
+        "number": "348",
+        "player": "Kyle Monangai",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-344",
+        "number": "344",
+        "player": "Shemar Stewart",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-117",
+        "number": "117",
+        "player": "Gerald Riggs",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-187",
+        "number": "187",
+        "player": "Amon-Ra St. Brown",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-208",
+        "number": "208",
+        "player": "Ja'Marr Chase",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-195",
+        "number": "195",
+        "player": "Maxx Crosby",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-204",
+        "number": "204",
+        "player": "Jan Stenerud",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-326",
+        "number": "326",
+        "player": "Matthew Golden",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-329",
+        "number": "329",
+        "player": "Mason Taylor",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-339",
+        "number": "339",
+        "player": "Tyler Warren",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-367",
+        "number": "367",
+        "player": "Will Howard",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-135",
+        "number": "135",
+        "player": "Josey Jewell",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-62",
+        "number": "62",
+        "player": "Joe Burrow",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-218",
+        "number": "218",
+        "player": "Justin Fields",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-318",
+        "number": "318",
+        "player": "Walter Nolen",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-385",
+        "number": "385",
+        "player": "Kalel Mullings",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-392",
+        "number": "392",
+        "player": "Graham Mertz",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-92",
+        "number": "92",
+        "player": "DJ Moore",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-253",
+        "number": "253",
+        "player": "A.J. Brown",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-378",
+        "number": "378",
+        "player": "Phil Mafah",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-379",
+        "number": "379",
+        "player": "Terrance Ferguson",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-388",
+        "number": "388",
+        "player": "Alfred Collins",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-333",
+        "number": "333",
+        "player": "Ollie Gordon II",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-399",
+        "number": "399",
+        "player": "Harold Fannin Jr.",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-19",
+        "number": "19",
+        "player": "Jordan Addison",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-25",
+        "number": "25",
+        "player": "Jayden Reed",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-134",
+        "number": "134",
+        "player": "Kimani Vidal",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-212",
+        "number": "212",
+        "player": "Warren Sapp",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-295",
+        "number": "295",
+        "player": "Wayne Chrebet",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-307",
+        "number": "307",
+        "player": "Quinn Ewers",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-312",
+        "number": "312",
+        "player": "Will Campbell",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-357",
+        "number": "357",
+        "player": "Armand Membou",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-397",
+        "number": "397",
+        "player": "Kurtis Rourke",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-37",
+        "number": "37",
+        "player": "Leonard Fournette",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-47",
+        "number": "47",
+        "player": "Aaron Glenn",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-143",
+        "number": "143",
+        "player": "C.J. Stroud",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-180",
+        "number": "180",
+        "player": "Chad Johnson",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-213",
+        "number": "213",
+        "player": "Brad Johnson",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-225",
+        "number": "225",
+        "player": "Mike Evans",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-267",
+        "number": "267",
+        "player": "Jeff Garcia",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-269",
+        "number": "269",
+        "player": "Sam Darnold",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-322",
+        "number": "322",
+        "player": "Tyler Booker",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-337",
+        "number": "337",
+        "player": "Josh Simmons",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-349",
+        "number": "349",
+        "player": "KeAndre Lambert-Smith",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-354",
+        "number": "354",
+        "player": "Mason Graham",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-356",
+        "number": "356",
+        "player": "Jaylin Lane",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-383",
+        "number": "383",
+        "player": "DJ Giddens",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-5",
+        "number": "5",
+        "player": "Bryce Young",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-8",
+        "number": "8",
+        "player": "Rome Odunze",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-29",
+        "number": "29",
+        "player": "Jason Sehorn",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-71",
+        "number": "71",
+        "player": "George Pickens",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-87",
+        "number": "87",
+        "player": "Kyler Murray",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-94",
+        "number": "94",
+        "player": "George Kittle",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-104",
+        "number": "104",
+        "player": "Davante Adams",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-106",
+        "number": "106",
+        "player": "Zay Flowers",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-124",
+        "number": "124",
+        "player": "Caleb Williams",
+        "team": "Silver",
         "subset": "Base Prizm",
         "parallel": "Base Prizm",
         "serial": null
       },
       {
-        "id": "2025-panini-prizm-football-hobby-rookie-prizm",
-        "number": "Unspecified",
-        "player": "Generic Rookie Prizm slot",
-        "team": "Unspecified",
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-26",
+        "number": "26",
+        "player": "Patrick Mahomes II",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-167",
+        "number": "167",
+        "player": "Josh Allen",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-4",
+        "number": "4",
+        "player": "Josh Sweat",
+        "team": "Green Shimmer",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-165",
+        "number": "165",
+        "player": "Drake Maye",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-253",
+        "number": "253",
+        "player": "A.J. Brown",
+        "team": "Green Shimmer",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-228",
+        "number": "228",
+        "player": "Jalen Hurts",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-62",
+        "number": "62",
+        "player": "Joe Burrow",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-6",
+        "number": "6",
+        "player": "Brock Bowers",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-71",
+        "number": "71",
+        "player": "George Pickens",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-142",
+        "number": "142",
+        "player": "Bo Nix",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-170",
+        "number": "170",
+        "player": "Cooper DeJean",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-87",
+        "number": "87",
+        "player": "Kyler Murray",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-1",
+        "number": "1",
+        "player": "Javonte Williams",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-134",
+        "number": "134",
+        "player": "Kimani Vidal",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-205",
+        "number": "205",
+        "player": "Puka Nacua",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-231",
+        "number": "231",
+        "player": "Nico Collins",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-298",
+        "number": "298",
+        "player": "Saquon Barkley",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-70",
+        "number": "70",
+        "player": "DeVonta Smith",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-78",
+        "number": "78",
+        "player": "Lamar Jackson",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-179",
+        "number": "179",
+        "player": "Troy Aikman",
+        "team": "Green Wave",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-278",
+        "number": "278",
+        "player": "Jayden Daniels",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-42",
+        "number": "42",
+        "player": "Ray Lewis",
+        "team": "Lazer",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-50",
+        "number": "50",
+        "player": "Breece Hall",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Base-Prizm-93",
+        "number": "93",
+        "player": "Terrell Suggs",
+        "team": "Silver",
+        "subset": "Base Prizm",
+        "parallel": "Base Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-332",
+        "number": "332",
+        "player": "Jaxson Dart",
+        "team": "Silver",
         "subset": "Rookie Prizm",
         "parallel": "Rookie Prizm",
         "serial": null
       },
       {
-        "id": "2025-panini-prizm-football-hobby-insert-or-insert-parallel",
-        "number": "Unspecified",
-        "player": "Generic Insert or insert parallel slot",
-        "team": "Unspecified",
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-352",
+        "number": "352",
+        "player": "Cam Ward",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-327",
+        "number": "327",
+        "player": "Tyler Shough",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-302",
+        "number": "302",
+        "player": "Shedeur Sanders",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-315",
+        "number": "315",
+        "player": "Ashton Jeanty",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-430",
+        "number": "430",
+        "player": "Jaxson Dart",
+        "team": "Rookie Variation Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-363",
+        "number": "363",
+        "player": "Cam Skattebo",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-331",
+        "number": "331",
+        "player": "Luther Burden III",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-326",
+        "number": "326",
+        "player": "Matthew Golden",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-429",
+        "number": "429",
+        "player": "Tyler Shough",
+        "team": "Rookie Variation Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-319",
+        "number": "319",
+        "player": "Colston Loveland",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-348",
+        "number": "348",
+        "player": "Kyle Monangai",
+        "team": "Lazer",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-301",
+        "number": "301",
+        "player": "Travis Hunter",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-441",
+        "number": "441",
+        "player": "Cam Ward",
+        "team": "Rookie Variation Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-351",
+        "number": "351",
+        "player": "Emeka Egbuka",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-311",
+        "number": "311",
+        "player": "Tetairoa McMillan",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-367",
+        "number": "367",
+        "player": "Will Howard",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-343",
+        "number": "343",
+        "player": "TreVeyon Henderson",
+        "team": "White",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-432",
+        "number": "432",
+        "player": "Cam Skattebo",
+        "team": "Rookie Variation Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-412",
+        "number": "412",
+        "player": "Matthew Golden",
+        "team": "Rookie Variation Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-342",
+        "number": "342",
+        "player": "Riley Leonard",
+        "team": "Blue",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-339",
+        "number": "339",
+        "player": "Tyler Warren",
+        "team": "White",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-317",
+        "number": "317",
+        "player": "Jalen Milroe",
+        "team": "Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-384",
+        "number": "384",
+        "player": "Carson Schwesinger",
+        "team": "White",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Rookie-Prizm-421",
+        "number": "421",
+        "player": "Ashton Jeanty",
+        "team": "Rookie Variation Silver",
+        "subset": "Rookie Prizm",
+        "parallel": "Rookie Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-142",
+        "number": "142",
+        "player": "Bo Nix",
+        "team": "Black Finite",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-332",
+        "number": "332",
+        "player": "Jaxson Dart",
+        "team": "Gold",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-352",
+        "number": "352",
+        "player": "Cam Ward",
+        "team": "Gold",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-38",
+        "number": "38",
+        "player": "LeGarrette Blount",
+        "team": "Red Shimmer",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-238",
+        "number": "238",
+        "player": "Trevor Lawrence",
+        "team": "Black Finite",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-4",
+        "number": "4",
+        "player": "Josh Sweat",
+        "team": "Green Shimmer",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-327",
+        "number": "327",
+        "player": "Tyler Shough",
+        "team": "Gold",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-43",
+        "number": "43",
+        "player": "Josh Hines-Allen",
+        "team": "Red",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-138",
+        "number": "138",
+        "player": "Kyren Williams",
+        "team": "Black Shimmer",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-230",
+        "number": "230",
+        "player": "Nik Bonitto",
+        "team": "Red",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-253",
+        "number": "253",
+        "player": "A.J. Brown",
+        "team": "Green Shimmer",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-167",
+        "number": "167",
+        "player": "Josh Allen",
+        "team": "Blue Shimmer",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-301",
+        "number": "301",
+        "player": "Travis Hunter",
+        "team": "Orange Ice",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-302",
+        "number": "302",
+        "player": "Shedeur Sanders",
+        "team": "Black White Checker",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-342",
+        "number": "342",
+        "player": "Riley Leonard",
+        "team": "Blue",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-176",
+        "number": "176",
+        "player": "Christian Gonzalez",
+        "team": "Pandora",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-351",
+        "number": "351",
+        "player": "Emeka Egbuka",
+        "team": "Orange",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-62",
+        "number": "62",
+        "player": "Joe Burrow",
+        "team": "Red",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-112",
+        "number": "112",
+        "player": "Cole Kmet",
+        "team": "Blue",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-113",
+        "number": "113",
+        "player": "Chris Jones",
+        "team": "Black Finite",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-124",
+        "number": "124",
+        "player": "Caleb Williams",
+        "team": "Red White Blue",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-298",
+        "number": "298",
+        "player": "Saquon Barkley",
+        "team": "Gold",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-363",
+        "number": "363",
+        "player": "Cam Skattebo",
+        "team": "Black Red Checker",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-269",
+        "number": "269",
+        "player": "Sam Darnold",
+        "team": "Blue Shimmer",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Numbered-Prizm-343",
+        "number": "343",
+        "player": "TreVeyon Henderson",
+        "team": "Orange Ice",
+        "subset": "Numbered Prizm",
+        "parallel": "Numbered Prizm",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-6",
+        "number": "6",
+        "player": "Jaxson Dart",
+        "team": "2025 Panini Prizm Football",
         "subset": "Insert or insert parallel",
         "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-2",
+        "number": "2",
+        "player": "Cam Ward",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-12",
+        "number": "12",
+        "player": "Travis Hunter",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-17",
+        "number": "17",
+        "player": "Shedeur Sanders",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-1",
+        "number": "1",
+        "player": "Cam Skattebo",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-3",
+        "number": "3",
+        "player": "Emeka Egbuka",
+        "team": "Gold",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-15",
+        "number": "15",
+        "player": "Matthew Golden",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-18",
+        "number": "18",
+        "player": "Dillon Gabriel",
+        "team": "Silver",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-14",
+        "number": "14",
+        "player": "Jayden Higgins",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-19",
+        "number": "19",
+        "player": "Luther Burden III",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-20",
+        "number": "20",
+        "player": "Colston Loveland",
+        "team": "Silver",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-8",
+        "number": "8",
+        "player": "Tyler Shough",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-11",
+        "number": "11",
+        "player": "Jack Bech",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-16",
+        "number": "16",
+        "player": "RJ Harvey",
+        "team": "Green",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-13",
+        "number": "13",
+        "player": "Tyler Warren",
+        "team": "Green Ice",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-4",
+        "number": "4",
+        "player": "Jalen Milroe",
+        "team": "Green",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-7",
+        "number": "7",
+        "player": "Abdul Carter",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-9",
+        "number": "9",
+        "player": "Omarion Hampton",
+        "team": "Green",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-10",
+        "number": "10",
+        "player": "Ashton Jeanty",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-5",
+        "number": "5",
+        "player": "Kaleb Johnson",
+        "team": "Green",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-23",
+        "number": "23",
+        "player": "Josh Allen",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-13-2",
+        "number": "13",
+        "player": "Travis Hunter",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-25",
+        "number": "25",
+        "player": "Joe Burrow",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-1-2",
+        "number": "1",
+        "player": "Cam Ward",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-2-2",
+        "number": "2",
+        "player": "Emeka Egbuka",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-20-2",
+        "number": "20",
+        "player": "Luther Burden III",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-21",
+        "number": "21",
+        "player": "Tetairoa McMillan",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-19-2",
+        "number": "19",
+        "player": "Quinshon Judkins",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-16-2",
+        "number": "16",
+        "player": "Amon-Ra St. Brown",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Insert-or-insert-parallel-18-2",
+        "number": "18",
+        "player": "Micah Parsons",
+        "team": "2025 Panini Prizm Football",
+        "subset": "Insert or insert parallel",
+        "parallel": "Insert or insert parallel",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-339",
+        "number": "339",
+        "player": "Tyler Warren",
+        "team": "Autograph Gold Vinyl",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-315",
+        "number": "315",
+        "player": "Ashton Jeanty",
+        "team": "Autograph Red Shimmer",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-327",
+        "number": "327",
+        "player": "Tyler Shough",
+        "team": "Autograph Red Shimmer",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-363",
+        "number": "363",
+        "player": "Cam Skattebo",
+        "team": "Autograph Silver",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-302",
+        "number": "302",
+        "player": "Shedeur Sanders",
+        "team": "Autograph Silver",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-305",
+        "number": "305",
+        "player": "Bhayshul Tuten",
+        "team": "Autograph Silver",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-319",
+        "number": "319",
+        "player": "Colston Loveland",
+        "team": "Autograph Silver",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-110",
+        "number": "110",
+        "player": "Mike Vrabel",
+        "team": "Green Shimmer Autograph",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-316",
+        "number": "316",
+        "player": "Isaac TeSlaa",
+        "team": "Autograph Gold",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-301",
+        "number": "301",
+        "player": "Travis Hunter",
+        "team": "Silver Autograph",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-326",
+        "number": "326",
+        "player": "Matthew Golden",
+        "team": "Autograph Silver",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-285",
+        "number": "285",
+        "player": "Odell Beckham Jr.",
+        "team": "Silver Autograph",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-311",
+        "number": "311",
+        "player": "Tetairoa McMillan",
+        "team": "Autograph Pink",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-342",
+        "number": "342",
+        "player": "Riley Leonard",
+        "team": "Autograph Blue Shimmer",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-45",
+        "number": "45",
+        "player": "Willis McGahee",
+        "team": "Blue Shimmer Autograph",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-313",
+        "number": "313",
+        "player": "Quinshon Judkins",
+        "team": "Autograph Silver",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-343",
+        "number": "343",
+        "player": "TreVeyon Henderson",
+        "team": "Autograph Pink",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-381",
+        "number": "381",
+        "player": "Tez Johnson",
+        "team": "Autograph Silver",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-303",
+        "number": "303",
+        "player": "RJ Harvey",
+        "team": "Autograph Pink",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-154",
+        "number": "154",
+        "player": "CeeDee Lamb",
+        "team": "Silver Autograph",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-367",
+        "number": "367",
+        "player": "Will Howard",
+        "team": "Autograph Pink",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2025-panini-prizm-football-hobby-Autograph-8",
+        "number": "8",
+        "player": "Rome Odunze",
+        "team": "Silver Autograph",
+        "subset": "Autograph",
+        "parallel": "Autograph",
         "serial": null
       }
     ]

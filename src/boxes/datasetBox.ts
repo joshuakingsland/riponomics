@@ -1,3 +1,4 @@
+import boxArtwork from "../../data/box-artwork.json";
 import { z } from "zod";
 import {
   defineBox,
@@ -124,9 +125,38 @@ export function datasetBox(
       guarantees: d.boxGuarantees,
     },
     cardPool: m.cards,
-    genericCards: true,
+    genericCards: false,
     artwork: {
-      samples: [],
+      path:
+        (
+          boxArtwork as Record<
+            string,
+            {
+              path: string;
+              samples: {
+                id: string;
+                player: string;
+                ext: string;
+                landscape: boolean;
+              }[];
+            }
+          >
+        )[d.id]?.path ?? `/card-art/${d.id}/`,
+      samples:
+        (
+          boxArtwork as Record<
+            string,
+            {
+              path: string;
+              samples: {
+                id: string;
+                player: string;
+                ext: string;
+                landscape: boolean;
+              }[];
+            }
+          >
+        )[d.id]?.samples ?? [],
       wrapper: { title: wrapperTitle, subtitle: shortFormat.toUpperCase() },
     },
     priceTemplateUrl: `/price-templates/${d.id}.csv`,
