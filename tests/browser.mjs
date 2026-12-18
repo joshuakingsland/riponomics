@@ -16,6 +16,13 @@ page.on("pageerror", (e) => {
   errors.push(e);
   console.error(e);
 });
+page.on("console", (message) => {
+  if (message.type() !== "error") return;
+  // Standalone mode blocks every other request, such as card images.
+  if (process.env.STANDALONE && /ERR_FAILED/.test(message.text())) return;
+  errors.push(message.text());
+  console.error(message.text(), message.location().url);
+});
 const url = process.env.APP_URL || "http://127.0.0.1:3100/";
 const btn = (name) => page.getByRole("button", { name, exact: true });
 const link = (name) => page.getByRole("link", { name, exact: true });
@@ -80,11 +87,30 @@ try {
     topps,
   );
   assert.equal(await page.locator(".badge").innerText(), "Estimated pulls");
-  // Sport pills and option groups appear together, once there are two sports.
-  assert.equal(
-    await page.locator(".sports").count(),
-    (await page.locator(".boxBar optgroup").count()) ? 1 : 0,
-  );
+  const pills = page.getByRole("group", { name: "Filter by sport" });
+  const pill = (name) => pills.getByRole("button", { name, exact: true });
+  const groups = () =>
+    page
+      .locator(".boxBar optgroup")
+      .evaluateAll((all) =>
+        all.map((g) => [g.label, g.querySelectorAll("option").length]),
+      );
+  const everyGroup = [
+    ["Baseball", 6],
+    ["Football", 3],
+    ["Basketball", 1],
+    ["Hockey", 1],
+    ["Demo", 1],
+  ];
+  assert.deepEqual(await pills.getByRole("button").allInnerTexts(), [
+    "All",
+    "Baseball",
+    "Football",
+    "Basketball",
+    "Hockey",
+  ]);
+  assert.equal(await pill("All").getAttribute("aria-pressed"), "true");
+  assert.deepEqual(await groups(), everyGroup);
   const facts = page.locator(".boxFacts");
   for (const text of ["Baseball", "Hobby Box", "20 packs × 12 cards"])
     await facts.getByText(text, { exact: true }).waitFor();
@@ -286,6 +312,132 @@ try {
   await page.locator(".realBadge").first().waitFor();
   await link("Rip packs").click();
   assert.equal(await spend(), "$0.00");
+
+  // Every dataset box, reached through its sport filter.
+  await page.getByRole("button", { name: /Price data/ }).waitFor();
+  for (const { id, sport, ...entry } of JSON.parse(
+    fs.readFileSync("data/boxes/index.json", "utf8"),
+  )) {
+    const data = JSON.parse(fs.readFileSync(entry.file, "utf8"));
+    const bonus = (data.model.bonusPacks ?? []).reduce(
+      (n, b) => n + b.packsPerBox,
+      0,
+    );
+    await pill(sport).click();
+    assert.equal(await pill(sport).getAttribute("aria-pressed"), "true");
+    assert.equal(await pill("All").getAttribute("aria-pressed"), "false");
+    // The filter keeps the current box selected, so it stays listed.
+    const listed = await groups();
+    assert.deepEqual(
+      listed.filter(([label]) => label !== "Selected"),
+      everyGroup.filter(([label]) => label === sport || label === "Demo"),
+    );
+    await selectProduct(id);
+    assert(!(await groups()).some(([label]) => label === "Selected"));
+    await facts.getByText(sport, { exact: true }).waitFor();
+    await facts
+      .getByText(`${data.packsPerBox} packs × ${data.cardsPerPack} cards`, {
+        exact: true,
+      })
+      .waitFor();
+    await facts.getByText("$" + data.marketPrice).waitFor();
+    assert.equal(await facts.getByText(/Silver Pack/).count(), bonus ? 1 : 0);
+    await fits();
+
+    await btn("Pack").click();
+    await btn("Rip pack").click();
+    await btn("Reveal all").click();
+    assert.equal(
+      await page.locator(".latest .item").count(),
+      data.cardsPerPack,
+    );
+    await btn("Box").click();
+    assert.equal(
+      await page.getByLabel("Box price (USD)").inputValue(),
+      String(data.marketPrice),
+    );
+    await btn("Rip box").click();
+    await btn("Reveal all").click();
+    assert.equal(await page.locator(".latest .item").count(), data.totalCards);
+    assert.equal(
+      await page.locator(".latest .bonusBreakdown").count(),
+      bonus ? 1 : 0,
+    );
+    if (bonus)
+      assert.deepEqual(
+        await page.locator(".latest .bonusBreakdown dd").allInnerTexts(),
+        [String(bonus), String(4 * bonus), String(4 * bonus), "—"],
+      );
+    await btn("Share").click();
+    const text = await page.getByLabel("Shareable summary").inputValue();
+    assert(text.includes("Estimated pulls") && !/NaN|undefined/.test(text));
+    await page.keyboard.press("Escape");
+
+    await page.getByRole("button", { name: /Price data/ }).click();
+    const template = page.getByRole("link", { name: /price template/ });
+    const href = await template.getAttribute("href");
+    assert.equal(href, `/price-templates/${id}.csv`);
+    assert.equal(await template.getAttribute("download"), id + ".csv");
+    if (!process.env.STANDALONE) {
+      const response = await page.request.get(new URL(href, url).href);
+      assert(response.ok());
+      assert((await response.text()).includes(id + "-base,raw,USD"));
+    }
+    // Price every slot at $30 to exercise the value totals.
+    await page.locator("input[type=file]").setInputFiles({
+      name: id + ".csv",
+      mimeType: "text/csv",
+      buffer: Buffer.from(
+        fs
+          .readFileSync("public" + href, "utf8")
+          .replaceAll(/0\.00$/gm, "30.00"),
+      ),
+    });
+    const count = data.model.cards.length;
+    await page.getByText(`Price data · ${count}/${count} priced`).waitFor();
+    await btn("Rip box").click();
+    await btn("Reveal all").click();
+    const gross = (30 * data.totalCards).toLocaleString("en-US", {
+      style: "currency",
+      currency: "USD",
+    });
+    assert.equal(
+      await page.locator(".latest .metrics strong").nth(1).innerText(),
+      gross,
+    );
+
+    await link("Simulate").click();
+    await btn("Simulate 1,000 boxes").click();
+    await page.locator(".pullRates").waitFor();
+    assert.equal(await page.locator(".rate").count(), count - 1);
+    assert.equal(
+      await page.locator(".pullRates .bonusBreakdown").count(),
+      bonus ? 1 : 0,
+    );
+    await link("Chase").click();
+    await btn("Share chase").waitFor();
+    const main = await page.locator("main").innerText();
+    assert(!/NaN|undefined|Infinity|Unspecified/.test(main), id);
+    await fits();
+    await link("Rip packs").click();
+  }
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await snap("dataset-desktop");
+  // The guide follows the selected box and shows no checklist for it.
+  await link("Explore odds and sources").click();
+  await page
+    .getByRole("heading", { name: "2026/27 Upper Deck Series 1 Hockey" })
+    .waitFor();
+  await page.getByText("Advertised box contents").waitFor();
+  assert.equal(await page.getByRole("searchbox").count(), 0);
+  await snap("dataset-guide");
+  await link("Back to simulator").click();
+  await page.locator(".primary:enabled").waitFor();
+  await pill("All").click();
+  assert.deepEqual(await groups(), everyGroup);
+  await selectProduct(topps);
+  await page.locator(".artCoverage").waitFor();
+
   await link("Explore checklist and sources").click();
   await page.getByRole("searchbox").fill("mike trout");
   await page.getByText("#350", { exact: true }).waitFor();

@@ -1,12 +1,32 @@
 import { createCatalog } from "./catalog";
 // One import per box, sorted by file name.
+import paniniPrizm2025FootballHobby from "./2025-panini-prizm-football-hobby";
+import toppsHoops202627BasketballHobby from "./2026-27-topps-hoops-basketball-hobby";
+import upperDeck202627Series1HockeyHobby from "./2026-27-upper-deck-series-1-hockey-hobby";
+import bowmanChrome2026BaseballHobby from "./2026-bowman-chrome-baseball-hobby";
+import bowman2026FootballHobby from "./2026-bowman-football-hobby";
+import toppsAllenGinter2026BaseballHobby from "./2026-topps-allen-ginter-baseball-hobby";
+import toppsChrome2026FootballHobby from "./2026-topps-chrome-football-hobby";
+import toppsChromeUpdate2026BaseballHobby from "./2026-topps-chrome-update-baseball-hobby";
 import topps2026Series1BaseballHobby from "./2026-topps-series-1-baseball-hobby";
+import topps2026Series2BaseballHobby from "./2026-topps-series-2-baseball-hobby";
+import topps2026UpdateBaseballHobbyJumbo from "./2026-topps-update-baseball-hobby-jumbo";
 import pennantLeagueDemo from "./pennant-league-demo";
 
 export const catalog = createCatalog(
   [
     // The first box is the default. Add new boxes below it, one per line.
     topps2026Series1BaseballHobby,
+    topps2026Series2BaseballHobby,
+    topps2026UpdateBaseballHobbyJumbo,
+    toppsChromeUpdate2026BaseballHobby,
+    bowmanChrome2026BaseballHobby,
+    toppsAllenGinter2026BaseballHobby,
+    toppsChrome2026FootballHobby,
+    paniniPrizm2025FootballHobby,
+    bowman2026FootballHobby,
+    toppsHoops202627BasketballHobby,
+    upperDeck202627Series1HockeyHobby,
   ],
   [pennantLeagueDemo],
 );

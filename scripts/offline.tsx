@@ -21,7 +21,7 @@ document.addEventListener("click", (event) => {
   event.preventDefault();
   if (Object.hasOwn(DOWNLOADS, href)) {
     const link = document.createElement("a");
-    link.download = href.slice(1);
+    link.download = href.split("/").at(-1)!;
     link.href =
       "data:text/csv;charset=utf-8," + encodeURIComponent(DOWNLOADS[href]);
     link.click();

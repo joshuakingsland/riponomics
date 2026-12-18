@@ -147,7 +147,8 @@ export function PricesPanel({
             className="outline"
             href={template}
             download={
-              box.priceTemplateUrl?.slice(1) ?? box.id + "-prices-template.csv"
+              box.priceTemplateUrl?.split("/").at(-1) ??
+              box.id + "-prices-template.csv"
             }
           >
             <Download />

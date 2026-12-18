@@ -13,8 +13,26 @@ The dropdown, sport filter, odds, artwork coverage, price template, guide page, 
 | Box definition             | `src/boxes/<id>.ts` (file name must equal `id`)           |
 | Large checklists, optional | `data/<id>.json`, imported by the box file                |
 | Card images, optional      | `public` + `artwork.path` + `<card id>.<ext>`             |
-| Price template, optional   | `public/<name>.csv`                                       |
+| Price template, optional   | `public/<name>.csv` or a subfolder                        |
 | Schema (source of truth)   | `boxSchema` in `src/boxes/types.ts`, type `BoxDefinition` |
+
+## From a verified dataset
+
+The boxes in `data/boxes/<id>.json` have no checklist, only box contents and selected rates. Their box file imports the JSON and adds what it does not hold: the brand, a short pack title and a group for every variant.
+
+```ts
+// src/boxes/2026-topps-chrome-football-hobby.ts
+import data from "../../data/boxes/2026-topps-chrome-football-hobby.json";
+import { datasetBox } from "./datasetBox";
+
+export default datasetBox(data, {
+  brand: "Topps",
+  wrapperTitle: "Chrome",
+  groups: { Autograph: "Hit", Refractor: "Parallel" },
+});
+```
+
+`datasetBox()` reads everything else from the JSON, so never repeat a value in the box file. Use the group `"Other"` when the dataset does not say what kind of card a variant is. The price template must be `public/price-templates/<id>.csv`.
 
 ## Example
 
@@ -93,26 +111,26 @@ Objects are strict: an unknown key is an error. Strings are trimmed and cannot b
 
 ### Required
 
-| Field             | Type                                                                                              | Meaning                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| `id`              | `string`, `/^[a-z0-9]+(-[a-z0-9]+)*$/`                                                            | Unique slug                                                                             |
-| `name`            | `string`                                                                                          | Name in the dropdown                                                                    |
-| `year`            | `int`, 1900–2100                                                                                  |                                                                                         |
-| `brand`           | `string`                                                                                          | Also the default pack title                                                             |
-| `sport`           | `"baseball" \| "football" \| "basketball" \| "hockey" \| "multisport" \| "racing"`                |                                                                                         |
-| `format`          | `string`                                                                                          | Such as `"Hobby Box"`. A trailing " Box" is dropped in phrases such as "Hobby rate"     |
-| `setId`           | `string`, `/^[A-Za-z0-9]+$/`                                                                      | Prefix of every card ID, before the first `-`                                           |
-| `version`         | `string`                                                                                          | Change it whenever cards or odds change. Saved sessions replay only on the same version |
-| `marketPrice`     | `{ amount: number; currency: "USD"; url: string; date: string; note?: string }`                   | Dollars, above 0, at most two decimals. Sets the starting box price                     |
-| `packsPerBox`     | `int`, 1–100                                                                                      | Regular packs only                                                                      |
-| `cardsPerPack`    | `int`, 1–100                                                                                      |                                                                                         |
-| `packRules.slots` | `string[]`                                                                                        | Slot name for each card position. Length must equal `cardsPerPack`                      |
-| `odds.slots`      | `Record<string, Record<string, number>>`                                                          | For each slot, variant name to probability. Each slot must sum to 1                     |
-| `odds.rates`      | `Rate[]`                                                                                          | Published ratios, shown to the user. May be `[]`                                        |
-| `cardPool`        | `Card[]`, at least 1                                                                              | Every card that can be pulled                                                           |
-| `artwork.samples` | `ArtworkSample[]`                                                                                 | May be `[]`                                                                             |
-| `sources`         | `{ id: string; url: string; location: string; denominator?: string; fact: string }[]`, at least 1 | Evidence. The first `fact` opens the format details                                     |
-| `reviewed`        | date                                                                                              | When the sources were last checked                                                      |
+| Field             | Type                                                                                                              | Meaning                                                                                            |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `id`              | `string`, `/^[a-z0-9]+(-[a-z0-9]+)*$/`                                                                            | Unique slug                                                                                        |
+| `name`            | `string`                                                                                                          | Name in the dropdown                                                                               |
+| `year`            | `int`, 1900–2100                                                                                                  |                                                                                                    |
+| `brand`           | `string`                                                                                                          | Also the default pack title                                                                        |
+| `sport`           | `"baseball" \| "football" \| "basketball" \| "hockey" \| "multisport" \| "racing"`                                |                                                                                                    |
+| `format`          | `string`                                                                                                          | Such as `"Hobby Box"`. A trailing " Box" is dropped in phrases such as "Hobby rate"                |
+| `setId`           | `string`, Letters, digits, hyphens                                                                                | Prefix of every card ID                                                                            |
+| `version`         | `string`                                                                                                          | Change it whenever cards or odds change. Saved sessions replay only on the same version            |
+| `marketPrice`     | `{ amount: number; currency: "USD"; url?: string; retailer?: string; date: string; note?: string }`               | Dollars, above 0, at most two decimals. Needs a `url` or a `retailer`. Sets the starting box price |
+| `packsPerBox`     | `int`, 1–100                                                                                                      | Regular packs only                                                                                 |
+| `cardsPerPack`    | `int`, 1–100                                                                                                      |                                                                                                    |
+| `packRules.slots` | `string[]`                                                                                                        | Slot name for each card position. Length must equal `cardsPerPack`                                 |
+| `odds.slots`      | `Record<string, Record<string, number>>`                                                                          | For each slot, variant name to probability. Each slot must sum to 1                                |
+| `odds.rates`      | `Rate[]`                                                                                                          | Published ratios, shown to the user. May be `[]`                                                   |
+| `cardPool`        | `Card[]`, at least 1                                                                                              | Every card that can be pulled                                                                      |
+| `artwork.samples` | `ArtworkSample[]`                                                                                                 | May be `[]`                                                                                        |
+| `sources`         | `{ id: string; title?: string; url: string; location: string; denominator?: string; fact: string }[]`, at least 1 | Evidence. The first `fact` opens the format details                                                |
+| `reviewed`        | date                                                                                                              | When the sources were last checked                                                                 |
 
 ### Optional
 
@@ -133,6 +151,10 @@ Objects are strict: an unknown key is an error. Strings are trimmed and cannot b
 | `artwork.cardLabel`    | `string`                                                                                              | The year                                                                                                       |
 | `artwork.wrapper`      | `{ title: string; subtitle: string }`                                                                 | Brand and format. Keep the title short                                                                         |
 | `priceTemplateUrl`     | `string`, such as `"/example-prices.csv"`                                                             | The app generates a template from the first 10 cards                                                           |
+| `odds.groups`          | `Record<string, "Parallel" \| "Insert" \| "Hit" \| "Other">`                                          | None. Groups of variants without a published rate                                                              |
+| `odds.provenance`      | `"official-odds-sheet" \| "mixed-official-and-guarantee" \| "box-guarantee-derived"`                  | None. Shown in the guide                                                                                       |
+| `odds.guarantees`      | `{ slot: string; count: int; basis: "box" \| "average"; meanPerPack: string }[]`                      | None. Advertised box contents, shown in the guide                                                              |
+| `genericCards`         | `boolean`                                                                                             | `false`. The pool has one unnamed card per variant, so players, numbers, checklist and artwork are hidden      |
 | `modelSource`          | `string`                                                                                              | First source ID. Must match a source                                                                           |
 | `featuredPlayer`       | `string`                                                                                              | First player. Initial Chase target                                                                             |
 | `notes`                | `{ disclaimer?, coverage?, excluded?, derived?, openQuestions?: string; details?, guide?: string[] }` | Generated text. `derived` and `openQuestions` are hidden when absent                                           |
@@ -152,7 +174,7 @@ type Card = {
 };
 type Rate = {
   name: string; // equals Card.parallel
-  group: "Parallel" | "Insert" | "Hit";
+  group: "Parallel" | "Insert" | "Hit" | "Other";
   denominator: number; // N in 1:N packs, at least 1
   checklist?: string; // section for ratedPool(), default baseSection
   serial?: number;
@@ -185,7 +207,7 @@ type ArtworkSample = {
 };
 ```
 
-Base images need IDs of the form `<setId>-Base-<number>`. Variants of the same player then borrow them inside a simulated frame. The sample ID `box` is reserved for a product photo, which the app does not show.
+Base images need IDs of the form `<setId>-Base-<number>`, with no hyphen in `setId`. Variants of the same player then borrow them inside a simulated frame. The sample ID `box` is reserved for a product photo, which the app does not show.
 
 ## Choosing odds
 
