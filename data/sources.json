@@ -344,7 +344,8 @@
     "status": "Secondary evidence only. Excluded from simulation.",
     "checklist": "us-list pp. 28–30 and 44–46, Hobby/Hobby Jumbo Silver Pack Boxloader, 1991 Topps Baseball Chrome Base Cards and Autograph Parallel. Mojo terminology from mojo.",
     "odds": null,
-    "gap": "No explicit Silver Pack odds identified in us-odds. No assumption of independent parallel or autograph draws."
+    "gap": "No explicit Silver Pack odds identified in us-odds. No assumption of independent parallel or autograph draws.",
+    "integration": "Research only. Official checklist confirms boxloader eligibility and card families. Quantities follow pyt and steel. SilverChrome is a proposed slot requiring its own catalog and weights before model validation. Empty rules encode no assumptions about replacements. Await official odds and collation."
   },
   "replacementRules": {
     "sources": [
@@ -883,5 +884,120 @@
       "denominator": 20573
     }
   ],
-  "additionalHitMethod": "Research only. Each denominator is N in us-odds 6544 Hobby 1:N, page where row starts. Checklist references use us-list parent sections, not verified parallel rosters. Sum 20/N only as a sensitivity check assuming pack units and distinct mutually exclusive guaranteed hits. Do not normalize."
+  "additionalHitMethod": "Research only. Each denominator is N in us-odds 6544 Hobby 1:N, page where row starts. Checklist references use us-list parent sections, not verified parallel rosters. Sum 20/N only as a sensitivity check assuming pack units and distinct mutually exclusive guaranteed hits. Do not normalize.",
+  "hitReconciliation": {
+    "scope": "us-product advertises one autograph or relic per box. Use us-odds first column (6544 Hobby), excluding 6545 Jumbo. No Silver Pack rows identified among these candidates.",
+    "method": "Assume 1:N per regular pack. Sum 20/N for expected row occurrences across 20 packs. Linearity needs no independence. Only an exhaustive, mutually exclusive partition of exactly one box hit must sum to one.",
+    "selected": 0.732712880972,
+    "additional": 0.269296448116,
+    "combined": 1.002009329087,
+    "families": [
+      {
+        "checklist": "1991 TOPPS BASEBALL AUTOGRAPH CARDS",
+        "selectedRows": 1,
+        "additionalRows": 7,
+        "expectedOccurrences": 0.177998461666
+      },
+      {
+        "checklist": "BASEBALL STARS AUTOGRAPHS",
+        "selectedRows": 1,
+        "additionalRows": 7,
+        "expectedOccurrences": 0.07856870977
+      },
+      {
+        "checklist": "FLAGSHIP REAL ONE AUTOGRAPH CARDS",
+        "selectedRows": 1,
+        "additionalRows": 7,
+        "expectedOccurrences": 0.032894137126
+      },
+      {
+        "checklist": "75 YEARS OF TOPPS DIE CUT AUTOGRAPHS",
+        "selectedRows": 1,
+        "additionalRows": 5,
+        "expectedOccurrences": 0.015210949095
+      },
+      {
+        "checklist": "MAJOR LEAGUE MATERIAL AUTOGRAPH CARDS",
+        "selectedRows": 1,
+        "additionalRows": 6,
+        "expectedOccurrences": 0.021240790877
+      },
+      {
+        "checklist": "MAJOR LEAGUE MATERIAL CARDS",
+        "selectedRows": 1,
+        "additionalRows": 7,
+        "expectedOccurrences": 0.245965454577
+      },
+      {
+        "checklist": "1991 TOPPS BASEBALL RELICS",
+        "selectedRows": 1,
+        "additionalRows": 7,
+        "expectedOccurrences": 0.28756268929
+      },
+      {
+        "checklist": "CITY CONNECT SWATCH COLLECTION",
+        "selectedRows": 1,
+        "additionalRows": 7,
+        "expectedOccurrences": 0.102961314417
+      },
+      {
+        "checklist": "REAL ONE RELICS",
+        "selectedRows": 1,
+        "additionalRows": 5,
+        "expectedOccurrences": 0.027036173373
+      },
+      {
+        "checklist": "TOPPS FLAGSHIP AUTOGRAPH PATCH CARDS",
+        "selectedRows": 0,
+        "additionalRows": 5,
+        "expectedOccurrences": 0.003019826377
+      },
+      {
+        "checklist": "CITY CONNECT SWATCH COLLECTION AUTOGRAPH RELIC",
+        "selectedRows": 0,
+        "additionalRows": 6,
+        "expectedOccurrences": 0.003459432021
+      },
+      {
+        "checklist": "HEAVY LUMBER AUTOGRAPH RELICS",
+        "selectedRows": 0,
+        "additionalRows": 1,
+        "expectedOccurrences": 0.00248200546
+      },
+      {
+        "checklist": "FIRST PITCH AUTOGRAPH PARALLEL",
+        "selectedRows": 0,
+        "additionalRows": 4,
+        "expectedOccurrences": 0.002637237076
+      },
+      {
+        "checklist": "IN THE NAME RELICS",
+        "selectedRows": 0,
+        "additionalRows": 1,
+        "expectedOccurrences": 0.000972147961
+      }
+    ],
+    "roundingSensitivity": {
+      "assumption": "If reciprocal rates were rounded to nearest integer N, bound the sum using N + 0.5 for the lower bound and N - 0.5 for the upper. Topps rounding method unconfirmed.",
+      "lower": 0.998636345051,
+      "upper": 1.005419336276
+    },
+    "conclusion": "The 0.200933 percentage point excess rules out using all printed values as exact shares of one slot. The rounding interval contains one, so rounding alone could suffice. No unique cause follows from marginals. Separate parallel rows do not establish independent draws, parent inclusion, guarantee eligibility or extra hits. Count autograph relic rows once. No verified joint allocation or multi-hit frequency. Do not normalize or activate additional rows."
+  },
+  "bonusPacks": [
+    {
+      "id": "silver",
+      "name": "1991 Topps Baseball Chrome Silver Pack",
+      "packsPerBox": 1,
+      "cardsPerPack": 4,
+      "slots": [
+        "SilverChrome",
+        "SilverChrome",
+        "SilverChrome",
+        "SilverChrome"
+      ],
+      "rules": [],
+      "includedInBox": false
+    }
+  ]
 }
