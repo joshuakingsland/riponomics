@@ -1,0 +1,139 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import index from "../data/boxes/index.json";
+import { boxLayout, type Model } from "../src/model";
+const expected = {
+  "2026-topps-chrome-update-baseball-hobby": [444.95, 20, 4, 0],
+  "2026-topps-update-baseball-hobby-jumbo": [374.95, 10, 40, 2],
+  "2026-topps-series-2-baseball-hobby": [149.95, 20, 12, 1],
+  "2026-bowman-chrome-baseball-hobby": [579.95, 6, 10, 0],
+  "2026-topps-allen-ginter-baseball-hobby": [189.95, 24, 8, 0],
+  "2026-topps-chrome-football-hobby": [509.95, 20, 4, 0],
+  "2025-panini-prizm-football-hobby": [749.95, 12, 12, 0],
+  "2026-bowman-football-hobby": [364.95, 20, 8, 0],
+  "2026-27-topps-hoops-basketball-hobby": [189.95, 20, 6, 0],
+  "2026-27-upper-deck-series-1-hockey-hobby": [139.95, 12, 12, 0],
+};
+test("approved catalog", () =>
+  assert.deepEqual(
+    index.map((x) => x.id).sort(),
+    Object.keys(expected).sort(),
+  ));
+for (const { file, priceTemplate, sourceUrls, ...entry } of index)
+  test(entry.id, () => {
+    const { id, packsPerBox: p, cardsPerPack: c } = entry;
+    assert.equal(file, `data/boxes/${id}.json`);
+    assert.equal(priceTemplate, `public/price-templates/${id}.csv`);
+    const b = JSON.parse(readFileSync(file, "utf8"));
+    for (const [key, value] of Object.entries(entry))
+      assert.deepEqual(b[key], value);
+    for (const key of [
+      "name",
+      "sport",
+      "format",
+      "oddsNotes",
+      "bonusPacksSummary",
+      "boxGuarantees",
+      "keyPlayers",
+      "sources",
+    ])
+      assert.ok(b[key].length);
+    assert.equal(b.priceSource, "Dave & Adam's Card World");
+    assert.equal(b.priceObservedDate, "2026-12-18");
+    assert.ok(b.baseSetSize > 0 && b.totalBaseCards === null);
+    assert.ok(
+      b.releaseDate === null || Number.isFinite(Date.parse(b.releaseDate)),
+    );
+    assert.ok(
+      [
+        "official-odds-sheet",
+        "mixed-official-and-guarantee",
+        "box-guarantee-derived",
+      ].includes(b.oddsProvenance),
+    );
+    assert.equal(sourceUrls.length, b.sources.length);
+    sourceUrls.forEach((url, i) => {
+      assert.equal(new URL(url).protocol, "https:");
+      assert.equal(b.sources[i].url, url);
+      for (const k of ["id", "title", "location", "denominator", "fact"])
+        assert.ok(b.sources[i][k].trim());
+    });
+    const m: Model = b.model,
+      g = m.guarantee;
+    for (const k of ["name", "sport", "format"] as const)
+      assert.equal(m[k], entry[k]);
+    for (const s of [m.source, m.version, m.sku, m.setId]) assert.ok(s.trim());
+    assert.equal(m.packs, p);
+    assert.equal(m.regular.length, c);
+    const layout = boxLayout(m);
+    assert.deepEqual(
+      [b.marketPrice, p, c, layout.length - p],
+      expected[id as keyof typeof expected],
+    );
+    assert.equal(b.totalCards, p * c + 4 * (layout.length - p));
+    assert.equal(layout.flatMap((x) => x.slots).length, b.totalCards);
+    for (const bonus of m.bonusPacks ?? [])
+      assert.equal(bonus.slots.length, bonus.cardsPerPack);
+    assert.ok(
+      Number.isInteger(g.index) &&
+        g.index >= 0 &&
+        g.index < c &&
+        Number.isInteger(g.count) &&
+        g.count >= 0 &&
+        g.count <= p &&
+        m.slots[g.slot],
+    );
+    for (const pack of layout) {
+      for (const s of pack.slots) assert.ok(m.slots[s]);
+      assert.ok(
+        pack.slots.filter((s) => s === "Base").length >=
+          pack.rules.filter((r) => r.replacement === "replace-base").length +
+            Number(pack.source.kind === "regular" && g.count > 0),
+      );
+      for (const r of pack.rules) {
+        assert.ok(
+          r.name &&
+            m.slots[r.slot] &&
+            !m.slots[r.slot].Base &&
+            r.probability > 0 &&
+            r.probability <= 1,
+        );
+        assert.ok(["dedicated", "replace-base"].includes(r.replacement));
+        const denominator = b.publishedPackOdds[r.slot];
+        assert.equal(
+          r.probability,
+          denominator
+            ? 1 / denominator
+            : b.boxGuarantees.find((h: { slot: string }) => h.slot === r.slot)
+                .count / p,
+        );
+      }
+    }
+    for (const weights of Object.values(m.slots)) {
+      assert.ok(
+        Math.abs(Object.values(weights).reduce((a, v) => a + v, 0) - 1) < 1e-9,
+      );
+      for (const [variant, w] of Object.entries(weights))
+        assert.ok(w > 0 && m.cards.some((x) => x.parallel === variant));
+    }
+    const ids = m.cards.map((x) => x.id);
+    assert.equal(new Set(ids).size, ids.length);
+    const [header, ...rows] = readFileSync(priceTemplate, "utf8")
+      .trimEnd()
+      .split(/\r?\n/);
+    assert.equal(
+      header,
+      "id,condition,currency,date,source,samples,provenance,price",
+    );
+    assert.deepEqual(
+      rows.sort(),
+      ids
+        .map(
+          (x) =>
+            x +
+            ",raw,USD,2026-12-18,TEMPLATE,0,Placeholder only - replace before use,0.00",
+        )
+        .sort(),
+    );
+  });

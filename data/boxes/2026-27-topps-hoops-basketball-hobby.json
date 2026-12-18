@@ -1,0 +1,146 @@
+{
+  "id": "2026-27-topps-hoops-basketball-hobby",
+  "name": "2026/27 Topps Hoops Basketball Hobby Box",
+  "sport": "Basketball",
+  "format": "Hobby Box",
+  "marketPrice": 189.95,
+  "packsPerBox": 20,
+  "cardsPerPack": 6,
+  "bonusPacksSummary": "None confirmed",
+  "oddsProvenance": "mixed-official-and-guarantee",
+  "priceObservedDate": "2026-12-18",
+  "priceSource": "Dave & Adam's Card World",
+  "baseSetSize": 260,
+  "totalBaseCards": null,
+  "totalCards": 120,
+  "releaseDate": "2026-12-10",
+  "oddsNotes": "Standard Hobby excludes Fanatics variants. Plain base count unknown after replacements. Generic slots only.",
+  "boxGuarantees": [
+    {
+      "slot": "Autograph",
+      "count": 1,
+      "basis": "box",
+      "meanPerPack": "1/20"
+    }
+  ],
+  "publishedPackOdds": {
+    "Rainbow": 3,
+    "Pixel Burst": 4
+  },
+  "keyPlayers": [
+    {
+      "name": "LeBron James",
+      "notes": "64"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2026-27-topps-hoops-basketball-hobby-0",
+      "url": "https://www.checklistinsider.com/2026-27-topps-nba-hoops-basketball",
+      "title": "Topps Hoops Basketball \u2014 Checklist Insider",
+      "location": "Configuration, box break and checklist",
+      "denominator": "Hobby Box and regular packs",
+      "fact": "1 \u00d7 Autograph. Rainbow 1 in 3, Pixel Burst 1 in 4"
+    },
+    {
+      "id": "2026-27-topps-hoops-basketball-hobby-1",
+      "url": "https://www.topps.com/products/2026-27-topps-hoops-basketball-hobby-box",
+      "title": "Topps Hoops Basketball \u2014 Topps",
+      "location": "Hobby configuration",
+      "denominator": "Box",
+      "fact": "20 packs of 6"
+    }
+  ],
+  "model": {
+    "name": "2026/27 Topps Hoops Basketball Hobby Box",
+    "sport": "Basketball",
+    "setId": "2026-27-topps-hoops-basketball-hobby",
+    "format": "Hobby Box",
+    "sku": "2026-27-topps-hoops-basketball-hobby",
+    "version": "1.0.0",
+    "source": "dacardworld-2026-27-topps-hoops-basketball-hobby",
+    "uniqueBase": false,
+    "packs": 20,
+    "regular": [
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base"
+    ],
+    "bonus": [],
+    "bonusPacks": [],
+    "rules": [
+      {
+        "name": "Rainbow",
+        "slot": "Rainbow",
+        "probability": 0.3333333333333333,
+        "replacement": "replace-base"
+      },
+      {
+        "name": "Pixel Burst",
+        "slot": "Pixel Burst",
+        "probability": 0.25,
+        "replacement": "replace-base"
+      }
+    ],
+    "guarantee": {
+      "index": 0,
+      "count": 1,
+      "slot": "Autograph"
+    },
+    "slots": {
+      "Base": {
+        "Base": 1
+      },
+      "Autograph": {
+        "Autograph": 1
+      },
+      "Rainbow": {
+        "Rainbow": 1
+      },
+      "Pixel Burst": {
+        "Pixel Burst": 1
+      }
+    },
+    "cards": [
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-base",
+        "number": "Unspecified",
+        "player": "Generic Base slot",
+        "team": "Unspecified",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-autograph",
+        "number": "Unspecified",
+        "player": "Generic Autograph slot",
+        "team": "Unspecified",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-rainbow",
+        "number": "Unspecified",
+        "player": "Generic Rainbow slot",
+        "team": "Unspecified",
+        "subset": "Rainbow",
+        "parallel": "Rainbow",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-pixel-burst",
+        "number": "Unspecified",
+        "player": "Generic Pixel Burst slot",
+        "team": "Unspecified",
+        "subset": "Pixel Burst",
+        "parallel": "Pixel Burst",
+        "serial": null
+      }
+    ]
+  }
+}

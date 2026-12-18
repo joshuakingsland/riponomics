@@ -1,0 +1,141 @@
+{
+  "id": "2026-topps-chrome-football-hobby",
+  "name": "2026 Topps Chrome Football Hobby Box",
+  "sport": "Football",
+  "format": "Hobby Box",
+  "marketPrice": 509.95,
+  "packsPerBox": 20,
+  "cardsPerPack": 4,
+  "bonusPacksSummary": "None confirmed",
+  "oddsProvenance": "mixed-official-and-guarantee",
+  "priceObservedDate": "2026-12-18",
+  "priceSource": "Dave & Adam's Card World",
+  "baseSetSize": 400,
+  "totalBaseCards": null,
+  "totalCards": 80,
+  "releaseDate": "2026-11-18",
+  "oddsNotes": "Hobby column only. Plain base count unknown after replacements. Generic slots only.",
+  "boxGuarantees": [
+    {
+      "slot": "Autograph",
+      "count": 1,
+      "basis": "box",
+      "meanPerPack": "1/20"
+    }
+  ],
+  "publishedPackOdds": {
+    "Refractor": 3
+  },
+  "keyPlayers": [
+    {
+      "name": "Fernando Mendoza",
+      "notes": "Topps rookie preview"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2026-topps-chrome-football-hobby-0",
+      "url": "https://www.checklistinsider.com/2026-topps-Chrome-football",
+      "title": "Topps Chrome Football \u2014 Checklist Insider",
+      "location": "Configuration, box break and checklist",
+      "denominator": "Hobby Box and regular packs",
+      "fact": "Base set, release and hobby odds. Refractor 1 in 3"
+    },
+    {
+      "id": "2026-topps-chrome-football-hobby-1",
+      "url": "https://launches.topps.com/en-US/launch/2026-topps-chrome-football-hobby-box",
+      "title": "Topps Chrome Football \u2014 Topps launch",
+      "location": "Hobby configuration",
+      "denominator": "Box",
+      "fact": "20 packs of 4"
+    },
+    {
+      "id": "2026-topps-chrome-football-hobby-2",
+      "url": "https://ripped.topps.com/2026-topps-chrome-football-collector-guide-top-cards/",
+      "title": "Topps Chrome Football \u2014 Topps Ripped",
+      "location": "Product details",
+      "denominator": "Hobby Box",
+      "fact": "400 cards including Mendoza"
+    },
+    {
+      "id": "2026-topps-chrome-football-hobby-3",
+      "url": "https://xcdn.checklistinsider.com/public/2026/11/2026-Topps-Chrome-Football-Checklist-Downloads-Odds-Checklist-Insider.pdf#page=1",
+      "title": "Topps Chrome Football \u2014 Topps odds PDF",
+      "location": "Base Refractor",
+      "denominator": "Hobby pack",
+      "fact": "Refractor 1 in 3"
+    }
+  ],
+  "model": {
+    "name": "2026 Topps Chrome Football Hobby Box",
+    "sport": "Football",
+    "setId": "2026-topps-chrome-football-hobby",
+    "format": "Hobby Box",
+    "sku": "2026-topps-chrome-football-hobby",
+    "version": "1.0.0",
+    "source": "dacardworld-2026-topps-chrome-football-hobby",
+    "uniqueBase": false,
+    "packs": 20,
+    "regular": [
+      "Base",
+      "Base",
+      "Base",
+      "Base"
+    ],
+    "bonus": [],
+    "bonusPacks": [],
+    "rules": [
+      {
+        "name": "Refractor",
+        "slot": "Refractor",
+        "probability": 0.3333333333333333,
+        "replacement": "replace-base"
+      }
+    ],
+    "guarantee": {
+      "index": 0,
+      "count": 1,
+      "slot": "Autograph"
+    },
+    "slots": {
+      "Base": {
+        "Base": 1
+      },
+      "Autograph": {
+        "Autograph": 1
+      },
+      "Refractor": {
+        "Refractor": 1
+      }
+    },
+    "cards": [
+      {
+        "id": "2026-topps-chrome-football-hobby-base",
+        "number": "Unspecified",
+        "player": "Generic Base slot",
+        "team": "Unspecified",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-autograph",
+        "number": "Unspecified",
+        "player": "Generic Autograph slot",
+        "team": "Unspecified",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-refractor",
+        "number": "Unspecified",
+        "player": "Generic Refractor slot",
+        "team": "Unspecified",
+        "subset": "Refractor",
+        "parallel": "Refractor",
+        "serial": null
+      }
+    ]
+  }
+}

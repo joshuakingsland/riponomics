@@ -1,0 +1,177 @@
+{
+  "id": "2026-27-upper-deck-series-1-hockey-hobby",
+  "name": "2026/27 Upper Deck Series 1 Hockey Hobby Box",
+  "sport": "Hockey",
+  "format": "Hobby Box",
+  "marketPrice": 139.95,
+  "packsPerBox": 12,
+  "cardsPerPack": 12,
+  "bonusPacksSummary": "None confirmed",
+  "oddsProvenance": "mixed-official-and-guarantee",
+  "priceObservedDate": "2026-12-18",
+  "priceSource": "Dave & Adam's Card World",
+  "baseSetSize": 250,
+  "totalBaseCards": null,
+  "totalCards": 144,
+  "releaseDate": null,
+  "oddsNotes": "Young Guns included in set size. The published 1 in 2 replaces the derived mean. Plain base count unknown after replacements. Generic slots only.",
+  "boxGuarantees": [
+    {
+      "slot": "Young Guns",
+      "count": 6,
+      "basis": "average",
+      "meanPerPack": "6/12"
+    },
+    {
+      "slot": "Outburst Silver",
+      "count": 1,
+      "basis": "average",
+      "meanPerPack": "1/12"
+    },
+    {
+      "slot": "UD Canvas",
+      "count": 4,
+      "basis": "average",
+      "meanPerPack": "4/12"
+    }
+  ],
+  "publishedPackOdds": {
+    "Young Guns": 2
+  },
+  "keyPlayers": [
+    {
+      "name": "Cole O\u2019Hara",
+      "notes": "Young Guns 202"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2026-27-upper-deck-series-1-hockey-hobby-1",
+      "url": "https://upperdeck.com/2026-27-upper-deck-series-one/",
+      "title": "Upper Deck Series 1 Hockey \u2014 Upper Deck",
+      "location": "Hobby configuration",
+      "denominator": "Box",
+      "fact": "6 \u00d7 Young Guns, 1 \u00d7 Outburst Silver, 4 \u00d7 UD Canvas on average"
+    },
+    {
+      "id": "2026-27-upper-deck-series-1-hockey-hobby-2",
+      "url": "https://www.checklistcenter.com/2026-27-upper-deck-series-1-hockey-card-checklist/",
+      "title": "Upper Deck Series 1 Hockey \u2014 Checklist Center",
+      "location": "Product details",
+      "denominator": "Hobby Box",
+      "fact": "12 packs of 12"
+    },
+    {
+      "id": "2026-27-upper-deck-series-1-hockey-hobby-3",
+      "url": "https://upperdeck.com/checklist/2026-27-upper-deck-series-1-checklist/",
+      "title": "Upper Deck Series 1 Hockey \u2014 Upper Deck checklist",
+      "location": "Young Guns",
+      "denominator": "Hobby pack",
+      "fact": "Young Guns 1 in 2"
+    }
+  ],
+  "model": {
+    "name": "2026/27 Upper Deck Series 1 Hockey Hobby Box",
+    "sport": "Hockey",
+    "setId": "2026-27-upper-deck-series-1-hockey-hobby",
+    "format": "Hobby Box",
+    "sku": "2026-27-upper-deck-series-1-hockey-hobby",
+    "version": "1.0.0",
+    "source": "dacardworld-2026-27-upper-deck-series-1-hockey-hobby",
+    "uniqueBase": false,
+    "packs": 12,
+    "regular": [
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base"
+    ],
+    "bonus": [],
+    "bonusPacks": [],
+    "rules": [
+      {
+        "name": "Young Guns",
+        "slot": "Young Guns",
+        "probability": 0.5,
+        "replacement": "replace-base"
+      },
+      {
+        "name": "Outburst Silver",
+        "slot": "Outburst Silver",
+        "probability": 0.08333333333333333,
+        "replacement": "replace-base"
+      },
+      {
+        "name": "UD Canvas",
+        "slot": "UD Canvas",
+        "probability": 0.3333333333333333,
+        "replacement": "replace-base"
+      }
+    ],
+    "guarantee": {
+      "index": 0,
+      "count": 0,
+      "slot": "Young Guns"
+    },
+    "slots": {
+      "Base": {
+        "Base": 1
+      },
+      "Young Guns": {
+        "Young Guns": 1
+      },
+      "Outburst Silver": {
+        "Outburst Silver": 1
+      },
+      "UD Canvas": {
+        "UD Canvas": 1
+      }
+    },
+    "cards": [
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-base",
+        "number": "Unspecified",
+        "player": "Generic Base slot",
+        "team": "Unspecified",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-young-guns",
+        "number": "Unspecified",
+        "player": "Generic Young Guns slot",
+        "team": "Unspecified",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-outburst-silver",
+        "number": "Unspecified",
+        "player": "Generic Outburst Silver slot",
+        "team": "Unspecified",
+        "subset": "Outburst Silver",
+        "parallel": "Outburst Silver",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-ud-canvas",
+        "number": "Unspecified",
+        "player": "Generic UD Canvas slot",
+        "team": "Unspecified",
+        "subset": "UD Canvas",
+        "parallel": "UD Canvas",
+        "serial": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "id": "2026-topps-update-baseball-hobby-jumbo",
+  "name": "2026 Topps Update Series Baseball Hobby Jumbo Box",
+  "sport": "Baseball",
+  "format": "Hobby Jumbo Box",
+  "marketPrice": 374.95,
+  "packsPerBox": 10,
+  "cardsPerPack": 40,
+  "bonusPacksSummary": "2 \u00d7 4 Silver",
+  "oddsProvenance": "mixed-official-and-guarantee",
+  "priceObservedDate": "2026-12-18",
+  "priceSource": "Dave & Adam's Card World",
+  "baseSetSize": 350,
+  "totalBaseCards": null,
+  "totalCards": 408,
+  "releaseDate": "2026-10-14",
+  "oddsNotes": "Relic modeled at its mean only. Plain base count unknown after replacements. Generic slots only.",
+  "boxGuarantees": [
+    {
+      "slot": "Autograph",
+      "count": 1,
+      "basis": "box",
+      "meanPerPack": "1/10"
+    },
+    {
+      "slot": "Relic",
+      "count": 1,
+      "basis": "box",
+      "meanPerPack": "1/10"
+    }
+  ],
+  "publishedPackOdds": {
+    "Rainbow Foil": 3,
+    "Gold /2026": 6
+  },
+  "keyPlayers": [
+    {
+      "name": "Shohei Ohtani",
+      "notes": "US102 combo with Kyle Tucker"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2026-topps-update-baseball-hobby-jumbo-0",
+      "url": "https://www.checklistinsider.com/2026-topps-update-series-baseball",
+      "title": "Topps Update Series Baseball \u2014 Checklist Insider",
+      "location": "Configuration, box break and checklist",
+      "denominator": "Hobby Jumbo Box and regular packs",
+      "fact": "1 \u00d7 Autograph, 1 \u00d7 Relic. Rainbow Foil 1 in 3, Gold /2026 1 in 6"
+    },
+    {
+      "id": "2026-topps-update-baseball-hobby-jumbo-1",
+      "url": "https://www.topps.com/products/2026-topps-update-series-baseball-jumbo-box",
+      "title": "Topps Update Series Baseball \u2014 Topps",
+      "location": "Hobby configuration",
+      "denominator": "Box",
+      "fact": "10 packs of 40"
+    },
+    {
+      "id": "2026-topps-update-baseball-hobby-jumbo-2",
+      "url": "https://danherman.substack.com/p/opening-a-2026-topps-baseball-update-223",
+      "title": "Topps Update Series Baseball \u2014 Dan Herman box opening",
+      "location": "Product details",
+      "denominator": "Silver Pack",
+      "fact": "Two four-card packs"
+    }
+  ],
+  "model": {
+    "name": "2026 Topps Update Series Baseball Hobby Jumbo Box",
+    "sport": "Baseball",
+    "setId": "2026-topps-update-baseball-hobby-jumbo",
+    "format": "Hobby Jumbo Box",
+    "sku": "2026-topps-update-baseball-hobby-jumbo",
+    "version": "1.0.0",
+    "source": "dacardworld-2026-topps-update-baseball-hobby-jumbo",
+    "uniqueBase": false,
+    "packs": 10,
+    "regular": [
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base"
+    ],
+    "bonus": [],
+    "bonusPacks": [
+      {
+        "id": "silver",
+        "name": "Silver Pack",
+        "packsPerBox": 2,
+        "cardsPerPack": 4,
+        "slots": [
+          "Silver Pack",
+          "Silver Pack",
+          "Silver Pack",
+          "Silver Pack"
+        ],
+        "includedInBox": true
+      }
+    ],
+    "rules": [
+      {
+        "name": "Relic",
+        "slot": "Relic",
+        "probability": 0.1,
+        "replacement": "replace-base"
+      },
+      {
+        "name": "Rainbow Foil",
+        "slot": "Rainbow Foil",
+        "probability": 0.3333333333333333,
+        "replacement": "replace-base"
+      },
+      {
+        "name": "Gold /2026",
+        "slot": "Gold /2026",
+        "probability": 0.16666666666666666,
+        "replacement": "replace-base"
+      }
+    ],
+    "guarantee": {
+      "index": 0,
+      "count": 1,
+      "slot": "Autograph"
+    },
+    "slots": {
+      "Base": {
+        "Base": 1
+      },
+      "Autograph": {
+        "Autograph": 1
+      },
+      "Relic": {
+        "Relic": 1
+      },
+      "Rainbow Foil": {
+        "Rainbow Foil": 1
+      },
+      "Gold /2026": {
+        "Gold /2026": 1
+      },
+      "Silver Pack": {
+        "Silver Pack": 1
+      }
+    },
+    "cards": [
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-base",
+        "number": "Unspecified",
+        "player": "Generic Base slot",
+        "team": "Unspecified",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-autograph",
+        "number": "Unspecified",
+        "player": "Generic Autograph slot",
+        "team": "Unspecified",
+        "subset": "Autograph",
+        "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-relic",
+        "number": "Unspecified",
+        "player": "Generic Relic slot",
+        "team": "Unspecified",
+        "subset": "Relic",
+        "parallel": "Relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-rainbow-foil",
+        "number": "Unspecified",
+        "player": "Generic Rainbow Foil slot",
+        "team": "Unspecified",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-gold-2026",
+        "number": "Unspecified",
+        "player": "Generic Gold /2026 slot",
+        "team": "Unspecified",
+        "subset": "Gold /2026",
+        "parallel": "Gold /2026",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-silver-pack",
+        "number": "Unspecified",
+        "player": "Generic Silver Pack slot",
+        "team": "Unspecified",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      }
+    ]
+  }
+}

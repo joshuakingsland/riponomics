@@ -1,0 +1,167 @@
+{
+  "id": "2026-topps-series-2-baseball-hobby",
+  "name": "2026 Topps Series 2 Baseball Hobby Box",
+  "sport": "Baseball",
+  "format": "Hobby Box",
+  "marketPrice": 149.95,
+  "packsPerBox": 20,
+  "cardsPerPack": 12,
+  "bonusPacksSummary": "1 \u00d7 4 Silver",
+  "oddsProvenance": "mixed-official-and-guarantee",
+  "priceObservedDate": "2026-12-18",
+  "priceSource": "Dave & Adam's Card World",
+  "baseSetSize": 350,
+  "totalBaseCards": null,
+  "totalCards": 244,
+  "releaseDate": "2026-06-10",
+  "oddsNotes": "Silver pack size supported by sealed pack listings. Plain base count unknown after replacements. Generic slots only.",
+  "boxGuarantees": [
+    {
+      "slot": "Autograph or relic",
+      "count": 1,
+      "basis": "box",
+      "meanPerPack": "1/20"
+    }
+  ],
+  "publishedPackOdds": {
+    "Rainbow Foil": 11
+  },
+  "keyPlayers": [
+    {
+      "name": "Spencer Torkelson",
+      "notes": "352"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2026-topps-series-2-baseball-hobby-0",
+      "url": "https://www.checklistinsider.com/2026-topps-series-2-baseball",
+      "title": "Topps Series 2 Baseball \u2014 Checklist Insider",
+      "location": "Configuration, box break and checklist",
+      "denominator": "Hobby Box and regular packs",
+      "fact": "1 \u00d7 Autograph or relic. Rainbow Foil 1 in 11"
+    },
+    {
+      "id": "2026-topps-series-2-baseball-hobby-1",
+      "url": "https://www.topps.com/products/2026-topps-series-2-baseball-hobby-box",
+      "title": "Topps Series 2 Baseball \u2014 Topps",
+      "location": "Hobby configuration",
+      "denominator": "Box",
+      "fact": "20 packs of 12"
+    },
+    {
+      "id": "2026-topps-series-2-baseball-hobby-2",
+      "url": "https://www.steelcitycollectibles.com/i/2026-topps-series-2-baseball-silver-pack",
+      "title": "Topps Series 2 Baseball \u2014 Steel City Collectibles",
+      "location": "Product details",
+      "denominator": "Silver Pack",
+      "fact": "Four cards"
+    }
+  ],
+  "model": {
+    "name": "2026 Topps Series 2 Baseball Hobby Box",
+    "sport": "Baseball",
+    "setId": "2026-topps-series-2-baseball-hobby",
+    "format": "Hobby Box",
+    "sku": "2026-topps-series-2-baseball-hobby",
+    "version": "1.0.0",
+    "source": "dacardworld-2026-topps-series-2-baseball-hobby",
+    "uniqueBase": false,
+    "packs": 20,
+    "regular": [
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base",
+      "Base"
+    ],
+    "bonus": [],
+    "bonusPacks": [
+      {
+        "id": "silver",
+        "name": "Silver Pack",
+        "packsPerBox": 1,
+        "cardsPerPack": 4,
+        "slots": [
+          "Silver Pack",
+          "Silver Pack",
+          "Silver Pack",
+          "Silver Pack"
+        ],
+        "includedInBox": true
+      }
+    ],
+    "rules": [
+      {
+        "name": "Rainbow Foil",
+        "slot": "Rainbow Foil",
+        "probability": 0.09090909090909091,
+        "replacement": "replace-base"
+      }
+    ],
+    "guarantee": {
+      "index": 0,
+      "count": 1,
+      "slot": "Autograph or relic"
+    },
+    "slots": {
+      "Base": {
+        "Base": 1
+      },
+      "Autograph or relic": {
+        "Autograph or relic": 1
+      },
+      "Rainbow Foil": {
+        "Rainbow Foil": 1
+      },
+      "Silver Pack": {
+        "Silver Pack": 1
+      }
+    },
+    "cards": [
+      {
+        "id": "2026-topps-series-2-baseball-hobby-base",
+        "number": "Unspecified",
+        "player": "Generic Base slot",
+        "team": "Unspecified",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-autograph-or-relic",
+        "number": "Unspecified",
+        "player": "Generic Autograph or relic slot",
+        "team": "Unspecified",
+        "subset": "Autograph or relic",
+        "parallel": "Autograph or relic",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-rainbow-foil",
+        "number": "Unspecified",
+        "player": "Generic Rainbow Foil slot",
+        "team": "Unspecified",
+        "subset": "Rainbow Foil",
+        "parallel": "Rainbow Foil",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-silver-pack",
+        "number": "Unspecified",
+        "player": "Generic Silver Pack slot",
+        "team": "Unspecified",
+        "subset": "Silver Pack",
+        "parallel": "Silver Pack",
+        "serial": null
+      }
+    ]
+  }
+}
