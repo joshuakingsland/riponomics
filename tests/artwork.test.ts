@@ -251,7 +251,9 @@ test("live dataset variants borrow a listed base photo of the same player", () =
     const resolve = artworkFor(box);
     const bySrc = new Map(
       box.knownCards
-        .filter((c) => c.parallel === "Base")
+        .filter((c) =>
+          ["Base", "Chrome Prospects", "Chrome Base Cards"].includes(c.parallel),
+        )
         .map((c) => [artworkSrc({ id: c.id, ext: "webp" }, box.artwork.path), c]),
     );
     for (const c of box.knownCards) {
@@ -260,6 +262,13 @@ test("live dataset variants borrow a listed base photo of the same player", () =
       assert.notEqual(c.parallel, "Base", c.id);
       const base = bySrc.get(art.src);
       assert(base, c.id + " borrowed " + art.src);
+      if (base.parallel !== "Base") {
+        assert.equal(c.subset, base.parallel);
+        assert.match(c.parallel, base.parallel === "Chrome Prospects"
+          ? /^Prospect /
+          : /^Chrome Base Cards /);
+        assert.equal(c.number, base.number);
+      }
       assert.equal(plainName(base.player), plainName(c.player), c.id);
     }
     // An unlisted parallel of a photographed base card, as expansions add them.
@@ -286,4 +295,23 @@ test("dataset boxes have a short set label", () => {
     ["2026-27-upper-deck-series-1-hockey-hobby", "UD S1 • 26"],
   ])
     assert.equal(catalog.get(id).artwork.cardLabel, label);
+});
+
+test("Chrome Prospect photos require matching set, number and subject", () => {
+  const box = catalog.get("2026-bowman-chrome-baseball-hobby");
+  const base = box.knownCards.find(
+    (c) => c.parallel === "Chrome Prospects" && c.subset === c.parallel,
+  )!;
+  const resolve = createArtworkLookup([sample(base.id, base.player)], box);
+  const foil = {
+    ...base,
+    id: base.id.replace("-Chrome-Prospects-", "-Prospect-X-Fractor-"),
+    parallel: "Prospect X-Fractor",
+  };
+  const art = resolve(foil);
+  assert(art.kind === "simulated" && art.src.endsWith(base.id + ".webp"));
+  assert.equal(resolve({ ...foil, number: "BCP-999" }).kind, "svg");
+  assert.equal(resolve({ ...foil, player: "Other" }).kind, "svg");
+  assert.equal(resolve({ ...foil, id: "other-" + foil.id }).kind, "svg");
+  assert.equal(resolve({ ...foil, parallel: "Base" }).kind, "svg");
 });
