@@ -9,6 +9,11 @@ const retailers: Record<string, string> = {
   "2025-26-panini-prizm-basketball-hobby": "Break Point Cards",
   "2025-bowman-draft-baseball-hobby": "Chicago Sports Cards",
 };
+/** Boxes whose price was observed after the first Dave & Adam's batch. */
+const laterObserved = new Set([
+  ...Object.keys(retailers),
+  "2026-topps-stadium-club-football-hobby",
+]);
 const expected = {
   "2025-panini-national-treasures-football-hobby": [2770, 1, 10, 0],
   "2025-topps-dynasty-baseball-hobby": [3750, 1, 1, 0],
@@ -21,6 +26,7 @@ const expected = {
   "2026-bowman-chrome-baseball-hobby": [579.95, 6, 10, 0],
   "2026-topps-allen-ginter-baseball-hobby": [189.95, 24, 8, 0],
   "2026-topps-chrome-football-hobby": [509.95, 20, 4, 0],
+  "2026-topps-stadium-club-football-hobby": [249.95, 16, 8, 0],
   "2025-panini-prizm-football-hobby": [749.95, 12, 12, 0],
   "2026-bowman-football-hobby": [364.95, 20, 8, 0],
   "2026-27-topps-hoops-basketball-hobby": [189.95, 20, 6, 0],
@@ -50,7 +56,7 @@ for (const { file, priceTemplate, sourceUrls, ...entry } of index)
       "sources",
     ])
       assert.ok(b[key].length);
-    assert.equal(b.priceObservedDate, retailers[id] ? "2026-12-19" : "2026-12-18");
+    assert.equal(b.priceObservedDate, laterObserved.has(id) ? "2026-12-19" : "2026-12-18");
     assert.equal(b.priceSource, retailers[id] ?? "Dave & Adam's Card World");
     assert.ok(b.baseSetSize > 0 && b.totalBaseCards === null);
     assert.ok(

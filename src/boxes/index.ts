@@ -7,6 +7,7 @@ import bowmanChrome2026BaseballHobby from "./2026-bowman-chrome-baseball-hobby";
 import bowman2026FootballHobby from "./2026-bowman-football-hobby";
 import toppsAllenGinter2026BaseballHobby from "./2026-topps-allen-ginter-baseball-hobby";
 import toppsChrome2026FootballHobby from "./2026-topps-chrome-football-hobby";
+import toppsStadiumClub2026FootballHobby from "./2026-topps-stadium-club-football-hobby";
 import toppsChromeUpdate2026BaseballHobby from "./2026-topps-chrome-update-baseball-hobby";
 import topps2026Series1BaseballHobby from "./2026-topps-series-1-baseball-hobby";
 import topps2026Series2BaseballHobby from "./2026-topps-series-2-baseball-hobby";
@@ -27,6 +28,7 @@ export const catalog = createCatalog(
     bowmanChrome2026BaseballHobby,
     toppsAllenGinter2026BaseballHobby,
     toppsChrome2026FootballHobby,
+    toppsStadiumClub2026FootballHobby,
     paniniPrizm2025FootballHobby,
     bowman2026FootballHobby,
     toppsHoops202627BasketballHobby,

@@ -136,13 +136,13 @@ test("the installed catalog has unique, self-consistent boxes", () => {
   assert.deepEqual(catalog.demos, [demoBox]);
   assert(!catalog.boxes.includes(football));
 });
-test("fifteen real boxes are registered across four sports", () => {
-  assert.equal(catalog.boxes.length, 15);
+test("sixteen real boxes are registered across four sports", () => {
+  assert.equal(catalog.boxes.length, 16);
   assert.deepEqual(
     catalog.sports.map((s) => [s, catalog.inSport(s).length]),
     [
       ["baseball", 8],
-      ["football", 4],
+      ["football", 5],
       ["basketball", 2],
       ["hockey", 1],
     ],

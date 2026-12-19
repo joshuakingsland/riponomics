@@ -44,6 +44,12 @@ const lookup = createArtworkLookup([
   sample("T1-Insert-X-1", "Insert Only"),
 ]);
 
+/** Pre-release boxes that may have no card photos yet. Any other box must. */
+const awaitingPhotos = new Set(["2026-topps-stadium-club-football-hobby"]);
+/** Whether a box has photos of cards, not just of the sealed box. */
+const hasCardPhotos = (box: (typeof catalog.boxes)[number]) =>
+  box.artwork.samples.some((s) => s.id !== "box");
+
 test("every catalog sample resolves to its own served image", () => {
   const samples = artworkSamples.filter((s) => s.id !== "box");
   assert(samples.length);
@@ -186,13 +192,17 @@ test("live coverage is derived from the data files", () => {
 });
 
 test("every resolved photo exists and placeholders never hide a listed photo", () => {
-  assert.equal(catalog.boxes.length, 15);
+  assert.equal(catalog.boxes.length, 16);
   for (const box of catalog.boxes) {
     assert.equal(box.genericCards, false, box.id + " must not use genericCards");
     const resolve = artworkFor(box);
     const photos = new Set(box.artwork.samples.map((s) => s.id));
+    const photographed = hasCardPhotos(box);
+    assert(photographed || awaitingPhotos.has(box.id), box.id + " has no card photos");
     for (const c of box.model.cards) {
       const a = resolve(c);
+      // Without card photos, every card must use the typographic placeholder.
+      if (!photographed) assert.equal(a.kind, "svg", box.id + " " + c.id);
       if (photos.has(c.id)) assert.equal(a.kind, "exact", box.id + " " + c.id);
       if (a.kind !== "svg")
         assert(existsSync("public" + a.src), box.id + " missing " + a.src);
@@ -271,6 +281,7 @@ test("live dataset variants borrow a listed base photo of the same player", () =
       }
       assert.equal(plainName(base.player), plainName(c.player), c.id);
     }
+    if (!hasCardPhotos(box) && awaitingPhotos.has(box.id)) continue;
     // An unlisted parallel of a photographed base card, as expansions add them.
     const photos = new Set(box.artwork.samples.map((s) => s.id));
     const base = box.knownCards.find(

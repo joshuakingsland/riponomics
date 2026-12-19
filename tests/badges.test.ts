@@ -22,6 +22,7 @@ const expected: Record<string, [hit: number, chase: number]> = {
   "2026-bowman-chrome-baseball-hobby": [60, 200],
   "2026-topps-allen-ginter-baseball-hobby": [19, 65],
   "2026-topps-chrome-football-hobby": [50, 175],
+  "2026-topps-stadium-club-football-hobby": [25, 85],
   "2025-panini-prizm-football-hobby": [75, 250],
   "2026-bowman-football-hobby": [35, 125],
   "2026-27-topps-hoops-basketball-hobby": [19, 65],

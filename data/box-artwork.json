@@ -80928,5 +80928,17 @@
         "asset": "https://storage.googleapis.com/images.pricecharting.com/corrkewfhcpokvuyv7hu/1600.jpg"
       }
     ]
+  },
+  "2026-topps-stadium-club-football-hobby": {
+    "path": "/card-art/2026-topps-stadium-club-football-hobby/",
+    "samples": [
+      {
+        "id": "box",
+        "player": "2026 Topps Stadium Club Football Hobby Box",
+        "ext": "webp",
+        "landscape": false,
+        "asset": "https://cardsmithsbreaks.com/wp-content/uploads/2026/10/2026-topps-stadium-club-football-hobby-box-1024x1024.png"
+      }
+    ]
   }
 }

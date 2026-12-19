@@ -250,5 +250,24 @@
       "https://breakpointchicago.com/products/2025-26-panini-prizm-basketball-hobby-box",
       "https://www.sportscardspro.com/console/basketball-cards-2025-panini-prizm"
     ]
+  },
+  {
+    "id": "2026-topps-stadium-club-football-hobby",
+    "name": "2026 Topps Stadium Club Football Hobby Box",
+    "sport": "Football",
+    "format": "Hobby Box",
+    "marketPrice": 249.95,
+    "packsPerBox": 16,
+    "cardsPerPack": 8,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-topps-stadium-club-football-hobby.json",
+    "priceTemplate": "public/price-templates/2026-topps-stadium-club-football-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-topps-stadium-club-football",
+      "https://cardsmithsbreaks.com/full-checklist/2026-topps-stadium-club-football/",
+      "https://www.dacardworld.com/sports-cards/2026-topps-stadium-club-football-hobby-box",
+      "https://www.steelcitycollectibles.com/i/2026-topps-stadium-club-football-hobby-box"
+    ]
   }
 ]
