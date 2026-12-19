@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { cardTeam, unresolved, type Box, type Card, type Sport } from "./boxes";
+import { cardTeam, type Box, type Card, type Sport } from "./boxes";
 import {
   type Artwork,
   artworkCoverage,
@@ -7,6 +7,7 @@ import {
   artworkSrc,
   variantKind,
 } from "./artworkLookup";
+import { cardTypeLabel, cardTypeName, printRun } from "./cardType";
 
 type PatternKind =
   | "stripes"
@@ -708,7 +709,7 @@ export function Pack({ box }: { box: Box }) {
           {box.model.sport.toUpperCase()}
         </text>
         <text x="131" y="339" fontSize="12" letterSpacing="2.4">
-          {box.cardsPerPack} TRADING CARDS
+          {box.cardsPerPack} TRADING {box.cardsPerPack === 1 ? "CARD" : "CARDS"}
         </text>
         {[0, 354].map((y) => (
           <g key={y}>
@@ -802,14 +803,6 @@ export function PlayerCard({ box, card, eager = false }: { box: Box; card: Card;
 
 type FillerTone = "base" | "parallel" | "gold" | "insert" | "hit";
 
-/** Print run of a variant, only when the checklist or its name states one. */
-function printRun(box: Box, card: Card): number | null {
-  if (card.serial) return card.serial;
-  const named = /\/ ?(\d+)$/.exec(card.parallel);
-  if (named) return Number(named[1]);
-  return card.parallel === "Gold" ? (box.artwork.goldSerial ?? null) : null;
-}
-
 function fillerTone(box: Box, card: Card, serial: number | null): FillerTone {
   if (card.parallel === "Base") return "base";
   const group = box.groupOf(card.parallel);
@@ -828,16 +821,12 @@ function fillerTone(box: Box, card: Card, serial: number | null): FillerTone {
 function FillerCard({ box, card }: { box: Box; card: Card }) {
   const serial = printRun(box, card);
   const team = cardTeam(box, card);
-  const label =
-    card.parallel === unresolved
-      ? "Unresolved hit"
-      : card.parallel.replace(/ ?\/ ?\d+$/, "");
   return (
     <div
       className="playerCard fillerCard"
       data-tone={fillerTone(box, card, serial)}
       role="img"
-      aria-label={`${card.player} · ${card.parallel} (no photo)`}
+      aria-label={`${card.player} · ${cardTypeLabel(card)} (no photo)`}
     >
       <span className="fillerFace">
         <span className="fillerTop">
@@ -855,7 +844,7 @@ function FillerCard({ box, card }: { box: Box; card: Card }) {
           {team && <span className="fillerTeam">{team}</span>}
         </span>
         <span className="fillerBottom">
-          <span className="fillerLabel">{label}</span>
+          <span className="fillerLabel">{cardTypeName(card)}</span>
           {serial && <span className="fillerSerial">/{serial}</span>}
         </span>
       </span>

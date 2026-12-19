@@ -607,9 +607,10 @@ dialog:has(.sharePreview) {
 .pullMeta b,
 .pullMeta small {
   grid-column: 1/-1;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
   overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 .pullPrice {
   grid-area: 3/1;

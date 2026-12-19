@@ -28,7 +28,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-bowman-football-hobby-Base-148,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.04 listing-floor adjusted,0.15
 2026-bowman-football-hobby-Base-182,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
 2026-bowman-football-hobby-Base-135,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.35 listing-floor adjusted,0.15
-2026-bowman-football-hobby-Base-52,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $4.00,4.00
+2026-bowman-football-hobby-Base-52,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $4.00 vs base median $0.15 - 27x base median - used set median,0.15
 2026-bowman-football-hobby-Base-65,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.99 listing-floor adjusted,0.10
 2026-bowman-football-hobby-Base-86,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
 2026-bowman-football-hobby-Base-95,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
@@ -163,7 +163,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-bowman-football-hobby-Base-176,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.14 listing-floor adjusted,0.15
 2026-bowman-football-hobby-Base-199,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.42 listing-floor adjusted,0.15
 2026-bowman-football-hobby-Base-191,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
-2026-bowman-football-hobby-Base-185,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $13.97,13.97
+2026-bowman-football-hobby-Base-185,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $13.97 vs base median $0.15 - 93x base median - used set median,0.15
 2026-bowman-football-hobby-Base-8,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.99 listing-floor adjusted,0.25
 2026-bowman-football-hobby-Base-19,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
 2026-bowman-football-hobby-Base-7,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15

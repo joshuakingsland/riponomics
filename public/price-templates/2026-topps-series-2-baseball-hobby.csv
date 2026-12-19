@@ -24,7 +24,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-series-2-baseball-hobby-Base-419,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-528,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.39 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-374,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.99 listing-floor adjusted,0.25
-2026-topps-series-2-baseball-hobby-Base-415,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $3.20,3.20
+2026-topps-series-2-baseball-hobby-Base-415,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $3.20 vs base median $0.15 - 21x base median - used set median,0.15
 2026-topps-series-2-baseball-hobby-Base-452,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-632,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.35 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-641,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
@@ -74,7 +74,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-series-2-baseball-hobby-Base-382,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-409,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.12 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-485,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
-2026-topps-series-2-baseball-hobby-Base-506,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $4.00,4.00
+2026-topps-series-2-baseball-hobby-Base-506,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $4.00 vs base median $0.15 - 27x base median - used set median,0.15
 2026-topps-series-2-baseball-hobby-Base-511,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.36 listing-floor adjusted,0.10
 2026-topps-series-2-baseball-hobby-Base-517,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.20 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Rainbow-Foil-500,raw,USD,2026-12-18,SportsCardsPro,1,Rainbow Foil exact SCP $5.94,5.94
@@ -188,7 +188,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-series-2-baseball-hobby-Base-647,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.99 listing-floor adjusted,0.10
 2026-topps-series-2-baseball-hobby-Base-662,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.25 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-646,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.99 listing-floor adjusted,0.10
-2026-topps-series-2-baseball-hobby-Base-358,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $3.99,3.99
+2026-topps-series-2-baseball-hobby-Base-358,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $3.99 vs base median $0.15 - 27x base median - used set median,0.15
 2026-topps-series-2-baseball-hobby-Base-666,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.23 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-685,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.07 listing-floor adjusted,0.15
 2026-topps-series-2-baseball-hobby-Base-361,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.95 listing-floor adjusted,0.10

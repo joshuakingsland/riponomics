@@ -1009,7 +1009,7 @@
         "number": "CPA-GP",
         "player": "Gregory Pio",
         "team": "Blue Raywave Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1018,7 +1018,7 @@
         "number": "CPA-CZ",
         "player": "Christian Zazueta",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1027,7 +1027,7 @@
         "number": "CPA-OA",
         "player": "Owen Ayers",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1036,7 +1036,7 @@
         "number": "CPA-WG",
         "player": "Wilton Guerrero Jr.",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1045,7 +1045,7 @@
         "number": "CPA-AG",
         "player": "Angeibel Gomez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1054,7 +1054,7 @@
         "number": "CPA-WA",
         "player": "Wandy Asigen",
         "team": "Blue Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1063,7 +1063,7 @@
         "number": "CPA-RM",
         "player": "Ricky Moneys",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1072,7 +1072,7 @@
         "number": "CPA-JS",
         "player": "Jaider Suarez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1081,7 +1081,7 @@
         "number": "CPA-BC",
         "player": "Brandon Clarke",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1090,7 +1090,7 @@
         "number": "CPA-FA",
         "player": "Franklin Arias",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1099,7 +1099,7 @@
         "number": "CPA-HL",
         "player": "Hyun Seung Lee",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1108,7 +1108,7 @@
         "number": "CPA-DF",
         "player": "Diego Frontado",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1297,7 +1297,7 @@
         "number": "CRA-KM",
         "player": "Kevin McGonigle",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Rookie Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1306,7 +1306,7 @@
         "number": "CRA-SS",
         "player": "Sung-Mun Song",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Rookie Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1315,7 +1315,7 @@
         "number": "CRA-BC",
         "player": "Bubba Chandler",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Rookie Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1324,7 +1324,7 @@
         "number": "JCAR-LD",
         "player": "Leo De Vries",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Jumbo Chrome Autograph Relic",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1333,7 +1333,7 @@
         "number": "CPA-SDO",
         "player": "Sebastian Dos Santos",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1342,7 +1342,7 @@
         "number": "CPA-MB",
         "player": "Manuel Bolivar",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1351,7 +1351,7 @@
         "number": "CPA-JC",
         "player": "Johenssy Colome",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1360,7 +1360,7 @@
         "number": "CPA-ALO",
         "player": "Alex Lodise",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1369,7 +1369,7 @@
         "number": "CPA-AD",
         "player": "Angel De Los Santos",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1378,7 +1378,7 @@
         "number": "CPA-AOW",
         "player": "Avery Owusu-Asiedu",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1387,7 +1387,7 @@
         "number": "CPA-RAR",
         "player": "Rubel Arias",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1396,7 +1396,7 @@
         "number": "CPA-AC",
         "player": "Argenis Cayama",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1405,7 +1405,7 @@
         "number": "CPA-AH",
         "player": "Andri Hidalgo",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1414,7 +1414,7 @@
         "number": "CPA-AL",
         "player": "Adrian Lunar",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1423,7 +1423,7 @@
         "number": "CPA-AMA",
         "player": "Anthony Martinez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1432,7 +1432,7 @@
         "number": "CPA-AN",
         "player": "Alejandro Nunez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1441,7 +1441,7 @@
         "number": "CPA-AN",
         "player": "Angel Nunez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1450,7 +1450,7 @@
         "number": "CPA-AO",
         "player": "Austin Overn",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1459,7 +1459,7 @@
         "number": "CPA-AP",
         "player": "Alexander Pio",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1468,7 +1468,7 @@
         "number": "CPA-AS",
         "player": "Angel Salio",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1477,7 +1477,7 @@
         "number": "CPA-ASA",
         "player": "Alimber Santa",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1486,7 +1486,7 @@
         "number": "CPA-BBU",
         "player": "Brandon Butterworth",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1495,7 +1495,7 @@
         "number": "CPA-BJ",
         "player": "Brendan Jones",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1504,7 +1504,7 @@
         "number": "CPA-BN",
         "player": "Braden Nett",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1513,7 +1513,7 @@
         "number": "CPA-BW",
         "player": "Braylen Wimmer",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1522,7 +1522,7 @@
         "number": "CPA-CA",
         "player": "Chris Arroyo",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1531,7 +1531,7 @@
         "number": "CPA-CR",
         "player": "Cleiner Ramirez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1540,7 +1540,7 @@
         "number": "CPA-DB",
         "player": "Dawvris Brito",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1549,7 +1549,7 @@
         "number": "CPA-DK",
         "player": "Dax Kilby",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1558,7 +1558,7 @@
         "number": "CPA-DM",
         "player": "Darell Morel",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1567,7 +1567,7 @@
         "number": "CPA-EA",
         "player": "Enddy Azocar",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1576,7 +1576,7 @@
         "number": "CPA-EC",
         "player": "Elaineiker Coronado",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1585,7 +1585,7 @@
         "number": "CPA-ED",
         "player": "Edward Duran",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1594,7 +1594,7 @@
         "number": "CPA-ED",
         "player": "Erick De La Cruz",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1603,7 +1603,7 @@
         "number": "CPA-EM",
         "player": "Ezequiel Melbourne",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1612,7 +1612,7 @@
         "number": "CPA-EMER",
         "player": "Enmanuel Merlo",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1621,7 +1621,7 @@
         "number": "CPA-EPE",
         "player": "Enyervert Perez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1630,7 +1630,7 @@
         "number": "CPA-EQ",
         "player": "Eduardo Quintero",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1639,7 +1639,7 @@
         "number": "CPA-ER",
         "player": "Elian Rosario",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1648,7 +1648,7 @@
         "number": "CPA-FB",
         "player": "Fabricio Blanco",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1657,7 +1657,7 @@
         "number": "CPA-FE",
         "player": "Francisco Espinoza",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1666,7 +1666,7 @@
         "number": "CPA-FR",
         "player": "Francisco Renteria",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1675,7 +1675,7 @@
         "number": "CPA-GB",
         "player": "Gustavo Baptista",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1684,7 +1684,7 @@
         "number": "CPA-IC",
         "player": "Isaias Castillo",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1693,7 +1693,7 @@
         "number": "CPA-JCA",
         "player": "Jose Castro",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1702,7 +1702,7 @@
         "number": "CPA-JCU",
         "player": "Jeancer Custodio",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1711,7 +1711,7 @@
         "number": "CPA-JGO",
         "player": "Josuar Gonzalez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1720,7 +1720,7 @@
         "number": "CPA-JH",
         "player": "Jeyson Horton",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1729,7 +1729,7 @@
         "number": "CPA-JHE",
         "player": "Joniel Hernandez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1738,7 +1738,7 @@
         "number": "CPA-JLO",
         "player": "Jaiden Lo Re",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1747,7 +1747,7 @@
         "number": "CPA-JPA",
         "player": "JoJo Parker",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1756,7 +1756,7 @@
         "number": "CPA-JR",
         "player": "Juan Rijo",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1765,7 +1765,7 @@
         "number": "CPA-JRO",
         "player": "Juan Rojas",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1774,7 +1774,7 @@
         "number": "CPA-JRU",
         "player": "Juan Rujano",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1783,7 +1783,7 @@
         "number": "CPA-JSU",
         "player": "Joseph Sullivan",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1792,7 +1792,7 @@
         "number": "CPA-JT",
         "player": "Juan Torres",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1801,7 +1801,7 @@
         "number": "CPA-KA",
         "player": "Keaton Anthony",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1810,7 +1810,7 @@
         "number": "CPA-KCA",
         "player": "Kyle Carr",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1819,7 +1819,7 @@
         "number": "CPA-KMA",
         "player": "Keyner Martinez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1828,7 +1828,7 @@
         "number": "CPA-LA",
         "player": "Louis Andujar",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1837,7 +1837,7 @@
         "number": "CPA-LC",
         "player": "Luis Cova",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1846,7 +1846,7 @@
         "number": "CPA-LD",
         "player": "Liam Doyle",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1855,7 +1855,7 @@
         "number": "CPA-LD",
         "player": "Luis De La Torre",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1864,7 +1864,7 @@
         "number": "CPA-LDA",
         "player": "Logan Dawson",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1873,7 +1873,7 @@
         "number": "CPA-LP",
         "player": "Luis Pena",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1882,7 +1882,7 @@
         "number": "CPA-LR",
         "player": "Leonardo Reynoso",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1891,7 +1891,7 @@
         "number": "CPA-MM",
         "player": "Miguel Mendez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1900,7 +1900,7 @@
         "number": "CPA-NDE",
         "player": "Nauris De La Cruz",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1909,7 +1909,7 @@
         "number": "CPA-PC",
         "player": "Patrick Copen",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1918,7 +1918,7 @@
         "number": "CPA-PG",
         "player": "Pedro Gomez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1927,7 +1927,7 @@
         "number": "CPA-RA",
         "player": "Randy Arias",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1936,7 +1936,7 @@
         "number": "CPA-RD",
         "player": "Ramiro Dominguez",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1945,7 +1945,7 @@
         "number": "CPA-RD",
         "player": "Ricky Duran",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1954,7 +1954,7 @@
         "number": "CPA-RE",
         "player": "Romeli Espinosa",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1963,7 +1963,7 @@
         "number": "CPA-RG",
         "player": "Randy Guzman",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1972,7 +1972,7 @@
         "number": "CPA-RS",
         "player": "Randy Santana",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1981,7 +1981,7 @@
         "number": "CPA-SB",
         "player": "Sebastian Blanco",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1990,7 +1990,7 @@
         "number": "CPA-SDE",
         "player": "Slater de Brun",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1999,7 +1999,7 @@
         "number": "CPA-SJ",
         "player": "Sir Jamison Jones",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2008,7 +2008,7 @@
         "number": "CPA-SL",
         "player": "Sean Paul Linan",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2017,7 +2017,7 @@
         "number": "CPA-SN",
         "player": "Samy Natera Jr.",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2026,7 +2026,7 @@
         "number": "CPA-SS",
         "player": "Santiago Solarte",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2035,7 +2035,7 @@
         "number": "CPA-SSE",
         "player": "Samil Serrano",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2044,7 +2044,7 @@
         "number": "CPA-ST",
         "player": "Stharlin Torres",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2053,7 +2053,7 @@
         "number": "CPA-TH",
         "player": "Talon Haley",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2062,7 +2062,7 @@
         "number": "CPA-WAR",
         "player": "Wellington Aracena",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2071,7 +2071,7 @@
         "number": "CPA-WD",
         "player": "Wilder Dalis",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2080,7 +2080,7 @@
         "number": "CPA-WV",
         "player": "Wyatt Vincent",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2089,7 +2089,7 @@
         "number": "CPA-WW",
         "player": "Will Watson",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2098,7 +2098,7 @@
         "number": "CPA-YA",
         "player": "Yunior Amparo",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2107,7 +2107,7 @@
         "number": "CPA-YM",
         "player": "Yadier Munoz",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -2116,7 +2116,7 @@
         "number": "CPA-YS",
         "player": "Yordani Soto",
         "team": "2026 Bowman Chrome Baseball",
-        "subset": "Autograph",
+        "subset": "Chrome Prospect Autograph",
         "parallel": "Autograph",
         "serial": null
       },

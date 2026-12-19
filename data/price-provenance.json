@@ -101,7 +101,7 @@
   ],
   "2026-topps-series-2-baseball-hobby-Base-415": [
     1,
-    "base exact SCP $3.20"
+    "Outlier replaced: SCP $3.20 vs base median $0.15 - 21x base median - used set median"
   ],
   "2026-topps-series-2-baseball-hobby-Base-452": [
     1,
@@ -301,7 +301,7 @@
   ],
   "2026-topps-series-2-baseball-hobby-Base-506": [
     1,
-    "base exact SCP $4.00"
+    "Outlier replaced: SCP $4.00 vs base median $0.15 - 27x base median - used set median"
   ],
   "2026-topps-series-2-baseball-hobby-Base-511": [
     1,
@@ -757,7 +757,7 @@
   ],
   "2026-topps-series-2-baseball-hobby-Base-358": [
     1,
-    "base exact SCP $3.99"
+    "Outlier replaced: SCP $3.99 vs base median $0.15 - 27x base median - used set median"
   ],
   "2026-topps-series-2-baseball-hobby-Base-666": [
     1,
@@ -3245,7 +3245,7 @@
   ],
   "2026-topps-allen-ginter-baseball-hobby-Base-157": [
     1,
-    "base exact SCP $10.50"
+    "Outlier replaced: SCP $10.50 vs base median $0.15 - TCDB median $0.20 and Series 2 $0.15 - used set median"
   ],
   "2026-topps-allen-ginter-baseball-hobby-Base-300": [
     1,
@@ -4077,7 +4077,7 @@
   ],
   "2026-topps-chrome-football-hobby-Base-380": [
     1,
-    "base exact SCP $50.00"
+    "Outlier replaced: SCP $50.00 vs base median $0.25 - Bowman $0.15 and Chrome refractor sales near $1-3 - rookie estimate"
   ],
   "2026-topps-chrome-football-hobby-Base-337": [
     1,
@@ -4097,7 +4097,7 @@
   ],
   "2026-topps-chrome-football-hobby-Base-382": [
     1,
-    "base exact SCP $7.50"
+    "Outlier replaced: SCP $7.50 vs base median $0.25 - 30x base median - used set median"
   ],
   "2026-topps-chrome-football-hobby-Base-389": [
     1,
@@ -4169,7 +4169,7 @@
   ],
   "2026-topps-chrome-football-hobby-Base-307": [
     1,
-    "base exact SCP $3.24"
+    "Outlier replaced: SCP $3.24 vs base median $0.25 - 13x base median - used set median"
   ],
   "2026-topps-chrome-football-hobby-Base-324": [
     1,
@@ -4209,7 +4209,7 @@
   ],
   "2026-topps-chrome-football-hobby-Base-10": [
     1,
-    "base exact SCP $18.50"
+    "Outlier replaced: SCP $18.50 vs base median $0.25 - 74x base median - used set median"
   ],
   "2026-topps-chrome-football-hobby-Base-213": [
     64,
@@ -4257,15 +4257,15 @@
   ],
   "2026-topps-chrome-football-hobby-Base-51": [
     1,
-    "base exact SCP $3.01"
+    "Outlier replaced: SCP $3.01 vs base median $0.25 - 12x base median - used set median"
   ],
   "2026-topps-chrome-football-hobby-Base-95": [
     1,
-    "base exact SCP $6.99"
+    "Outlier replaced: SCP $6.99 vs base median $0.25 - Collector Nation base estimate from 12 sales"
   ],
   "2026-topps-chrome-football-hobby-Base-223": [
     1,
-    "base exact SCP $10.00"
+    "Outlier replaced: SCP $10.00 vs base median $0.25 - 40x base median - used set median"
   ],
   "2026-topps-chrome-football-hobby-Base-326": [
     1,
@@ -4277,7 +4277,7 @@
   ],
   "2026-topps-chrome-football-hobby-Base-368": [
     1,
-    "base exact SCP $3.29"
+    "Outlier replaced: SCP $3.29 vs base median $0.25 - 13x base median - used set median"
   ],
   "2026-topps-chrome-football-hobby-Base-2": [
     64,
@@ -4937,7 +4937,7 @@
   ],
   "2025-panini-prizm-football-hobby-Base-135": [
     1,
-    "base exact SCP $5.99"
+    "Outlier replaced: SCP $5.99 vs base median $0.15 - 40x base median - used set median"
   ],
   "2025-panini-prizm-football-hobby-Base-62": [
     1,
@@ -5733,11 +5733,11 @@
   ],
   "2025-panini-prizm-football-hobby-Base-39": [
     1,
-    "base exact SCP $5.34"
+    "Outlier replaced: SCP $5.34 vs base median $0.15 - 36x base median - used set median"
   ],
   "2025-panini-prizm-football-hobby-Base-34": [
     1,
-    "base exact SCP $13.13"
+    "Outlier replaced: SCP $13.13 vs base median $0.15 - 88x base median - used set median"
   ],
   "2025-panini-prizm-football-hobby-Base-382": [
     1,
@@ -5769,7 +5769,7 @@
   ],
   "2025-panini-prizm-football-hobby-Base-292": [
     1,
-    "base exact SCP $3.12"
+    "Outlier replaced: SCP $3.12 vs base median $0.15 - 21x base median - used set median"
   ],
   "2025-panini-prizm-football-hobby-Base-172": [
     1,
@@ -6189,7 +6189,7 @@
   ],
   "2026-bowman-football-hobby-Base-52": [
     1,
-    "base exact SCP $4.00"
+    "Outlier replaced: SCP $4.00 vs base median $0.15 - 27x base median - used set median"
   ],
   "2026-bowman-football-hobby-Base-65": [
     1,
@@ -6729,7 +6729,7 @@
   ],
   "2026-bowman-football-hobby-Base-185": [
     1,
-    "base exact SCP $13.97"
+    "Outlier replaced: SCP $13.97 vs base median $0.15 - 93x base median - used set median"
   ],
   "2026-bowman-football-hobby-Base-8": [
     1,
@@ -7129,7 +7129,7 @@
   ],
   "2026-27-topps-hoops-basketball-hobby-Base-245": [
     1,
-    "base exact SCP $10.00"
+    "Outlier replaced: SCP $10.00 vs base median $0.25 - 40x base median - used set median"
   ],
   "2026-27-topps-hoops-basketball-hobby-Base-232": [
     1,
@@ -7137,11 +7137,11 @@
   ],
   "2026-27-topps-hoops-basketball-hobby-Base-236": [
     1,
-    "base exact SCP $3.38"
+    "Outlier replaced: SCP $3.38 vs base median $0.25 - 14x base median - used set median"
   ],
   "2026-27-topps-hoops-basketball-hobby-Base-277": [
     1,
-    "base exact SCP $3.05"
+    "Outlier replaced: SCP $3.05 vs base median $0.25 - 12x base median - used set median"
   ],
   "2026-27-topps-hoops-basketball-hobby-Base-234": [
     1,
@@ -7813,7 +7813,7 @@
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Base-83": [
     1,
-    "base exact SCP $3.91"
+    "Outlier replaced: SCP $3.91 vs base median $0.15 - 26x base median - used set median"
   ],
   "2026-27-upper-deck-series-1-hockey-hobby-Base-10": [
     1,
@@ -22253,7 +22253,7 @@
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC102": [
     1,
-    "base exact SCP $5.00"
+    "Outlier replaced: SCP $5.00 vs base median $0.25 - 20x base median - used set median"
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC103": [
     129,
@@ -22373,7 +22373,7 @@
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC110": [
     1,
-    "base exact SCP $3.99"
+    "Outlier replaced: SCP $3.99 vs base median $0.25 - 16x base median - used set median"
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC112": [
     1,
@@ -22493,7 +22493,7 @@
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC139": [
     1,
-    "base exact SCP $4.08"
+    "Outlier replaced: SCP $4.08 vs base median $0.25 - 16x base median - used set median"
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC140": [
     129,
@@ -22621,7 +22621,7 @@
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC175": [
     1,
-    "base exact SCP $15.00"
+    "Outlier replaced: SCP $15.00 vs base median $0.25 - 60x base median - used set median"
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC178": [
     1,
@@ -22637,7 +22637,7 @@
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC179": [
     1,
-    "base exact SCP $4.00"
+    "Outlier replaced: SCP $4.00 vs base median $0.25 - 16x base median - used set median"
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC18": [
     129,
@@ -22833,7 +22833,7 @@
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC58": [
     1,
-    "base exact SCP $4.11"
+    "Outlier replaced: SCP $4.11 vs base median $0.25 - 16x base median - used set median"
   ],
   "2026-topps-chrome-update-baseball-hobby-Base-USC59": [
     1,

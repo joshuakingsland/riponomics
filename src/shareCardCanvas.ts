@@ -1,6 +1,7 @@
 // Draws one finished rip as a 1200x675 receipt, sized for a post on X.
-import { cardTeam, unresolved, type Box, type Card } from "./boxes";
+import { cardTeam, type Box, type Card } from "./boxes";
 import { artworkFor, variantKind } from "./artworkLookup";
+import { cardTypeName, cardTypeWithRun, printRun } from "./cardType";
 import { pct, usd } from "./Common";
 import { roi } from "./pricing";
 import type { RankedPull } from "./Results";
@@ -48,27 +49,6 @@ export function shareStats({ result: r }: Opening) {
     roi: ratio === null ? "—" : pct(ratio),
     profit: profit ?? 0,
   };
-}
-
-function printRun(box: Box, card: Card): number | null {
-  const named = /\/ ?(\d+)$/.exec(card.parallel);
-  return (
-    card.serial ??
-    (named
-      ? Number(named[1])
-      : card.parallel === "Gold"
-        ? (box.artwork.goldSerial ?? null)
-        : null)
-  );
-}
-const variantName = (card: Card) =>
-  card.parallel === unresolved
-    ? "Unresolved hit"
-    : card.parallel.replace(/ ?\/ ?\d+$/, "");
-/** Parallel with its print run, such as "Gold /2026". */
-export function shareVariant(box: Box, card: Card) {
-  const run = printRun(box, card);
-  return variantName(card) + (run ? " /" + run : "");
 }
 
 /** Accent of the typographic card. Follows the .fillerCard tones. */
@@ -218,7 +198,7 @@ function drawFiller(ctx: Ctx, box: Box, card: Card, { x, y, w, h }: Rect) {
   ctx.font = font(600, small, "display");
   write(
     ctx,
-    ellipsize(ctx, variantName(card).toUpperCase(), space),
+    ellipsize(ctx, cardTypeName(card).toUpperCase(), space),
     left,
     bottom,
     color.ink,
@@ -261,7 +241,7 @@ function drawCard(
 function cardLine(box: Box, card: Card) {
   return (
     (box.genericCards ? "" : "#" + card.number + " · ") +
-    shareVariant(box, card)
+    cardTypeWithRun(box, card)
   );
 }
 const priceText = (p: RankedPull) =>
@@ -505,7 +485,7 @@ export async function renderShareCard(input: ShareCardInput) {
     "RIPONOMICS $0123456789 " +
     input.box.setName +
     top.pulls
-      .map((p) => p.card.player + p.card.team + p.card.parallel)
+      .map((p) => p.card.player + p.card.team + cardTypeName(p.card))
       .join("");
   const [photos] = await Promise.all([
     Promise.all(
