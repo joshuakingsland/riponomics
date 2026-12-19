@@ -135,14 +135,14 @@ test("the installed catalog has unique, self-consistent boxes", () => {
   assert.deepEqual(catalog.demos, [demoBox]);
   assert(!catalog.boxes.includes(football));
 });
-test("eleven real boxes are registered across four sports", () => {
-  assert.equal(catalog.boxes.length, 11);
+test("fifteen real boxes are registered across four sports", () => {
+  assert.equal(catalog.boxes.length, 15);
   assert.deepEqual(
     catalog.sports.map((s) => [s, catalog.inSport(s).length]),
     [
-      ["baseball", 6],
-      ["football", 3],
-      ["basketball", 1],
+      ["baseball", 8],
+      ["football", 4],
+      ["basketball", 2],
       ["hockey", 1],
     ],
   );
@@ -160,7 +160,7 @@ test("dataset boxes keep every verified value", () => {
     assert.equal(box.year, Number(data.name.slice(0, 4)));
     assert.equal(box.marketPrice?.amount, data.marketPrice);
     assert.equal(box.startingPrices.box, Math.round(data.marketPrice * 100));
-    assert.equal(box.marketPrice?.date, "2026-12-18");
+    assert.equal(box.marketPrice?.date, data.priceObservedDate);
     assert.equal(box.marketPrice?.retailer, data.priceSource);
     // The datasets hold no listing URL, so none may appear.
     assert.equal(box.marketPrice?.url, undefined);
@@ -326,7 +326,7 @@ test("every real box has a price template that imports", () => {
   for (const box of catalog.boxes) {
     assert(box.priceTemplateUrl, box.id);
     const csv = readFileSync("public" + box.priceTemplateUrl, "utf8");
-    const prices = importPrices(csv, box.knownCards, "2026-12-18");
+    const prices = importPrices(csv, box.knownCards, "2026-12-19");
     assert(Object.keys(prices).length > 0);
     const panel = renderToStaticMarkup(
       createElement(PricesPanel, { box, prices: {}, initial: {}, save: noop }),
@@ -390,6 +390,18 @@ test("every real box rips, simulates and prices without invalid numbers", () => 
     for (const name in counts) {
       const p = chance((c) => c.parallel === name);
       assert(p > 0 && p <= 1, box.id + " " + name);
+      // For sparse variants the normal approximation breaks down.
+      // Check the exact upper tail when fewer than five hits are expected.
+      if (p * job.n < 5) {
+        let term = (1 - p) ** job.n;
+        let tail = 1;
+        for (let k = 0; k < counts[name]; k++) {
+          tail -= term;
+          term *= ((job.n - k) * p) / ((k + 1) * (1 - p));
+        }
+        assert(tail >= 2.87e-7, box.id + " " + name);
+        continue;
+      }
       // Five binomial standard deviations.
       assert(
         Math.abs(counts[name] / 1000 - p) <=

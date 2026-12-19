@@ -1,0 +1,40 @@
+import data from "../../data/boxes/2025-topps-dynasty-baseball-hobby.json";
+import { datasetBox } from "./datasetBox";
+
+export default datasetBox(data, {
+  brand: "Topps",
+  wrapperTitle: "Dynasty",
+  groups: {
+    "Dynasty Autograph Patch Cards Design B": "Hit",
+    "Dynasty Sponsor Patch Autograph Cards": "Hit",
+    "Dynasty Special Event Autographed Patch Cards": "Hit",
+    "Dynasty On This Day Autographed Patch Cards": "Hit",
+    "Dynasty Autographed Dual Relic Cards": "Hit",
+    "Dynasty Dual Autographed Patch Cards": "Hit",
+    "Dynasty Triple Autographed Patch Cards": "Hit",
+    "Dynasty Autographed Special Event Baseball Leather Cards": "Hit",
+    "Dynasty Dual Autographed Mlb Logo Patch Cards": "Hit",
+    "Dynasty Autographed Mlb Logo Patch Cards": "Hit",
+    "Dynasty Autographed Batting Glove Cards": "Hit",
+    "Dynasty Autograph Batting Glove Cards Jumbo Logo Variation": "Hit",
+    "Dynasty Autographed Jumbo Patch Cards": "Hit",
+    "Dynasty Dual Autographed Batting Glove Cards": "Hit",
+    "Dynasty Cut Signatures": "Hit",
+    "Dynasty Dual Relic Cut Signatures": "Hit",
+    "Dynasty Dual Autographs Cut Signatures": "Hit",
+    "Silver": "Hit",
+    "Gold": "Hit",
+    "Dynasty Autograph Patch Cards Design B Silver": "Hit",
+    "Dynasty Autograph Patch Cards Design B Gold": "Hit",
+    "Dynasty Sponsor Patch Autograph Cards Gold": "Hit",
+    "Dynasty Special Event Autographed Patch Cards Gold": "Hit",
+    "Dynasty On This Day Autographed Patch Cards Gold": "Hit",
+    "Dynasty Autographed Dual Relic Cards Gold": "Hit",
+    "Dynasty Dual Autographed Patch Cards Gold": "Hit",
+    "Dynasty Triple Autographed Patch Cards Gold": "Hit",
+    "Dynasty Autographed Special Event Baseball Leather Cards Gold": "Hit",
+    "Dynasty Autograph Batting Glove Cards Wrist Strap": "Hit",
+    "Dynasty Autographed Jumbo Patch Cards Gold": "Hit",
+    "Dynasty Dual Autographed Batting Glove Cards Gold": "Hit"
+  },
+});

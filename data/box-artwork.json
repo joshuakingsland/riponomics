@@ -37668,5 +37668,85 @@
         "landscape": false
       }
     ]
+  },
+  "2025-panini-national-treasures-football-hobby": {
+    "path": "/card-art/2025-panini-national-treasures-football-hobby/",
+    "samples": [
+      {
+        "id": "box",
+        "player": "2025 Panini National Treasures Football Hobby Box",
+        "ext": "webp",
+        "landscape": true,
+        "source": "https://www.checklistinsider.com/2025-panini-national-treasures-football"
+      },
+      {
+        "id": "2025-panini-national-treasures-football-hobby-Base-19",
+        "player": "Joe Burrow",
+        "ext": "webp",
+        "landscape": false,
+        "source": "https://www.checklistinsider.com/2025-panini-national-treasures-football",
+        "asset": "https://xcdn.checklistinsider.com/public/2026/01/2025-Panini-National-Treasures-Football-Base-Joe-Burrow.jpeg"
+      }
+    ]
+  },
+  "2025-topps-dynasty-baseball-hobby": {
+    "path": "/card-art/2025-topps-dynasty-baseball-hobby/",
+    "samples": [
+      {
+        "id": "box",
+        "player": "2025 Topps Dynasty Baseball Hobby Box",
+        "ext": "webp",
+        "landscape": true,
+        "source": "https://www.checklistinsider.com/2025-topps-dynasty-baseball"
+      },
+      {
+        "id": "2025-topps-dynasty-baseball-hobby-Base-DAP-CY1",
+        "player": "Christian Yelich",
+        "ext": "webp",
+        "landscape": true,
+        "source": "https://www.ebay.com/itm/137741798829",
+        "asset": "https://i.ebayimg.com/images/g/x5UAAeSwKYJqqcWJ/s-l1600.jpg"
+      }
+    ]
+  },
+  "2025-bowman-draft-baseball-hobby": {
+    "path": "/card-art/2025-bowman-draft-baseball-hobby/",
+    "samples": [
+      {
+        "id": "box",
+        "player": "2025 Bowman Draft Baseball Hobby Box",
+        "ext": "webp",
+        "landscape": true,
+        "source": "https://www.checklistinsider.com/2025-bowman-draft-baseball"
+      },
+      {
+        "id": "2025-bowman-draft-baseball-hobby-Base-BD-3",
+        "player": "Kade Anderson",
+        "ext": "webp",
+        "landscape": false,
+        "source": "https://www.checklistinsider.com/2025-bowman-draft-baseball",
+        "asset": "https://xcdn.checklistinsider.com/public/2025/12/2025-Bowman-Draft-Baseball-Base-Prospects-Paper-Kade-Anderson-1st.jpeg"
+      }
+    ]
+  },
+  "2025-26-panini-prizm-basketball-hobby": {
+    "path": "/card-art/2025-26-panini-prizm-basketball-hobby/",
+    "samples": [
+      {
+        "id": "box",
+        "player": "2025-26 Panini Prizm Basketball Hobby Box",
+        "ext": "webp",
+        "landscape": true,
+        "source": "https://www.checklistinsider.com/2025-26-panini-prizm-basketball"
+      },
+      {
+        "id": "2025-26-panini-prizm-basketball-hobby-Base-183",
+        "player": "Mohamed Dabone",
+        "ext": "webp",
+        "landscape": false,
+        "source": "https://www.ebay.com/itm/407125049261",
+        "asset": "https://i.ebayimg.com/images/g/9NkAAeSwQQxqdLOm/s-l1600.jpg"
+      }
+    ]
   }
 }

@@ -8,22 +8,36 @@ import "./styles.css";
 import type { Metadata } from "next";
 import { Header } from "../Common";
 
+const title = "Riponomics | Sports Card Pack & Box Simulator";
+const socialDescription =
+  "Simulate ripping real sports hobby boxes with verified card photos, raw market prices, and instant ROI and chase odds.";
+
 export const metadata: Metadata = {
-  title: "Riponomics | Sports Card Pack & Box Simulator",
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://riponomics.vercel.app",
+  ),
+  title,
   description:
     "Rip simulated hobby boxes across Baseball, Football, Basketball, and Hockey with real verified card photos, SportsCardsPro raw market comps, and live P&L tracking.",
   openGraph: {
-    title: "Riponomics | Sports Card Pack & Box Simulator",
-    description:
-      "Simulate ripping 11 real sports hobby boxes with verified card photos, live raw market prices, and instant ROI / chase odds.",
+    title,
+    description: socialDescription,
     type: "website",
     siteName: "Riponomics",
+    images: [
+      {
+        url: "/og-card.png",
+        width: 1200,
+        height: 630,
+        alt: "Riponomics — Real Odds. Real Comps. Rip Before You Buy.",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Riponomics | Sports Card Pack & Box Simulator",
-    description:
-      "Rip 11 real sports hobby boxes with verified card photos, live market prices, and instant P&L.",
+    title,
+    description: socialDescription,
+    images: ["/og-card.png"],
   },
 };
 

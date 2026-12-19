@@ -3,7 +3,18 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import index from "../data/boxes/index.json";
 import { boxLayout, type Model } from "../src/model";
+const retailers: Record<string, string> = {
+  "2025-panini-national-treasures-football-hobby": "Matt's Dugout",
+  "2025-topps-dynasty-baseball-hobby": "Fast Break Trading Cards",
+  "2025-26-panini-prizm-basketball-hobby": "Break Point Cards",
+  "2025-bowman-draft-baseball-hobby": "Chicago Sports Cards",
+};
 const expected = {
+  "2025-panini-national-treasures-football-hobby": [2770, 1, 10, 0],
+  "2025-topps-dynasty-baseball-hobby": [3750, 1, 1, 0],
+  "2025-26-panini-prizm-basketball-hobby": [268, 12, 12, 0],
+  "2025-bowman-draft-baseball-hobby": [950, 12, 32, 0],
+
   "2026-topps-chrome-update-baseball-hobby": [444.95, 20, 4, 0],
   "2026-topps-update-baseball-hobby-jumbo": [374.95, 10, 40, 2],
   "2026-topps-series-2-baseball-hobby": [149.95, 20, 12, 1],
@@ -39,8 +50,8 @@ for (const { file, priceTemplate, sourceUrls, ...entry } of index)
       "sources",
     ])
       assert.ok(b[key].length);
-    assert.equal(b.priceSource, "Dave & Adam's Card World");
-    assert.equal(b.priceObservedDate, "2026-12-18");
+    assert.equal(b.priceObservedDate, retailers[id] ? "2026-12-19" : "2026-12-18");
+    assert.equal(b.priceSource, retailers[id] ?? "Dave & Adam's Card World");
     assert.ok(b.baseSetSize > 0 && b.totalBaseCards === null);
     assert.ok(
       b.releaseDate === null || Number.isFinite(Date.parse(b.releaseDate)),
@@ -105,17 +116,20 @@ for (const { file, priceTemplate, sourceUrls, ...entry } of index)
           r.probability,
           denominator
             ? 1 / denominator
-            : b.boxGuarantees.find((h: { slot: string }) => h.slot === r.slot)
-                .count / p,
+            : (b.boxGuarantees.find((h: { slot: string }) => h.slot === r.slot)
+                .count - m.regular.filter((s) => s === r.slot).length * p) / p,
         );
       }
     }
+    const variants = new Set(m.cards.map((card) => card.parallel));
+    for (const expansion of b.parallelExpansions ?? [])
+      variants.add(expansion.targetParallel);
     for (const weights of Object.values(m.slots)) {
       assert.ok(
         Math.abs(Object.values(weights).reduce((a, v) => a + v, 0) - 1) < 1e-9,
       );
       for (const [variant, w] of Object.entries(weights))
-        assert.ok(w > 0 && m.cards.some((x) => x.parallel === variant));
+        assert.ok(w > 0 && variants.has(variant));
     }
     const ids = m.cards.map((x) => x.id);
     assert.equal(new Set(ids).size, ids.length);
@@ -131,7 +145,7 @@ for (const { file, priceTemplate, sourceUrls, ...entry } of index)
     for (const row of rows) {
       const [id, cond, cur, date, source, samples, provenance, price] = row.split(",");
       assert.ok(id && cond === "raw" && cur === "USD");
-      assert.equal(date, "2026-12-18");
+      assert.equal(date, b.priceObservedDate);
       assert.notEqual(source, "TEMPLATE");
       assert.ok(Number(samples) > 0, id + " should have positive comp sample count");
       assert.ok(!/placeholder/i.test(provenance), id + " should have real provenance");

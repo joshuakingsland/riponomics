@@ -186,7 +186,7 @@ test("live coverage is derived from the data files", () => {
 });
 
 test("every resolved photo exists and placeholders never hide a listed photo", () => {
-  assert.equal(catalog.boxes.length, 11);
+  assert.equal(catalog.boxes.length, 15);
   for (const box of catalog.boxes) {
     assert.equal(box.genericCards, false, box.id + " must not use genericCards");
     const resolve = artworkFor(box);
