@@ -1,5 +1,5 @@
 "use client";
-import { Fragment, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import {
   bonusPerBox,
@@ -10,7 +10,7 @@ import {
 } from "./boxes";
 import type { Catalog } from "./boxes/catalog";
 import { BoxThumb } from "./Artwork";
-import { Modal, usd } from "./Common";
+import { Modal, onNavigate, usd } from "./Common";
 import { packLayout, plural } from "./stats";
 
 const storageKey = "riponomics/selected-box";
@@ -78,6 +78,14 @@ export function BoxSelector({
   const hidden =
     sport !== "all" && !box.demo && box.sport !== sport;
   const market = box.marketPrice;
+  useEffect(
+    () =>
+      onNavigate(() => {
+        show(false);
+        setPickerOpen(false);
+      }),
+    [],
+  );
   function pick(id: string) {
     choose(id);
     setPickerOpen(false);
@@ -96,38 +104,37 @@ export function BoxSelector({
                   <span className="setYear">{box.year}</span>
                 </div>
                 <div className="setSub boxFacts">
-                  {/* One flex item, so the facts wrap like a sentence. */}
+                  {/* One flex item, so the facts wrap like a sentence. CSS adds
+                      the dot after each fact, so hiding one hides its dot. */}
                   <span className="boxFactsLine">
-                    <span>{sportLabels[box.sport]}</span>
-                    {" · "}
-                    <span>{box.format}</span>
-                    {" · "}
-                    <span>
-                      {packLayout(box)}
-                    </span>
+                    <span>{sportLabels[box.sport]}</span>{" "}
+                    <span>{box.format}</span>{" "}
+                    <span>{packLayout(box)}</span>{" "}
                     {bonusNotes(box).map((note) => (
                       <Fragment key={note}>
-                        {" · "}
-                        <span>{note}</span>
+                        <span>{note}</span>{" "}
                       </Fragment>
                     ))}
-                    {" · "}
-                    <strong>
-                      {usd(box.startingPrices.box)}{" "}
-                      {market ? (
-                        <Listing market={market} />
-                      ) : (
-                        <small>example price</small>
-                      )}
-                    </strong>
-                    {" · "}
-                    <button
-                      type="button"
-                      aria-label="Format details"
-                      onClick={() => show(true)}
-                    >
-                      Details
-                    </button>
+                    <span>
+                      <strong>{usd(box.startingPrices.box)}</strong>
+                      <span className="boxListing">
+                        {" "}
+                        {market ? (
+                          <Listing market={market} />
+                        ) : (
+                          <small>example price</small>
+                        )}
+                      </span>
+                    </span>{" "}
+                    <span>
+                      <button
+                        type="button"
+                        aria-label="Format details"
+                        onClick={() => show(true)}
+                      >
+                        Details
+                      </button>
+                    </span>
                   </span>
                 </div>
               </div>

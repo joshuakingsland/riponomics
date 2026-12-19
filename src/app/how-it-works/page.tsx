@@ -57,10 +57,32 @@ export default function Guide() {
           <p key={text}>{text}</p>
         ))}
         <p>
-          Purchase prices start from a dated retail price. Enter your own cost.
-          No sold card prices are supplied. Imported prices apply only to
-          matching pulls. Complete product ROI and break-even projections remain
-          unavailable.
+          Riponomics uses reference box art and card photos to identify checklist
+          entries for editorial and educational purposes. When no reference photo
+          is available, we use an original typographic card-back placeholder.
+          All product, team, league and manufacturer names, logos and imagery
+          belong to their respective trademark and copyright owners.
+          Riponomics is not affiliated with or endorsed by them.
+        </p>
+        <h3>How are returns estimated?</h3>
+        <p>
+          Rip and Simulate update Gross value, Net proceeds, Profit/loss and ROI
+          as you open cards or run simulations. Gross value includes kept cards.
+          We use dated SportsCardsPro direct comps for raw (ungraded) cards
+          where available and modeled estimates otherwise. Actual sales may
+          differ. Imported prices apply only to matching cards.
+        </p>
+        <p>
+          You can adjust the purchase price and selling assumptions in Settings.
+          By default, cards worth at least $2.00 sell individually. Net proceeds
+          deduct a 12% selling fee plus $1.00 per sold card ($0.75 outbound
+          shipping and $0.25 supplies). Cards below $2.00 are kept for $0 in
+          proceeds unless you enable bulk sales and set a net amount per card.
+        </p>
+        <p>
+          Profit or loss equals net proceeds minus your purchase price, tax and
+          inbound shipping. ROI expresses that result as a percentage of total
+          cost and is undefined at zero cost.
         </p>
         {provenance && <p>Odds basis: {provenanceLabels[provenance]}.</p>}
         {!!guarantees.length && (
@@ -124,10 +146,10 @@ export default function Guide() {
           </>
         )}
         {notes.openQuestions && (
-          <>
-            <h3>Open questions</h3>
+          <details>
+            <summary>Open questions (research notes)</summary>
             <p>{notes.openQuestions}</p>
-          </>
+          </details>
         )}
         {!box.genericCards && (
           <>
@@ -136,8 +158,7 @@ export default function Guide() {
             </h3>
             <p>
               Card numbers and subjects from the published checklist. Multiple
-              names can appear on one card. No artwork or resale prices
-              included.
+              names can appear on one card.
             </p>
             <label>
               Search by number or name
@@ -208,8 +229,8 @@ export default function Guide() {
           the nearest cent, half up.
         </p>
         <p>
-          The original price file is dated December 18, 2026. Prices have no
-          underlying sales. Import authorized raw USD data under Settings, Price data.
+          Only the Pennant League demo uses fictional example prices. You can
+          import authorized raw USD data under Settings, Price data.
           Dates are UTC. Prices older than 90 days are stale, fewer than three
           sales are thin. Missing values are unknown. Partial net assumes
           unpriced cards are kept and excludes potential additional proceeds.

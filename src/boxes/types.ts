@@ -498,7 +498,7 @@ function build(d: z.output<typeof boxSchema>) {
       },
     },
     notes: {
-      disclaimer: `Partial ${shortFormat} simulation · Estimated pulls from selected published rates. Uniform checklist weights, assumed slot rules, no resale projections.`,
+      disclaimer: `Partial ${shortFormat} simulation · Estimated pulls from selected published rates. Uniform checklist weights, assumed slot rules and estimated resale values.`,
       coverage: [
         "Official checklist",
         "Estimated pack layout",

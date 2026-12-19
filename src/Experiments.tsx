@@ -1,6 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { bonusPerBox, cardTitle, type Box, type Card } from "./boxes";
-import { type Costs, type Prices, total, cents } from "./pricing";
+import {
+  type Costs,
+  type Prices,
+  total,
+  cents,
+  priceSourceLabel,
+} from "./pricing";
 import {
   bonusText,
   type Summary,
@@ -9,7 +15,12 @@ import {
   type Job,
 } from "./stats";
 import { Select, Money, usd, pct, seed } from "./Common";
-import { cardGroupLabel, cardTypeLabel, cardTypeWithRun } from "./cardType";
+import {
+  cardGroupLabel,
+  cardTypeLabel,
+  cardTypeWithRun,
+  printRun,
+} from "./cardType";
 import { BonusBreakdown, describe, isPlainBase, snapshot } from "./Results";
 import { makeWorker } from "./makeWorker";
 import { engine, chase } from "./engine";
@@ -92,7 +103,7 @@ export function Batch({ costs, prices, share, box }: Inputs) {
       <h2>Box simulations</h2>
       <p>
         {!box.demo
-          ? "Estimate how many boxes contain each parallel, insert or hit. No resale or break-even projections. Your session stays unchanged."
+          ? "Estimate gross value, net proceeds, profit or loss and break-even across many boxes, and how many contain each parallel, insert or hit. Your session stays unchanged."
           : "Test net proceeds across independent boxes without changing your session."}
       </p>
       {running ? (
@@ -303,20 +314,65 @@ function HobbyResults({
 const chaseType = (card: Card) =>
   isPlainBase(card) ? "Base" : cardTypeLabel(card);
 type Kind = "Exact card" | "Player" | "Parallel";
+/** Longest odds per box for a suggested chase. */
+const minChance = 1 / 1000;
+/**
+ * A card worth chasing to start with, or null when the box has none. The
+ * featured player's easiest numbered card wins. Other boxes use the numbered or
+ * signed card with the highest price of its own, not an estimated one.
+ */
+export function suggestedChase(
+  box: Box,
+  prices: Prices,
+  chance: (match: (card: Card) => boolean) => number,
+): Card | null {
+  // Cards of one parallel are equally likely, so one lookup covers them all.
+  const odds = new Map<string, number>();
+  const oddsOf = (card: Card) => {
+    const known = odds.get(card.parallel);
+    if (known !== undefined) return known;
+    const p = chance((c) => c.id === card.id);
+    odds.set(card.parallel, p);
+    return p;
+  };
+  const priced = box.knownCards.filter((c) => prices[c.id] && !isPlainBase(c));
+  if (box.featuredPlayer) {
+    const [easiest] = priced
+      .filter((c) => c.player === box.featuredPlayer && printRun(box, c))
+      .sort((a, b) => oddsOf(b) - oddsOf(a));
+    if (easiest) return easiest;
+  }
+  return (
+    priced
+      .filter(
+        (c) =>
+          (printRun(box, c) ||
+            /\bauto|\bsign/i.test(c.subset + " " + cardTypeLabel(c))) &&
+          priceSourceLabel(prices[c.id]) !== "Modeled estimate",
+      )
+      .sort((a, b) => prices[b.id].cents - prices[a.id].cents)
+      .find((c) => oddsOf(c) >= minChance) ?? null
+  );
+}
 export function Chase({ prices, costs, share, box }: Inputs) {
   const { model, knownCards: cards, rateIndex } = box;
   const real = !box.demo;
   const { chance } = useMemo(() => engine(model), [model]);
   // Generic cards have no players or numbers to look for, only variants.
   const generic = box.genericCards;
+  const [suggested] = useState(() =>
+    real && !generic ? suggestedChase(box, prices, chance) : null,
+  );
   const [kind, setKind] = useState<Kind>(
-    generic ? "Parallel" : real ? "Player" : "Exact card",
+    generic ? "Parallel" : real && !suggested ? "Player" : "Exact card",
   );
   const [target, choose] = useState(
     generic
       ? chaseType(cards.find((c) => c.parallel !== "Base")!)
       : real
-        ? (box.featuredPlayer ?? cards[0].player.split(" / ")[0])
+        ? (suggested?.id ??
+          box.featuredPlayer ??
+          cards[0].player.split(" / ")[0])
         : cards[2].id,
   );
   const [qty, count] = useState("10");

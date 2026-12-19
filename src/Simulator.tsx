@@ -34,21 +34,58 @@ import {
   add,
   purchase,
   reveal,
+  saleCounts,
   totals,
+  withResale,
 } from "./session";
-import { Money, Badge, Modal, Share, usd, pct, seed } from "./Common";
+import {
+  Money,
+  Badge,
+  Modal,
+  Share,
+  onNavigate,
+  usd,
+  pct,
+  seed,
+} from "./Common";
 import { ArtworkCoverage, Pack } from "./Artwork";
-import { OpeningResult, SessionResult, Score, resultText } from "./Results";
+import {
+  OpeningResult,
+  SessionResult,
+  Score,
+  proceedsNote,
+  resultText,
+} from "./Results";
 import { ShareRipModal } from "./ShareRipModal";
 
-const Batch = dynamic(
-  () => import("./Experiments").then((m) => m.Batch),
-  { ssr: false },
-);
-const Chase = dynamic(
-  () => import("./Experiments").then((m) => m.Chase),
-  { ssr: false },
-);
+/** Stands in for an analysis panel while its code loads. */
+function PanelLoading({ title, fields }: { title: string; fields: number }) {
+  return (
+    <section className="panel experiment panelLoading" aria-busy="true">
+      <h2>{title}</h2>
+      <p role="status">Loading…</p>
+      <div className="pair" aria-hidden>
+        {Array.from({ length: fields }, (_, i) => (
+          <span key={i} className="loadingField" />
+        ))}
+      </div>
+      <div className="metrics" aria-hidden>
+        {[0, 1, 2].map((i) => (
+          <span key={i} className="loadingFigure" />
+        ))}
+      </div>
+    </section>
+  );
+}
+const loadExperiments = () => import("./Experiments");
+const Batch = dynamic(() => loadExperiments().then((m) => m.Batch), {
+  ssr: false,
+  loading: () => <PanelLoading title="Box simulations" fields={2} />,
+});
+const Chase = dynamic(() => loadExperiments().then((m) => m.Chase), {
+  ssr: false,
+  loading: () => <PanelLoading title="Choose your chase" fields={4} />,
+});
 const Fees = dynamic(
   () => import("./Settings").then((m) => m.Fees),
   { ssr: false },
@@ -114,7 +151,35 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
 
   const { session, prices } = db;
   const unit = page === "rip" ? db.unit : "box";
-  const latest = session.history[0];
+  // Saved rips keep the costs they were made with. Everything shown uses the
+  // current selling settings, so the totals always follow from them.
+  const history = useMemo(
+    () => withResale(session.history, { pack: db.pack, box: db.box }),
+    [session.history, db.pack, db.box],
+  );
+  const latest = history[0];
+
+  useEffect(
+    () =>
+      onNavigate(() => {
+        stack([]);
+        // A price left invalid must not block the next page out of sight.
+        edit(null);
+      }),
+    [],
+  );
+
+  // Fetch the other tabs' code once this page is idle, so opening them
+  // does not wait for the network.
+  useEffect(() => {
+    const load = () => void loadExperiments().catch(() => {});
+    if (!window.requestIdleCallback) {
+      const timer = setTimeout(load, 2000);
+      return () => clearTimeout(timer);
+    }
+    const idle = requestIdleCallback(load, { timeout: 4000 });
+    return () => cancelIdleCallback(idle);
+  }, []);
 
   useEffect(() => {
     const route = () =>
@@ -193,51 +258,21 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
   const covered = Object.keys(prices).length;
   const exp = { costs, prices, share, box };
 
-  // Compute active scoreboard metrics (this rip vs the whole session)
-  const sessionTotals = useMemo(() => totals(session.history), [session.history]);
-  const activeSpend =
-    scoreTab === "opening"
-      ? latest
-        ? latest.result.spend
-        : 0
-      : sessionTotals.spend;
-  const activeGross =
-    scoreTab === "opening"
-      ? latest
-        ? latest.result.gross
-        : null
-      : session.history.length
-        ? sessionTotals.gross
-        : null;
-  const activeNet =
-    scoreTab === "opening"
-      ? latest
-        ? latest.result.net
-        : null
-      : session.history.length
-        ? sessionTotals.net
-        : null;
-  const activeMissing =
-    scoreTab === "opening"
-      ? latest
-        ? latest.result.missing
-        : 0
-      : sessionTotals.missing;
-  const activeCount =
-    scoreTab === "opening"
-      ? latest
-        ? latest.result.count
-        : 0
-      : sessionTotals.count;
-  const activeNoPrices = activeCount > 0 && activeCount === activeMissing;
-  const activeProfit =
-    activeNet !== null && !activeNoPrices
-      ? activeNet - activeSpend
-      : null;
+  // Ledger of the active tab (this rip or the whole session)
+  const scope = useMemo(
+    () => (scoreTab === "opening" ? history.slice(0, 1) : history),
+    [history, scoreTab],
+  );
+  const ledger = useMemo(() => totals(scope), [scope]);
+  const note = useMemo(
+    () => proceedsNote(saleCounts(scope), scope, db[unit]),
+    [scope, db, unit],
+  );
+  const activeSpend = ledger.spend;
+  const priced = ledger.count > ledger.missing;
+  const activeProfit = priced ? ledger.net - activeSpend : null;
   const activeRoi =
-    activeNet !== null && activeSpend > 0 && !activeNoPrices
-      ? roi(activeNet - activeSpend, activeSpend)
-      : null;
+    activeProfit === null ? null : roi(activeProfit, activeSpend);
 
   const resultClass = !activeProfit ? "" : activeProfit < 0 ? "loss" : "gain";
 
@@ -361,15 +396,15 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                   <strong>{usd(activeSpend)}</strong>
                 </div>
                 <div>
-                  <small>Pulled</small>
-                  <strong>
-                    {activeGross === null || activeNoPrices
-                      ? "—"
-                      : usd(activeGross)}
-                  </strong>
+                  <small>Gross value</small>
+                  <strong>{priced ? usd(ledger.gross) : "—"}</strong>
                 </div>
                 <div>
-                  <small>Net</small>
+                  <small>Net proceeds</small>
+                  <strong>{priced ? usd(ledger.net) : "—"}</strong>
+                </div>
+                <div>
+                  <small>Profit / loss</small>
                   <strong className={resultClass}>
                     {activeProfit === null
                       ? "—"
@@ -384,13 +419,14 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                 </div>
               </div>
             </div>
+            <p className="ledgerNote">{note}</p>
 
             {/* Card Grid Area */}
             {latest && scoreTab === "session" ? (
-              <SessionResult history={session.history} />
+              <SessionResult history={history} />
             ) : latest ? (
               <OpeningResult
-                key={latest.seed + "-" + session.history.length}
+                key={latest.seed + "-" + history.length}
                 opening={latest}
                 share={() => share(resultText(latest))}
                 embedded
@@ -484,7 +520,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
             {page === "simulate" ? <Batch {...exp} /> : <Chase {...exp} />}
           </div>
           <Score
-            history={session.history}
+            history={history}
             model={m}
             reset={() => show("Reset session?")}
           />
@@ -568,7 +604,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                   totals cover these.
                 </p>
               )}
-              {session.history.map((o, i) => (
+              {history.map((o, i) => (
                 <div key={i} className="historyRow">
                   <div>
                     <b>

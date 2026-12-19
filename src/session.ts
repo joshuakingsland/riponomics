@@ -1,7 +1,7 @@
 import type { Unit } from "./engine";
 import { opener } from "./engine";
-import { catalog, product } from "./model";
-import type { Costs, Prices } from "./pricing";
+import { catalog, product, unresolved } from "./model";
+import { priceCards, type Costs, type Prices } from "./pricing";
 import { priceTable, unpackPrices } from "./priceDiff";
 import { bonusStats } from "./stats";
 /**
@@ -60,6 +60,38 @@ export function totals(history: Opening[]) {
     }
   }
   return sum;
+}
+
+/**
+ * The same openings sold under the current selling settings of their unit. What
+ * was paid, the cards and their prices stay as recorded at the rip.
+ */
+export function withResale(
+  history: Opening[],
+  current: Record<Unit, Costs>,
+): Opening[] {
+  return history.map((o) => {
+    const { price, tax, inbound } = o.costs;
+    const costs: Costs = { ...current[o.unit], price, tax, inbound };
+    if ((Object.keys(costs) as (keyof Costs)[]).every((k) => costs[k] === o.costs[k]))
+      return o;
+    return { ...o, costs, result: priceCards(o.packs.flat(), o.prices, costs) };
+  });
+}
+
+/** How priceCards() treated each card: sold singly, below the minimum, unpriced. */
+export function saleCounts(history: Opening[]) {
+  const counts = { sellable: 0, below: 0, unpriced: 0, unmodeled: 0 };
+  for (const { packs, prices, costs } of history)
+    for (const card of packs.flat()) {
+      const quote = prices[card.id];
+      if (quote) counts[quote.cents < costs.minimum ? "below" : "sellable"]++;
+      else {
+        counts.unpriced++;
+        if (card.parallel === unresolved) counts.unmodeled++;
+      }
+    }
+  return counts;
 }
 
 // Store seeds, not cards. Each distinct set of costs and prices is kept once,
