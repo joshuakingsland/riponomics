@@ -708,7 +708,7 @@ export function Pack({ box }: { box: Box }) {
           {box.model.sport.toUpperCase()}
         </text>
         <text x="131" y="339" fontSize="12" letterSpacing="2.4">
-          {box.cardsPerPack} TRADING CARDS
+          {box.cardsPerPack} TRADING {box.cardsPerPack === 1 ? "CARD" : "CARDS"}
         </text>
         {[0, 354].map((y) => (
           <g key={y}>

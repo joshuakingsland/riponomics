@@ -197,7 +197,7 @@ export function Batch({ costs, prices, share, box }: Inputs) {
             {r.bins.map((value, i) => (
               <span
                 key={i}
-                title={value + " boxes"}
+                title={value + (value === 1 ? " box" : " boxes")}
                 style={{ height: (100 * value) / Math.max(...r.bins) + "%" }}
               />
             ))}
@@ -486,7 +486,7 @@ export function Chase({ prices, costs, share, box }: Inputs) {
           <strong>{probability(p)}</strong>
         </div>
         <div>
-          <small>{valid ? qty : "—"} boxes</small>
+          <small>{valid ? qty : "—"} {n === 1 ? "box" : "boxes"}</small>
           <strong>{valid ? probability(amount.probability) : "—"}</strong>
         </div>
         <div>
@@ -499,7 +499,7 @@ export function Chase({ prices, costs, share, box }: Inputs) {
       )}
       {costs && valid && (!real || total(costs) > 0) && (
         <p>
-          {qty} boxes cost {usd(n * total(costs))}.{" "}
+          {qty} {n === 1 ? "box costs" : "boxes cost"} {usd(n * total(costs))}.{" "}
           {real
             ? "Estimated odds assume independent boxes" +
               (generic ? "" : ", equal weights within each checklist") +
@@ -531,7 +531,7 @@ export function Chase({ prices, costs, share, box }: Inputs) {
               probability(p) +
               ", " +
               qty +
-              " independent boxes " +
+              (n === 1 ? " independent box " : " independent boxes ") +
               probability(amount.probability) +
               ". Expected spend " +
               usd(expected!) +

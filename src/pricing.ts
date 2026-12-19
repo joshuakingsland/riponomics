@@ -68,6 +68,11 @@ export function flags(q: Quote, now = Date.now()) {
     q.samples < 3 ? "Thin" : "",
   ].filter(Boolean);
 }
+/** The same warnings in plain words, for one card. */
+export const flagNotes = (q: Quote, now?: number) =>
+  flags(q, now).map((flag) =>
+    flag === "Thin" ? "Limited comp data" : "Comp older than 90 days",
+  );
 const money = z.int().min(0).max(99999999);
 export const settings = z.strictObject({
   price: money,

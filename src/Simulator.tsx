@@ -6,11 +6,19 @@ import {
   type Costs,
   type Prices,
   cents,
-  defaultCosts,
   roi,
   total,
 } from "./pricing";
 import { type Unit } from "./engine";
+import { packLayout, plural } from "./stats";
+import {
+  type Store,
+  compactStorage,
+  decodeStore,
+  encodeStore,
+  freshStore,
+  storeKey,
+} from "./storage";
 import {
   bonusPerBox,
   catalog,
@@ -21,9 +29,7 @@ import {
 } from "./boxes";
 import { BoxSelector, readChoice, saveChoice } from "./BoxSelector";
 import {
-  type Session,
-  serialize,
-  restore,
+  MAX_HISTORY,
   empty,
   add,
   purchase,
@@ -59,14 +65,6 @@ const titles = {
 };
 type Page = keyof typeof titles;
 type ScoreTab = "opening" | "session";
-type Store = {
-  session: Session;
-  prices: Prices;
-  pack: Costs;
-  box: Costs;
-  motion: boolean;
-  unit: Unit;
-};
 type Dialog =
   | "Settings"
   | "Costs & fees"
@@ -75,17 +73,6 @@ type Dialog =
   | "Share summary"
   | "Share rip"
   | "Price data";
-
-function init(prices: Prices, { startingPrices }: CatalogBox): Store {
-  return {
-    session: empty,
-    prices,
-    pack: { ...defaultCosts, price: startingPrices.pack },
-    box: { ...defaultCosts, price: startingPrices.box },
-    motion: false,
-    unit: "box",
-  };
-}
 
 export default function Simulator({ initial }: { initial: Prices }) {
   const [box, select] = useState(defaultBox);
@@ -112,11 +99,11 @@ export default function Simulator({ initial }: { initial: Prices }) {
 
 function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
   const m = box.model;
-  const key = "riponomics/" + m.sku + "/" + m.version;
+  const key = storeKey(box);
   const isReal = !box.demo;
   const [page, setPage] = useState<Page>("rip");
   const [scoreTab, setScoreTab] = useState<ScoreTab>("opening");
-  const [db, set] = useState(() => init(initial, box));
+  const [db, set] = useState(() => freshStore(initial, box));
   const [ready, start] = useState(false);
   const [storageError, fail] = useState(false);
   // Dialogs opened from another dialog stack up, so closing one returns to it.
@@ -142,43 +129,30 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
     window.addEventListener("hashchange", route);
     queueMicrotask(() => {
       try {
+        compactStorage(localStorage, catalog.boxes, (b) =>
+          b === box ? initial : defaultBoxPrices(b),
+        );
         const saved = localStorage.getItem(key);
-        if (saved) {
-          const data = JSON.parse(saved);
-          const restoredPrices =
-            data.prices && Object.keys(data.prices).length > 0
-              ? data.prices
-              : initial;
-          const restoredSession =
-            data.session?.sku === m.sku ? restore(data.session) : empty;
-          set({
-            ...data,
-            prices: restoredPrices,
-            session: restoredSession,
-          });
-        } else if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        if (saved) set(decodeStore(saved, box, initial));
+        else if (matchMedia("(prefers-reduced-motion: reduce)").matches)
           set((prev) => ({ ...prev, motion: true }));
-        }
       } catch {
         fail(true);
       }
       start(true);
     });
     return () => window.removeEventListener("hashchange", route);
-  }, [key, m, initial]);
+  }, [key, box, initial]);
 
   useEffect(() => {
     if (!ready) return;
     try {
-      localStorage.setItem(
-        key,
-        JSON.stringify({ ...db, session: serialize(db.session, m) }),
-      );
+      localStorage.setItem(key, encodeStore(db, box, initial));
       if (storageError) queueMicrotask(() => fail(false));
     } catch {
       queueMicrotask(() => fail(true));
     }
-  }, [db, ready, storageError, key, m]);
+  }, [db, ready, storageError, key, box, initial]);
 
   function update(patch: Partial<Store>) {
     set((prev) => ({ ...prev, ...patch }));
@@ -322,11 +296,9 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                   {isBox
                     ? box.format +
                       " (" +
-                      box.packsPerBox +
-                      " packs × " +
-                      box.cardsPerPack +
+                      packLayout(box) +
                       ")"
-                    : "Single pack (" + box.cardsPerPack + " cards)"}
+                    : "Single pack (" + plural(box.cardsPerPack, "card") + ")"}
                 </h2>
                 <div className="ripStageLinks">
                   {!isReal && <Badge />}
@@ -588,6 +560,12 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
             <p>No openings yet in this session.</p>
           ) : (
             <div className="historyList">
+              {session.history.length === MAX_HISTORY && (
+                <p>
+                  Only your latest {MAX_HISTORY} openings are kept. Session
+                  totals cover these.
+                </p>
+              )}
               {session.history.map((o, i) => (
                 <div key={i} className="historyRow">
                   <div>
@@ -596,7 +574,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                       {o.seed}
                     </b>
                     <small>
-                      {o.result.count} cards · Spent {usd(o.result.spend)} ·
+                      {plural(o.result.count, "card")} · Spent {usd(o.result.spend)} ·
                       Gross {usd(o.result.gross)}
                     </small>
                   </div>

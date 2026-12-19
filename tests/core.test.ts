@@ -174,7 +174,7 @@ test("price revisions stay attached to previous sessions", () => {
     session = reveal(add(session, purchase("box", costs, table, 77)), 50);
   }
   const data = serialize(session);
-  assert.equal(data.snapshots.length, 2);
+  assert.equal(data.prices.length, 2);
   assert.deepEqual(restore(data), session);
   assert.throws(() => restore({ ...data, version: "replaced" }));
 });

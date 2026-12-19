@@ -2,7 +2,13 @@ import type { Unit } from "./engine";
 import { opener } from "./engine";
 import { catalog, product } from "./model";
 import type { Costs, Prices } from "./pricing";
+import { priceTable, unpackPrices } from "./priceDiff";
 import { bonusStats } from "./stats";
+/**
+ * Openings kept per box. Older ones leave the session and its totals, so both
+ * read the same before and after a refresh.
+ */
+export const MAX_HISTORY = 150;
 export function purchase(
   unit: Unit,
   costs: Costs,
@@ -29,7 +35,7 @@ export type Session = { history: Opening[]; shown: number };
 export const empty: Session = { history: [], shown: 0 };
 export function add(s: Session, o: Opening) {
   if (s.history[0] && s.shown < s.history[0].result.count) return s;
-  return { history: [o, ...s.history], shown: 1 };
+  return { history: [o, ...s.history].slice(0, MAX_HISTORY), shown: 1 };
 }
 export function reveal(s: Session, count: number) {
   return { ...s, shown: Math.min(s.shown + count, s.history[0].result.count) };
@@ -56,42 +62,84 @@ export function totals(history: Opening[]) {
   return sum;
 }
 
-// Store one copy of each immutable price snapshot. Rebuild ordered cards from
+// Store seeds, not cards. Each distinct set of costs and prices is kept once,
+// with prices as a difference from `defaults`. Ordered cards are rebuilt from
 // the seed only when the same model version is still installed.
-export function serialize(session: Session, model = product) {
-  const snapshots: Prices[] = [];
-  const ids = new Map<Prices, number>();
-  const history = session.history.map(({ seed, unit, at, costs, prices }) => {
-    if (!ids.has(prices)) {
-      ids.set(prices, snapshots.length);
-      snapshots.push(prices);
-    }
-    return { seed, unit, at, costs, snapshot: ids.get(prices)! };
-  });
+type Row = [
+  seed: number,
+  isBox: 0 | 1,
+  at: number,
+  costs: number,
+  prices: number,
+];
+export function serialize(
+  session: Session,
+  model = product,
+  defaults: Prices = {},
+  table = priceTable(defaults),
+) {
+  const costs: Costs[] = [];
+  const costIds = new Map<string, number>();
+  const history = session.history
+    .slice(0, MAX_HISTORY)
+    .map((o): Row => {
+      const key = JSON.stringify(o.costs);
+      if (!costIds.has(key)) costIds.set(key, costs.push(o.costs) - 1);
+      return [
+        o.seed,
+        o.unit === "box" ? 1 : 0,
+        o.at,
+        costIds.get(key)!,
+        table.index(o.prices),
+      ];
+    });
   return {
     version: model.version,
     sku: model.sku,
     shown: session.shown,
-    snapshots,
+    costs,
+    prices: table.list,
     history,
   };
 }
-export function restore(data: ReturnType<typeof serialize>): Session {
-  const model = catalog(data.sku);
-  if (data.version !== model.version) throw Error("Model changed");
-  const history = data.history.map(({ seed, unit, costs, at, snapshot }) => {
-    if (!data.snapshots[snapshot] || !["pack", "box"].includes(unit))
-      throw Error("Invalid opening");
-    return {
-      ...purchase(unit, costs, data.snapshots[snapshot], seed, model),
-      at,
-    };
-  });
+export type SavedSession = ReturnType<typeof serialize>;
+type Replay = Pick<Opening, "seed" | "unit" | "at" | "costs" | "prices">;
+
+/** Rebuilds a session by opening every saved seed again. */
+export function replay(
+  { sku, version, shown }: { sku: string; version: string; shown: number },
+  openings: Replay[],
+): Session {
+  const model = catalog(sku);
+  if (version !== model.version) throw Error("Model changed");
+  const history = openings
+    .slice(0, MAX_HISTORY)
+    .map(({ seed, unit, at, costs, prices }) => {
+      if (!costs || !prices || !["pack", "box"].includes(unit))
+        throw Error("Invalid opening");
+      return { ...purchase(unit, costs, prices, seed, model), at };
+    });
   if (
-    !Number.isInteger(data.shown) ||
-    data.shown < (history.length ? 1 : 0) ||
-    data.shown > (history[0]?.result.count ?? 0)
+    !Number.isInteger(shown) ||
+    shown < (history.length ? 1 : 0) ||
+    shown > (history[0]?.result.count ?? 0)
   )
     throw Error("Invalid card position");
-  return { shown: data.shown, history };
+  return { shown, history };
+}
+export function restore(
+  data: SavedSession,
+  defaults: Prices = {},
+  prices = data.prices.map((p) => unpackPrices(p, defaults)),
+): Session {
+  return replay(
+    data,
+    data.history.map(([seed, isBox, at, costs, price]) => ({
+      seed,
+      unit: isBox ? "box" : "pack",
+      at,
+      costs: data.costs[costs],
+      prices: prices[price],
+    })),
+  );
 }

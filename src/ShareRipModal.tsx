@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { catalog, type Box } from "./boxes";
 import { Modal, usd } from "./Common";
-import { sortOpeningCards, type RankedPull } from "./Results";
+import { isPlainBase, sortOpeningCards, type RankedPull } from "./Results";
 import type { Opening } from "./session";
 import {
   renderShareCard,
@@ -33,12 +33,14 @@ function postText(box: Box, opening: Opening, best: RankedPull | undefined) {
     `Spent ${s.spent}\nPulled ${s.pulled}\nNet ${s.net} (ROI ${s.roi})`;
   if (!best) return head;
   const value = best.price ? ` (${usd(best.price.cents)})` : "";
-  const hit = `${best.card.player} ${shareVariant(box, best.card)}`;
-  const room = POST_LIMIT - head.length - "\n\nTop hit: ".length - value.length;
+  const name = `${best.card.player} ${shareVariant(box, best.card)}`;
+  // The most valuable card can be a plain base card, which is not a hit.
+  const label = isPlainBase(best.card) ? "\n\nTop pull: " : "\n\nTop hit: ";
+  const room = POST_LIMIT - head.length - label.length - value.length;
   return (
     head +
-    "\n\nTop hit: " +
-    (hit.length > room ? hit.slice(0, room - 3).trimEnd() + "..." : hit) +
+    label +
+    (name.length > room ? name.slice(0, room - 3).trimEnd() + "..." : name) +
     value
   );
 }

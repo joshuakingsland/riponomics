@@ -65,6 +65,9 @@ export const bonusVariants = (stats: BonusStats) =>
   );
 export const plural = (n: number, word: string) =>
   n.toLocaleString("en-US") + " " + word + (n === 1 ? "" : "s");
+/** Box contents, such as "20 packs × 12 cards" or "1 pack × 1 card". */
+export const packLayout = (box: { packsPerBox: number; cardsPerPack: number }) =>
+  plural(box.packsPerBox, "pack") + " × " + plural(box.cardsPerPack, "card");
 /** One-line summary, or an empty string when no bonus pack was opened. */
 export function bonusText(stats: BonusStats) {
   if (!stats.packs) return "";
