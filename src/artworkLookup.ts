@@ -86,6 +86,19 @@ export function createArtworkLookup(
   // Base sample IDs look like "<set>-Base-<number>". The set prefix is part of
   // every key so one product never borrows another product's pictures.
   const exact = new Map(samples.map((s) => [s.id, s]));
+  // Only these named subsets supply photos, and only to their own parallels.
+  const subsetPrefixes = new Map([
+    ["Chrome Prospects", "Prospect "],
+    ["Chrome Base Cards", "Chrome Base Cards "],
+  ]);
+  const subsetBases = new Map<string, ArtworkSample>();
+  for (const card of box.knownCards) {
+    if (card.parallel !== card.subset || !subsetPrefixes.has(card.subset))
+      continue;
+    const sample = exact.get(card.id);
+    if (sample && normalize(sample.player) === normalize(card.player))
+      subsetBases.set(card.id, sample);
+  }
   const baseIds = new Set(
     box.knownCards.filter((c) => c.parallel === "Base").map((c) => c.id),
   );
@@ -107,6 +120,18 @@ export function createArtworkLookup(
     if (!byPlayer.has(player)) byPlayer.set(player, entry);
   }
   function findBase(card: Card) {
+    const prefix = subsetPrefixes.get(card.subset);
+    if (prefix && card.parallel.startsWith(prefix)) {
+      const marker = "-" + prefix.replaceAll(" ", "-");
+      const start = card.id.indexOf(marker);
+      if (start > 0) {
+        const set = card.id.slice(0, start);
+        const subset = card.subset.replaceAll(" ", "-");
+        const sample = subsetBases.get(`${set}-${subset}-${card.number}`);
+        if (sample && normalize(sample.player) === normalize(card.player))
+          return { sample, number: card.number };
+      }
+    }
     const set = [...sets].find((s) => card.id.startsWith(s + "-"));
     if (!set) return undefined;
     const player = normalize(card.player);
@@ -125,7 +150,11 @@ export function createArtworkLookup(
         landscape: own.landscape,
         alt: `${card.player} #${card.number} · ${cardTypeLabel(card)}`,
       };
-    if (card.parallel === "Base" || card.parallel === unresolved)
+    if (
+      card.parallel === "Base" ||
+      subsetPrefixes.has(card.parallel) ||
+      card.parallel === unresolved
+    )
       return { kind: "svg" };
     const base = findBase(card);
     if (!base) return { kind: "svg" };
