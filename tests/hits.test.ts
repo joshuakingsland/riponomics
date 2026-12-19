@@ -25,8 +25,10 @@ test("plain base cards never get a HIT or CHASE badge, at any price", () => {
       // Every Dynasty card is an encased autographed patch.
       assert.equal(isPlainBase(card), box !== dynasty, card.id);
       for (const [cents, tier] of [
-        [1050, "hit"],
-        [2500, "chase"],
+        [1050, null],
+        [2500, null],
+        [95000, "hit"],
+        [187500, "chase"],
       ] as const)
         assert.equal(
           pullTier({ card, cents }, box),
@@ -38,14 +40,13 @@ test("plain base cards never get a HIT or CHASE badge, at any price", () => {
       if (card.parallel !== "Base") assert(!isPlainBase(card), card.id);
   }
 });
-test("other cards keep their badges", () => {
+test("Allen & Ginter badges depend only on value for non-base cards", () => {
   const box = catalog.get("2026-topps-allen-ginter-baseball-hobby");
   for (const card of box.knownCards.filter((c) => c.parallel !== "Base")) {
-    const group = box.groupOf(card.parallel);
-    const low = group === "Hit" || group === "Parallel" ? "hit" : null;
-    assert.equal(pullTier({ card, cents: 499 }, box), low);
-    assert.equal(pullTier({ card, cents: 500 }, box), "hit");
-    assert.equal(pullTier({ card, cents: 2500 }, box), "chase");
+    assert.equal(pullTier({ card, cents: 1899 }, box), null);
+    assert.equal(pullTier({ card, cents: 1900 }, box), "hit");
+    assert.equal(pullTier({ card, cents: 6499 }, box), "hit");
+    assert.equal(pullTier({ card, cents: 6500 }, box), "chase");
   }
 });
 test("opening views count Dynasty base versions as hits but not plain base", () => {
