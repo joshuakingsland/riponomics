@@ -67,13 +67,13 @@ export default defineBox({
   featuredPlayer: "Shohei Ohtani",
   notes: {
     disclaimer:
-      "Partial US Hobby simulation · Estimated pulls from selected published rates. Uniform checklist weights, assumed slot rules, no Silver Pack or resale projections.",
+      "Partial US Hobby simulation · Estimated pulls from selected published rates. Uniform checklist weights, assumed slot rules, Silver Pack excluded.",
     excluded: "Silver Packs and uncovered variants are excluded.",
     details: [
       "Estimated regular packs only. One autograph or relic replaces a base card in one randomly selected pack. About 27% of box hits fall outside the covered subsets, so those stay unidentified. Silver Packs are excluded.",
     ],
     guide: [
-      "Each modeled box has 20 regular packs of 12. The base set, player names, teams and card numbers come from the Topps checklist. We use the Hobby column for 30 selected groups, interpreting each ratio as a per-pack rate. The pack layout and individual player probabilities are estimates. The artwork is original.",
+      "Each modeled box has 20 regular packs of 12. The base set, player names, teams and card numbers come from the Topps checklist. We use the Hobby column for 30 selected groups, interpreting each ratio as a per-pack rate. The pack layout and individual player probabilities are estimates.",
       "Ten slots always draw standard base cards. One slot draws either a parallel, an insert or another base card. The last slot normally draws a base card. In one random pack it holds the guaranteed autograph or relic instead. A loose pack samples a random position. The Silver Pack is excluded.",
       "A hit listed at 1 in N packs gets 20/N of the single box hit slot. The covered groups account for 73.27% of this slot. Other hits stay unidentified. Omitted inserts may cause the model to overstate base pulls.",
       "Player print weights are unavailable. We give each card number in a group equal weight, including all 350 base numbers for each modeled base parallel. Plain base numbers cannot repeat within one box in this model. Other draws can repeat. Player chases include named appearances on shared cards, across covered sets only. We calculate the chance of missing across the slots while tracking how many base numbers have been removed. Across n independent boxes the chance is 1 − (1 − p)ⁿ and expected spending is box cost ÷ p. Neither is guaranteed.",

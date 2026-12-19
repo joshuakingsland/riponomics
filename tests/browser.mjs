@@ -419,6 +419,7 @@ try {
 
   // Test Chase calculator
   await link("Chase").click();
+  await page.getByLabel("Chase by").selectOption("Player");
   await page.getByLabel("Target").selectOption("Aaron Judge");
   await page.getByLabel("Single price (USD)").fill("7.50");
   await shareHobby("Share chase");
@@ -466,13 +467,14 @@ try {
     await selectProduct(id);
     if (id === "2026-topps-allen-ginter-baseball-hobby") {
       const mark = page.locator(".setThumb.boxThumbFallback");
-      await mark.waitFor();
-      assert(
-        await mark.evaluate(
-          (el) => el.scrollHeight <= el.clientHeight && el.scrollWidth <= el.clientWidth,
-        ),
-        "Allen & Ginter mark overflows its thumbnail",
-      );
+      // Allen & Ginter now ships real box art; only check the fallback mark if shown.
+      if (await mark.count())
+        assert(
+          await mark.evaluate(
+            (el) => el.scrollHeight <= el.clientHeight && el.scrollWidth <= el.clientWidth,
+          ),
+          "Allen & Ginter mark overflows its thumbnail",
+        );
     }
     await facts.getByText(sport, { exact: true }).waitFor();
     const count = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;

@@ -123,8 +123,7 @@ function shortCardLabel(brand: string, title: string, year: number) {
 
 /**
  * Turns a verified dataset in data/boxes into a catalog box. Every price,
- * count, rate and source comes from the dataset. Its cards are generic, one
- * per variant, so no player, number or checklist is ever implied.
+ * count, rate and source comes from the dataset.
  */
 export function datasetBox(
   input: unknown,
@@ -248,10 +247,10 @@ export function datasetBox(
     sources: d.sources,
     reviewed: d.priceObservedDate,
     notes: {
-      disclaimer: `Partial ${shortFormat} simulation · Estimated pulls from advertised box contents${Object.keys(published).length ? " and selected published rates" : ""}. Generic card slots, assumed slot rules, no resale projections.`,
-      coverage: "Generic card slots · Estimated pack layout",
+      disclaimer: `Partial ${shortFormat} simulation · Estimated pulls from advertised box contents${Object.keys(published).length ? " and selected published rates" : ""}. Estimated slot rules and resale values.`,
+      coverage: "Estimated pack layout",
       excluded:
-        "Player and card number odds and other inserts are not modeled.",
+        "Exact player weights are unknown. Only modeled inserts can appear.",
       details: [
         `Advertised per box${average ? ", on average" : ""}: ${contents}.`,
         d.oddsNotes,
@@ -263,7 +262,7 @@ export function datasetBox(
       ],
       guide: [
         `Each modeled box has ${d.packsPerBox} regular packs of ${d.cardsPerPack}, ${d.totalCards} cards in total with any bonus packs. Separate bonus packs: ${d.bonusPacksSummary}.`,
-        "Every pull is a generic slot such as an autograph or a parallel. No player, team or card number is simulated. Base stands for all remaining positions, including inserts that are not modeled.",
+        "The simulator draws from the modeled checklist for each slot. Actual player and card number odds may differ.",
         "Published ratios are read as independent chances per pack. Other advertised contents use a fixed position in randomly chosen packs or their average per pack. The pack layout is an estimate, so counts of average items vary between boxes.",
         d.oddsNotes,
         [
@@ -271,7 +270,7 @@ export function datasetBox(
           `Release date: ${d.releaseDate ?? "unconfirmed"}.`,
           "The number of plain base cards in a box is unknown.",
           ...d.keyPlayers.map(
-            (p) => `Reference subject, not simulated: ${p.name} (${p.notes}).`,
+            (p) => `Reference subject: ${p.name} (${p.notes}).`,
           ),
         ].join(" "),
       ],

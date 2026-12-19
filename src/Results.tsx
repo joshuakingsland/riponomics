@@ -5,9 +5,9 @@ import { artworkFor } from "./artworkLookup";
 import { cardGroupLabel, cardTypeWithRun, printRun } from "./cardType";
 import { Modal } from "./Common";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { type Session, totals, type Opening } from "./session";
+import { type Session, type saleCounts, totals, type Opening } from "./session";
 import { usd, pct } from "./Common";
-import { priceSourceLabel, roi, flagNotes } from "./pricing";
+import { priceSourceLabel, roi, flagNotes, type Costs } from "./pricing";
 import {
   bonusStats,
   bonusText,
@@ -85,6 +85,61 @@ export function snapshot(prices: Opening["prices"]) {
     Object.keys(prices).length +
     " raw USD • " +
     (hash >>> 0).toString(16)
+  );
+}
+/** One line on which cards make up net proceeds, and what is taken off. */
+export function proceedsNote(
+  { sellable, below, unpriced, unmodeled }: ReturnType<typeof saleCounts>,
+  history: Opening[],
+  /** Settings to describe before anything is opened. */
+  current: Costs,
+) {
+  const rules = new Map(
+    (history.length ? history.map((o) => o.costs) : [current]).map((c) => [
+      [c.minimum, c.fee, c.outbound + c.supplies, c.bulk].join(),
+      c,
+    ]),
+  );
+  const [c] = rules.values();
+  const mixed = rules.size > 1;
+  const handling = c.outbound + c.supplies;
+  // Packs and boxes can have their own selling settings.
+  const rule = mixed
+    ? "Net proceeds uses your separate pack and box selling settings"
+    : "Net proceeds counts cards " +
+      (c.minimum ? "≥ " + usd(c.minimum) : "at any price") +
+      " after " +
+      c.fee / 100 +
+      "% fees & " +
+      usd(handling) +
+      "/card shipping & supplies" +
+      (c.bulk !== null && c.minimum
+        ? ", plus " + usd(c.bulk) + " for each cheaper card sold in bulk"
+        : "");
+  if (!history.length) return rule + ".";
+  const bulk = history.some((o) => o.costs.bulk !== null) && below > 0;
+  const missing = unpriced - unmodeled;
+  const excluded = [
+    ...(unmodeled ? [plural(unmodeled, "unmodeled hit")] : []),
+    ...(missing ? [plural(missing, "unpriced card")] : []),
+  ];
+  return (
+    rule +
+    " (" +
+    sellable +
+    " sellable" +
+    (bulk ? " · " + below + " sold in bulk" : "") +
+    " · " +
+    usd(totals(history).net) +
+    " net proceeds)." +
+    (excluded.length
+      ? " " +
+        excluded.join(" and ") +
+        (unpriced === 1 ? " has" : " have") +
+        " no price and " +
+        (unpriced === 1 ? "adds" : "add") +
+        " $0.00."
+      : "")
   );
 }
 export const BonusTag = () => (
@@ -667,6 +722,9 @@ function PullGrid({
                       {p.price ? usd(p.price.cents) : "Unpriced"}
                     </strong>
                     <SerialStamp run={serial} />
+                    {!p.price && (
+                      <span className="pullExcluded">Excluded from totals</span>
+                    )}
                   </span>
                 </div>
                 <TierStamp tier={tier} />
@@ -692,7 +750,13 @@ function PullGrid({
                 {cardTypeWithRun(box, view.card)}
               </p>
               <p className="inspectPrice">
-                {view.price ? usd(view.price.cents) : "Unpriced"}
+                {view.price ? (
+                  usd(view.price.cents)
+                ) : (
+                  <>
+                    Unpriced <small>· excluded from totals</small>
+                  </>
+                )}
                 {view.price?.source ? " · " + priceSourceLabel(view.price) : ""}
               </p>
               <p className="inspectOrigin">
@@ -701,6 +765,13 @@ function PullGrid({
                 {view.price &&
                   flagNotes(view.price).map((note) => " · " + note)}
               </p>
+              {!view.price && (
+                <p className="inspectNote">
+                  {view.card.parallel === unresolved
+                    ? "This box guarantees a hit, but this one falls outside the autograph and relic subsets with published odds that we model. The exact card is unknown and any photo is only an example, so it gets no price and adds $0.00 to gross value and net proceeds."
+                    : "There is no price on file for this card, so it adds $0.00 to gross value and net proceeds."}
+                </p>
+              )}
               {viewArt?.kind === "simulated" && (
                 <p className="inspectNote">
                   Photo shows the base card; this {viewArt.variant} has no photo

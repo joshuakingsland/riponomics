@@ -1,5 +1,4 @@
 "use client";
-import Link from "next/link";
 import { useEffect, useState, useRef, type ReactNode } from "react";
 import { X, ChevronDown } from "lucide-react";
 import { demo } from "./model";
@@ -9,6 +8,18 @@ export const usd = (x: number) =>
   );
 export const pct = (x: number) => (100 * x).toFixed(2) + "%";
 export const seed = () => crypto.getRandomValues(new Uint32Array(1))[0];
+/** Runs `close` when the user moves to another page or comes back to this one. */
+export function onNavigate(close: () => void) {
+  const restored = (e: PageTransitionEvent) => {
+    if (e.persisted) close();
+  };
+  window.addEventListener("hashchange", close);
+  window.addEventListener("pageshow", restored);
+  return () => {
+    window.removeEventListener("hashchange", close);
+    window.removeEventListener("pageshow", restored);
+  };
+}
 export function Header() {
   const [path, set] = useState("");
   useEffect(() => {
@@ -29,9 +40,11 @@ export function Header() {
   return (
     <header className="bar">
       <div className="width">
-        <Link className="logo" href="/#rip" aria-label="Riponomics home">
+        {/* A plain link: next/link changes the hash without a hashchange event. */}
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+        <a className="logo" href="/#rip" aria-label="Riponomics home">
           RIPONOMICS
-        </Link>
+        </a>
         <nav>
           {(
             [

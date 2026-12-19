@@ -4,7 +4,7 @@ Prices in USD come from the supplied retailer snapshot. They are box prices only
 
 ## Reading the models
 
-Each nested model uses the pack layout types in src/model.ts. IDs double as internal set and SKU keys. Each file is registered through `src/boxes/<id>.ts`, which imports it with `datasetBox()`. Each variant has one generic representative of weight one. Base represents all remaining positions, including unmodeled inserts. No checklist distribution or unique-card assumption is implied. Player examples are reference metadata only.
+Each nested model uses the pack layout types in src/model.ts. IDs double as internal set and SKU keys. Each file is registered through `src/boxes/<id>.ts`, which imports it with `datasetBox()`. The simulator draws from each dataset’s modeled card pools. The key player examples are reference metadata. The model defines which players can appear and how draws are weighted.
 
 The fixed replacement applies to the first listed box hit when a count is specified for the box. All advertised averages use independent replacement draws. Jumbo’s second fixed category is approximated with a 1/10 draw because the engine supports one fixed category. Its simulated relic total can vary. Count divided by regular packs gives a mean per pack, with no claim about physical ordering or independence. Published odds below are selected marginal rates, not exhaustive odds tables. Mixed entries use Topps odds as transcribed in the linked checklist guides or mirrored sheets, plus box information. Only Chrome Football has a directly checked Topps PDF row here. No odds are inferred from print runs.
 

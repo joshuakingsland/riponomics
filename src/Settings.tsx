@@ -70,7 +70,8 @@ export function Fees({
       <p>
         Each card at or above the minimum sells separately. Fees round to the
         nearest cent. Lower-value cards are kept for $0 unless bulk sales are
-        enabled.
+        enabled. Changes here also update the proceeds of this session’s rips.
+        Tax and inbound shipping apply from your next purchase.
       </p>
       <label className="check">
         <input
@@ -137,7 +138,7 @@ export function PricesPanel({
         days) · {quotes.filter((q) => flags(q).includes("Thin")).length} thin
         (under 3 sales).{" "}
         {real
-          ? "No resale prices are supplied. Full-product return projections are disabled."
+          ? "Default prices are dated SportsCardsPro raw comps, plus modeled estimates where no direct comp exists."
           : "Default prices are invented, with zero sales."}
       </p>
       {real && (
