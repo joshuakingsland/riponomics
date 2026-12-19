@@ -20,7 +20,7 @@ function siteUrl() {
     if (configured) return configured;
   } catch {}
   const { origin } = window.location;
-  return origin.startsWith("http") ? origin : "https://riponomics.vercel.app";
+  return origin.startsWith("http") ? origin : "https://riponomics.com";
 }
 
 // X allows 280 characters and counts any link as 23 plus a space.

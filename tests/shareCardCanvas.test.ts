@@ -67,7 +67,7 @@ test("receipt identifies the simulation, best pull and ledger", () => {
   assert.equal(text.badge, "SIMULATED");
   assert.equal(text.title, box.setName);
   assert.equal(text.player, pulls[0].card.player);
-  assert.equal(text.site, "riponomics.vercel.app");
+  assert.equal(text.site, "riponomics.com");
   assert.equal(text.footer, "Simulated opening · No real cards or purchases");
   assert.deepEqual(
     text.rows.map(([label]) => label),
