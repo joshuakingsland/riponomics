@@ -1,7 +1,8 @@
 import "@fontsource-variable/inter/index.css";
+import "@fontsource/barlow-condensed/latin-500.css";
+import "@fontsource/barlow-condensed/latin-600.css";
 import "@fontsource/barlow-condensed/latin-700.css";
-import "@fontsource/barlow-condensed/latin-800-italic.css";
-import "@fontsource/lobster/latin.css";
+import "@fontsource/barlow-condensed/latin-800.css";
 import "@fontsource-variable/roboto-mono/index.css";
 import "./styles.css";
 import type { Metadata } from "next";

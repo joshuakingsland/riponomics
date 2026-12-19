@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ChartColumn, Crosshair, Share2 } from "lucide-react";
 import { bonusPerBox, cardTitle, type Box, type Model } from "./boxes";
 import { type Costs, type Prices, total, cents } from "./pricing";
 import {
@@ -89,10 +88,7 @@ export function Batch({ costs, prices, share, box }: Inputs) {
     : "";
   return (
     <section className="panel experiment">
-      <h2>
-        <ChartColumn />
-        Box simulations
-      </h2>
+      <h2>Box simulations</h2>
       <p>
         {!box.demo
           ? "Estimate how many boxes contain each parallel, insert or hit. No resale or break-even projections. Your session stays unchanged."
@@ -166,7 +162,7 @@ export function Batch({ costs, prices, share, box }: Inputs) {
                 )
               }
             >
-              <Share2 /> Share
+              Share
             </button>
           </div>
           {(prices !== job.prices ||
@@ -271,7 +267,7 @@ function HobbyResults({
             )
           }
         >
-          <Share2 /> Share
+          Share
         </button>
       </div>
       <p>
@@ -386,10 +382,7 @@ export function Chase({ prices, costs, share, box }: Inputs) {
     ").";
   return (
     <section className="panel experiment">
-      <h2>
-        <Crosshair />
-        Choose your chase
-      </h2>
+      <h2>Choose your chase</h2>
       <div className="pair">
         <Select
           label="Chase by"
@@ -548,7 +541,6 @@ export function Chase({ prices, costs, share, box }: Inputs) {
           )
         }
       >
-        <Share2 />
         Share chase
       </button>
     </section>

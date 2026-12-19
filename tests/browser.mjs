@@ -45,7 +45,7 @@ async function fits() {
   const diff = await page.evaluate(
     () => document.documentElement.scrollWidth - innerWidth,
   );
-  assert(diff <= 1, "Horizontal overflow detected: " + diff + "px");
+  assert(diff === 0, "Horizontal overflow detected: " + diff + "px");
 }
 
 async function assertAllCardPhotosLoaded(boxId) {
@@ -57,7 +57,10 @@ async function assertAllCardPhotosLoaded(boxId) {
     `${boxId}: expected 0 .svgCard elements, got ${svgCount}`,
   );
 
-  if (process.env.STANDALONE) return;
+  await fits();
+  await page.locator(".pullGrid img").evaluateAll((images) => {
+    for (const image of images) image.loading = "eager";
+  });
 
   // Scroll through visible pull grid images and ensure all load cleanly.
   await page.waitForFunction(
@@ -94,8 +97,13 @@ try {
   await page.evaluate(() => document.fonts.ready);
 
   const topps = "2026-topps-series-1-baseball-hobby";
-  const selectProduct = (key) =>
-    page.getByLabel("Choose a box", { exact: true }).selectOption(key);
+  const openPicker = () => btn("Change box").click();
+  const closeDialog = () => page.keyboard.press("Escape");
+  const selectProduct = async (key) => {
+    await page.getByLabel("Choose a box", { exact: true }).selectOption(key);
+    if (await page.getByRole("dialog").isVisible()) await closeDialog();
+    await page.locator('.boxBar[data-box-id="' + key + '"]').waitFor();
+  };
 
   async function shareHobby(name) {
     await btn(name).click();
@@ -110,16 +118,23 @@ try {
 
   await fits();
   assert.equal(
+    await page
+      .locator(".badge:visible")
+      .filter({ hasText: "Estimated pulls" })
+      .count(),
+    0,
+  );
+  await openPicker();
+  assert.equal(
     await page.getByLabel("Choose a box", { exact: true }).inputValue(),
     topps,
   );
-  assert.equal(await page.locator(".badge").innerText(), "Estimated pulls");
 
   const pills = page.getByRole("group", { name: "Filter by sport" });
   const pill = (name) => pills.getByRole("button", { name, exact: true });
   const groups = () =>
     page
-      .locator(".boxBar optgroup")
+      .locator("dialog optgroup")
       .evaluateAll((all) =>
         all.map((g) => [g.label, g.querySelectorAll("option").length]),
       );
@@ -138,11 +153,14 @@ try {
   ]);
   assert.equal(await pill("All").getAttribute("aria-pressed"), "true");
   assert.deepEqual(await groups(), everyGroup);
+  await closeDialog();
 
   const facts = page.locator(".boxFacts");
   for (const text of ["Baseball", "Hobby Box", "20 packs × 12 cards"])
     await facts.getByText(text, { exact: true }).waitFor();
+  await page.setViewportSize({ width: 1440, height: 900 });
   await facts.getByText("+ 1 Silver Pack (not simulated)").waitFor();
+  await page.setViewportSize({ width: 390, height: 844 });
   await facts.getByText("$239.94").waitFor();
   await btn("Format details").click();
   await page
@@ -154,7 +172,9 @@ try {
 
   // Test Single Pack instant rip
   await btn("Pack").click();
+  await btn("Settings").click();
   await page.getByLabel("Pack price (USD)").fill("6.25");
+  await closeDialog();
   await btn("Rip pack").click();
   assert.equal(await page.locator(".pullGrid .pullTile").count(), 12);
   await assertAllCardPhotosLoaded(topps);
@@ -162,7 +182,9 @@ try {
 
   // Test Full Box instant rip + highest-to-lowest sorting + filters + card modal
   await btn("Box").click();
+  await btn("Settings").click();
   await page.getByLabel("Box price (USD)").fill("120");
+  await closeDialog();
   await btn("Rip box").click();
   assert.equal(await page.locator(".pullGrid .pullTile").count(), 20);
   await assertAllCardPhotosLoaded(topps);
@@ -187,10 +209,10 @@ try {
   await page.getByRole("dialog", { name: "Card details" }).waitFor();
   await page.keyboard.press("Escape");
 
-  // Test Session totals toggle
-  await page.getByRole("tab", { name: /Session totals/ }).click();
+  // Test Session toggle
+  await page.getByRole("tab", { name: /Session/ }).click();
   assert.equal(await spend(), "$126.25");
-  await page.getByRole("tab", { name: "This opening" }).click();
+  await page.getByRole("tab", { name: "This rip" }).click();
   assert.equal(await spend(), "$120.00");
 
   // Test Chase calculator
@@ -223,13 +245,13 @@ try {
   assert.equal(await page.locator(".rate").count(), 31);
   await fits();
 
-  // Back to Rip packs + Reset
-  await link("Rip packs").click();
+  // Back to Rip + Reset
+  await link("Rip").click();
   await btn("Reset").click();
   await btn("Reset session").click();
 
-  // Verify every one of the 10 other real hobby boxes: instant pack + box rip,
-  // 0 .svgCard elements, 100% loaded card photos, and price templates.
+  // Verify every one of the 11 real hobby boxes: instant pack + box rip,
+  // 0 .svgCard elements, 100% loaded card photos, and default prices.
   for (const { id, sport, ...entry } of JSON.parse(
     fs.readFileSync("data/boxes/index.json", "utf8"),
   )) {
@@ -238,9 +260,20 @@ try {
       (n, b) => n + b.packsPerBox,
       0,
     );
+    await openPicker();
     await pill(sport).click();
     assert.equal(await pill(sport).getAttribute("aria-pressed"), "true");
     await selectProduct(id);
+    if (id === "2026-topps-allen-ginter-baseball-hobby") {
+      const mark = page.locator(".setThumb.boxThumbFallback");
+      await mark.waitFor();
+      assert(
+        await mark.evaluate(
+          (el) => el.scrollHeight <= el.clientHeight && el.scrollWidth <= el.clientWidth,
+        ),
+        "Allen & Ginter mark overflows its thumbnail",
+      );
+    }
     await facts.getByText(sport, { exact: true }).waitFor();
     await fits();
 
@@ -253,26 +286,26 @@ try {
     await assertAllCardPhotosLoaded(id);
 
     await btn("Box").click();
+    await btn("Settings").click();
     assert.equal(
       await page.getByLabel("Box price (USD)").inputValue(),
       String(data.marketPrice),
     );
+    await closeDialog();
     await btn("Rip box").click();
     assert.equal(
       await page.locator(".pullGrid .pullTile").count(),
       Math.min(20, data.totalCards),
     );
     await assertAllCardPhotosLoaded(id);
-    assert.equal(
-      await page.locator(".bonusBreakdown").count(),
-      bonus ? 1 : 0,
-    );
+    assert.equal(await page.locator(".bonusBreakdown").count(), bonus ? 1 : 0);
     await fits();
   }
 
   // Verify desktop viewport + zero overflow
   await page.setViewportSize({ width: 1440, height: 900 });
   await fits();
+  await openPicker();
   await pill("All").click();
   await selectProduct(topps);
   await btn("Rip box").click();
@@ -281,9 +314,9 @@ try {
 
   // Verify /how-it-works page
   await link("Checklist & sources").click();
+  await page.setViewportSize({ width: 320, height: 640 });
   await page.getByRole("searchbox").fill("mike trout");
   await page.getByText("#350", { exact: true }).waitFor();
-  await page.setViewportSize({ width: 320, height: 640 });
   await fits();
 
   assert.deepEqual(errors, []);

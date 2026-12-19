@@ -1,16 +1,7 @@
 "use client";
 import dynamic from "next/dynamic";
 import { useEffect, useMemo, useState } from "react";
-import {
-  Clock3,
-  Box,
-  SlidersHorizontal,
-  Zap,
-  Layers,
-  RotateCcw,
-  Database,
-  Trash2,
-} from "lucide-react";
+import { SlidersHorizontal } from "lucide-react";
 import {
   type Costs,
   type Prices,
@@ -28,7 +19,6 @@ import {
   demoBox,
   type Box as CatalogBox,
 } from "./boxes";
-import { estimate } from "./model";
 import { BoxSelector, readChoice, saveChoice } from "./BoxSelector";
 import {
   type Session,
@@ -77,12 +67,12 @@ type Store = {
   unit: Unit;
 };
 type Dialog =
+  | "Settings"
   | "Costs & fees"
   | "Session history"
   | "Reset session?"
   | "Share summary"
-  | "Price data"
-  | null;
+  | "Price data";
 
 function init(prices: Prices, { startingPrices }: CatalogBox): Store {
   return {
@@ -127,7 +117,9 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
   const [db, set] = useState(() => init(initial, box));
   const [ready, start] = useState(false);
   const [storageError, fail] = useState(false);
-  const [dialog, show] = useState<Dialog>(null);
+  // Dialogs opened from another dialog stack up, so closing one returns to it.
+  const [dialogs, stack] = useState<Dialog[]>([]);
+  const dialog = dialogs.at(-1);
   const [summary, summaryText] = useState("");
   const [input, edit] = useState<{ unit: Unit; text: string } | null>(null);
 
@@ -200,7 +192,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
   function rip() {
     if (!costs || !ready) return;
     const o = purchase(unit, costs, prices, seed(), m);
-    // Instant full reveal (Post Chase Clarity flow)
+    // Instant full reveal
     set((prev) => ({
       ...prev,
       session: reveal(add(prev.session, o), o.result.count),
@@ -208,7 +200,13 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
     setScoreTab("opening");
   }
 
-  const close = () => show(null);
+  const show = (next: Dialog) => stack((prev) => [...prev, next]);
+  const close = () => stack((prev) => prev.slice(0, -1));
+  function closeSettings() {
+    // Never leave the rip button disabled by a price that is out of sight.
+    if (!costs) edit(null);
+    close();
+  }
   function share(s: string) {
     summaryText(s);
     show("Share summary");
@@ -219,7 +217,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
   const covered = Object.keys(prices).length;
   const exp = { costs, prices, share, box };
 
-  // Compute active scoreboard metrics (This opening vs Session totals)
+  // Compute active scoreboard metrics (this rip vs the whole session)
   const sessionTotals = useMemo(() => totals(session.history), [session.history]);
   const activeSpend =
     scoreTab === "opening"
@@ -265,6 +263,8 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
       ? roi(activeNet - activeSpend, activeSpend)
       : null;
 
+  const resultClass = !activeProfit ? "" : activeProfit < 0 ? "loss" : "gain";
+
   const readyCards = Math.min(5, isBox ? 5 : box.cardsPerPack);
 
   return (
@@ -278,71 +278,41 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
 
       {page === "rip" ? (
         <>
-          {/* Compact Product / Price / Tools Strip (Post Chase Clarity style) */}
-          <section className="configStrip" aria-label="Opening configuration">
-            <div className="configField">
-              <span className="configLabel">Product</span>
-              <div className="switch compact">
-                {(["pack", "box"] as const).map((u) => (
-                  <button
-                    key={u}
-                    type="button"
-                    className={db.unit === u ? "active" : ""}
-                    onClick={() => {
-                      update({ unit: u });
-                      edit(null);
-                    }}
-                  >
-                    {u === "pack" ? <Layers /> : <Box />}
-                    {u === "pack" ? "Pack" : "Box"}
-                  </button>
-                ))}
-              </div>
+          <section className="actionStrip" aria-label="Opening configuration">
+            <div className="switch">
+              {(["pack", "box"] as const).map((u) => (
+                <button
+                  key={u}
+                  type="button"
+                  className={db.unit === u ? "active" : ""}
+                  aria-pressed={db.unit === u}
+                  onClick={() => {
+                    update({ unit: u });
+                    edit(null);
+                  }}
+                >
+                  {u === "pack" ? "Pack" : "Box"}
+                </button>
+              ))}
             </div>
-
-            <div className="configField priceField">
-              <Money
-                label={isBox ? "Box price (USD)" : "Pack price (USD)"}
-                value={value}
-                change={(text) => {
-                  edit({ unit, text });
-                  try {
-                    update({ [unit]: { ...db[unit], price: cents(text) } });
-                  } catch {}
-                }}
-              />
-            </div>
-
-            <div className="configTools">
-              <button
-                type="button"
-                className="toolBtn"
-                onClick={() => show("Costs & fees")}
-              >
-                <SlidersHorizontal />
-                Costs &amp; fees
-              </button>
-              <button
-                type="button"
-                className="toolBtn"
-                onClick={() => show("Price data")}
-              >
-                <Database />
-                Price data · {covered}/{box.knownCards.length}
-              </button>
-              <button
-                type="button"
-                className="toolBtn"
-                aria-label="Session history"
-                onClick={() => show("Session history")}
-              >
-                <Clock3 />
-                History ({session.history.length})
-              </button>
-            </div>
+            <button
+              type="button"
+              className="primary ripCta"
+              disabled={!costs || !ready}
+              onClick={rip}
+            >
+              {isBox ? "Rip box" : "Rip pack"}
+            </button>
+            <button
+              type="button"
+              className="settingsBtn"
+              aria-label="Settings"
+              onClick={() => show("Settings")}
+            >
+              <SlidersHorizontal />
+            </button>
           </section>
 
-          {/* Main Rip Stage Card — Immediately Above the Fold! */}
           <section className="ripStage" aria-label="Rip simulator stage">
             <div className="ripStageHead">
               <div className="ripStageTitle">
@@ -357,13 +327,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                     : "Single pack (" + box.cardsPerPack + " cards)"}
                 </h2>
                 <div className="ripStageLinks">
-                  {isReal ? (
-                    <a href="/how-it-works#box" className="badge realBadge">
-                      {estimate}
-                    </a>
-                  ) : (
-                    <Badge />
-                  )}
+                  {!isReal && <Badge />}
                   <a href="#simulate">Pull rates</a>
                   <a href="/how-it-works#box">Checklist &amp; sources</a>
                   {bonusCount > 0 && isBox && (
@@ -374,25 +338,8 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                   )}
                 </div>
               </div>
-
-              <div className="ripCtaWrap">
-                <button
-                  type="button"
-                  className="primary ripCta"
-                  disabled={!costs || !ready}
-                  onClick={rip}
-                >
-                  <Zap />
-                  {isBox ? "Rip box" : "Rip pack"}
-                </button>
-                <small className="ripCtaSub">
-                  1 {isBox ? "box" : "pack"} ·{" "}
-                  {costs ? usd(total(costs)) : "—"} simulated · Tap to rip
-                </small>
-              </div>
             </div>
 
-            {/* Unified This Opening / Session Totals Bar */}
             <div className="stageScoreBar">
               <div className="scoreToggle" role="tablist" aria-label="Stats view">
                 <button
@@ -402,7 +349,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                   className={scoreTab === "opening" ? "active" : ""}
                   onClick={() => setScoreTab("opening")}
                 >
-                  This opening
+                  This rip
                 </button>
                 <button
                   type="button"
@@ -411,31 +358,27 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                   className={scoreTab === "session" ? "active" : ""}
                   onClick={() => setScoreTab("session")}
                 >
-                  Session totals
-                  {session.history.length > 0 && (
-                    <span className="countPill">{session.history.length}</span>
-                  )}
+                  Session
                 </button>
-                {session.history.length > 0 && (
-                  <button
-                    type="button"
-                    className="resetMini"
-                    aria-label="Reset"
-                    onClick={() => show("Reset session?")}
-                  >
-                    <RotateCcw />
-                    Reset
-                  </button>
-                )}
               </div>
+              {session.history.length > 0 && (
+                <button
+                  type="button"
+                  className="resetMini"
+                  aria-label="Reset"
+                  onClick={() => show("Reset session?")}
+                >
+                  Reset
+                </button>
+              )}
 
               <div className="numbers stageNumbers">
                 <div>
-                  <small>Simulated spend</small>
+                  <small>Spent</small>
                   <strong>{usd(activeSpend)}</strong>
                 </div>
                 <div>
-                  <small>Estimated card value</small>
+                  <small>Pulled</small>
                   <strong>
                     {activeGross === null || activeNoPrices
                       ? "—"
@@ -443,32 +386,17 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                   </strong>
                 </div>
                 <div>
-                  <small>Net after fees</small>
-                  <strong>
-                    {activeNet === null || activeNoPrices
+                  <small>Net</small>
+                  <strong className={resultClass}>
+                    {activeProfit === null
                       ? "—"
-                      : usd(activeNet)}
+                      : (activeProfit > 0 ? "+" : "") + usd(activeProfit)}
                   </strong>
                 </div>
                 <div>
-                  <small>Difference / ROI</small>
-                  <strong
-                    className={
-                      !activeNoPrices &&
-                      activeProfit !== null &&
-                      activeProfit !== 0
-                        ? activeProfit < 0
-                          ? "loss"
-                          : "gain"
-                        : ""
-                    }
-                  >
-                    {activeProfit === null || activeNoPrices
-                      ? "—"
-                      : (activeProfit > 0 ? "+" : "") + usd(activeProfit)}
-                    {activeRoi !== null && (
-                      <span className="roiTag"> ({pct(activeRoi)})</span>
-                    )}
+                  <small>ROI</small>
+                  <strong className={resultClass}>
+                    {activeRoi === null ? "—" : pct(activeRoi)}
                   </strong>
                 </div>
               </div>
@@ -489,9 +417,10 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                 </div>
                 <div className="readyCardsCol">
                   <p className="readyPrompt">
-                    Ready to rip <strong>{box.setName}</strong> — every card is
-                    a real verified photo priced from Dec 2026 SportsCardsPro
-                    comps, sorted highest value first.
+                    Rip one {isBox ? "box" : "pack"} of{" "}
+                    <strong>{box.setName}</strong>
+                    {costs && " for " + usd(total(costs))}. Cards are sorted
+                    highest value first.
                   </p>
                   <div className="readyBackGrid">
                     {Array.from({ length: readyCards }, (_, i) => (
@@ -524,13 +453,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
           <div className="heading">
             <div>
               <h1>{titles[page]}</h1>
-              {isReal ? (
-                <a href="/how-it-works#box" className="badge realBadge">
-                  {estimate}
-                </a>
-              ) : (
-                <Badge />
-              )}
+              {!isReal && <Badge />}
             </div>
             <button
               type="button"
@@ -538,8 +461,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
               className="outline history"
               onClick={() => show("Session history")}
             >
-              <Clock3 />
-              <span>Session history</span>
+              Session history
             </button>
           </div>
           <div className="workspace analysis">
@@ -564,14 +486,14 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                 className="outline full"
                 onClick={() => show("Costs & fees")}
               >
-                <SlidersHorizontal /> Costs &amp; fees
+                Costs &amp; fees
               </button>
               <button
                 type="button"
                 className="outline full"
                 onClick={() => show("Price data")}
               >
-                <Database /> Price data · {covered}/{box.knownCards.length} priced
+                Price data · {covered}/{box.knownCards.length} priced
               </button>
             </section>
             {page === "simulate" ? <Batch {...exp} /> : <Chase {...exp} />}
@@ -584,6 +506,47 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
         </>
       )}
 
+      {dialog === "Settings" && (
+        <Modal title="Settings" fictional={box.demo} close={closeSettings}>
+          <div className="settingsPanel">
+            <Money
+              label={isBox ? "Box price (USD)" : "Pack price (USD)"}
+              value={value}
+              change={(text) => {
+                edit({ unit, text });
+                try {
+                  update({ [unit]: { ...db[unit], price: cents(text) } });
+                } catch {}
+              }}
+            />
+            {!costs && <p role="alert">Enter a valid price.</p>}
+            <div className="settingsLinks">
+              <button
+                type="button"
+                className="outline full"
+                onClick={() => show("Costs & fees")}
+              >
+                Costs &amp; fees
+              </button>
+              <button
+                type="button"
+                className="outline full"
+                onClick={() => show("Price data")}
+              >
+                Price data · {covered}/{box.knownCards.length}
+              </button>
+              <button
+                type="button"
+                className="outline full"
+                aria-label="Session history"
+                onClick={() => show("Session history")}
+              >
+                History ({session.history.length})
+              </button>
+            </div>
+          </div>
+        </Modal>
+      )}
       {dialog === "Costs & fees" && (
         <Modal title="Costs & fees" fictional={box.demo} close={close}>
           <Fees
@@ -658,7 +621,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                 close();
               }}
             >
-              <Trash2 /> Reset session
+              Reset session
             </button>
           </div>
         </Modal>
