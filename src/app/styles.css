@@ -776,6 +776,65 @@ nav a[aria-current="page"] {
   }
 }
 
+/* The single the box money could have bought, as a strip under the top pull. */
+.singleAlt {
+  display: flex;
+  align-items: stretch;
+  margin-top: 12px;
+  color: var(--stock);
+  background: var(--ink);
+  border: var(--edge);
+}
+.singleAltBody {
+  flex: 1;
+  display: grid;
+  gap: 3px;
+  padding: 12px 18px;
+}
+.singleAltLabel {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--foil);
+}
+.singleAltCard {
+  font-size: 15px;
+  line-height: 1.35;
+}
+.singleAltCard b {
+  margin-right: 4px;
+  font: 800 18px/1.2 var(--display);
+}
+.singleAltStat {
+  font-size: 14px;
+  color: var(--kraft);
+}
+.singleAltStat strong {
+  font: 700 17px/1 var(--mono);
+  color: var(--stock);
+}
+.singleAltLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 0 24px;
+  font: 800 15px/1 var(--display);
+  white-space: nowrap;
+  text-decoration: none;
+  border-left: 2px dashed rgba(251, 248, 240, 0.45);
+}
+.singleAltLink:is(:hover, :active) {
+  color: var(--ink);
+  background: var(--foil);
+}
+.singleAltLink:focus-visible {
+  outline-color: var(--foil);
+  outline-offset: -5px;
+}
+
 /* Stamps */
 .serialStamp,
 .fillerSerial {
@@ -1754,6 +1813,16 @@ th {
   .topPull .pullBadge {
     font-size: 15px;
     padding: 6px 9px;
+  }
+  .singleAlt {
+    flex-direction: column;
+  }
+  .singleAltBody {
+    padding: 12px 14px;
+  }
+  .singleAltLink {
+    border-left: 0;
+    border-top: 2px dashed rgba(251, 248, 240, 0.45);
   }
   .pullGrid,
   .boxPickerGrid {
