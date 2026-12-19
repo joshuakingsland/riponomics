@@ -284,7 +284,7 @@ export function shareCardText({ box, opening, pulls }: ShareCardInput) {
     ] as const,
     profit: stats.profit,
     note: stats.excludedNote,
-    site: "riponomics.vercel.app",
+    site: "riponomics.com",
     footer: "Simulated opening · No real cards or purchases",
   };
 }

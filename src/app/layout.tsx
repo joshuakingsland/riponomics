@@ -17,7 +17,7 @@ const socialDescription =
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://riponomics.vercel.app",
+    process.env.NEXT_PUBLIC_SITE_URL || "https://riponomics.com",
   ),
   title,
   description:
