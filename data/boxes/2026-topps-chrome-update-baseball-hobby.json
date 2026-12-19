@@ -14,7 +14,7 @@
   "totalBaseCards": null,
   "totalCards": 80,
   "releaseDate": "2026-12-09",
-  "oddsNotes": "Standard Hobby only. Plain base count unknown after replacements. Generic slots only.",
+  "oddsNotes": "Standard Hobby only. Colored, Lava, Prism, Negative and FrozenFractor parallels, image variations and five inserts use published Hobby pack odds. Each pool covers only photographed cards with verified raw comps. Retail, Mega, Blaster, Breaker and Jumbo exclusives are excluded. Other Hobby inserts are not modeled and stay as base cards.",
   "boxGuarantees": [
     {
       "slot": "Autograph",
@@ -24,7 +24,35 @@
     }
   ],
   "publishedPackOdds": {
-    "Refractor": 3
+    "Refractor": 3,
+    "Prism Refractor": 5,
+    "Negative Refractor": 28,
+    "Yellow Refractor": 130,
+    "Pink Refractor": 104,
+    "Aqua Refractor": 131,
+    "Aqua Lava Refractor": 131,
+    "Blue Refractor": 174,
+    "Blue Lava Refractor": 174,
+    "Green Refractor": 263,
+    "Green Lava Refractor": 263,
+    "Purple Refractor": 348,
+    "Purple Lava Refractor": 348,
+    "75th Anniversary Refractor": 348,
+    "Gold Refractor": 521,
+    "Gold Lava Refractor": 521,
+    "White Refractor": 869,
+    "Orange Refractor": 1043,
+    "Orange Lava Refractor": 1043,
+    "FrozenFractor": 3199,
+    "Black Refractor": 2607,
+    "Black Lava Refractor": 2607,
+    "Red Refractor": 5219,
+    "Autumn Ascensions": 10,
+    "Diamond Impact": 10,
+    "Clutch Gene": 13,
+    "Image Variation": 247,
+    "Locked In": 823,
+    "Major League Minis": 3526
   },
   "keyPlayers": [
     {
@@ -37,9 +65,9 @@
       "id": "2026-topps-chrome-update-baseball-hobby-0",
       "url": "https://www.checklistinsider.com/2026-topps-chrome-update-series-baseball",
       "title": "Topps Chrome Update Series Baseball \u2014 Checklist Insider",
-      "location": "Configuration, box break and checklist",
+      "location": "Configuration, box break, parallel odds and insert checklists",
       "denominator": "Hobby Box and regular packs",
-      "fact": "1 \u00d7 Autograph. Refractor 1 in 3"
+      "fact": "1 \u00d7 Autograph. Refractor 1 in 3. Hobby odds also list Prism 1:5, Negative 1:28, Pink 1:104, Yellow 1:130, Aqua 1:131, Gold 1:521, Autumn Ascensions and Diamond Impact 1:10, Clutch Gene 1:13, Image Variation 1:247 and Locked In 1:823. X-Fractor, RayWave, Geometric and Wave belong to other formats"
     },
     {
       "id": "2026-topps-chrome-update-baseball-hobby-1",
@@ -56,15 +84,15 @@
     "setId": "2026-topps-chrome-update-baseball-hobby",
     "format": "Hobby Box",
     "sku": "2026-topps-chrome-update-baseball-hobby",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "source": "dacardworld-2026-topps-chrome-update-baseball-hobby",
     "uniqueBase": false,
     "packs": 20,
     "regular": [
       "Base",
       "Base",
-      "Base",
-      "Base"
+      "Parallel",
+      "Insert"
     ],
     "bonus": [],
     "bonusPacks": [],
@@ -90,6 +118,40 @@
       },
       "Refractor": {
         "Refractor": 1
+      },
+      "Parallel": {
+        "Base": 0.6958129054195719,
+        "Prism Refractor": 0.2,
+        "Negative Refractor": 0.03571428571428571,
+        "Yellow Refractor": 0.007692307692307693,
+        "Pink Refractor": 0.009615384615384616,
+        "Aqua Refractor": 0.007633587786259542,
+        "Aqua Lava Refractor": 0.007633587786259542,
+        "Blue Refractor": 0.005747126436781609,
+        "Blue Lava Refractor": 0.005747126436781609,
+        "Green Refractor": 0.0038022813688212928,
+        "Green Lava Refractor": 0.0038022813688212928,
+        "Purple Refractor": 0.0028735632183908046,
+        "Purple Lava Refractor": 0.0028735632183908046,
+        "75th Anniversary Refractor": 0.0028735632183908046,
+        "Gold Refractor": 0.0019193857965451055,
+        "Gold Lava Refractor": 0.0019193857965451055,
+        "White Refractor": 0.0011507479861910242,
+        "Orange Refractor": 0.0009587727708533077,
+        "Orange Lava Refractor": 0.0009587727708533077,
+        "FrozenFractor": 0.00031259768677711783,
+        "Black Refractor": 0.0003835826620636747,
+        "Black Lava Refractor": 0.0003835826620636747,
+        "Red Refractor": 0.00019160758766047136
+      },
+      "Insert": {
+        "Base": 0.7175296657650584,
+        "Autumn Ascensions": 0.1,
+        "Diamond Impact": 0.1,
+        "Clutch Gene": 0.07692307692307693,
+        "Image Variation": 0.004048582995951417,
+        "Locked In": 0.001215066828675577,
+        "Major League Minis": 0.0002836074872376631
       }
     },
     "cards": [
@@ -1828,6 +1890,4659 @@
         "team": "2026 Topps Chrome Update Baseball",
         "subset": "Autograph",
         "parallel": "Autograph",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC1",
+        "number": "USC1",
+        "player": "Munetaka Murakami",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC3",
+        "number": "USC3",
+        "player": "Justin Wrobleski",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC6",
+        "number": "USC6",
+        "player": "Yoshinobu Yamamoto",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC16",
+        "number": "USC16",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC23",
+        "number": "USC23",
+        "player": "Trey Gibson",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC26",
+        "number": "USC26",
+        "player": "Cam Schlittler",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC27",
+        "number": "USC27",
+        "player": "Luis Castillo",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC29",
+        "number": "USC29",
+        "player": "Ryan O'Hearn",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC35",
+        "number": "USC35",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC56",
+        "number": "USC56",
+        "player": "Pete Crow-Armstrong",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC59",
+        "number": "USC59",
+        "player": "Alec Gamboa",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC60",
+        "number": "USC60",
+        "player": "Jac Caglianone",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC64",
+        "number": "USC64",
+        "player": "Didier Fuentes",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC65",
+        "number": "USC65",
+        "player": "Miguel Vargas",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC69",
+        "number": "USC69",
+        "player": "Bubba Chandler",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC79",
+        "number": "USC79",
+        "player": "Chase Burns",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC107",
+        "number": "USC107",
+        "player": "Parker Messick",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC115",
+        "number": "USC115",
+        "player": "Kik\u00e9 Hern\u00e1ndez",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC118",
+        "number": "USC118",
+        "player": "Elmer Rodr\u00edguez",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC120",
+        "number": "USC120",
+        "player": "Ian Happ",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC124",
+        "number": "USC124",
+        "player": "Kyle Schwarber",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC125",
+        "number": "USC125",
+        "player": "Bobby Witt Jr.",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC136",
+        "number": "USC136",
+        "player": "Jim Jarvis",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC137",
+        "number": "USC137",
+        "player": "Aaron Judge",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC139",
+        "number": "USC139",
+        "player": "Hao-Yu Lee",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC152",
+        "number": "USC152",
+        "player": "Walbert Ure\u00f1a",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC153",
+        "number": "USC153",
+        "player": "Ben Rice",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC156",
+        "number": "USC156",
+        "player": "George Klassen",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC157",
+        "number": "USC157",
+        "player": "Paul Skenes",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC165",
+        "number": "USC165",
+        "player": "George Klassen",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC171",
+        "number": "USC171",
+        "player": "Andrew Painter",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC173",
+        "number": "USC173",
+        "player": "Jacob Misiorowski",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC176",
+        "number": "USC176",
+        "player": "Sal Stewart",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC179",
+        "number": "USC179",
+        "player": "Peyton Gray",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC180",
+        "number": "USC180",
+        "player": "Nick Kurtz",
+        "team": "Athletics",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC197",
+        "number": "USC197",
+        "player": "Jose Altuve",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC198",
+        "number": "USC198",
+        "player": "Tarik Skubal",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Prism Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC5",
+        "number": "USC5",
+        "player": "Bryce Harper",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC8",
+        "number": "USC8",
+        "player": "Carter Jensen",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC15",
+        "number": "USC15",
+        "player": "Jacob Misiorowski",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC16",
+        "number": "USC16",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC22",
+        "number": "USC22",
+        "player": "Evan Carter",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC26",
+        "number": "USC26",
+        "player": "Cam Schlittler",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC27",
+        "number": "USC27",
+        "player": "Luis Castillo",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC31",
+        "number": "USC31",
+        "player": "Bryce Eldridge",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC32",
+        "number": "USC32",
+        "player": "Freddie Freeman",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC35",
+        "number": "USC35",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC38",
+        "number": "USC38",
+        "player": "Mickey Moniak",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC42",
+        "number": "USC42",
+        "player": "Mason Miller",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC46",
+        "number": "USC46",
+        "player": "Nathan Eovaldi",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC49",
+        "number": "USC49",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC50",
+        "number": "USC50",
+        "player": "Ryan Watson",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC51",
+        "number": "USC51",
+        "player": "Anthony Nunez",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC56",
+        "number": "USC56",
+        "player": "Pete Crow-Armstrong",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC59",
+        "number": "USC59",
+        "player": "Alec Gamboa",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC60",
+        "number": "USC60",
+        "player": "Jac Caglianone",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC65",
+        "number": "USC65",
+        "player": "Miguel Vargas",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC77",
+        "number": "USC77",
+        "player": "Brayan Rocchio",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC79",
+        "number": "USC79",
+        "player": "Chase Burns",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC81",
+        "number": "USC81",
+        "player": "Foster Griffin",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC82",
+        "number": "USC82",
+        "player": "Tatsuya Imai",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC84",
+        "number": "USC84",
+        "player": "Dustin May",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC100",
+        "number": "USC100",
+        "player": "Carson Benge",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC107",
+        "number": "USC107",
+        "player": "Parker Messick",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC109",
+        "number": "USC109",
+        "player": "Nolan McLean",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC111",
+        "number": "USC111",
+        "player": "John Klein",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC115",
+        "number": "USC115",
+        "player": "Kik\u00e9 Hern\u00e1ndez",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC116",
+        "number": "USC116",
+        "player": "Cody Bellinger",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC121",
+        "number": "USC121",
+        "player": "Andrew Morris",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC123",
+        "number": "USC123",
+        "player": "Joe Mack",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC125",
+        "number": "USC125",
+        "player": "Bobby Witt Jr.",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC129",
+        "number": "USC129",
+        "player": "Elmer Rodr\u00edguez",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC132",
+        "number": "USC132",
+        "player": "Brendan Beck",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC133",
+        "number": "USC133",
+        "player": "Ernie Clement",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC140",
+        "number": "USC140",
+        "player": "Shane McClanahan",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC142",
+        "number": "USC142",
+        "player": "Gavin Sheets",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC145",
+        "number": "USC145",
+        "player": "Connor Prielipp",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC151",
+        "number": "USC151",
+        "player": "Parker Messick",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC152",
+        "number": "USC152",
+        "player": "Walbert Ure\u00f1a",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC157",
+        "number": "USC157",
+        "player": "Paul Skenes",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC158",
+        "number": "USC158",
+        "player": "Joe Mack",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC165",
+        "number": "USC165",
+        "player": "George Klassen",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC168",
+        "number": "USC168",
+        "player": "Cameron Foster",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC171",
+        "number": "USC171",
+        "player": "Andrew Painter",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC174",
+        "number": "USC174",
+        "player": "Teoscar Hern\u00e1ndez",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC177",
+        "number": "USC177",
+        "player": "Sam Antonacci",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC178",
+        "number": "USC178",
+        "player": "Payton Tolle",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC183",
+        "number": "USC183",
+        "player": "Hunter Barco",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC184",
+        "number": "USC184",
+        "player": "JJ Wetherholt",
+        "team": "St. Louis Cardinals",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC186",
+        "number": "USC186",
+        "player": "Byron Buxton",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC188",
+        "number": "USC188",
+        "player": "Chris Sale",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC189",
+        "number": "USC189",
+        "player": "Adley Rutschman",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC191",
+        "number": "USC191",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC192",
+        "number": "USC192",
+        "player": "Cole Young",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC194",
+        "number": "USC194",
+        "player": "Trey Yesavage",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC195",
+        "number": "USC195",
+        "player": "JR Ritchie",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC197",
+        "number": "USC197",
+        "player": "Jose Altuve",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Negative Refractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC3",
+        "number": "USC3",
+        "player": "Justin Wrobleski",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC7",
+        "number": "USC7",
+        "player": "Justin Crawford",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC16",
+        "number": "USC16",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC26",
+        "number": "USC26",
+        "player": "Cam Schlittler",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC30",
+        "number": "USC30",
+        "player": "Brandon Marsh",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC31",
+        "number": "USC31",
+        "player": "Bryce Eldridge",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC35",
+        "number": "USC35",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC47",
+        "number": "USC47",
+        "player": "Brandon Valenzuela",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC55",
+        "number": "USC55",
+        "player": "Roman Anthony",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC56",
+        "number": "USC56",
+        "player": "Pete Crow-Armstrong",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC57",
+        "number": "USC57",
+        "player": "Daniel Susac",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC61",
+        "number": "USC61",
+        "player": "Heliot Ramos",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC65",
+        "number": "USC65",
+        "player": "Miguel Vargas",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC67",
+        "number": "USC67",
+        "player": "David Bednar",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC69",
+        "number": "USC69",
+        "player": "Bubba Chandler",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC71",
+        "number": "USC71",
+        "player": "Jack Anderson",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC76",
+        "number": "USC76",
+        "player": "Freddy Peralta",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC81",
+        "number": "USC81",
+        "player": "Foster Griffin",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC100",
+        "number": "USC100",
+        "player": "Carson Benge",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC105",
+        "number": "USC105",
+        "player": "JJ Bleday",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC106",
+        "number": "USC106",
+        "player": "Cedric Mullins",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC111",
+        "number": "USC111",
+        "player": "John Klein",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC118",
+        "number": "USC118",
+        "player": "Elmer Rodr\u00edguez",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC119",
+        "number": "USC119",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC123",
+        "number": "USC123",
+        "player": "Joe Mack",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC131",
+        "number": "USC131",
+        "player": "Adley Rutschman",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC132",
+        "number": "USC132",
+        "player": "Brendan Beck",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC138",
+        "number": "USC138",
+        "player": "Riley Martin",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC148",
+        "number": "USC148",
+        "player": "Jeremiah Jackson",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC150",
+        "number": "USC150",
+        "player": "Kevin McGonigle",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC151",
+        "number": "USC151",
+        "player": "Parker Messick",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC156",
+        "number": "USC156",
+        "player": "George Klassen",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC159",
+        "number": "USC159",
+        "player": "Ceddanne Rafaela",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC160",
+        "number": "USC160",
+        "player": "Tristan Peters",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC169",
+        "number": "USC169",
+        "player": "Luis Arraez",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC170",
+        "number": "USC170",
+        "player": "Sung-Mun Song",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC173",
+        "number": "USC173",
+        "player": "Jacob Misiorowski",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC179",
+        "number": "USC179",
+        "player": "Peyton Gray",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC181",
+        "number": "USC181",
+        "player": "Shane Drohan",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC184",
+        "number": "USC184",
+        "player": "JJ Wetherholt",
+        "team": "St. Louis Cardinals",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC194",
+        "number": "USC194",
+        "player": "Trey Yesavage",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC195",
+        "number": "USC195",
+        "player": "JR Ritchie",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC197",
+        "number": "USC197",
+        "player": "Jose Altuve",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC200",
+        "number": "USC200",
+        "player": "Konnor Griffin",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Yellow Refractor",
+        "serial": 275
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC6",
+        "number": "USC6",
+        "player": "Yoshinobu Yamamoto",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC11",
+        "number": "USC11",
+        "player": "Eduardo Rodriguez",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC17",
+        "number": "USC17",
+        "player": "Ryan Weiss",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC31",
+        "number": "USC31",
+        "player": "Bryce Eldridge",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC35",
+        "number": "USC35",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC46",
+        "number": "USC46",
+        "player": "Nathan Eovaldi",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC58",
+        "number": "USC58",
+        "player": "Jose Fernandez",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC64",
+        "number": "USC64",
+        "player": "Didier Fuentes",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC111",
+        "number": "USC111",
+        "player": "John Klein",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC119",
+        "number": "USC119",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC137",
+        "number": "USC137",
+        "player": "Aaron Judge",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC142",
+        "number": "USC142",
+        "player": "Gavin Sheets",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC151",
+        "number": "USC151",
+        "player": "Parker Messick",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC152",
+        "number": "USC152",
+        "player": "Walbert Ure\u00f1a",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC153",
+        "number": "USC153",
+        "player": "Ben Rice",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC160",
+        "number": "USC160",
+        "player": "Tristan Peters",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC161",
+        "number": "USC161",
+        "player": "Samuel Basallo",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC164",
+        "number": "USC164",
+        "player": "William Contreras",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC170",
+        "number": "USC170",
+        "player": "Sung-Mun Song",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC176",
+        "number": "USC176",
+        "player": "Sal Stewart",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC179",
+        "number": "USC179",
+        "player": "Peyton Gray",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC187",
+        "number": "USC187",
+        "player": "Alex Freeland",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC189",
+        "number": "USC189",
+        "player": "Adley Rutschman",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC191",
+        "number": "USC191",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC192",
+        "number": "USC192",
+        "player": "Cole Young",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC197",
+        "number": "USC197",
+        "player": "Jose Altuve",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC198",
+        "number": "USC198",
+        "player": "Tarik Skubal",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC200",
+        "number": "USC200",
+        "player": "Konnor Griffin",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Pink Refractor",
+        "serial": 250
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC16",
+        "number": "USC16",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC35",
+        "number": "USC35",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC37",
+        "number": "USC37",
+        "player": "Casey Schmitt",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC38",
+        "number": "USC38",
+        "player": "Mickey Moniak",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC45",
+        "number": "USC45",
+        "player": "Gavin Collyer",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC54",
+        "number": "USC54",
+        "player": "Chase DeLauter",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC55",
+        "number": "USC55",
+        "player": "Roman Anthony",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC102",
+        "number": "USC102",
+        "player": "Andrew Abbott",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC108",
+        "number": "USC108",
+        "player": "Spencer Miles",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC115",
+        "number": "USC115",
+        "player": "Kik\u00e9 Hern\u00e1ndez",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC147",
+        "number": "USC147",
+        "player": "Peyton Pallette",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC151",
+        "number": "USC151",
+        "player": "Parker Messick",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC152",
+        "number": "USC152",
+        "player": "Walbert Ure\u00f1a",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC159",
+        "number": "USC159",
+        "player": "Ceddanne Rafaela",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC161",
+        "number": "USC161",
+        "player": "Samuel Basallo",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC165",
+        "number": "USC165",
+        "player": "George Klassen",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC180",
+        "number": "USC180",
+        "player": "Nick Kurtz",
+        "team": "Athletics",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC188",
+        "number": "USC188",
+        "player": "Chris Sale",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC191",
+        "number": "USC191",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC199",
+        "number": "USC199",
+        "player": "Kazuma Okamoto",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Aqua Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC8",
+        "number": "USC8",
+        "player": "Carter Jensen",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC19",
+        "number": "USC19",
+        "player": "Sung-Mun Song",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC27",
+        "number": "USC27",
+        "player": "Luis Castillo",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC32",
+        "number": "USC32",
+        "player": "Freddie Freeman",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC36",
+        "number": "USC36",
+        "player": "Luis Garc\u00eda Jr.",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC40",
+        "number": "USC40",
+        "player": "Jonah Tong",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC48",
+        "number": "USC48",
+        "player": "JR Ritchie",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC49",
+        "number": "USC49",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC55",
+        "number": "USC55",
+        "player": "Roman Anthony",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC59",
+        "number": "USC59",
+        "player": "Alec Gamboa",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC68",
+        "number": "USC68",
+        "player": "Jose Franco",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC81",
+        "number": "USC81",
+        "player": "Foster Griffin",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC111",
+        "number": "USC111",
+        "player": "John Klein",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC118",
+        "number": "USC118",
+        "player": "Elmer Rodr\u00edguez",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC134",
+        "number": "USC134",
+        "player": "Colson Montgomery",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC136",
+        "number": "USC136",
+        "player": "Jim Jarvis",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC144",
+        "number": "USC144",
+        "player": "Kyle Teel",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC152",
+        "number": "USC152",
+        "player": "Walbert Ure\u00f1a",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC200",
+        "number": "USC200",
+        "player": "Konnor Griffin",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Aqua Lava Refractor",
+        "serial": 199
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC5",
+        "number": "USC5",
+        "player": "Bryce Harper",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC10",
+        "number": "USC10",
+        "player": "Max Muncy",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC12",
+        "number": "USC12",
+        "player": "Josh Jung",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC15",
+        "number": "USC15",
+        "player": "Jacob Misiorowski",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC23",
+        "number": "USC23",
+        "player": "Trey Gibson",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC26",
+        "number": "USC26",
+        "player": "Cam Schlittler",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC30",
+        "number": "USC30",
+        "player": "Brandon Marsh",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC33",
+        "number": "USC33",
+        "player": "Alex Hoppe",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC63",
+        "number": "USC63",
+        "player": "Noah Schultz",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC69",
+        "number": "USC69",
+        "player": "Bubba Chandler",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC72",
+        "number": "USC72",
+        "player": "Trevor Martin",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC81",
+        "number": "USC81",
+        "player": "Foster Griffin",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC107",
+        "number": "USC107",
+        "player": "Parker Messick",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC108",
+        "number": "USC108",
+        "player": "Spencer Miles",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC114",
+        "number": "USC114",
+        "player": "Corbin Carroll",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC132",
+        "number": "USC132",
+        "player": "Brendan Beck",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC136",
+        "number": "USC136",
+        "player": "Jim Jarvis",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC139",
+        "number": "USC139",
+        "player": "Hao-Yu Lee",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC142",
+        "number": "USC142",
+        "player": "Gavin Sheets",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC143",
+        "number": "USC143",
+        "player": "Ryan Ward",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC152",
+        "number": "USC152",
+        "player": "Walbert Ure\u00f1a",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC154",
+        "number": "USC154",
+        "player": "Sal Stewart",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC163",
+        "number": "USC163",
+        "player": "Jose Fernandez",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC174",
+        "number": "USC174",
+        "player": "Teoscar Hern\u00e1ndez",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC179",
+        "number": "USC179",
+        "player": "Peyton Gray",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC191",
+        "number": "USC191",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC196",
+        "number": "USC196",
+        "player": "CJ Abrams",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC198",
+        "number": "USC198",
+        "player": "Tarik Skubal",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Blue Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC3",
+        "number": "USC3",
+        "player": "Justin Wrobleski",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC40",
+        "number": "USC40",
+        "player": "Jonah Tong",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC57",
+        "number": "USC57",
+        "player": "Daniel Susac",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC60",
+        "number": "USC60",
+        "player": "Jac Caglianone",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC64",
+        "number": "USC64",
+        "player": "Didier Fuentes",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC65",
+        "number": "USC65",
+        "player": "Miguel Vargas",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC123",
+        "number": "USC123",
+        "player": "Joe Mack",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC137",
+        "number": "USC137",
+        "player": "Aaron Judge",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC147",
+        "number": "USC147",
+        "player": "Peyton Pallette",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC173",
+        "number": "USC173",
+        "player": "Jacob Misiorowski",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC194",
+        "number": "USC194",
+        "player": "Trey Yesavage",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Blue Lava Refractor",
+        "serial": 150
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC16",
+        "number": "USC16",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC33",
+        "number": "USC33",
+        "player": "Alex Hoppe",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC47",
+        "number": "USC47",
+        "player": "Brandon Valenzuela",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC69",
+        "number": "USC69",
+        "player": "Bubba Chandler",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC72",
+        "number": "USC72",
+        "player": "Trevor Martin",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC123",
+        "number": "USC123",
+        "player": "Joe Mack",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC160",
+        "number": "USC160",
+        "player": "Tristan Peters",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC164",
+        "number": "USC164",
+        "player": "William Contreras",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC171",
+        "number": "USC171",
+        "player": "Andrew Painter",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC177",
+        "number": "USC177",
+        "player": "Sam Antonacci",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC188",
+        "number": "USC188",
+        "player": "Chris Sale",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC191",
+        "number": "USC191",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC195",
+        "number": "USC195",
+        "player": "JR Ritchie",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC197",
+        "number": "USC197",
+        "player": "Jose Altuve",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Green Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC16",
+        "number": "USC16",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC30",
+        "number": "USC30",
+        "player": "Brandon Marsh",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC35",
+        "number": "USC35",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC36",
+        "number": "USC36",
+        "player": "Luis Garc\u00eda Jr.",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC41",
+        "number": "USC41",
+        "player": "Tyler Samaniego",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC70",
+        "number": "USC70",
+        "player": "Felix Reyes",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC78",
+        "number": "USC78",
+        "player": "Tanner Murray",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC100",
+        "number": "USC100",
+        "player": "Carson Benge",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC114",
+        "number": "USC114",
+        "player": "Corbin Carroll",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC139",
+        "number": "USC139",
+        "player": "Hao-Yu Lee",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC153",
+        "number": "USC153",
+        "player": "Ben Rice",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC157",
+        "number": "USC157",
+        "player": "Paul Skenes",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC159",
+        "number": "USC159",
+        "player": "Ceddanne Rafaela",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC166",
+        "number": "USC166",
+        "player": "Randy Arozarena",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC170",
+        "number": "USC170",
+        "player": "Sung-Mun Song",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC174",
+        "number": "USC174",
+        "player": "Teoscar Hern\u00e1ndez",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC195",
+        "number": "USC195",
+        "player": "JR Ritchie",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Green Lava Refractor",
+        "serial": 99
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC23",
+        "number": "USC23",
+        "player": "Trey Gibson",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC31",
+        "number": "USC31",
+        "player": "Bryce Eldridge",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC43",
+        "number": "USC43",
+        "player": "Brandon Sproat",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC54",
+        "number": "USC54",
+        "player": "Chase DeLauter",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC74",
+        "number": "USC74",
+        "player": "Michael Harris II",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC79",
+        "number": "USC79",
+        "player": "Chase Burns",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC104",
+        "number": "USC104",
+        "player": "Deyvison De Los Santos",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC107",
+        "number": "USC107",
+        "player": "Parker Messick",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC115",
+        "number": "USC115",
+        "player": "Kik\u00e9 Hern\u00e1ndez",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC117",
+        "number": "USC117",
+        "player": "Yandy D\u00edaz",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC152",
+        "number": "USC152",
+        "player": "Walbert Ure\u00f1a",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC154",
+        "number": "USC154",
+        "player": "Sal Stewart",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC158",
+        "number": "USC158",
+        "player": "Joe Mack",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC176",
+        "number": "USC176",
+        "player": "Sal Stewart",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC191",
+        "number": "USC191",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Purple Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC23",
+        "number": "USC23",
+        "player": "Trey Gibson",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Purple Lava Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC74",
+        "number": "USC74",
+        "player": "Michael Harris II",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Purple Lava Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC83",
+        "number": "USC83",
+        "player": "Dalton Rushing",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Purple Lava Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC103",
+        "number": "USC103",
+        "player": "Bradgley Rodriguez",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Purple Lava Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC147",
+        "number": "USC147",
+        "player": "Peyton Pallette",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Purple Lava Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC168",
+        "number": "USC168",
+        "player": "Cameron Foster",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Purple Lava Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC195",
+        "number": "USC195",
+        "player": "JR Ritchie",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Purple Lava Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC197",
+        "number": "USC197",
+        "player": "Jose Altuve",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Purple Lava Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC23",
+        "number": "USC23",
+        "player": "Trey Gibson",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC31",
+        "number": "USC31",
+        "player": "Bryce Eldridge",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC56",
+        "number": "USC56",
+        "player": "Pete Crow-Armstrong",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC60",
+        "number": "USC60",
+        "player": "Jac Caglianone",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC63",
+        "number": "USC63",
+        "player": "Noah Schultz",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC73",
+        "number": "USC73",
+        "player": "Mike Trout",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC74",
+        "number": "USC74",
+        "player": "Michael Harris II",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC115",
+        "number": "USC115",
+        "player": "Kik\u00e9 Hern\u00e1ndez",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC117",
+        "number": "USC117",
+        "player": "Yandy D\u00edaz",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC123",
+        "number": "USC123",
+        "player": "Joe Mack",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC128",
+        "number": "USC128",
+        "player": "Tyler Uberstine",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC136",
+        "number": "USC136",
+        "player": "Jim Jarvis",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC137",
+        "number": "USC137",
+        "player": "Aaron Judge",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC139",
+        "number": "USC139",
+        "player": "Hao-Yu Lee",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC147",
+        "number": "USC147",
+        "player": "Peyton Pallette",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC150",
+        "number": "USC150",
+        "player": "Kevin McGonigle",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC177",
+        "number": "USC177",
+        "player": "Sam Antonacci",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC178",
+        "number": "USC178",
+        "player": "Payton Tolle",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC180",
+        "number": "USC180",
+        "player": "Nick Kurtz",
+        "team": "Athletics",
+        "subset": "Base",
+        "parallel": "75th Anniversary Refractor",
+        "serial": 75
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC10",
+        "number": "USC10",
+        "player": "Max Muncy",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC13",
+        "number": "USC13",
+        "player": "Robbie Ray",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC16",
+        "number": "USC16",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC18",
+        "number": "USC18",
+        "player": "Kendry Rojas",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC38",
+        "number": "USC38",
+        "player": "Mickey Moniak",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC43",
+        "number": "USC43",
+        "player": "Brandon Sproat",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC81",
+        "number": "USC81",
+        "player": "Foster Griffin",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC83",
+        "number": "USC83",
+        "player": "Dalton Rushing",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC152",
+        "number": "USC152",
+        "player": "Walbert Ure\u00f1a",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC173",
+        "number": "USC173",
+        "player": "Jacob Misiorowski",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC181",
+        "number": "USC181",
+        "player": "Shane Drohan",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC182",
+        "number": "USC182",
+        "player": "Coleman Crow",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC186",
+        "number": "USC186",
+        "player": "Byron Buxton",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC188",
+        "number": "USC188",
+        "player": "Chris Sale",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Gold Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC31",
+        "number": "USC31",
+        "player": "Bryce Eldridge",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Gold Lava Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC33",
+        "number": "USC33",
+        "player": "Alex Hoppe",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Gold Lava Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC67",
+        "number": "USC67",
+        "player": "David Bednar",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Gold Lava Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC136",
+        "number": "USC136",
+        "player": "Jim Jarvis",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Gold Lava Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC150",
+        "number": "USC150",
+        "player": "Kevin McGonigle",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Gold Lava Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC166",
+        "number": "USC166",
+        "player": "Randy Arozarena",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Gold Lava Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC183",
+        "number": "USC183",
+        "player": "Hunter Barco",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Gold Lava Refractor",
+        "serial": 50
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC5",
+        "number": "USC5",
+        "player": "Bryce Harper",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC14",
+        "number": "USC14",
+        "player": "Juan Soto",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC26",
+        "number": "USC26",
+        "player": "Cam Schlittler",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC32",
+        "number": "USC32",
+        "player": "Freddie Freeman",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC39",
+        "number": "USC39",
+        "player": "Riley O'Brien",
+        "team": "St. Louis Cardinals",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC40",
+        "number": "USC40",
+        "player": "Jonah Tong",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC53",
+        "number": "USC53",
+        "player": "Liam Hicks",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC59",
+        "number": "USC59",
+        "player": "Alec Gamboa",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC83",
+        "number": "USC83",
+        "player": "Dalton Rushing",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC101",
+        "number": "USC101",
+        "player": "Otto Lopez",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC110",
+        "number": "USC110",
+        "player": "Alec Bohm",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC121",
+        "number": "USC121",
+        "player": "Andrew Morris",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC123",
+        "number": "USC123",
+        "player": "Joe Mack",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC144",
+        "number": "USC144",
+        "player": "Kyle Teel",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC159",
+        "number": "USC159",
+        "player": "Ceddanne Rafaela",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC181",
+        "number": "USC181",
+        "player": "Shane Drohan",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-White-Refractor-USC198",
+        "number": "USC198",
+        "player": "Tarik Skubal",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "White Refractor",
+        "serial": 30
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Orange-Refractor-USC5",
+        "number": "USC5",
+        "player": "Bryce Harper",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Orange Refractor",
+        "serial": 25
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Orange-Refractor-USC43",
+        "number": "USC43",
+        "player": "Brandon Sproat",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Orange Refractor",
+        "serial": 25
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Orange-Refractor-USC57",
+        "number": "USC57",
+        "player": "Daniel Susac",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Orange Refractor",
+        "serial": 25
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Orange-Refractor-USC62",
+        "number": "USC62",
+        "player": "Justin Verlander",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Orange Refractor",
+        "serial": 25
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Orange-Refractor-USC105",
+        "number": "USC105",
+        "player": "JJ Bleday",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Orange Refractor",
+        "serial": 25
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Orange-Lava-Refractor-USC124",
+        "number": "USC124",
+        "player": "Kyle Schwarber",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Orange Lava Refractor",
+        "serial": 25
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Orange-Lava-Refractor-USC132",
+        "number": "USC132",
+        "player": "Brendan Beck",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Orange Lava Refractor",
+        "serial": 25
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Orange-Lava-Refractor-USC197",
+        "number": "USC197",
+        "player": "Jose Altuve",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Orange Lava Refractor",
+        "serial": 25
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-FrozenFractor-USC38",
+        "number": "USC38",
+        "player": "Mickey Moniak",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "FrozenFractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-FrozenFractor-USC45",
+        "number": "USC45",
+        "player": "Gavin Collyer",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "FrozenFractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-FrozenFractor-USC145",
+        "number": "USC145",
+        "player": "Connor Prielipp",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "FrozenFractor",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC16",
+        "number": "USC16",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Black Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC73",
+        "number": "USC73",
+        "player": "Mike Trout",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Black Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC82",
+        "number": "USC82",
+        "player": "Tatsuya Imai",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Black Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC100",
+        "number": "USC100",
+        "player": "Carson Benge",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Black Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC111",
+        "number": "USC111",
+        "player": "John Klein",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Black Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC112",
+        "number": "USC112",
+        "player": "Noah Schultz",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Black Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC134",
+        "number": "USC134",
+        "player": "Colson Montgomery",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Black Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC159",
+        "number": "USC159",
+        "player": "Ceddanne Rafaela",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Black Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC173",
+        "number": "USC173",
+        "player": "Jacob Misiorowski",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Black Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC49",
+        "number": "USC49",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Black Lava Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC67",
+        "number": "USC67",
+        "player": "David Bednar",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Black Lava Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC110",
+        "number": "USC110",
+        "player": "Alec Bohm",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Black Lava Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC145",
+        "number": "USC145",
+        "player": "Connor Prielipp",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Black Lava Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC164",
+        "number": "USC164",
+        "player": "William Contreras",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Black Lava Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC165",
+        "number": "USC165",
+        "player": "George Klassen",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Black Lava Refractor",
+        "serial": 10
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Red-Refractor-USC73",
+        "number": "USC73",
+        "player": "Mike Trout",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Red Refractor",
+        "serial": 5
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Red-Refractor-USC78",
+        "number": "USC78",
+        "player": "Tanner Murray",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Red Refractor",
+        "serial": 5
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Red-Refractor-USC116",
+        "number": "USC116",
+        "player": "Cody Bellinger",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Red Refractor",
+        "serial": 5
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Red-Refractor-USC127",
+        "number": "USC127",
+        "player": "Jeferson Quero",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Red Refractor",
+        "serial": 5
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Red-Refractor-USC182",
+        "number": "USC182",
+        "player": "Coleman Crow",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Red Refractor",
+        "serial": 5
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-1",
+        "number": "AA-1",
+        "player": "Elly De La Cruz",
+        "team": "Cincinnati Reds",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-2",
+        "number": "AA-2",
+        "player": "Kyle Schwarber",
+        "team": "Philadelphia Phillies",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-3",
+        "number": "AA-3",
+        "player": "Tarik Skubal",
+        "team": "Los Angeles Dodgers",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-4",
+        "number": "AA-4",
+        "player": "Trey Yesavage",
+        "team": "Toronto Blue Jays",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-5",
+        "number": "AA-5",
+        "player": "Bryce Harper",
+        "team": "Philadelphia Phillies",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-6",
+        "number": "AA-6",
+        "player": "Kevin McGonigle",
+        "team": "Detroit Tigers",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-7",
+        "number": "AA-7",
+        "player": "Paul Skenes",
+        "team": "Pittsburgh Pirates",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-8",
+        "number": "AA-8",
+        "player": "Ozzie Albies",
+        "team": "Atlanta Braves",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-9",
+        "number": "AA-9",
+        "player": "Shohei Ohtani",
+        "team": "Los Angeles Dodgers",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-10",
+        "number": "AA-10",
+        "player": "Cal Raleigh",
+        "team": "Seattle Mariners",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-11",
+        "number": "AA-11",
+        "player": "Fernando Tatis Jr.",
+        "team": "San Diego Padres",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-12",
+        "number": "AA-12",
+        "player": "Cole Young",
+        "team": "Seattle Mariners",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-13",
+        "number": "AA-13",
+        "player": "Aaron Judge",
+        "team": "New York Yankees",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-14",
+        "number": "AA-14",
+        "player": "Konnor Griffin",
+        "team": "Pittsburgh Pirates",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-15",
+        "number": "AA-15",
+        "player": "Mookie Betts",
+        "team": "Los Angeles Dodgers",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-16",
+        "number": "AA-16",
+        "player": "Vladimir Guerrero Jr.",
+        "team": "Toronto Blue Jays",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-17",
+        "number": "AA-17",
+        "player": "Yoshinobu Yamamoto",
+        "team": "Los Angeles Dodgers",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-18",
+        "number": "AA-18",
+        "player": "Cam Schlittler",
+        "team": "New York Yankees",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-19",
+        "number": "AA-19",
+        "player": "Ben Rice",
+        "team": "New York Yankees",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-20",
+        "number": "AA-20",
+        "player": "Ronald Acu\u00f1a Jr.",
+        "team": "Atlanta Braves",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-21",
+        "number": "AA-21",
+        "player": "Matt Olson",
+        "team": "Atlanta Braves",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-22",
+        "number": "AA-22",
+        "player": "Nico Hoerner",
+        "team": "Chicago Cubs",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-23",
+        "number": "AA-23",
+        "player": "Riley Greene",
+        "team": "Detroit Tigers",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-24",
+        "number": "AA-24",
+        "player": "Pete Crow-Armstrong",
+        "team": "Chicago Cubs",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-25",
+        "number": "AA-25",
+        "player": "Manny Machado",
+        "team": "San Diego Padres",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-26",
+        "number": "AA-26",
+        "player": "Julio Rodr\u00edguez",
+        "team": "Seattle Mariners",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-27",
+        "number": "AA-27",
+        "player": "Kazuma Okamoto",
+        "team": "Toronto Blue Jays",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-28",
+        "number": "AA-28",
+        "player": "Freddie Freeman",
+        "team": "Los Angeles Dodgers",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-29",
+        "number": "AA-29",
+        "player": "Alex Bregman",
+        "team": "Chicago Cubs",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-30",
+        "number": "AA-30",
+        "player": "George Springer",
+        "team": "Toronto Blue Jays",
+        "subset": "Autumn Ascensions",
+        "parallel": "Autumn Ascensions",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-1",
+        "number": "DI-1",
+        "player": "Pete Crow-Armstrong",
+        "team": "Chicago Cubs",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-2",
+        "number": "DI-2",
+        "player": "Ben Rice",
+        "team": "New York Yankees",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-3",
+        "number": "DI-3",
+        "player": "Aaron Judge",
+        "team": "New York Yankees",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-4",
+        "number": "DI-4",
+        "player": "Shohei Ohtani",
+        "team": "Los Angeles Dodgers",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-5",
+        "number": "DI-5",
+        "player": "Bobby Witt Jr.",
+        "team": "Kansas City Royals",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-6",
+        "number": "DI-6",
+        "player": "Kyle Schwarber",
+        "team": "Philadelphia Phillies",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-7",
+        "number": "DI-7",
+        "player": "JJ Wetherholt",
+        "team": "St. Louis Cardinals",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-8",
+        "number": "DI-8",
+        "player": "Kevin McGonigle",
+        "team": "Detroit Tigers",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-9",
+        "number": "DI-9",
+        "player": "Ian Happ",
+        "team": "Chicago Cubs",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-10",
+        "number": "DI-10",
+        "player": "Matt Olson",
+        "team": "Atlanta Braves",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-11",
+        "number": "DI-11",
+        "player": "Jordan Walker",
+        "team": "St. Louis Cardinals",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-12",
+        "number": "DI-12",
+        "player": "Nick Kurtz",
+        "team": "Athletics",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-13",
+        "number": "DI-13",
+        "player": "Yordan Alvarez",
+        "team": "Houston Astros",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-14",
+        "number": "DI-14",
+        "player": "James Wood",
+        "team": "Washington Nationals",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-15",
+        "number": "DI-15",
+        "player": "Mike Trout",
+        "team": "Los Angeles Angels",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-16",
+        "number": "DI-16",
+        "player": "Brice Turang",
+        "team": "Milwaukee Brewers",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-17",
+        "number": "DI-17",
+        "player": "Munetaka Murakami",
+        "team": "Chicago White Sox",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-18",
+        "number": "DI-18",
+        "player": "Jos\u00e9 Ram\u00edrez",
+        "team": "Cleveland Guardians",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-19",
+        "number": "DI-19",
+        "player": "Andy Pages",
+        "team": "Los Angeles Dodgers",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-20",
+        "number": "DI-20",
+        "player": "Junior Caminero",
+        "team": "Tampa Bay Rays",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-21",
+        "number": "DI-21",
+        "player": "Julio Rodr\u00edguez",
+        "team": "Seattle Mariners",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-22",
+        "number": "DI-22",
+        "player": "Sal Stewart",
+        "team": "Cincinnati Reds",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-23",
+        "number": "DI-23",
+        "player": "Elly De La Cruz",
+        "team": "Cincinnati Reds",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-24",
+        "number": "DI-24",
+        "player": "Corbin Carroll",
+        "team": "Arizona Diamondbacks",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-25",
+        "number": "DI-25",
+        "player": "Juan Soto",
+        "team": "New York Mets",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-26",
+        "number": "DI-26",
+        "player": "Shea Langeliers",
+        "team": "Athletics",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-27",
+        "number": "DI-27",
+        "player": "Kazuma Okamoto",
+        "team": "Toronto Blue Jays",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-28",
+        "number": "DI-28",
+        "player": "Carson Benge",
+        "team": "New York Mets",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-29",
+        "number": "DI-29",
+        "player": "Freddie Freeman",
+        "team": "Los Angeles Dodgers",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-30",
+        "number": "DI-30",
+        "player": "Konnor Griffin",
+        "team": "Pittsburgh Pirates",
+        "subset": "Diamond Impact",
+        "parallel": "Diamond Impact",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-1",
+        "number": "CG-1",
+        "player": "Nick Kurtz",
+        "team": "Athletics",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-2",
+        "number": "CG-2",
+        "player": "Paul Skenes",
+        "team": "Pittsburgh Pirates",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-3",
+        "number": "CG-3",
+        "player": "Jordan Walker",
+        "team": "St. Louis Cardinals",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-4",
+        "number": "CG-4",
+        "player": "Ronald Acu\u00f1a Jr.",
+        "team": "Atlanta Braves",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-5",
+        "number": "CG-5",
+        "player": "Yordan Alvarez",
+        "team": "Houston Astros",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-6",
+        "number": "CG-6",
+        "player": "Mookie Betts",
+        "team": "Los Angeles Dodgers",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-7",
+        "number": "CG-7",
+        "player": "Elly De La Cruz",
+        "team": "Cincinnati Reds",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-8",
+        "number": "CG-8",
+        "player": "Freddie Freeman",
+        "team": "Los Angeles Dodgers",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-9",
+        "number": "CG-9",
+        "player": "Vladimir Guerrero Jr.",
+        "team": "Toronto Blue Jays",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-10",
+        "number": "CG-10",
+        "player": "Bryce Harper",
+        "team": "Philadelphia Phillies",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-11",
+        "number": "CG-11",
+        "player": "Aaron Judge",
+        "team": "New York Yankees",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-12",
+        "number": "CG-12",
+        "player": "Shohei Ohtani",
+        "team": "Los Angeles Dodgers",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-13",
+        "number": "CG-13",
+        "player": "Juan Soto",
+        "team": "New York Mets",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-14",
+        "number": "CG-14",
+        "player": "Mike Trout",
+        "team": "Los Angeles Angels",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-15",
+        "number": "CG-15",
+        "player": "Bobby Witt Jr.",
+        "team": "Kansas City Royals",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-16",
+        "number": "CG-16",
+        "player": "Munetaka Murakami",
+        "team": "Chicago White Sox",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-17",
+        "number": "CG-17",
+        "player": "Sal Stewart",
+        "team": "Cincinnati Reds",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-18",
+        "number": "CG-18",
+        "player": "Roman Anthony",
+        "team": "Boston Red Sox",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-19",
+        "number": "CG-19",
+        "player": "JJ Wetherholt",
+        "team": "St. Louis Cardinals",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-20",
+        "number": "CG-20",
+        "player": "Kevin McGonigle",
+        "team": "Detroit Tigers",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-21",
+        "number": "CG-21",
+        "player": "Konnor Griffin",
+        "team": "Pittsburgh Pirates",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-22",
+        "number": "CG-22",
+        "player": "Jac Caglianone",
+        "team": "Kansas City Royals",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-23",
+        "number": "CG-23",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-24",
+        "number": "CG-24",
+        "player": "Nolan McLean",
+        "team": "New York Mets",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-25",
+        "number": "CG-25",
+        "player": "Colson Montgomery",
+        "team": "Chicago White Sox",
+        "subset": "Clutch Gene",
+        "parallel": "Clutch Gene",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC1",
+        "number": "USC1",
+        "player": "Munetaka Murakami",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC15",
+        "number": "USC15",
+        "player": "Jacob Misiorowski",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC16",
+        "number": "USC16",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC23",
+        "number": "USC23",
+        "player": "Trey Gibson",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC31",
+        "number": "USC31",
+        "player": "Bryce Eldridge",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC55",
+        "number": "USC55",
+        "player": "Roman Anthony",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC69",
+        "number": "USC69",
+        "player": "Bubba Chandler",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC82",
+        "number": "USC82",
+        "player": "Tatsuya Imai",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC100",
+        "number": "USC100",
+        "player": "Carson Benge",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC120",
+        "number": "USC120",
+        "player": "Ian Happ",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC127",
+        "number": "USC127",
+        "player": "Jeferson Quero",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC134",
+        "number": "USC134",
+        "player": "Colson Montgomery",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC139",
+        "number": "USC139",
+        "player": "Hao-Yu Lee",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC150",
+        "number": "USC150",
+        "player": "Kevin McGonigle",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC158",
+        "number": "USC158",
+        "player": "Joe Mack",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC165",
+        "number": "USC165",
+        "player": "George Klassen",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC176",
+        "number": "USC176",
+        "player": "Sal Stewart",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC184",
+        "number": "USC184",
+        "player": "JJ Wetherholt",
+        "team": "St. Louis Cardinals",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC191",
+        "number": "USC191",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC197",
+        "number": "USC197",
+        "player": "Jose Altuve",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC199",
+        "number": "USC199",
+        "player": "Kazuma Okamoto",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Image-Variation-USC200",
+        "number": "USC200",
+        "player": "Konnor Griffin",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Image Variation",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-2",
+        "number": "LI-2",
+        "player": "Ronald Acu\u00f1a Jr.",
+        "team": "Atlanta Braves",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-3",
+        "number": "LI-3",
+        "player": "Mookie Betts",
+        "team": "Los Angeles Dodgers",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-4",
+        "number": "LI-4",
+        "player": "Corbin Carroll",
+        "team": "Arizona Diamondbacks",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-5",
+        "number": "LI-5",
+        "player": "Bryce Harper",
+        "team": "Philadelphia Phillies",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-7",
+        "number": "LI-7",
+        "player": "Shohei Ohtani",
+        "team": "Los Angeles Dodgers",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-8",
+        "number": "LI-8",
+        "player": "Juan Soto",
+        "team": "New York Mets",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-9",
+        "number": "LI-9",
+        "player": "Mike Trout",
+        "team": "Los Angeles Angels",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-10",
+        "number": "LI-10",
+        "player": "Bobby Witt Jr.",
+        "team": "Kansas City Royals",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-12",
+        "number": "LI-12",
+        "player": "Travis Bazzana",
+        "team": "Cleveland Guardians",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-13",
+        "number": "LI-13",
+        "player": "JJ Wetherholt",
+        "team": "St. Louis Cardinals",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-14",
+        "number": "LI-14",
+        "player": "Kevin McGonigle",
+        "team": "Detroit Tigers",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-15",
+        "number": "LI-15",
+        "player": "Sal Stewart",
+        "team": "Cincinnati Reds",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-16",
+        "number": "LI-16",
+        "player": "Jac Caglianone",
+        "team": "Kansas City Royals",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-17",
+        "number": "LI-17",
+        "player": "Konnor Griffin",
+        "team": "Pittsburgh Pirates",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Locked-In-LI-18",
+        "number": "LI-18",
+        "player": "Roman Anthony",
+        "team": "Boston Red Sox",
+        "subset": "Locked In",
+        "parallel": "Locked In",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-1",
+        "number": "MM-1",
+        "player": "JJ Wetherholt",
+        "team": "St. Louis Cardinals",
+        "subset": "Major League Minis",
+        "parallel": "Major League Minis",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-2",
+        "number": "MM-2",
+        "player": "Kevin McGonigle",
+        "team": "Detroit Tigers",
+        "subset": "Major League Minis",
+        "parallel": "Major League Minis",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-4",
+        "number": "MM-4",
+        "player": "Aaron Judge",
+        "team": "New York Yankees",
+        "subset": "Major League Minis",
+        "parallel": "Major League Minis",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-5",
+        "number": "MM-5",
+        "player": "Shohei Ohtani",
+        "team": "Los Angeles Dodgers",
+        "subset": "Major League Minis",
+        "parallel": "Major League Minis",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-8",
+        "number": "MM-8",
+        "player": "Konnor Griffin",
+        "team": "Pittsburgh Pirates",
+        "subset": "Major League Minis",
+        "parallel": "Major League Minis",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-10",
+        "number": "MM-10",
+        "player": "Roman Anthony",
+        "team": "Boston Red Sox",
+        "subset": "Major League Minis",
+        "parallel": "Major League Minis",
         "serial": null
       }
     ],
