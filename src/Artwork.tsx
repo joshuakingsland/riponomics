@@ -482,7 +482,15 @@ export function BoxThumb({
   const src = boxPhotoSrc(box);
   if (!src)
     return (
-      <span className={(className + " boxThumbFallback").trim()} aria-hidden>
+      <span
+        className={(className + " boxThumbFallback").trim()}
+        data-mark={shortSetName(box)
+          .split(" ")
+          .map((word) => word[0])
+          .join("")
+          .slice(0, 3)}
+        aria-hidden
+      >
         <BoxWordmark box={box} />
       </span>
     );
@@ -598,7 +606,7 @@ export function Pack({ box }: { box: Box }) {
       <g
         clipPath={"url(#" + uid + "-wrap)"}
         fill={t.ink}
-        fontFamily="Barlow Condensed"
+        fontFamily="Bitter, Georgia, serif"
         fontWeight="700"
         textAnchor="middle"
       >
@@ -618,8 +626,9 @@ export function Pack({ box }: { box: Box }) {
         <text
           x="130"
           y="44"
-          fontSize="10"
-          letterSpacing="1.8"
+          fontSize="9.5"
+          textLength="160"
+          lengthAdjust="spacingAndGlyphs"
           fill={t.light ? "#f8eed7" : t.trim}
         >
           {t.banner}
@@ -646,8 +655,7 @@ export function Pack({ box }: { box: Box }) {
           <text
             x="127"
             y="239"
-            fontFamily="Lobster"
-            fontWeight="400"
+            fontWeight="900"
             fontSize="70"
             stroke={strokeInk}
             strokeWidth="13"
@@ -667,8 +675,7 @@ export function Pack({ box }: { box: Box }) {
           <text
             x="127"
             y="237"
-            fontFamily="Lobster"
-            fontWeight="400"
+            fontWeight="900"
             fontSize="70"
             textLength="222"
             lengthAdjust="spacingAndGlyphs"
@@ -803,7 +810,17 @@ function fillerTone(box: Box, card: Card, serial: number | null): FillerTone {
   return kind === "insert" ? "insert" : "hit";
 }
 
-/** Typographic placeholder for a card that has no photo. */
+/**
+ * Type size of the name banner, as a percentage of the card's width. The longest
+ * word has to fit on one line, and long names must leave room for the rest.
+ */
+function nameSize(player: string) {
+  const longest = Math.max(...player.split(/[\s-]+/).map((w) => w.length));
+  const cap = player.length > 34 ? 7.5 : player.length > 20 ? 9.5 : 12.5;
+  return Math.max(6.5, Math.min(cap, 96 / longest));
+}
+
+/** Vintage card back for a card that has no photo. */
 function FillerCard({ box, card }: { box: Box; card: Card }) {
   const serial = printRun(box, card);
   const team = cardTeam(box, card);
@@ -822,12 +839,18 @@ function FillerCard({ box, card }: { box: Box; card: Card }) {
           )}
         </span>
         <span className="fillerCenter">
-          <span
-            className={"fillerName" + (card.player.length > 20 ? " long" : "")}
-          >
-            {card.player}
+          <span className="fillerBanner">
+            <span
+              className="fillerName"
+              style={{ fontSize: nameSize(card.player) + "cqw" }}
+            >
+              {card.player}
+            </span>
           </span>
           {team && <span className="fillerTeam">{team}</span>}
+        </span>
+        <span className="fillerCrest">
+          <span>{box.year}</span>
         </span>
         <span className="fillerBottom">
           <span className="fillerLabel">{cardTypeName(card)}</span>

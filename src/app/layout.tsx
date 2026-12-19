@@ -1,11 +1,14 @@
-import "@fontsource-variable/inter/index.css";
-import "@fontsource/barlow-condensed/latin-500.css";
-import "@fontsource/barlow-condensed/latin-600.css";
-import "@fontsource/barlow-condensed/latin-700.css";
-import "@fontsource/barlow-condensed/latin-800.css";
-import "@fontsource-variable/roboto-mono/index.css";
+import "@fontsource/bitter/latin-700.css";
+import "@fontsource/bitter/latin-800.css";
+import "@fontsource/bitter/latin-900.css";
+import "@fontsource/libre-franklin/latin-400.css";
+import "@fontsource/libre-franklin/latin-500.css";
+import "@fontsource/libre-franklin/latin-600.css";
+import "@fontsource/libre-franklin/latin-700.css";
+import "@fontsource/courier-prime/latin-400.css";
+import "@fontsource/courier-prime/latin-700.css";
 import "./styles.css";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Header } from "../Common";
 
 const title = "Riponomics | Sports Card Pack & Box Simulator";
@@ -41,6 +44,8 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = { themeColor: "#F3ECDD" };
+
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
@@ -48,7 +53,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <Header />
         {children}
         <footer>
-          Every opening is simulated. No purchases, wagering, prizes or payouts.
+          <p className="width">
+            Every opening is simulated. No purchases, wagering, prizes or
+            payouts.
+          </p>
         </footer>
       </body>
     </html>

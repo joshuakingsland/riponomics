@@ -13,20 +13,22 @@ export const SHARE_HEIGHT = 675;
 const MARGIN = 48;
 const MAX_PULLS = 4;
 
-const color = {
-  bg: "#0e0f12",
-  card: "#14161b",
-  ink: "#f4f4f0",
-  muted: "#8a909c",
-  rule: "rgba(255,255,255,0.12)",
-  gain: "#34d399",
-  loss: "#f87171",
-  gold: "#e5b84b",
-};
+export const sharePalette = {
+  bg: "#F3ECDD",
+  card: "#FBF8F0",
+  kraft: "#E8DEC8",
+  ink: "#191612",
+  muted: "#5C5449",
+  gain: "#1C6B43",
+  loss: "#C93326",
+  gold: "#B97D10",
+  navy: "#1E3A5F",
+} as const;
+const color = sharePalette;
 const family = {
-  display: '"Barlow Condensed", Impact, sans-serif',
-  body: '"Inter Variable", Inter, sans-serif',
-  mono: '"Roboto Mono Variable", "Roboto Mono", monospace',
+  display: '"Bitter", Georgia, serif',
+  body: '"Libre Franklin", system-ui, sans-serif',
+  mono: '"Courier Prime", ui-monospace, monospace',
 };
 const font = (weight: number, size: number, kind: keyof typeof family) =>
   `${weight} ${size}px ${family[kind]}`;
@@ -54,7 +56,7 @@ export function shareStats({ result: r }: Opening) {
 
 /** Accent of the typographic card. Follows the .fillerCard tones. */
 function tone(box: Box, card: Card) {
-  if (card.parallel === "Base") return "#3f4552";
+  if (card.parallel === "Base") return color.muted;
   const group = box.groupOf(card.parallel);
   const kind =
     group === "Hit"
@@ -64,11 +66,11 @@ function tone(box: Box, card: Card) {
         : group === "Parallel"
           ? "parallel"
           : variantKind(card.parallel, box.rateIndex);
-  if (kind === "insert") return "#4e8a87";
-  if (kind !== "parallel") return "#b86b4b";
+  if (kind === "insert") return color.navy;
+  if (kind !== "parallel") return color.loss;
   return printRun(box, card) || /\bgold\b/i.test(card.parallel)
-    ? "#c4a259"
-    : "#7c93b8";
+    ? color.gold
+    : color.navy;
 }
 
 type Ctx = CanvasRenderingContext2D;
@@ -122,7 +124,7 @@ function write(
   ctx.fillText(text, x, y);
 }
 function rule(ctx: Ctx, x: number, y: number, w: number, h: number) {
-  ctx.fillStyle = color.rule;
+  ctx.fillStyle = color.muted;
   ctx.fillRect(x, y, w, h);
 }
 
@@ -130,28 +132,26 @@ type Rect = { x: number; y: number; w: number; h: number };
 
 function drawFiller(ctx: Ctx, box: Box, card: Card, { x, y, w, h }: Rect) {
   const accent = tone(box, card);
-  ctx.save();
-  ctx.beginPath();
-  ctx.roundRect(x, y, w, h, 4);
-  ctx.clip();
   ctx.fillStyle = color.card;
   ctx.fillRect(x, y, w, h);
+  ctx.fillStyle = color.kraft;
+  ctx.fillRect(x, y, w, 32);
+  ctx.fillRect(x, y + h - 34, w, 34);
   ctx.fillStyle = accent;
-  ctx.fillRect(x, y, w, 4);
-  ctx.restore();
-  ctx.strokeStyle = color.rule;
+  ctx.fillRect(x, y, w, 6);
+  ctx.strokeStyle = accent;
+  ctx.lineWidth = 2;
+  ctx.strokeRect(x, y, w, h);
   ctx.lineWidth = 1;
-  ctx.beginPath();
-  ctx.roundRect(x + 0.5, y + 0.5, w - 1, h - 1, 4);
-  ctx.stroke();
+  ctx.strokeRect(x + 5, y + 5, w - 10, h - 10);
 
-  const pad = w * 0.08;
+  const pad = w * 0.09;
   const left = x + pad;
   const right = x + w - pad;
   const inner = w - 2 * pad;
   const small = Math.max(12, w * 0.068);
 
-  const top = y + 4 + pad + small * 0.8;
+  const top = y + 23;
   ctx.font = font(600, small, "display");
   const label = ellipsize(
     ctx,
@@ -159,11 +159,11 @@ function drawFiller(ctx: Ctx, box: Box, card: Card, { x, y, w, h }: Rect) {
     inner * 0.6,
   );
   const labelWidth = ctx.measureText(label).width;
-  write(ctx, label, left, top, "#9ca3af");
+  write(ctx, label, left, top, color.muted);
   if (!box.genericCards) {
-    ctx.font = font(500, small * 0.85, "mono");
+    ctx.font = font(400, small * 0.85, "mono");
     const number = ellipsize(ctx, "#" + card.number, inner - labelWidth - 8);
-    write(ctx, number, right, top, "#9ca3af", "right");
+    write(ctx, number, right, top, color.muted, "right");
   }
 
   const nameSize = w * (card.player.length > 20 ? 0.12 : 0.15);
@@ -183,16 +183,16 @@ function drawFiller(ctx: Ctx, box: Box, card: Card, { x, y, w, h }: Rect) {
       ellipsize(ctx, team, inner),
       left,
       line - nameSize * 0.8 + small * 1.3,
-      "#9ca3af",
+      color.muted,
     );
   }
 
-  const bottom = y + h - pad;
-  rule(ctx, left, bottom - small * 1.7, inner, 1);
+  const bottom = y + h - 13;
+  rule(ctx, left, y + h - 34, inner, 1);
   const run = printRun(box, card);
   let space = inner;
   if (run) {
-    ctx.font = font(500, small * 0.85, "mono");
+    ctx.font = font(400, small * 0.85, "mono");
     write(ctx, "/" + run, right, bottom, color.ink, "right");
     space -= ctx.measureText("/" + run).width + 8;
   }
@@ -260,12 +260,21 @@ function drawPulls(
   { x, y, w, h }: Rect,
 ) {
   const n = pulls.length;
-  const column = w / n;
-  for (let i = 1; i < n; i++) rule(ctx, Math.round(x + i * column), y, 1, h);
+  const column = w / n - 16;
 
   pulls.forEach((pull, i) => {
     const photo = photos[i];
-    const left = x + i * column;
+    const left = x + i * (column + 16) + 6;
+    ctx.fillStyle = color.ink;
+    ctx.fillRect(left + 4, y - 8, column, h + 24);
+    ctx.fillStyle = color.card;
+    ctx.fillRect(left, y - 12, column, h + 24);
+    ctx.strokeStyle = color.ink;
+    ctx.lineWidth = 2;
+    ctx.strokeRect(left, y - 12, column, h + 24);
+    ctx.strokeStyle = color.muted;
+    ctx.lineWidth = 1;
+    ctx.strokeRect(left + 5, y - 7, column - 10, h + 14);
     const name = pull.card.player.toUpperCase();
     const detail = cardLine(box, pull.card);
 
@@ -297,7 +306,7 @@ function drawPulls(
         color.muted,
         "center",
       );
-      ctx.font = font(600, 25, "mono");
+      ctx.font = font(700, 25, "mono");
       write(ctx, priceText(pull), mid, y + h - 5, priceColor(pull, box), "center");
       return;
     }
@@ -305,7 +314,7 @@ function drawPulls(
     // One or two cards: a large card with its details beside it.
     const solo = n === 1;
     const gap = solo ? 56 : 28;
-    const pad = solo ? 0 : 16;
+    const pad = 16;
     const wide = photo && photo.naturalWidth > photo.naturalHeight;
     const cardWidth = wide ? (solo ? 440 : 270) : (h * 5) / 7;
     const space = column - 2 * pad - cardWidth - gap;
@@ -321,7 +330,7 @@ function drawPulls(
       textWidth,
       ...details.map((s) => ctx.measureText(s).width),
     );
-    fit(ctx, priceText(pull), space, 600, size.price, "mono");
+    fit(ctx, priceText(pull), space, 700, size.price, "mono");
     const priceFont = ctx.font;
     textWidth = Math.max(textWidth, ctx.measureText(priceText(pull)).width);
 
@@ -365,19 +374,38 @@ function draw(
   ctx.fillStyle = color.bg;
   ctx.fillRect(0, 0, SHARE_WIDTH, SHARE_HEIGHT);
 
+  ctx.strokeStyle = color.ink;
+  ctx.lineWidth = 2;
+  for (const inset of [8, 14]) {
+    ctx.strokeRect(inset, inset, SHARE_WIDTH - inset * 2, SHARE_HEIGHT - inset * 2);
+  }
+  ctx.fillStyle = color.loss;
+  ctx.fillRect(15, 15, SHARE_WIDTH - 30, 6);
+
   // Header
   ctx.font = font(800, 46, "display");
-  write(ctx, "RIPONOMICS", MARGIN, 63, color.ink);
+  write(ctx, "RIPONOMICS", MARGIN, 69, color.ink);
   const room = width - ctx.measureText("RIPONOMICS").width - 48;
   const title = box.setName.toUpperCase();
   fit(ctx, title, room, 700, 30, "display", 18);
-  write(ctx, ellipsize(ctx, title, room), right, 46, color.ink, "right");
+  write(ctx, ellipsize(ctx, title, room), right, 53, color.navy, "right");
   ctx.font = font(600, 19, "display");
   const format =
     box.format.toUpperCase() +
     (opening.unit === "pack" ? " · SINGLE PACK" : "");
-  write(ctx, format, right, 71, color.muted, "right");
-  rule(ctx, 0, 92, SHARE_WIDTH, 1);
+  write(ctx, format, right, 78, color.muted, "right");
+  ctx.fillStyle = color.kraft;
+  ctx.fillRect(24, 92, SHARE_WIDTH - 48, 118);
+  ctx.save();
+  ctx.setLineDash([6, 4]);
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  for (const y of [92, 210, 618]) {
+    ctx.moveTo(24, y + 0.5);
+    ctx.lineTo(SHARE_WIDTH - 24, y + 0.5);
+  }
+  ctx.stroke();
+  ctx.restore();
 
   // Scoreboard
   const stats = shareStats(opening);
@@ -395,11 +423,10 @@ function draw(
     const x = MARGIN + i * cell + (i ? 24 : 0);
     if (i) rule(ctx, Math.round(MARGIN + i * cell), 92, 1, 118);
     ctx.font = font(600, 19, "display");
-    write(ctx, label, x, 128, color.muted);
-    fit(ctx, value, cell - (i ? 40 : 24), 600, 46, "mono");
+    write(ctx, label, x, 128, color.navy);
+    fit(ctx, value, cell - (i ? 40 : 24), 700, 46, "mono");
     write(ctx, value, x, 182, fill);
   });
-  rule(ctx, 0, 210, SHARE_WIDTH, 1);
 
   // Pulls
   const r = opening.result;
@@ -411,8 +438,8 @@ function draw(
     ctx,
     pulls.length > 1 ? "TOP PULLS" : "THE PULL",
     MARGIN,
-    242,
-    color.ink,
+    238,
+    color.navy,
   );
   ctx.font = font(400, 14, "body");
   write(
@@ -427,22 +454,21 @@ function draw(
       .filter(Boolean)
       .join("  ·  "),
     right,
-    241,
+    237,
     color.muted,
     "right",
   );
-  drawPulls(ctx, box, pulls, photos, { x: MARGIN, y: 262, w: width, h: 336 });
+  drawPulls(ctx, box, pulls, photos, { x: MARGIN, y: 266, w: width, h: 328 });
 
   // Footer
-  rule(ctx, 0, 618, SHARE_WIDTH, 1);
   ctx.font = font(700, 23, "display");
-  write(ctx, "riponomics.com", MARGIN, 654, color.ink);
+  write(ctx, "riponomics.com", MARGIN, 647, color.navy);
   ctx.font = font(400, 16, "body");
   write(
     ctx,
     "Real odds. Real comps. Rip before you buy.",
     right,
-    653,
+    646,
     color.muted,
     "right",
   );
@@ -460,8 +486,8 @@ async function loadFonts(text: string) {
     font(700, 20, "display"),
     font(800, 20, "display"),
     font(400, 20, "body"),
-    font(500, 20, "mono"),
-    font(600, 20, "mono"),
+    font(400, 20, "mono"),
+    font(700, 20, "mono"),
   ];
   await Promise.race([
     Promise.allSettled(faces.map((f) => document.fonts.load(f, text))).then(

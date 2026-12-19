@@ -2,7 +2,7 @@ import { badgeThresholds, isPlainBase, pullTier } from "./badges";
 import { useMemo, useState } from "react";
 import { PlayerCard } from "./Artwork";
 import { artworkFor } from "./artworkLookup";
-import { cardGroupLabel, cardTypeWithRun } from "./cardType";
+import { cardGroupLabel, cardTypeWithRun, printRun } from "./cardType";
 import { Modal } from "./Common";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { type Session, totals, type Opening } from "./session";
@@ -242,7 +242,7 @@ export function Score({
     <section className="score" aria-label="Your session">
       <div className="line">
         <h2>Your session</h2>
-        <button disabled={!history.length} onClick={reset}>
+        <button className="link" disabled={!history.length} onClick={reset}>
           Reset
         </button>
       </div>
@@ -413,6 +413,62 @@ export function SessionResult({ history, box }: { history: Opening[]; box?: Box 
   );
 }
 
+/** Print run as a stamp. The card type beside it already says it in words. */
+const SerialStamp = ({ run }: { run: number | null }) =>
+  run ? (
+    <span className="serialStamp" aria-hidden>
+      /{run}
+    </span>
+  ) : null;
+
+const TierStamp = ({ tier }: { tier: ReturnType<typeof pullTier> }) =>
+  tier && (
+    <span className={"pullBadge" + (tier === "chase" ? " chase" : "")}>
+      {tier === "chase" ? "CHASE" : "HIT"}
+    </span>
+  );
+
+/** Showcase of the most valuable card of a rip, above its card grid. */
+function TopPull({
+  pull: { card, cents, sourceLabel, ...pull },
+  box,
+  open,
+}: {
+  pull: RankedPull;
+  box: Box;
+  open: () => void;
+}) {
+  const tier = pullTier({ card, cents }, box);
+  const team = cardTeam(box, card);
+  return (
+    <button type="button" className="topPull" onClick={open}>
+      <span className="topPullArt">
+        <PlayerCard box={box} card={card} eager />
+      </span>
+      <span className="topPullText">
+        <span className="topPullLabel">
+          {tier ? "Hit of the rip" : "Top pull"}
+        </span>
+        <b className="topPullName">{card.player}</b>
+        <span className="topPullType">
+          {!box.genericCards ? "#" + card.number + " · " : ""}
+          {cardTypeWithRun(box, card)}
+        </span>
+        <span className="topPullOrigin">
+          {team ? team + " · " : ""}
+          {sourceLabel}
+          {pull.isBonus ? " (Bonus pack)" : ""}
+        </span>
+        <span className="topPullValue">
+          <strong>{usd(cents)}</strong>
+          <SerialStamp run={printRun(box, card)} />
+          <TierStamp tier={tier} />
+        </span>
+      </span>
+    </button>
+  );
+}
+
 function PullGrid({
   ranked,
   box,
@@ -459,6 +515,9 @@ function PullGrid({
     setPageIdx(0);
   }
 
+  // The list is sorted by value, so its first card is the best of the rip.
+  const top = o && ranked.length > 1 && ranked[0].price ? ranked[0] : null;
+
   const rangeText =
     filtered.length === 0
       ? "0 cards"
@@ -471,6 +530,8 @@ function PullGrid({
 
   return (
     <>
+      {top && <TopPull pull={top} box={box} open={() => inspect(top)} />}
+
       {/* Filter & Pagination Bar */}
       <div className="pullToolbar">
         <div className="pullFilters" role="group" aria-label="Filter pulls">
@@ -573,12 +634,12 @@ function PullGrid({
           {visible.map((p, idx) => {
             const tier = pullTier(p, box);
             const isChase = tier === "chase";
-            const isHit = tier === "hit";
             const tierCls = isChase
               ? " tierChase"
-              : isHit
+              : tier
                 ? " tierHit"
                 : "";
+            const serial = printRun(box, p.card);
             return (
               <button
                 type="button"
@@ -595,21 +656,20 @@ function PullGrid({
                     {!box.genericCards ? "#" + p.card.number + " · " : ""}
                     {cardTypeWithRun(box, p.card)}
                   </small>
-                  <strong
-                    className={
-                      "pullPrice" +
-                      (tier ? " high" : "") +
-                      (isChase ? " chase" : "")
-                    }
-                  >
-                    {p.price ? usd(p.price.cents) : "Unpriced"}
-                  </strong>
-                  {(isChase || isHit) && (
-                    <span className={"pullBadge" + (isChase ? " chase" : "")}>
-                      {isChase ? "CHASE" : "HIT"}
-                    </span>
-                  )}
+                  <span className="pullLine">
+                    <strong
+                      className={
+                        "pullPrice" +
+                        (tier ? " high" : "") +
+                        (isChase ? " chase" : "")
+                      }
+                    >
+                      {p.price ? usd(p.price.cents) : "Unpriced"}
+                    </strong>
+                    <SerialStamp run={serial} />
+                  </span>
                 </div>
+                <TierStamp tier={tier} />
               </button>
             );
           })}
