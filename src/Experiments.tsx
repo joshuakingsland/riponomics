@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { ChevronDown } from "lucide-react";
 import { bonusPerBox, cardTitle, type Box, type Card } from "./boxes";
 import {
   type Costs,
@@ -354,6 +355,159 @@ export function suggestedChase(
       .find((c) => oddsOf(c) >= minChance) ?? null
   );
 }
+const normalize = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+const cardName = (box: Box, card: Card) =>
+  cardTitle(box, card) + " · " + cardTypeWithRun(box, card);
+/** Most cards listed at once. A box can have thousands of card variants. */
+const maxListed = 50;
+/** Searchable list of every card in the box. Shows the chosen one when closed. */
+function CardPicker({
+  box,
+  value,
+  change,
+}: {
+  box: Box;
+  value: string;
+  change: (id: string) => void;
+}) {
+  const listId = useId();
+  const input = useRef<HTMLInputElement>(null);
+  const list = useRef<HTMLUListElement>(null);
+  // Search text while the list is open, null while it is closed.
+  const [query, setQuery] = useState<string | null>(null);
+  const [active, setActive] = useState(0);
+  const open = query !== null;
+  const cards = useMemo(
+    () =>
+      box.knownCards.map((card) => {
+        const name = cardName(box, card);
+        const text = normalize(name);
+        return { id: card.id, name, text, words: text.split(" ") };
+      }),
+    [box],
+  );
+  const selected = cards.find((c) => c.id === value);
+  const found = useMemo(() => {
+    if (query === null) return [];
+    const words = normalize(query).split(/\s+/).filter(Boolean);
+    // Start an unfiltered list with the current target.
+    if (!words.length)
+      return [
+        ...cards.filter((c) => c.id === value),
+        ...cards.filter((c) => c.id !== value),
+      ];
+    const matches = cards.filter((c) => words.every((w) => c.text.includes(w)));
+    // Whole words first, so "#1" lists card 1 before cards 10 and 100.
+    const whole = new Set(
+      matches.filter((c) => words.every((w) => c.words.includes(w))),
+    );
+    return [...whole, ...matches.filter((c) => !whole.has(c))];
+  }, [cards, query, value]);
+  const shown = found.slice(0, maxListed);
+
+  useEffect(() => {
+    if (open) list.current?.parentElement?.scrollIntoView({ block: "nearest" });
+  }, [open]);
+  useEffect(() => {
+    if (open) list.current?.children[active]?.scrollIntoView({ block: "nearest" });
+    // Typing after a choice starts a new search instead of adding to the name.
+    else if (document.activeElement === input.current) input.current?.select();
+  }, [open, active, query]);
+
+  function search(text: string | null) {
+    setQuery(text);
+    setActive(0);
+  }
+  function pick(id: string) {
+    change(id);
+    search(null);
+  }
+  return (
+    <div className="cardPicker">
+      <label>
+        Target
+        <span className="field">
+          <input
+            ref={input}
+            role="combobox"
+            aria-label="Target"
+            aria-autocomplete="list"
+            aria-expanded={open}
+            aria-controls={listId}
+            aria-activedescendant={
+              shown[active] ? listId + "-" + active : undefined
+            }
+            autoComplete="off"
+            spellCheck={false}
+            placeholder={selected?.name}
+            value={query ?? selected?.name ?? ""}
+            onFocus={(e) => e.target.select()}
+            onClick={() => {
+              if (!open) search("");
+            }}
+            onBlur={() => search(null)}
+            onChange={(e) => search(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.nativeEvent.isComposing) return;
+              if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+                e.preventDefault();
+                if (!open) search("");
+                else if (shown.length)
+                  setActive(
+                    (active + (e.key === "ArrowDown" ? 1 : -1) + shown.length) %
+                      shown.length,
+                  );
+              } else if (e.key === "Enter" && open) {
+                e.preventDefault();
+                if (shown[active]) pick(shown[active].id);
+              } else if (e.key === "Escape" && open) {
+                e.preventDefault();
+                search(null);
+              }
+            }}
+          />
+          <ChevronDown />
+        </span>
+      </label>
+      {/* Keep focus in the field while the list is clicked or scrolled. */}
+      <div
+        className="cardPickerList"
+        hidden={!open}
+        onMouseDown={(e) => e.preventDefault()}
+      >
+        <ul id={listId} ref={list} role="listbox" aria-label="Matching cards">
+          {shown.map((c, i) => (
+            <li
+              key={c.id}
+              id={listId + "-" + i}
+              role="option"
+              aria-selected={c.id === value}
+              className={i === active ? "active" : ""}
+              onClick={() => pick(c.id)}
+            >
+              {c.name}
+            </li>
+          ))}
+        </ul>
+        <p role="status">
+          {!found.length
+            ? "No matches. Try a player, card number or parallel."
+            : found.length > shown.length
+              ? "Showing " +
+                shown.length +
+                " of " +
+                found.length.toLocaleString("en-US") +
+                " matches — type to narrow"
+              : found.length + (found.length === 1 ? " match" : " matches")}
+        </p>
+      </div>
+    </div>
+  );
+}
 export function Chase({ prices, costs, share, box }: Inputs) {
   const { model, knownCards: cards, rateIndex } = box;
   const real = !box.demo;
@@ -405,16 +559,15 @@ export function Chase({ prices, costs, share, box }: Inputs) {
     if (kind === "Parallel")
       return id === "Base" ? id : cardGroupLabel(box, id);
     const c = byId.get(id);
-    return c ? cardTitle(box, c) + " · " + cardTypeWithRun(box, c) : id;
+    return c ? cardName(box, c) : id;
   };
-  const normalize = (s: string) =>
-    s
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase();
-  const options = choices[kind].filter((id) =>
-    normalize(name(id)).includes(normalize(filter.trim())),
-  );
+  const exact = kind === "Exact card";
+  // The card picker does its own search.
+  const options = exact
+    ? []
+    : choices[kind].filter((id) =>
+        normalize(name(id)).includes(normalize(filter.trim())),
+      );
   const rate =
     kind === "Player" ? undefined : rateIndex.get(matches[0]?.parallel);
   const n = +qty;
@@ -471,13 +624,13 @@ export function Chase({ prices, costs, share, box }: Inputs) {
             </option>
           ))}
         </Select>
-        {real && (
+        {real && !exact && (
           <label>
             Find {generic ? "card type" : kind.toLowerCase()}
             <span className="field">
               <input
                 type="search"
-                placeholder={generic ? "Name" : "Name or number"}
+                placeholder="Name"
                 value={filter}
                 onChange={(e) => {
                   const text = e.target.value;
@@ -495,23 +648,34 @@ export function Chase({ prices, costs, share, box }: Inputs) {
           </label>
         )}
       </div>
-      <div className="pair">
-        <Select
-          label="Target"
+      {exact ? (
+        <CardPicker
+          box={box}
           value={target}
-          change={(s) => {
-            choose(s);
+          change={(id) => {
+            choose(id);
             price(null);
           }}
-        >
-          {(options.length ? options : [target]).map((k) => (
-            <option key={k} value={k}>
-              {name(k)}
-            </option>
-          ))}
-        </Select>
-      </div>
-      {!options.length && (
+        />
+      ) : (
+        <div className="pair">
+          <Select
+            label="Target"
+            value={target}
+            change={(s) => {
+              choose(s);
+              price(null);
+            }}
+          >
+            {(options.length ? options : [target]).map((k) => (
+              <option key={k} value={k}>
+                {name(k)}
+              </option>
+            ))}
+          </Select>
+        </div>
+      )}
+      {!exact && !options.length && (
         <p role="alert">No matches. Showing the previous target.</p>
       )}
       <p>

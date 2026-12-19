@@ -129,9 +129,7 @@ export function proceedsNote(
     sellable +
     " sellable" +
     (bulk ? " · " + below + " sold in bulk" : "") +
-    " · " +
-    usd(totals(history).net) +
-    " net proceeds)." +
+    ")." +
     (excluded.length
       ? " " +
         excluded.join(" and ") +
