@@ -20,15 +20,15 @@ The simulator samples uniformly within each parallel. Counts approximate shares 
 
 ## Returns compared with PR #13
 
-Each product ran 1,000 boxes with seed 12345 at default costs. Net proceeds are after selling costs and before box cost. A net win exceeds box cost. Rare parallel upside is incomplete. Neither Chrome baseball box reached 30% gross recovery and neither recorded a net win. These estimates describe the simulator only.
+Each product ran 1,000 boxes with seed 12345 at default costs. Net proceeds are after selling costs and before box cost. A net win exceeds box cost. Rare parallel upside is incomplete. After adding photographed Hobby-eligible parallels, prospects, and inserts to Bowman Chrome (+2,546 cards across 91 published Hobby odds) and Chrome Update (+517 cards across 28 Hobby parallels and inserts), both Chrome baseball boxes now reach 32–40% gross recovery with ~1–1.7% net win rates while staying clearly negative EV. These estimates describe the simulator only.
 
 |Box|Cost USD|Mean gross USD|Mean net USD|Net wins|New max gross USD|
 |---|---:|---:|---:|---:|---:|
 |Series 1|239.94|82.51 → 82.51|19.79 → 19.79|0.6% → 0.6%|483.72|
 |Series 2|149.95|129.95 → 89.52|73.32 → 37.73|16.4% → 7.3%|465.06|
 |Update Jumbo|374.95|168.82 → 168.82|74.25 → 74.25|0.0% → 0.0%|467.62|
-|Chrome Update|444.95|142.80 → 116.16|94.43 → 70.97|2.9% → 0.0%|256.11|
-|Bowman Chrome|579.95|192.71 → 52.43|152.16 → 28.72|0.3% → 0.0%|259.05|
+|Chrome Update|444.95|116.16 → 178.19|70.97 → 118.61|0.0% → 1.0%|1590.48|
+|Bowman Chrome|579.95|52.43 → 187.32|28.72 → 138.49|0.0% → 1.7%|7628.70|
 |Allen & Ginter|189.95|126.28 → 138.01|67.33 → 77.68|6.0% → 8.8%|816.96|
 |Chrome Football|509.95|224.72 → 224.72|168.68 → 168.68|13.5% → 13.5%|783.47|
 |Prizm Football|749.95|516.03 → 516.03|410.97 → 410.97|0.6% → 0.6%|1101.42|

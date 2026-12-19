@@ -192,3 +192,520 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-WBE,raw,USD,2026-12-18,SportsCardsPro,1,CRDA exact SCP $2.25,2.25
 2026-topps-chrome-update-baseball-hobby-Autograph-CRDA-ZM,raw,USD,2026-12-18,SportsCardsPro,1,CRDA exact SCP $4.25,4.25
 2026-topps-chrome-update-baseball-hobby-Autograph-CHRU-RL,raw,USD,2026-12-18,SportsCardsPro,1,CHRU exact SCP $14.51,14.51
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC1,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $10.00,10.00
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC3,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC6,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC16,raw,USD,2026-12-18,SportsCardsPro,30,Prism Refractor SCP median fallback $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC23,raw,USD,2026-12-18,SportsCardsPro,30,Prism Refractor SCP median fallback $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC26,raw,USD,2026-12-18,SportsCardsPro,30,Prism Refractor SCP median fallback $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC27,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.45 bulk adjusted,0.73
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC29,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC35,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $3.50,3.50
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC56,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $3.99,3.99
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC59,raw,USD,2026-12-18,SportsCardsPro,30,Prism Refractor SCP median fallback $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC60,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $3.00,3.00
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC64,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $2.99,2.99
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC65,raw,USD,2026-12-18,SportsCardsPro,30,Prism Refractor SCP median fallback $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC69,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.69 bulk adjusted,0.85
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC79,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.25 bulk adjusted,0.63
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC107,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.49 bulk adjusted,0.75
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC115,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $3.99,3.99
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC118,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $2.50,2.50
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC120,raw,USD,2026-12-18,SportsCardsPro,30,Prism Refractor SCP median fallback $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC124,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.25 bulk adjusted,0.63
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC125,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC136,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.49 bulk adjusted,0.75
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC137,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $6.64,6.64
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC139,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $3.00,3.00
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC152,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $2.99,2.99
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC153,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $0.99 bulk adjusted,0.50
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC156,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.25 bulk adjusted,0.63
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC157,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $2.99,2.99
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC165,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.50 bulk adjusted,0.75
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC171,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $2.69,2.69
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC173,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $3.50,3.50
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC176,raw,USD,2026-12-18,SportsCardsPro,30,Prism Refractor SCP median fallback $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC179,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $4.50,4.50
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC180,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.00 bulk adjusted,0.50
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC197,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Prism-Refractor-USC198,raw,USD,2026-12-18,SportsCardsPro,1,Prism Refractor exact SCP $2.00,2.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC5,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $12.00,12.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC8,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC15,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC16,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $19.99,19.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC22,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $3.99,3.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC26,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC27,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC31,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC32,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $4.00,4.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC35,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $5.50,5.50
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC38,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC42,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $4.25,4.25
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC46,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $0.75 bulk adjusted,0.38
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC49,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $17.25,17.25
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC50,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC51,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC56,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $35.26,35.26
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC59,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC60,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC65,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC77,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC79,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC81,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $0.99 bulk adjusted,0.50
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC82,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC84,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC100,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $45.00,45.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC107,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $9.38,9.38
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC109,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC111,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $11.00,11.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC115,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $18.00,18.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC116,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $6.99,6.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC121,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC123,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $7.99,7.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC125,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $25.00,25.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC129,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $1.00 bulk adjusted,0.50
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC132,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $5.50,5.50
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC133,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC140,raw,USD,2026-12-18,SportsCardsPro,47,Negative Refractor SCP median fallback $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC142,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $10.00,10.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC145,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC151,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $12.00,12.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC152,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $14.00,14.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC157,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $12.50,12.50
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC158,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $24.99,24.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC165,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC168,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $5.99,5.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC171,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $0.99 bulk adjusted,0.50
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC174,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $10.00,10.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC177,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $2.99,2.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC178,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $75.00,75.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC183,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC184,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $79.47,79.47
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC186,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC188,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $4.00,4.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC189,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC191,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $15.00,15.00
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC192,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $14.99,14.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC194,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $10.99,10.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC195,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $2.99,2.99
+2026-topps-chrome-update-baseball-hobby-Negative-Refractor-USC197,raw,USD,2026-12-18,SportsCardsPro,1,Negative Refractor exact SCP $15.00,15.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC3,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC7,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC16,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $19.99,19.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC26,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $19.50,19.50
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC30,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC31,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $9.00,9.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC35,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $3.74,3.74
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC47,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $4.95,4.95
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC55,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $11.50,11.50
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC56,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $25.01,25.01
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC57,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC61,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC65,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $1.95,1.95
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC67,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $5.50,5.50
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC69,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC71,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC76,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $3.39,3.39
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC81,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $5.99,5.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC100,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $12.99,12.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC105,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $3.00,3.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC106,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $1.04,1.04
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC111,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC118,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $1.49,1.49
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC119,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $15.00,15.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC123,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $4.36,4.36
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC131,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC132,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $5.99,5.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC138,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $4.25,4.25
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC148,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $3.00,3.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC150,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $31.00,31.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC151,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $1.25,1.25
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC156,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $1.25,1.25
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC159,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC160,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $12.00,12.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC169,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $2.55,2.55
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC170,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $12.00,12.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC173,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $54.99,54.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC179,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC181,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC184,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $10.00,10.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC194,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC195,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC197,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $7.99,7.99
+2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-USC200,raw,USD,2026-12-18,SportsCardsPro,1,Yellow Refractor exact SCP $49.50,49.50
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC6,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $10.00,10.00
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC11,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC17,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $1.00,1.00
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC31,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $12.00,12.00
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC35,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $1.75,1.75
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC46,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC58,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $4.50,4.50
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC64,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $5.50,5.50
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC111,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC119,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $19.99,19.99
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC137,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $6.39,6.39
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC142,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $3.99,3.99
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC151,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $3.27,3.27
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC152,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $6.49,6.49
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC153,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $5.55,5.55
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC160,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $18.00,18.00
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC161,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $1.95,1.95
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC164,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $3.99,3.99
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC170,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $9.27,9.27
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC176,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $8.50,8.50
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC179,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $17.00,17.00
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC187,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC189,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $17.99,17.99
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC191,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC192,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $2.00,2.00
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC197,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $3.02,3.02
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC198,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Pink-Refractor-USC200,raw,USD,2026-12-18,SportsCardsPro,1,Pink Refractor exact SCP $26.00,26.00
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC16,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $6.99,6.99
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC35,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $4.25,4.25
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC37,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $1.05,1.05
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC38,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC45,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $1.23,1.23
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC54,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $8.00,8.00
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC55,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $29.99,29.99
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC102,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC108,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $4.50,4.50
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC115,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $7.25,7.25
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC147,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $7.50,7.50
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC151,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $2.70,2.70
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC152,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $10.00,10.00
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC159,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $5.87,5.87
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC161,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC165,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $2.00,2.00
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC180,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $5.50,5.50
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC188,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $7.50,7.50
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC191,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $2.99,2.99
+2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-USC199,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Refractor exact SCP $5.50,5.50
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC8,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $4.00,4.00
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC19,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC27,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $0.84,0.84
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC32,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $2.00,2.00
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC36,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $2.50,2.50
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC40,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC48,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC49,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $10.50,10.50
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC55,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $8.50,8.50
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC59,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $15.50,15.50
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC68,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC81,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC111,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $5.79,5.79
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC118,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $2.75,2.75
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC134,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC136,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC144,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $5.50,5.50
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC152,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $6.85,6.85
+2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-USC200,raw,USD,2026-12-18,SportsCardsPro,1,Aqua Lava Refractor exact SCP $65.00,65.00
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC5,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $15.00,15.00
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC10,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $9.20,9.20
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC12,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC15,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $56.93,56.93
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC23,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC26,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $60.00,60.00
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC30,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $19.99,19.99
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC33,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $1.39,1.39
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC63,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $5.99,5.99
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC69,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $11.50,11.50
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC72,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC81,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $8.00,8.00
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC107,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $8.99,8.99
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC108,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC114,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $7.00,7.00
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC132,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $7.99,7.99
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC136,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $5.75,5.75
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC139,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $20.00,20.00
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC142,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $2.00,2.00
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC143,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC152,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $3.99,3.99
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC154,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $14.50,14.50
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC163,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC174,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $10.00,10.00
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC179,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC191,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC196,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $1.55,1.55
+2026-topps-chrome-update-baseball-hobby-Blue-Refractor-USC198,raw,USD,2026-12-18,SportsCardsPro,1,Blue Refractor exact SCP $32.99,32.99
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC3,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $9.50,9.50
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC40,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $13.75,13.75
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC57,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $5.99,5.99
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC60,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $25.00,25.00
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC64,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC65,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $4.00,4.00
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC123,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $6.55,6.55
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC137,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $48.99,48.99
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC147,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC173,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $44.00,44.00
+2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-USC194,raw,USD,2026-12-18,SportsCardsPro,1,Blue Lava Refractor exact SCP $35.00,35.00
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC16,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $28.00,28.00
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC33,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $6.50,6.50
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC47,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $4.12,4.12
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC69,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $12.50,12.50
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC72,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC123,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $15.00,15.00
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC160,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $19.00,19.00
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC164,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $7.50,7.50
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC171,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $7.90,7.90
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC177,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $11.25,11.25
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC188,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $4.25,4.25
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC191,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $8.99,8.99
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC195,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $4.25,4.25
+2026-topps-chrome-update-baseball-hobby-Green-Refractor-USC197,raw,USD,2026-12-18,SportsCardsPro,1,Green Refractor exact SCP $1.52,1.52
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC16,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $12.50,12.50
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC30,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $14.99,14.99
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC35,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $5.99,5.99
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC36,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC41,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC70,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $1.30,1.30
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC78,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC100,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $20.50,20.50
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC114,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $4.25,4.25
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC139,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $20.72,20.72
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC153,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $15.00,15.00
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC157,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $20.50,20.50
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC159,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $29.99,29.99
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC166,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $6.99,6.99
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC170,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC174,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-USC195,raw,USD,2026-12-18,SportsCardsPro,1,Green Lava Refractor exact SCP $15.00,15.00
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC23,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC31,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $17.50,17.50
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC43,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $20.00,20.00
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC54,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $7.00,7.00
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC74,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $7.50,7.50
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC79,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC104,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $0.52,0.52
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC107,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $7.50,7.50
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC115,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $23.50,23.50
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC117,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC152,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC154,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $16.50,16.50
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC158,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $4.03,4.03
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC176,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $20.50,20.50
+2026-topps-chrome-update-baseball-hobby-Purple-Refractor-USC191,raw,USD,2026-12-18,SportsCardsPro,1,Purple Refractor exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC23,raw,USD,2026-12-18,SportsCardsPro,1,Purple Lava Refractor exact SCP $11.24,11.24
+2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC74,raw,USD,2026-12-18,SportsCardsPro,1,Purple Lava Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC83,raw,USD,2026-12-18,SportsCardsPro,1,Purple Lava Refractor exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC103,raw,USD,2026-12-18,SportsCardsPro,1,Purple Lava Refractor exact SCP $7.99,7.99
+2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC147,raw,USD,2026-12-18,SportsCardsPro,1,Purple Lava Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC168,raw,USD,2026-12-18,SportsCardsPro,1,Purple Lava Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC195,raw,USD,2026-12-18,SportsCardsPro,1,Purple Lava Refractor exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-USC197,raw,USD,2026-12-18,SportsCardsPro,1,Purple Lava Refractor exact SCP $3.99,3.99
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC23,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC31,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $28.00,28.00
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC56,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $75.60,75.60
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC60,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $34.00,34.00
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC63,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $6.00,6.00
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC73,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $15.50,15.50
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC74,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $2.00,2.00
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC115,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $12.99,12.99
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC117,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $19.99,19.99
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC123,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $16.00,16.00
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC128,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $0.99,0.99
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC136,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $9.99,9.99
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC137,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $27.26,27.26
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC139,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $35.00,35.00
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC147,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $15.00,15.00
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC150,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $119.75,119.75
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC177,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $29.99,29.99
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC178,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $32.00,32.00
+2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-USC180,raw,USD,2026-12-18,SportsCardsPro,1,75th Anniversary Refractor exact SCP $20.50,20.50
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC10,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $20.00,20.00
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC13,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $2.80,2.80
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC16,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $36.00,36.00
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC18,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC38,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $14.50,14.50
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC43,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $13.50,13.50
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC81,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $19.99,19.99
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC83,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $22.99,22.99
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC152,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $24.99,24.99
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC173,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $189.99,189.99
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC181,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $16.25,16.25
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC182,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $30.00,30.00
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC186,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $26.00,26.00
+2026-topps-chrome-update-baseball-hobby-Gold-Refractor-USC188,raw,USD,2026-12-18,SportsCardsPro,1,Gold Refractor exact SCP $79.99,79.99
+2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC31,raw,USD,2026-12-18,SportsCardsPro,1,Gold Lava Refractor exact SCP $80.00,80.00
+2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC33,raw,USD,2026-12-18,SportsCardsPro,1,Gold Lava Refractor exact SCP $13.26,13.26
+2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC67,raw,USD,2026-12-18,SportsCardsPro,1,Gold Lava Refractor exact SCP $19.50,19.50
+2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC136,raw,USD,2026-12-18,SportsCardsPro,1,Gold Lava Refractor exact SCP $18.50,18.50
+2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC150,raw,USD,2026-12-18,SportsCardsPro,1,Gold Lava Refractor exact SCP $159.05,159.05
+2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC166,raw,USD,2026-12-18,SportsCardsPro,1,Gold Lava Refractor exact SCP $7.50,7.50
+2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-USC183,raw,USD,2026-12-18,SportsCardsPro,1,Gold Lava Refractor exact SCP $12.00,12.00
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC5,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $36.00,36.00
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC14,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $27.00,27.00
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC26,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $349.99,349.99
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC32,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $29.99,29.99
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC39,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $21.99,21.99
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC40,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $33.88,33.88
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC53,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $4.69,4.69
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC59,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $29.99,29.99
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC83,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $29.00,29.00
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC101,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $5.50,5.50
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC110,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $12.00,12.00
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC121,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $12.99,12.99
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC123,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $24.99,24.99
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC144,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $20.50,20.50
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC159,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $40.00,40.00
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC181,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $22.99,22.99
+2026-topps-chrome-update-baseball-hobby-White-Refractor-USC198,raw,USD,2026-12-18,SportsCardsPro,1,White Refractor exact SCP $11.50,11.50
+2026-topps-chrome-update-baseball-hobby-Orange-Refractor-USC5,raw,USD,2026-12-18,SportsCardsPro,1,Orange Refractor exact SCP $60.00,60.00
+2026-topps-chrome-update-baseball-hobby-Orange-Refractor-USC43,raw,USD,2026-12-18,SportsCardsPro,1,Orange Refractor exact SCP $24.99,24.99
+2026-topps-chrome-update-baseball-hobby-Orange-Refractor-USC57,raw,USD,2026-12-18,SportsCardsPro,1,Orange Refractor exact SCP $24.99,24.99
+2026-topps-chrome-update-baseball-hobby-Orange-Refractor-USC62,raw,USD,2026-12-18,SportsCardsPro,1,Orange Refractor exact SCP $37.80,37.80
+2026-topps-chrome-update-baseball-hobby-Orange-Refractor-USC105,raw,USD,2026-12-18,SportsCardsPro,1,Orange Refractor exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Orange-Lava-Refractor-USC124,raw,USD,2026-12-18,SportsCardsPro,1,Orange Lava Refractor exact SCP $100.00,100.00
+2026-topps-chrome-update-baseball-hobby-Orange-Lava-Refractor-USC132,raw,USD,2026-12-18,SportsCardsPro,1,Orange Lava Refractor exact SCP $19.99,19.99
+2026-topps-chrome-update-baseball-hobby-Orange-Lava-Refractor-USC197,raw,USD,2026-12-18,SportsCardsPro,1,Orange Lava Refractor exact SCP $36.00,36.00
+2026-topps-chrome-update-baseball-hobby-FrozenFractor-USC38,raw,USD,2026-12-18,SportsCardsPro,1,FrozenFractor exact SCP $149.99,149.99
+2026-topps-chrome-update-baseball-hobby-FrozenFractor-USC45,raw,USD,2026-12-18,SportsCardsPro,1,FrozenFractor exact SCP $32.00,32.00
+2026-topps-chrome-update-baseball-hobby-FrozenFractor-USC145,raw,USD,2026-12-18,SportsCardsPro,1,FrozenFractor exact SCP $145.00,145.00
+2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC16,raw,USD,2026-12-18,SportsCardsPro,1,Black Refractor exact SCP $185.50,185.50
+2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC73,raw,USD,2026-12-18,SportsCardsPro,1,Black Refractor exact SCP $114.61,114.61
+2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC82,raw,USD,2026-12-18,SportsCardsPro,1,Black Refractor exact SCP $100.00,100.00
+2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC100,raw,USD,2026-12-18,SportsCardsPro,1,Black Refractor exact SCP $350.00,350.00
+2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC111,raw,USD,2026-12-18,SportsCardsPro,1,Black Refractor exact SCP $43.00,43.00
+2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC112,raw,USD,2026-12-18,SportsCardsPro,1,Black Refractor exact SCP $52.00,52.00
+2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC134,raw,USD,2026-12-18,SportsCardsPro,1,Black Refractor exact SCP $149.99,149.99
+2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC159,raw,USD,2026-12-18,SportsCardsPro,1,Black Refractor exact SCP $76.00,76.00
+2026-topps-chrome-update-baseball-hobby-Black-Refractor-USC173,raw,USD,2026-12-18,SportsCardsPro,1,Black Refractor exact SCP $343.00,343.00
+2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC49,raw,USD,2026-12-18,SportsCardsPro,1,Black Lava Refractor exact SCP $146.50,146.50
+2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC67,raw,USD,2026-12-18,SportsCardsPro,1,Black Lava Refractor exact SCP $42.50,42.50
+2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC110,raw,USD,2026-12-18,SportsCardsPro,1,Black Lava Refractor exact SCP $9.50,9.50
+2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC145,raw,USD,2026-12-18,SportsCardsPro,1,Black Lava Refractor exact SCP $64.97,64.97
+2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC164,raw,USD,2026-12-18,SportsCardsPro,1,Black Lava Refractor exact SCP $104.49,104.49
+2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-USC165,raw,USD,2026-12-18,SportsCardsPro,1,Black Lava Refractor exact SCP $36.00,36.00
+2026-topps-chrome-update-baseball-hobby-Red-Refractor-USC73,raw,USD,2026-12-18,SportsCardsPro,1,Red Refractor exact SCP $385.99,385.99
+2026-topps-chrome-update-baseball-hobby-Red-Refractor-USC78,raw,USD,2026-12-18,SportsCardsPro,1,Red Refractor exact SCP $52.00,52.00
+2026-topps-chrome-update-baseball-hobby-Red-Refractor-USC116,raw,USD,2026-12-18,SportsCardsPro,1,Red Refractor exact SCP $54.00,54.00
+2026-topps-chrome-update-baseball-hobby-Red-Refractor-USC127,raw,USD,2026-12-18,SportsCardsPro,1,Red Refractor exact SCP $54.99,54.99
+2026-topps-chrome-update-baseball-hobby-Red-Refractor-USC182,raw,USD,2026-12-18,SportsCardsPro,1,Red Refractor exact SCP $44.99,44.99
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-1,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.90 bulk adjusted,0.95
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-2,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.25 bulk adjusted,0.63
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-3,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-4,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.26 bulk adjusted,0.63
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-5,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $2.23,2.23
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-6,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $3.35,3.35
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-7,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.94 bulk adjusted,0.97
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-8,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $0.99 bulk adjusted,0.50
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-9,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $4.13,4.13
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-10,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-11,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.75 bulk adjusted,0.88
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-12,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-13,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $2.00,2.00
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-14,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $2.04,2.04
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-15,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-16,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $2.08,2.08
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-17,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $2.41,2.41
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-18,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $2.39,2.39
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-19,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.95 bulk adjusted,0.98
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-20,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.95 bulk adjusted,0.98
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-21,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-22,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.58 bulk adjusted,0.79
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-23,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.60 bulk adjusted,0.80
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-24,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $2.17,2.17
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-25,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.85 bulk adjusted,0.93
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-26,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.61 bulk adjusted,0.81
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-27,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.37 bulk adjusted,0.69
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-28,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.89 bulk adjusted,0.95
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-29,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.00 bulk adjusted,0.50
+2026-topps-chrome-update-baseball-hobby-Autumn-Ascensions-AA-30,raw,USD,2026-12-18,SportsCardsPro,1,Autumn Ascensions exact SCP $1.87 bulk adjusted,0.94
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-1,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $4.83,4.83
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-2,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.75,2.75
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-3,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $4.23,4.23
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-4,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $8.87,8.87
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-5,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.59,2.59
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-6,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $1.85 bulk adjusted,0.93
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-7,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.88,2.88
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-8,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-9,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $3.50,3.50
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-10,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-11,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $1.94 bulk adjusted,0.97
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-12,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.54,2.54
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-13,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $3.62,3.62
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-14,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $1.25 bulk adjusted,0.63
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-15,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.14,2.14
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-16,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $3.50,3.50
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-17,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $3.13,3.13
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-18,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $1.90 bulk adjusted,0.95
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-19,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.15,2.15
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-20,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $1.60 bulk adjusted,0.80
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-21,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-22,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $3.75,3.75
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-23,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.13,2.13
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-24,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $3.62,3.62
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-25,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.00,2.00
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-26,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.50,2.50
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-27,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.00,2.00
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-28,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $3.93,3.93
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-29,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $2.00,2.00
+2026-topps-chrome-update-baseball-hobby-Diamond-Impact-DI-30,raw,USD,2026-12-18,SportsCardsPro,1,Diamond Impact exact SCP $3.62,3.62
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-1,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $3.50,3.50
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-2,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $2.61,2.61
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-3,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $3.95,3.95
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-4,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $3.28,3.28
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-5,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $11.00,11.00
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-6,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $2.25,2.25
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-7,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $3.99,3.99
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-8,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $3.75,3.75
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-9,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $1.99 bulk adjusted,1.00
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-10,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $3.50,3.50
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-11,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $5.99,5.99
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-12,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $13.49,13.49
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-13,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $3.58,3.58
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-14,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $3.63,3.63
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-15,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $7.00,7.00
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-16,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $5.99,5.99
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-17,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $6.76,6.76
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-18,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $4.56,4.56
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-19,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $8.99,8.99
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-20,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $8.50,8.50
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-21,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $5.75,5.75
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-22,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $6.75,6.75
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-23,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $4.99,4.99
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-24,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $3.25,3.25
+2026-topps-chrome-update-baseball-hobby-Clutch-Gene-CG-25,raw,USD,2026-12-18,SportsCardsPro,1,Clutch Gene exact SCP $2.99,2.99
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC1,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $160.00,160.00
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC15,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $160.00,160.00
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC16,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $73.00,73.00
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC23,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $34.00,34.00
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC31,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $80.00,80.00
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC55,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $159.75,159.75
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC69,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $15.00,15.00
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC82,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $11.99,11.99
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC100,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $95.25,95.25
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC120,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $55.00,55.00
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC127,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $14.50,14.50
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC134,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $40.00,40.00
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC139,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $51.53,51.53
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC150,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $169.99,169.99
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC158,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $33.78,33.78
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC165,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $27.75,27.75
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC176,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $100.48,100.48
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC184,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $103.50,103.50
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC191,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $24.99,24.99
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC197,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $47.49,47.49
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC199,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $62.50,62.50
+2026-topps-chrome-update-baseball-hobby-Image-Variation-USC200,raw,USD,2026-12-18,SportsCardsPro,1,Image Variation exact SCP $150.00,150.00
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-2,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $2.99,2.99
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-3,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $85.49,85.49
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-4,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $60.00,60.00
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-5,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $280.00,280.00
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-7,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $1337.50,1337.50
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-8,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $69.38,69.38
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-9,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $373.75,373.75
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-10,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $169.50,169.50
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-12,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $250.00,250.00
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-13,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $285.00,285.00
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-14,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $121.00,121.00
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-15,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $159.49,159.49
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-16,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $231.50,231.50
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-17,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $305.00,305.00
+2026-topps-chrome-update-baseball-hobby-Locked-In-LI-18,raw,USD,2026-12-18,SportsCardsPro,1,Locked In exact SCP $100.00,100.00
+2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-1,raw,USD,2026-12-18,SportsCardsPro,1,Major League Minis exact SCP $250.50,250.50
+2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-2,raw,USD,2026-12-18,SportsCardsPro,1,Major League Minis exact SCP $267.50,267.50
+2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-4,raw,USD,2026-12-18,SportsCardsPro,1,Major League Minis exact SCP $510.00,510.00
+2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-5,raw,USD,2026-12-18,SportsCardsPro,1,Major League Minis exact SCP $976.00,976.00
+2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-8,raw,USD,2026-12-18,SportsCardsPro,1,Major League Minis exact SCP $464.00,464.00
+2026-topps-chrome-update-baseball-hobby-Major-League-Minis-MM-10,raw,USD,2026-12-18,SportsCardsPro,1,Major League Minis exact SCP $332.50,332.50
