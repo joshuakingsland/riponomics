@@ -424,8 +424,14 @@ try {
   await page.getByLabel("Single price (USD)").fill("7.50");
   await shareHobby("Share chase");
   await page.getByLabel("Chase by").selectOption("Exact card");
-  await page.getByRole("searchbox").fill("#200 Shohei");
-  assert.equal(await page.getByLabel("Target").inputValue(), "S126-Base-200");
+  await page.getByLabel("Target").fill("#200 Shohei");
+  await page
+    .getByRole("option", { name: "#200 Shohei Ohtani · Base", exact: true })
+    .click();
+  assert.equal(
+    await page.getByLabel("Target").inputValue(),
+    "#200 Shohei Ohtani · Base",
+  );
   await fits();
   await page.getByLabel("Chase by").selectOption("Parallel");
   await page.getByLabel("Target").selectOption("Gold");

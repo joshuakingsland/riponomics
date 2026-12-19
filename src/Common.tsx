@@ -8,15 +8,20 @@ export const usd = (x: number) =>
   );
 export const pct = (x: number) => (100 * x).toFixed(2) + "%";
 export const seed = () => crypto.getRandomValues(new Uint32Array(1))[0];
-/** Runs `close` when the user moves to another page or comes back to this one. */
+/**
+ * Runs `close` when the user moves to another page or comes back to this one.
+ * Back and Forward between entries with the same hash only fire popstate.
+ */
 export function onNavigate(close: () => void) {
   const restored = (e: PageTransitionEvent) => {
     if (e.persisted) close();
   };
   window.addEventListener("hashchange", close);
+  window.addEventListener("popstate", close);
   window.addEventListener("pageshow", restored);
   return () => {
     window.removeEventListener("hashchange", close);
+    window.removeEventListener("popstate", close);
     window.removeEventListener("pageshow", restored);
   };
 }
