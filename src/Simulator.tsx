@@ -33,6 +33,7 @@ import {
 import { Money, Badge, Modal, Share, usd, pct, seed } from "./Common";
 import { ArtworkCoverage, Pack } from "./Artwork";
 import { OpeningResult, Score, resultText } from "./Results";
+import { ShareRipModal } from "./ShareRipModal";
 
 const Batch = dynamic(
   () => import("./Experiments").then((m) => m.Batch),
@@ -72,6 +73,7 @@ type Dialog =
   | "Session history"
   | "Reset session?"
   | "Share summary"
+  | "Share rip"
   | "Price data";
 
 function init(prices: Prices, { startingPrices }: CatalogBox): Store {
@@ -361,15 +363,24 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                   Session
                 </button>
               </div>
-              {session.history.length > 0 && (
-                <button
-                  type="button"
-                  className="resetMini"
-                  aria-label="Reset"
-                  onClick={() => show("Reset session?")}
-                >
-                  Reset
-                </button>
+              {latest && (
+                <div className="scoreActions">
+                  <button
+                    type="button"
+                    className="resetMini"
+                    aria-label="Reset"
+                    onClick={() => show("Reset session?")}
+                  >
+                    Reset
+                  </button>
+                  <button
+                    type="button"
+                    className="shareRip"
+                    onClick={() => show("Share rip")}
+                  >
+                    Share rip
+                  </button>
+                </div>
               )}
 
               <div className="numbers stageNumbers">
@@ -625,6 +636,9 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
             </button>
           </div>
         </Modal>
+      )}
+      {dialog === "Share rip" && latest && (
+        <ShareRipModal opening={latest} close={close} />
       )}
       {dialog === "Share summary" && (
         <Modal title="Share summary" fictional={box.demo} close={close}>

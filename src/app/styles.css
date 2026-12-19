@@ -302,8 +302,57 @@ button[aria-selected="true"] {
   font-weight: 550;
   gap: 20px;
 }
-.resetMini {
-  margin-left: auto;
+.scoreActions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.shareRip,
+.shareActions > * {
+  font: 700 18px/1.05 var(--display);
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+  border-radius: 0;
+}
+.shareRip {
+  border: 1px solid var(--muted);
+  padding: 8px 14px;
+  margin: 6px 0;
+  white-space: nowrap;
+}
+.shareRip:hover {
+  border-color: var(--ink);
+}
+dialog:has(.sharePreview) {
+  width: min(880px, 94vw);
+}
+.sharePreview {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16/9;
+  background: var(--bg);
+  outline: var(--rule);
+}
+.sharePreview img {
+  width: 100%;
+  height: auto;
+}
+.shareActions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+.shareActions > * {
+  justify-content: center;
+  padding: 13px 8px;
+  text-align: center;
+  text-decoration: none;
+}
+.shareStatus {
+  min-height: 1.5em;
+  margin: 10px 0 0;
+  font-size: 13px;
 }
 .numbers,
 .metrics {

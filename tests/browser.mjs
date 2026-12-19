@@ -111,6 +111,63 @@ async function assertAllCardPhotosLoaded(boxId) {
   assert.deepEqual(stats.overflowing, [], `${boxId}: placeholder text overflows`);
 }
 
+/** Opens "Share rip" for the current opening and checks the PNG and controls. */
+async function assertShareRip(boxId) {
+  await btn("Share rip").click();
+  const dialog = page.getByRole("dialog", { name: "Share rip" });
+  const preview = dialog.locator(".sharePreview img");
+  await preview.waitFor();
+  const image = await preview.evaluate(async (img) => {
+    await img.decode();
+    const canvas = document.createElement("canvas");
+    canvas.width = img.naturalWidth;
+    canvas.height = img.naturalHeight;
+    const ctx = canvas.getContext("2d");
+    ctx.drawImage(img, 0, 0);
+    const { data } = ctx.getImageData(0, 0, canvas.width, canvas.height);
+    const colors = new Set();
+    for (let i = 0; i < data.length; i += 4)
+      colors.add((data[i] << 16) | (data[i + 1] << 8) | data[i + 2]);
+    return {
+      png: img.src.startsWith("data:image/png;base64,"),
+      width: img.naturalWidth,
+      height: img.naturalHeight,
+      colors: colors.size,
+    };
+  });
+  assert(image.png, `${boxId}: share preview is not a PNG data URL`);
+  assert.deepEqual([image.width, image.height], [1200, 675], boxId);
+  assert(image.colors > 50, `${boxId}: share preview looks blank`);
+
+  const [download] = await Promise.all([
+    page.waitForEvent("download"),
+    dialog.getByRole("button", { name: "Download PNG", exact: true }).click(),
+  ]);
+  assert.equal(download.suggestedFilename(), `riponomics-${boxId}-rip.png`);
+
+  // Either result is fine: clipboard access depends on the browser.
+  await dialog.getByRole("button", { name: "Copy image", exact: true }).click();
+  await dialog
+    .getByRole("status")
+    .filter({ hasText: /Copied!|Download PNG instead/ })
+    .waitFor();
+
+  const post = dialog.getByRole("link", { name: "Post on X", exact: true });
+  assert.equal(await post.getAttribute("target"), "_blank");
+  const intent = new URL(await post.getAttribute("href"));
+  assert.equal(intent.origin + intent.pathname, "https://x.com/intent/tweet");
+  const text = intent.searchParams.get("text");
+  for (const part of ["Spent $", "Pulled ", "Net ", "ROI ", "Top hit: "])
+    assert(text.includes(part), `${boxId}: post is missing "${part}"`);
+  assert(text.length <= 256, `${boxId}: post is too long for X`);
+  assert(intent.searchParams.get("url"), `${boxId}: post has no site link`);
+  await fits();
+  await page.keyboard.press("Escape");
+  await dialog.waitFor({ state: "hidden" });
+}
+
+const boxIndex = JSON.parse(fs.readFileSync("data/boxes/index.json", "utf8"));
+
 try {
   await page.goto(url, { waitUntil: "networkidle" });
   await page.locator(".ripCta:enabled").waitFor();
@@ -158,18 +215,23 @@ try {
       .evaluateAll((all) =>
         all.map((g) => [g.label, g.querySelectorAll("option").length]),
       );
+  // The index lists every real box except the default Series 1 box.
+  const sportCounts = { Baseball: 1 };
+  for (const { sport } of boxIndex)
+    sportCounts[sport] = (sportCounts[sport] ?? 0) + 1;
   const everyGroup = [
-    ["Baseball", 6],
-    ["Football", 3],
-    ["Basketball", 1],
-    ["Hockey", 1],
-  ];
-  assert.deepEqual(await pills.getByRole("button").allInnerTexts(), [
-    "All",
     "Baseball",
     "Football",
     "Basketball",
     "Hockey",
+    "Multi-sport",
+    "Racing",
+  ]
+    .filter((name) => sportCounts[name])
+    .map((name) => [name, sportCounts[name]]);
+  assert.deepEqual(await pills.getByRole("button").allInnerTexts(), [
+    "All",
+    ...everyGroup.map(([name]) => name),
   ]);
   assert.equal(await pill("All").getAttribute("aria-pressed"), "true");
   assert.deepEqual(await groups(), everyGroup);
@@ -270,11 +332,9 @@ try {
   await btn("Reset").click();
   await btn("Reset session").click();
 
-  // Verify every one of the 11 real hobby boxes: instant pack + box rip,
+  // Verify every real hobby box: instant pack + box rip,
   // 0 .svgCard elements, a photo or placeholder on every card, and default prices.
-  for (const { id, sport, ...entry } of JSON.parse(
-    fs.readFileSync("data/boxes/index.json", "utf8"),
-  )) {
+  for (const { id, sport, ...entry } of boxIndex) {
     const data = JSON.parse(fs.readFileSync(entry.file, "utf8"));
     const bonus = (data.model.bonusPacks ?? []).reduce(
       (n, b) => n + b.packsPerBox,
@@ -309,7 +369,7 @@ try {
     await btn("Settings").click();
     assert.equal(
       await page.getByLabel("Box price (USD)").inputValue(),
-      String(data.marketPrice),
+      data.marketPrice.toFixed(2),
     );
     await closeDialog();
     await btn("Rip box").click();
@@ -319,6 +379,7 @@ try {
     );
     await assertAllCardPhotosLoaded(id);
     assert.equal(await page.locator(".bonusBreakdown").count(), bonus ? 1 : 0);
+    await assertShareRip(id);
     await fits();
   }
 
@@ -342,7 +403,7 @@ try {
   assert.deepEqual(errors, []);
   assert.deepEqual(imageErrors, []);
   console.log(
-    "Browser checks passed across all 11 real hobby boxes (0 SVG cards, 0 broken images, 0 overflow)",
+    `Browser checks passed across all ${boxIndex.length + 1} real hobby boxes (0 SVG cards, 0 broken images, 0 overflow)`,
   );
 } finally {
   await browser.close();

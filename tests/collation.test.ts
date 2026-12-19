@@ -221,7 +221,7 @@ test("invalid bonus packs and rules are rejected", () => {
   assert.doesNotThrow(() => build({ rules: Array(7).fill(rule()) }));
 });
 
-test("uniquePools prevents duplicate pulls within a single box across all 11 hobby boxes", () => {
+test("uniquePools prevents duplicate pulls within a single box across all 15 hobby boxes", () => {
   for (const box of catalog.boxes) {
     const m = box.model;
     assert.equal(m.uniquePools, true, box.id + " must enable uniquePools");

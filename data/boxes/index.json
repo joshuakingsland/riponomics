@@ -24,7 +24,7 @@
     "marketPrice": 374.95,
     "packsPerBox": 10,
     "cardsPerPack": 40,
-    "bonusPacksSummary": "2 \u00d7 4 Silver",
+    "bonusPacksSummary": "2 × 4 Silver",
     "oddsProvenance": "mixed-official-and-guarantee",
     "file": "data/boxes/2026-topps-update-baseball-hobby-jumbo.json",
     "priceTemplate": "public/price-templates/2026-topps-update-baseball-hobby-jumbo.csv",
@@ -42,7 +42,7 @@
     "marketPrice": 149.95,
     "packsPerBox": 20,
     "cardsPerPack": 12,
-    "bonusPacksSummary": "1 \u00d7 4 Silver",
+    "bonusPacksSummary": "1 × 4 Silver",
     "oddsProvenance": "mixed-official-and-guarantee",
     "file": "data/boxes/2026-topps-series-2-baseball-hobby.json",
     "priceTemplate": "public/price-templates/2026-topps-series-2-baseball-hobby.csv",
@@ -175,6 +175,80 @@
       "https://upperdeck.com/2026-27-upper-deck-series-one/",
       "https://www.checklistcenter.com/2026-27-upper-deck-series-1-hockey-card-checklist/",
       "https://upperdeck.com/checklist/2026-27-upper-deck-series-1-checklist/"
+    ]
+  },
+  {
+    "id": "2025-panini-national-treasures-football-hobby",
+    "name": "2025 Panini National Treasures Football Hobby Box",
+    "sport": "Football",
+    "format": "Hobby Box",
+    "marketPrice": 2770,
+    "packsPerBox": 1,
+    "cardsPerPack": 10,
+    "bonusPacksSummary": "None modeled",
+    "oddsProvenance": "box-guarantee-derived",
+    "file": "data/boxes/2025-panini-national-treasures-football-hobby.json",
+    "priceTemplate": "public/price-templates/2025-panini-national-treasures-football-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2025-panini-national-treasures-football",
+      "https://mattsdugout.com/products/2025-panini-national-treasures-football-hobby-box",
+      "https://www.sportscardspro.com/game/football-cards-2025-panini-national-treasures/travis-hunter-holo-silver-rookie-patch-autograph-156",
+      "https://www.sportscardspro.com/console/football-cards-2025-panini-national-treasures"
+    ]
+  },
+  {
+    "id": "2025-topps-dynasty-baseball-hobby",
+    "name": "2025 Topps Dynasty Baseball Hobby Box",
+    "sport": "Baseball",
+    "format": "Hobby Box",
+    "marketPrice": 3750,
+    "packsPerBox": 1,
+    "cardsPerPack": 1,
+    "bonusPacksSummary": "None modeled",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2025-topps-dynasty-baseball-hobby.json",
+    "priceTemplate": "public/price-templates/2025-topps-dynasty-baseball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2025-topps-dynasty-baseball",
+      "https://fastbreaktradingcards.com/products/2025-topps-dynasty-baseball-hobby-box",
+      "https://www.sportscardspro.com/game/baseball-cards-2024-topps-dynasty/shohei-ohtani-autograph-patch-dap-so7"
+    ]
+  },
+  {
+    "id": "2025-bowman-draft-baseball-hobby",
+    "name": "2025 Bowman Draft Baseball Hobby Box",
+    "sport": "Baseball",
+    "format": "Hobby Box",
+    "marketPrice": 950,
+    "packsPerBox": 12,
+    "cardsPerPack": 32,
+    "bonusPacksSummary": "None modeled",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2025-bowman-draft-baseball-hobby.json",
+    "priceTemplate": "public/price-templates/2025-bowman-draft-baseball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2025-bowman-draft-baseball",
+      "https://www.chicagolandsportscards.com/2025-bowman-draft-baseball-hobby-box.html",
+      "https://www.sportscardspro.com/game/baseball-cards-2025-bowman-draft-chrome-prospect-autograph/eli-willits-cpa-ew",
+      "https://www.sportscardspro.com/console/baseball-cards-2025-bowman-draft-chrome-prospect-autograph"
+    ]
+  },
+  {
+    "id": "2025-26-panini-prizm-basketball-hobby",
+    "name": "2025-26 Panini Prizm Basketball Hobby Box",
+    "sport": "Basketball",
+    "format": "Hobby Box",
+    "marketPrice": 268,
+    "packsPerBox": 12,
+    "cardsPerPack": 12,
+    "bonusPacksSummary": "None modeled",
+    "oddsProvenance": "box-guarantee-derived",
+    "file": "data/boxes/2025-26-panini-prizm-basketball-hobby.json",
+    "priceTemplate": "public/price-templates/2025-26-panini-prizm-basketball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2025-26-panini-prizm-basketball",
+      "https://breakpointchicago.com/products/2025-26-panini-prizm-basketball-hobby-box",
+      "https://www.sportscardspro.com/console/basketball-cards-2025-panini-prizm"
     ]
   }
 ]
