@@ -1,3 +1,4 @@
+import { pullTier } from "./badges";
 // Draws one finished rip as a 1200x675 receipt, sized for a post on X.
 import { cardTeam, type Box, type Card } from "./boxes";
 import { artworkFor, variantKind } from "./artworkLookup";
@@ -246,8 +247,10 @@ function cardLine(box: Box, card: Card) {
 }
 const priceText = (p: RankedPull) =>
   p.price ? usd(p.price.cents) : "Unpriced";
-const priceColor = (p: RankedPull) =>
-  p.cents >= 2500 ? color.gold : p.cents >= 500 ? color.gain : color.ink;
+function priceColor(p: RankedPull, box: Box) {
+  const tier = pullTier(p, box);
+  return tier === "chase" ? color.gold : tier === "hit" ? color.gain : color.ink;
+}
 
 function drawPulls(
   ctx: Ctx,
@@ -295,7 +298,7 @@ function drawPulls(
         "center",
       );
       ctx.font = font(600, 25, "mono");
-      write(ctx, priceText(pull), mid, y + h - 5, priceColor(pull), "center");
+      write(ctx, priceText(pull), mid, y + h - 5, priceColor(pull, box), "center");
       return;
     }
 
@@ -342,7 +345,7 @@ function drawPulls(
       ty += size.detail * 1.45;
     }
     ctx.font = priceFont;
-    write(ctx, priceText(pull), tx, ty + size.price * 0.8, priceColor(pull));
+    write(ctx, priceText(pull), tx, ty + size.price * 0.8, priceColor(pull, box));
   });
 }
 

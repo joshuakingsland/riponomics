@@ -1,3 +1,4 @@
+import { badgeThresholds, isPlainBase, pullTier } from "./badges";
 import { useMemo, useState } from "react";
 import { PlayerCard } from "./Artwork";
 import { artworkFor } from "./artworkLookup";
@@ -35,24 +36,7 @@ export type RankedPull = {
   isBonus: boolean;
 };
 
-/**
- * An ordinary card of the base set. Series 1 files these under subsets such as
- * "Rookie" or "Team Card". In Topps Dynasty the "Base" version is itself an
- * autographed patch card, which the subset says, so it is not plain.
- */
-export const isPlainBase = ({ parallel, subset }: Card) =>
-  parallel === "Base" && !/auto|patch|relic|signature|material/i.test(subset);
-
-/** Badge for a pulled card. Plain base cards never get one, at any price. */
-export function pullTier(
-  { card, cents }: Pick<RankedPull, "card" | "cents">,
-  box: Pick<Box, "groupOf">,
-): "chase" | "hit" | null {
-  if (isPlainBase(card)) return null;
-  if (cents >= 2500) return "chase";
-  const group = card.parallel === "Base" ? null : box.groupOf(card.parallel);
-  return cents >= 500 || group === "Hit" || group === "Parallel" ? "hit" : null;
-}
+export { isPlainBase, pullTier };
 
 const groupRank: Record<string, number> = {
   Hit: 4,
@@ -372,7 +356,7 @@ export function Score({
   );
 }
 
-type PullFilter = "all" | "hits" | "value5" | "pack";
+type PullFilter = "all" | "hits" | "value" | "pack";
 const PAGE_SIZE = 20;
 
 export function OpeningResult({
@@ -400,21 +384,22 @@ export function OpeningResult({
     () => ranked.filter((p) => !isPlainBase(p.card)),
     [ranked],
   );
-  const value5 = useMemo(
-    () => ranked.filter((p) => p.cents >= 500),
-    [ranked],
+  const { hit } = badgeThresholds(box);
+  const value = useMemo(
+    () => nonBase.filter((p) => p.cents >= hit),
+    [nonBase, hit],
   );
 
   const filtered = useMemo(() => {
     if (filter === "hits") return nonBase;
-    if (filter === "value5") return value5;
+    if (filter === "value") return value;
     if (filter === "pack") {
       return ranked
         .filter((p) => p.packIndex === selectedPack)
         .sort((a, b) => a.cardIndex - b.cardIndex);
     }
     return ranked;
-  }, [filter, nonBase, value5, ranked, selectedPack]);
+  }, [filter, nonBase, value, ranked, selectedPack]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const safePage = Math.min(pageIdx, totalPages - 1);
@@ -509,10 +494,10 @@ export function OpeningResult({
           </button>
           <button
             type="button"
-            className={filter === "value5" ? "active" : ""}
-            onClick={() => switchFilter("value5")}
+            className={filter === "value" ? "active" : ""}
+            onClick={() => switchFilter("value")}
           >
-            $5+ ({value5.length})
+            ${hit / 100}+ ({value.length})
           </button>
           {o.packs.length > 1 && (
             <button
@@ -617,7 +602,7 @@ export function OpeningResult({
                   <strong
                     className={
                       "pullPrice" +
-                      (p.cents >= 500 ? " high" : "") +
+                      (tier ? " high" : "") +
                       (isChase ? " chase" : "")
                     }
                   >
