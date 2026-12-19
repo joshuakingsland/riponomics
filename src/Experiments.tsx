@@ -1,11 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import {
-  bonusPerBox,
-  cardTitle,
-  type Box,
-  type Card,
-  type Model,
-} from "./boxes";
+import { bonusPerBox, cardTitle, type Box, type Card } from "./boxes";
 import { type Costs, type Prices, total, cents } from "./pricing";
 import {
   bonusText,
@@ -15,7 +9,7 @@ import {
   type Job,
 } from "./stats";
 import { Select, Money, usd, pct, seed } from "./Common";
-import { cardTypeLabel } from "./cardType";
+import { cardGroupLabel, cardTypeLabel, cardTypeWithRun } from "./cardType";
 import { BonusBreakdown, describe, isPlainBase, snapshot } from "./Results";
 import { makeWorker } from "./makeWorker";
 import { engine, chase } from "./engine";
@@ -26,8 +20,8 @@ type Inputs = {
   prices: Prices;
   share: (text: string) => void;
 };
-const bonusLine = (bonus: BonusStats) =>
-  bonus.packs ? "\nAll boxes: " + bonusText(bonus) : "";
+const bonusLine = (bonus: BonusStats, box: Box) =>
+  bonus.packs ? "\nAll boxes: " + bonusText(bonus, box) : "";
 export function Batch({ costs, prices, share, box }: Inputs) {
   const { model } = box;
   const worker = useRef<Worker | null>(null);
@@ -135,7 +129,7 @@ export function Batch({ costs, prices, share, box }: Inputs) {
         </p>
       )}
       {job && pulls && (
-        <HobbyResults model={model} job={job} pulls={pulls} share={share} />
+        <HobbyResults box={box} job={job} pulls={pulls} share={share} />
       )}
       {job && r && (
         <>
@@ -165,7 +159,7 @@ export function Batch({ costs, prices, share, box }: Inputs) {
                     metrics.map(([k, v]) => k + " " + v).join(" • ") +
                     "\n" +
                     uncertainty +
-                    bonusLine(r.bonus),
+                    bonusLine(r.bonus, box),
                 )
               }
             >
@@ -192,7 +186,7 @@ export function Batch({ costs, prices, share, box }: Inputs) {
               </div>
             ))}
           </div>
-          <BonusBreakdown stats={r.bonus} perBox />
+          <BonusBreakdown box={box} stats={r.bonus} perBox />
           <h3>Net proceeds per box</h3>
           <div
             className="chart"
@@ -233,16 +227,17 @@ export function Batch({ costs, prices, share, box }: Inputs) {
   );
 }
 function HobbyResults({
-  model,
+  box,
   job,
   pulls: { counts, bonus },
   share,
 }: {
-  model: Model;
+  box: Box;
   job: Job;
   pulls: HobbySummary;
   share: Inputs["share"];
 }) {
+  const { model } = box;
   const rows = Object.entries(counts).sort((a, b) => b[1] - a[1]);
   const n = job.n;
   const error = pct(0.98 / Math.sqrt(n));
@@ -269,8 +264,12 @@ function HobbyResults({
                 " • Share of boxes with ≥1 pull (approx. 95% sampling margin up to " +
                 error +
                 " points, rare pulls uncertain)\n" +
-                rows.map(([name, k]) => name + " " + pct(k / n)).join(" • ") +
-                bonusLine(bonus),
+                rows
+                  .map(
+                    ([name, k]) => cardGroupLabel(box, name) + " " + pct(k / n),
+                  )
+                  .join(" • ") +
+                bonusLine(bonus, box),
             )
           }
         >
@@ -282,11 +281,11 @@ function HobbyResults({
         margin up to ±{error} of trials per row. Fewer than 20 observations are
         marked as rare. Zero observations do not establish impossibility.
       </p>
-      <BonusBreakdown stats={bonus} perBox />
+      <BonusBreakdown box={box} stats={bonus} perBox />
       {rows.map(([name, k]) => (
         <div className="rate" key={name}>
           <div className="line">
-            <b>{name}</b>
+            <b>{cardGroupLabel(box, name)}</b>
             <span>
               {k < 20 ? "Rare · " : ""}
               {k} · {pct(k / n)}
@@ -347,8 +346,10 @@ export function Chase({ prices, costs, share, box }: Inputs) {
   const p = chance((c) => keys.has(c.id));
   const byId = new Map(cards.map((c) => [c.id, c]));
   const name = (id: string) => {
+    if (kind === "Parallel")
+      return id === "Base" ? id : cardGroupLabel(box, id);
     const c = byId.get(id);
-    return c ? cardTitle(box, c) + " · " + cardTypeLabel(c) : id;
+    return c ? cardTitle(box, c) + " · " + cardTypeWithRun(box, c) : id;
   };
   const normalize = (s: string) =>
     s

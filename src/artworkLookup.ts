@@ -5,7 +5,7 @@ import {
   type Box,
   type Card,
 } from "./boxes";
-import { cardTypeLabel, cardTypeName } from "./cardType";
+import { cardTypeWithRun, cardTypeName } from "./cardType";
 
 type Rates = Box["rateIndex"];
 export type VariantKind = "parallel" | "insert" | "autograph" | "relic";
@@ -148,7 +148,7 @@ export function createArtworkLookup(
         kind: "exact",
         src: src(own),
         landscape: own.landscape,
-        alt: `${card.player} #${card.number} · ${cardTypeLabel(card)}`,
+        alt: `${card.player} #${card.number} · ${cardTypeWithRun(box, card)}`,
       };
     if (
       card.parallel === "Base" ||
@@ -164,7 +164,7 @@ export function createArtworkLookup(
       kind: "simulated",
       src: src(base.sample),
       landscape: base.sample.landscape,
-      alt: `Simulated ${card.player} #${card.number} · ${cardTypeLabel(card)}, shown with base card #${base.number} artwork`,
+      alt: `Simulated ${card.player} #${card.number} · ${cardTypeWithRun(box, card)}, shown with base card #${base.number} artwork`,
       // A named parallel finish is never an insert, whatever the rate table has.
       variant: isKind(finish) ? finish : "parallel",
       label: cardTypeName(card),

@@ -1,4 +1,5 @@
-import { cardTypeLabel } from "./cardType";
+import { cardGroupLabel, cardTypeLabel } from "./cardType";
+import type { Box } from "./boxes";
 import { opener } from "./engine";
 import { product, hobby, type Card, type PackSource } from "./model";
 import { type Prices, type Costs, total, settings } from "./pricing";
@@ -71,7 +72,7 @@ export const plural = (n: number, word: string) =>
 export const packLayout = (box: { packsPerBox: number; cardsPerPack: number }) =>
   plural(box.packsPerBox, "pack") + " × " + plural(box.cardsPerPack, "card");
 /** One-line summary, or an empty string when no bonus pack was opened. */
-export function bonusText(stats: BonusStats) {
+export function bonusText(stats: BonusStats, box?: Box) {
   if (!stats.packs) return "";
   return (
     [
@@ -82,7 +83,12 @@ export function bonusText(stats: BonusStats) {
     (stats.hits
       ? ": " +
         bonusVariants(stats)
-          .map(([name, n]) => n.toLocaleString("en-US") + " " + name)
+          .map(
+            ([name, n]) =>
+              n.toLocaleString("en-US") +
+              " " +
+              (box ? cardGroupLabel(box, name) : name),
+          )
           .join(", ")
       : "")
   );
