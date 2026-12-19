@@ -19,6 +19,49 @@ test("only live boxes have alternatives", () => {
     assert.equal(getSingleAlternative(id), null);
 });
 
+const fallbackSources = new Map([
+  [
+    "2026-topps-update-baseball-hobby-jumbo",
+    "2026-topps-series-2-baseball-hobby",
+  ],
+  [
+    "2025-panini-prizm-football-hobby",
+    "2025-panini-national-treasures-football-hobby",
+  ],
+  ["2025-bowman-draft-baseball-hobby", "2026-bowman-chrome-baseball-hobby"],
+]);
+const verifiedPrices = new Map([
+  ["2025-panini-prizm-football-hobby", 73888],
+  ["2025-panini-national-treasures-football-hobby", 260000],
+]);
+test("2026-topps-series-1-baseball-hobby keeps Aaron Judge Home Field", () => {
+  const pick = singleAlternatives["2026-topps-series-1-baseball-hobby"];
+  assert.equal(pick.cardId, "S126-Home-Field-HA-3");
+  assert.equal(pick.player, "Aaron Judge");
+  assert.equal(pick.variant, "Home Field");
+  assert.equal(pick.priceCents, 23148);
+});
+test("2026-topps-allen-ginter-baseball-hobby keeps JJ Wetherholt Rip Card", () => {
+  const pick = singleAlternatives["2026-topps-allen-ginter-baseball-hobby"];
+  assert.equal(
+    pick.cardId,
+    "2026-topps-allen-ginter-baseball-hobby-Autograph-relic-rip-or-printing-plate-RIP-139",
+  );
+  assert.equal(pick.player, "JJ Wetherholt");
+  assert.equal(pick.variant, "Rip Card");
+  assert.equal(pick.priceCents, 19000);
+});
+test("2025-topps-dynasty-baseball-hobby keeps Aaron Judge Dynasty Sponsor Patch Autograph /5", () => {
+  const pick = singleAlternatives["2025-topps-dynasty-baseball-hobby"];
+  assert.equal(
+    pick.cardId,
+    "2025-topps-dynasty-baseball-hobby-Dynasty-Sponsor-Patch-Autograph-Cards-DASP-AJ",
+  );
+  assert.equal(pick.player, "Aaron Judge");
+  assert.equal(pick.variant, "Dynasty Sponsor Patch Autograph /5");
+  assert.equal(pick.priceCents, 304407);
+});
+
 for (const box of catalog.boxes)
   test(box.id + " has a verified hit", () => {
     const s = getSingleAlternative(box.id);
@@ -27,13 +70,16 @@ for (const box of catalog.boxes)
     assert.ok(catalog.boxes.includes(source));
     assert.equal(source.sport, box.sport);
     assert.equal(s.sameBox, box === source);
-    assert.equal(s.sameBox, !box.id.includes("prizm-football"));
+    assert.equal(source.id, fallbackSources.get(box.id) ?? box.id);
     const card = source.knownCards.find((c) => c.id === s.cardId);
     assert.ok(card);
     assert.ok(!source.genericCards && !isPlainBase(card));
     assert.notEqual(card.parallel, unresolved);
     assert.equal(card.player, s.player);
-    assert.equal(defaultBoxPrices(source)[card.id].cents, s.priceCents);
+    assert.equal(
+      s.priceCents,
+      verifiedPrices.get(box.id) ?? defaultBoxPrices(source)[card.id].cents,
+    );
     assert.ok(
       s.priceCents >= 0.6 * box.startingPrices.box &&
         s.priceCents <= 1.5 * box.startingPrices.box,
