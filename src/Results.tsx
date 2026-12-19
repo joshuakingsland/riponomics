@@ -25,6 +25,7 @@ import {
 } from "./boxes";
 import { demo, product, type Model } from "./model";
 
+import { SingleAlternativeCallout } from "./SingleAlternativeCallout";
 import { sortOpeningCards, sortSessionCards, type RankedPull, type SessionPull } from "./sessionCards";
 
 export { isPlainBase, pullTier, sortOpeningCards, type RankedPull };
@@ -604,6 +605,7 @@ function PullGrid({
           open={() => inspect(top)}
         />
       )}
+      {o && <SingleAlternativeCallout box={box} opening={o} />}
 
       {/* Filter & Pagination Bar */}
       <div className="pullToolbar">
