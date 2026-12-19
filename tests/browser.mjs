@@ -1,6 +1,7 @@
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { execFileSync } from "node:child_process";
 
 const browser = await chromium.launch({
   executablePath:
@@ -204,6 +205,79 @@ async function assertNoBaseHits(boxId) {
   assert.deepEqual(wrong, [], `${boxId}: base cards tagged as hits`);
 }
 
+const vague =
+  /Autograph, relic, rip or printing plate|Autograph or relic|Insert or insert parallel/i;
+
+/** No visible text, tooltip, alt text or aria-label may use a vague slot name. */
+async function assertNoVagueText(where) {
+  const text = await page.evaluate(() =>
+    [
+      document.body.innerText,
+      ...[...document.querySelectorAll("[aria-label], [alt], [title]")].flatMap(
+        (el) => ["aria-label", "alt", "title"].map((a) => el.getAttribute(a)),
+      ),
+    ].join("\n"),
+  );
+  // Match case-insensitively: filler labels are uppercased by CSS.
+  assert.equal(vague.exec(text)?.[0], undefined, where);
+}
+
+/** Checks every page of the opening, and the details of its top and last card. */
+async function assertSpecificTypes(boxId) {
+  const details = page.getByRole("dialog", { name: "Card details" });
+  for (let n = 1; ; n++) {
+    await assertNoVagueText(`${boxId} page ${n}`);
+    const tiles = page.locator(".pullGrid .pullTile");
+    for (const tile of [tiles.first(), tiles.last()]) {
+      await tile.click();
+      await details.waitFor();
+      await assertNoVagueText(`${boxId} card details`);
+      await page.keyboard.press("Escape");
+      await details.waitFor({ state: "hidden" });
+    }
+    const next = btn("Next page");
+    if (!(await next.count()) || (await next.isDisabled())) break;
+    await next.click();
+  }
+  await btn("Share receipt").click();
+  const receipt = await page.getByLabel("Shareable summary").inputValue();
+  assert.doesNotMatch(receipt, vague, `${boxId}: receipt`);
+  await page.keyboard.press("Escape");
+}
+
+/**
+ * Cards to inspect, each with a seed whose box contains it. Seeds are searched
+ * here so the checks survive changes to the checklists.
+ */
+const inspections = JSON.parse(
+  execFileSync(
+    process.execPath,
+    ["--import", "tsx", "tests/findSeeds.ts"],
+    { encoding: "utf8" },
+  ),
+);
+
+/** Opens the box with a fixed seed and returns the tile of one card. */
+async function ripFor({ seed, number, player }) {
+  await page.evaluate((seed) => {
+    const real = crypto.getRandomValues.bind(crypto);
+    crypto.getRandomValues = (array) => {
+      crypto.getRandomValues = real;
+      array[0] = seed;
+      return array;
+    };
+  }, seed);
+  await btn("Rip box").click();
+  await page.getByText(`Seed ${seed}`).first().waitFor();
+  const tile = page
+    .locator(".pullGrid .pullTile")
+    .filter({ has: page.getByText(player, { exact: true }) })
+    .filter({ hasText: `#${number} · ` })
+    .first();
+  while (!(await tile.count())) await btn("Next page").click();
+  return tile;
+}
+
 const boxIndex = JSON.parse(fs.readFileSync("data/boxes/index.json", "utf8"));
 
 try {
@@ -324,6 +398,9 @@ try {
     );
   }
 
+  await assertSpecificTypes(topps);
+  await btn("All (240)").click();
+
   // Test Card Details modal on tap
   await page.locator(".pullGrid .pullTile").first().click();
   const details = page.getByRole("dialog", { name: "Card details" });
@@ -427,7 +504,42 @@ try {
     await assertAllCardPhotosLoaded(id);
     assert.equal(await page.locator(".bonusBreakdown").count(), bonus ? 1 : 0);
     await assertNoBaseHits(id);
+    await assertSpecificTypes(id);
     await assertShareRip(id);
+    for (const item of inspections.filter((i) => i.box === id)) {
+      const tile = await ripFor(item);
+      const name = `${id} #${item.number} ${item.player}`;
+      assert.equal(
+        await tile.locator(".pullMeta small").innerText(),
+        `#${item.number} · ${item.type}`,
+        name,
+      );
+      if (item.plain) {
+        assert.equal(await tile.locator(".pullBadge").count(), 0, name);
+        assert.doesNotMatch(await tile.innerText(), /HIT|CHASE/, name);
+      }
+      await assertNoVagueText(name);
+      if (process.env.SHOTS)
+        await tile.screenshot({
+          path: `${process.env.SHOTS}/${item.number}-tile.png`,
+        });
+      await tile.click();
+      await details.waitFor();
+      assert((await details.innerText()).includes(item.type), name);
+      await assertNoVagueText(`${name} details`);
+      if (process.env.SHOTS)
+        await page.screenshot({
+          path: `${process.env.SHOTS}/${item.number}-details.png`,
+        });
+      await closeDialog();
+    }
+    if (id === "2026-topps-allen-ginter-baseball-hobby") {
+      await link("Chase").click();
+      await page.getByLabel("Chase by").selectOption("Parallel");
+      await page.getByLabel("Target").selectOption("Rip Card");
+      await assertNoVagueText(`${id} chase`);
+      await link("Rip").click();
+    }
     await fits();
     // The largest checklists used to overflow the quota within a few rips.
     if (id === treasures || id === dynasty) {

@@ -1,5 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { bonusPerBox, cardTitle, type Box, type Model } from "./boxes";
+import {
+  bonusPerBox,
+  cardTitle,
+  type Box,
+  type Card,
+  type Model,
+} from "./boxes";
 import { type Costs, type Prices, total, cents } from "./pricing";
 import {
   bonusText,
@@ -9,7 +15,8 @@ import {
   type Job,
 } from "./stats";
 import { Select, Money, usd, pct, seed } from "./Common";
-import { BonusBreakdown, describe, snapshot } from "./Results";
+import { cardTypeLabel } from "./cardType";
+import { BonusBreakdown, describe, isPlainBase, snapshot } from "./Results";
 import { makeWorker } from "./makeWorker";
 import { engine, chase } from "./engine";
 
@@ -293,6 +300,9 @@ function HobbyResults({
     </section>
   );
 }
+/** Chase group of a card. Plain base cards stay one group, whatever the subset. */
+const chaseType = (card: Card) =>
+  isPlainBase(card) ? "Base" : cardTypeLabel(card);
 type Kind = "Exact card" | "Player" | "Parallel";
 export function Chase({ prices, costs, share, box }: Inputs) {
   const { model, knownCards: cards, rateIndex } = box;
@@ -305,7 +315,7 @@ export function Chase({ prices, costs, share, box }: Inputs) {
   );
   const [target, choose] = useState(
     generic
-      ? cards.find((c) => c.parallel !== "Base")!.parallel
+      ? chaseType(cards.find((c) => c.parallel !== "Base")!)
       : real
         ? (box.featuredPlayer ?? cards[0].player.split(" / ")[0])
         : cards[2].id,
@@ -324,13 +334,13 @@ export function Chase({ prices, costs, share, box }: Inputs) {
   const choices = {
     Player: players,
     "Exact card": cards.map((c) => c.id),
-    Parallel: [...new Set(cards.map((c) => c.parallel))],
+    Parallel: [...new Set(cards.map(chaseType))],
   };
   const matches = cards.filter((c) =>
     kind === "Player"
       ? c.subset !== "Team Card" && c.player.split(" / ").includes(target)
       : kind === "Parallel"
-        ? c.parallel === target
+        ? chaseType(c) === target
         : c.id === target,
   );
   const keys = new Set(matches.map((c) => c.id));
@@ -338,7 +348,7 @@ export function Chase({ prices, costs, share, box }: Inputs) {
   const byId = new Map(cards.map((c) => [c.id, c]));
   const name = (id: string) => {
     const c = byId.get(id);
-    return c ? cardTitle(box, c) + " · " + c.parallel : id;
+    return c ? cardTitle(box, c) + " · " + cardTypeLabel(c) : id;
   };
   const normalize = (s: string) =>
     s
