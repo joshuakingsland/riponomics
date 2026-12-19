@@ -3617,8 +3617,864 @@
         "subset": "Autograph or relic",
         "parallel": "Autograph or relic",
         "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-353",
+        "number": "353",
+        "player": "St. Louis Cardinals",
+        "team": "St. Louis Cardinals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-355",
+        "number": "355",
+        "player": "Nathan Eovaldi",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-356",
+        "number": "356",
+        "player": "Vladimir Guerrero Jr.",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-362",
+        "number": "362",
+        "player": "Luis Severino",
+        "team": "Athletics",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-364",
+        "number": "364",
+        "player": "Luis Garc\u00eda Jr.",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-376",
+        "number": "376",
+        "player": "Christian Encarnacion-Strand",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-380",
+        "number": "380",
+        "player": "Framber Valdez",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-381",
+        "number": "381",
+        "player": "Brian Van Belle",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-384",
+        "number": "384",
+        "player": "Taijuan Walker",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-386",
+        "number": "386",
+        "player": "Luis Curvelo",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-391",
+        "number": "391",
+        "player": "Justin Wrobleski",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-392",
+        "number": "392",
+        "player": "Xavier Edwards",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-395",
+        "number": "395",
+        "player": "Josh Naylor",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-398",
+        "number": "398",
+        "player": "Hunter Barco",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-402",
+        "number": "402",
+        "player": "Anthony Santander",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-404",
+        "number": "404",
+        "player": "Parker Meadows",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-408",
+        "number": "408",
+        "player": "Tampa Bay Rays",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-410",
+        "number": "410",
+        "player": "Hayden Harris",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-414",
+        "number": "414",
+        "player": "Andy Pages",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-416",
+        "number": "416",
+        "player": "Austin Martin",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-420",
+        "number": "420",
+        "player": "Luis Arraez",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-423",
+        "number": "423",
+        "player": "Luis Robert Jr.",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-428",
+        "number": "428",
+        "player": "Kris Bryant",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-435",
+        "number": "435",
+        "player": "Denzer Guzman",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-437",
+        "number": "437",
+        "player": "Nick Castellanos",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-439",
+        "number": "439",
+        "player": "Gleyber Torres",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-440",
+        "number": "440",
+        "player": "Ranger Su\u00e1rez",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-451",
+        "number": "451",
+        "player": "Jake Burger",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-453",
+        "number": "453",
+        "player": "Chase Dollander",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-455",
+        "number": "455",
+        "player": "George Springer",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-456",
+        "number": "456",
+        "player": "Justin Dean",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-457",
+        "number": "457",
+        "player": "Nick Yorke",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-459",
+        "number": "459",
+        "player": "Ketel Marte",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-464",
+        "number": "464",
+        "player": "Triston Casas",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-465",
+        "number": "465",
+        "player": "Lourdes Gurriel Jr.",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-467",
+        "number": "467",
+        "player": "Pittsburgh Pirates",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-486",
+        "number": "486",
+        "player": "Justin Steele",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-487",
+        "number": "487",
+        "player": "Jake Irvin",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-488",
+        "number": "488",
+        "player": "Cincinnati Reds",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-494",
+        "number": "494",
+        "player": "Jake Palisch",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-504",
+        "number": "504",
+        "player": "Tanner Houck",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-514",
+        "number": "514",
+        "player": "Zac Veen",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-515",
+        "number": "515",
+        "player": "Blaze Alexander",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-520",
+        "number": "520",
+        "player": "Andrew Alvarez",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-529",
+        "number": "529",
+        "player": "Griffin Conine",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-535",
+        "number": "535",
+        "player": "Javier Assad",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-536",
+        "number": "536",
+        "player": "Trevor Story",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-541",
+        "number": "541",
+        "player": "Jung Hoo Lee",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-545",
+        "number": "545",
+        "player": "Austin Hedges",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-547",
+        "number": "547",
+        "player": "Dylan Cease",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-553",
+        "number": "553",
+        "player": "Elly De La Cruz",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-555",
+        "number": "555",
+        "player": "Cade Povich",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-556",
+        "number": "556",
+        "player": "Lance McCullers Jr.",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-558",
+        "number": "558",
+        "player": "Michael King",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-559",
+        "number": "559",
+        "player": "JP Sears",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-562",
+        "number": "562",
+        "player": "Bryson Stott",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-565",
+        "number": "565",
+        "player": "Jordan Walker",
+        "team": "St. Louis Cardinals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-568",
+        "number": "568",
+        "player": "Ozzie Albies",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-578",
+        "number": "578",
+        "player": "Heriberto Hern\u00e1ndez",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-581",
+        "number": "581",
+        "player": "Chase Meidroth",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-582",
+        "number": "582",
+        "player": "Robert Hassell III",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-583",
+        "number": "583",
+        "player": "Josh Simpson",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-585",
+        "number": "585",
+        "player": "Ian Happ",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-588",
+        "number": "588",
+        "player": "Andr\u00e9s Gim\u00e9nez",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-589",
+        "number": "589",
+        "player": "Braxton Ashcraft",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-593",
+        "number": "593",
+        "player": "Sal Frelick",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-595",
+        "number": "595",
+        "player": "McCade Brown",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-596",
+        "number": "596",
+        "player": "Liam Hicks",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-597",
+        "number": "597",
+        "player": "Paul Goldschmidt",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-601",
+        "number": "601",
+        "player": "Zach Cole",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-606",
+        "number": "606",
+        "player": "Zebby Matthews",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-614",
+        "number": "614",
+        "player": "Manny Machado",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-616",
+        "number": "616",
+        "player": "Hoby Milner",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-619",
+        "number": "619",
+        "player": "Brooks Baldwin",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-621",
+        "number": "621",
+        "player": "Matthew Liberatore",
+        "team": "St. Louis Cardinals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-634",
+        "number": "634",
+        "player": "Ryan Weathers",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-638",
+        "number": "638",
+        "player": "Seth Lugo",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-645",
+        "number": "645",
+        "player": "Nasim Nu\u00f1ez",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-648",
+        "number": "648",
+        "player": "Jonathan Cannon",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-649",
+        "number": "649",
+        "player": "Leo Rivas",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-651",
+        "number": "651",
+        "player": "Abner Uribe",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-663",
+        "number": "663",
+        "player": "Hyeseong Kim",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-665",
+        "number": "665",
+        "player": "Jose Corniell",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-667",
+        "number": "667",
+        "player": "Kodai Senga",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-670",
+        "number": "670",
+        "player": "Kyle Harrison",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-678",
+        "number": "678",
+        "player": "Darell Hernaiz",
+        "team": "Athletics",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-683",
+        "number": "683",
+        "player": "Dugan Darnell",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-684",
+        "number": "684",
+        "player": "Quinn Priester",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-689",
+        "number": "689",
+        "player": "Kyle Isbel",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-690",
+        "number": "690",
+        "player": "Cedric Mullins",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-691",
+        "number": "691",
+        "player": "Joey Cantillo",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-694",
+        "number": "694",
+        "player": "Tyler Anderson",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-697",
+        "number": "697",
+        "player": "Bryan Reynolds",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-series-2-baseball-hobby-Base-699",
+        "number": "699",
+        "player": "Jared Young",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
       }
     ],
     "uniquePools": true
-  }
+  },
+  "parallelExpansions": [
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Rainbow Foil",
+      "idPrefix": "2026-topps-series-2-baseball-hobby-Rainbow-Foil-",
+      "defaultUsd": 0.76,
+      "defaultSamples": 47,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Rainbow Foil tier median"
+    }
+  ]
 }

@@ -6,11 +6,28 @@ import {
   sourceSchema,
   sportLabels,
   validateModel,
+  type BoxDefinition,
+  type Card,
+  type Model,
   type Sport,
   type VariantGroup,
 } from "./types";
 
 const str = z.string().trim().min(1);
+/** Gives every card of one variant a counterpart in another variant. */
+const parallelExpansion = z.strictObject({
+  sourceParallel: str,
+  targetParallel: str,
+  idPrefix: str,
+  serial: z.int().positive().optional(),
+  /** Inclusive limits on the first integer in the card number. */
+  numberMin: z.int().positive().optional(),
+  numberMax: z.int().positive().optional(),
+  defaultUsd: z.number().positive(),
+  defaultSamples: z.int().positive(),
+  defaultProvenance: str,
+});
+type ParallelExpansion = z.infer<typeof parallelExpansion>;
 /** Shape of data/boxes/<id>.json. Strict, so no new field goes unnoticed. */
 const datasetSchema = z.strictObject({
   id: str,
@@ -33,13 +50,75 @@ const datasetSchema = z.strictObject({
   publishedPackOdds: z.record(str, z.number().min(1)),
   keyPlayers: z.array(z.strictObject({ name: str, notes: str })),
   sources: z.array(sourceSchema.required()).min(1),
+  parallelExpansions: z.array(parallelExpansion).optional(),
   model: z.unknown(),
 });
+
+/** Cards the expansions add. Cards already listed in the model always win. */
+function expandParallels(m: Model, specs: readonly ParallelExpansion[]) {
+  const key = (parallel: string, number: string) => parallel + "|" + number;
+  const existing = new Set(m.cards.map((c) => key(c.parallel, c.number)));
+  const added: Card[] = [];
+  for (const spec of specs) {
+    const { numberMin = 0, numberMax = Infinity } = spec;
+    const limited =
+      spec.numberMin !== undefined || spec.numberMax !== undefined;
+    const sources = m.cards.filter((c) => {
+      if (c.parallel !== spec.sourceParallel) return false;
+      if (!limited) return true;
+      const digits = /\d+/.exec(c.number);
+      if (!digits) return false;
+      const n = Number(digits[0]);
+      return n >= numberMin && n <= numberMax;
+    });
+    if (!sources.length)
+      throw Error(
+        `No ${spec.sourceParallel} cards to expand into ${spec.targetParallel}`,
+      );
+    for (const c of sources) {
+      const id = key(spec.targetParallel, c.number);
+      if (existing.has(id)) continue;
+      existing.add(id);
+      added.push({
+        ...c,
+        id: spec.idPrefix + c.number,
+        parallel: spec.targetParallel,
+        serial: spec.serial ?? null,
+      });
+    }
+  }
+  return added;
+}
+
+function expansionPricing(specs: readonly ParallelExpansion[]) {
+  const pricing: NonNullable<BoxDefinition["parallelPricing"]> = {};
+  for (const spec of specs) {
+    const cents = Math.round(spec.defaultUsd * 100);
+    const known = pricing[spec.targetParallel];
+    // Prices are looked up by variant, so two values would misprice one range.
+    if (known && known.cents !== cents)
+      throw Error("Conflicting default prices for " + spec.targetParallel);
+    pricing[spec.targetParallel] ??= {
+      cents,
+      samples: spec.defaultSamples,
+      provenance: spec.defaultProvenance,
+    };
+  }
+  return pricing;
+}
 
 function sportKey(label: string) {
   const entry = Object.entries(sportLabels).find(([, l]) => l === label);
   if (!entry) throw Error("Unknown sport " + label);
   return entry[0] as Sport;
+}
+
+/** Short set label for cards without a photo, such as "Series 2 • 26". */
+function shortCardLabel(brand: string, title: string, year: number) {
+  // "Series 1" alone would read as the Topps flagship set.
+  const set =
+    brand === "Upper Deck" ? "UD " + title.replace(/^Series /, "S") : title;
+  return `${set} • ${String(year).slice(-2)}`;
 }
 
 /**
@@ -62,7 +141,8 @@ export function datasetBox(
   },
 ) {
   const d = datasetSchema.parse(input);
-  const m = validateModel(d.model);
+  const expansions = d.parallelExpansions;
+  const m = validateModel(d.model, (m) => expandParallels(m, expansions ?? []));
   const fail = (text: string) => Error(`Invalid dataset "${d.id}": ${text}`);
   if (m.packs !== d.packsPerBox || m.regular.length !== d.cardsPerPack)
     throw fail("pack layout differs from the model");
@@ -78,6 +158,7 @@ export function datasetBox(
     .join(", ");
   const bonus = (m.bonusPacks ?? []).filter((b) => b.includedInBox);
   const shortFormat = d.format.replace(/ Box$/, "");
+  const year = Number.parseInt(d.name, 10);
 
   return defineBox({
     id: d.id,
@@ -85,7 +166,7 @@ export function datasetBox(
     setName: d.name.endsWith(" " + d.format)
       ? d.name.slice(0, -d.format.length - 1)
       : d.name,
-    year: Number.parseInt(d.name, 10),
+    year,
     brand,
     sport: sportKey(d.sport),
     format: d.format,
@@ -126,6 +207,8 @@ export function datasetBox(
       guarantees: d.boxGuarantees,
     },
     cardPool: m.cards,
+    baseSetSize: d.baseSetSize,
+    ...(expansions ? { parallelPricing: expansionPricing(expansions) } : {}),
     genericCards: false,
     artwork: {
       path:
@@ -159,6 +242,7 @@ export function datasetBox(
           >
         )[d.id]?.samples ?? [],
       wrapper: { title: wrapperTitle, subtitle: shortFormat.toUpperCase() },
+      cardLabel: shortCardLabel(brand, wrapperTitle, year),
     },
     priceTemplateUrl: `/price-templates/${d.id}.csv`,
     sources: d.sources,

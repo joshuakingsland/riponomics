@@ -49,7 +49,7 @@ async function fits() {
 }
 
 async function assertAllCardPhotosLoaded(boxId) {
-  // Zero SVG fallback cards allowed anywhere in the app.
+  // The old illustrated SVG cards must never come back.
   const svgCount = await page.locator(".svgCard").count();
   assert.equal(
     svgCount,
@@ -62,33 +62,53 @@ async function assertAllCardPhotosLoaded(boxId) {
     for (const image of images) image.loading = "eager";
   });
 
-  // Scroll through visible pull grid images and ensure all load cleanly.
+  // Every photo loads. A grid of only placeholders has nothing to wait for.
   await page.waitForFunction(
-    () => {
-      const imgs = [...document.querySelectorAll(".pullGrid img")];
-      return (
-        imgs.length > 0 &&
-        imgs.every((img) => img.complete && img.naturalWidth > 0)
-      );
-    },
+    () =>
+      [...document.querySelectorAll(".pullGrid img")].every(
+        (img) => img.complete && img.naturalWidth > 0,
+      ),
     null,
     { timeout: 12000 },
   );
   const stats = await page.evaluate(() => {
-    const imgs = [...document.querySelectorAll(".pullGrid img")];
+    const loaded = (img) => img.complete && img.naturalWidth > 0;
+    const all = (selector) => [...document.querySelectorAll(selector)];
+    const imgs = all(".pullGrid img");
+    const fillers = all(".pullGrid .fillerCard");
+    const frames = all(".pullGrid .pullCardFrame");
     return {
-      total: imgs.length,
+      total: imgs.length + fillers.length,
+      tiles: all(".pullGrid .pullTile").length,
+      frames: frames.length,
+      empty: frames.filter(
+        (frame) =>
+          !frame.querySelector(".fillerCard") &&
+          ![...frame.querySelectorAll("img")].some(loaded),
+      ).length,
       broken: imgs
-        .filter((img) => !img.complete || img.naturalWidth === 0)
+        .filter((img) => !loaded(img))
         .map((img) => img.getAttribute("src")),
+      overflowing: fillers
+        .filter((card) => {
+          const face = card.querySelector(".fillerFace");
+          return (
+            face.scrollHeight > face.clientHeight ||
+            face.scrollWidth > face.clientWidth
+          );
+        })
+        .map((card) => card.getAttribute("aria-label")),
     };
   });
-  assert(stats.total > 0, `${boxId}: expected rendered card <img> elements`);
+  assert(stats.total > 0, `${boxId}: expected rendered cards`);
+  assert.equal(stats.frames, stats.tiles, `${boxId}: tiles without a card`);
+  assert.equal(stats.empty, 0, `${boxId}: cards without a photo or placeholder`);
   assert.deepEqual(
     stats.broken,
     [],
     `${boxId}: broken card images: ${stats.broken.join(", ")}`,
   );
+  assert.deepEqual(stats.overflowing, [], `${boxId}: placeholder text overflows`);
 }
 
 try {
@@ -251,7 +271,7 @@ try {
   await btn("Reset session").click();
 
   // Verify every one of the 11 real hobby boxes: instant pack + box rip,
-  // 0 .svgCard elements, 100% loaded card photos, and default prices.
+  // 0 .svgCard elements, a photo or placeholder on every card, and default prices.
   for (const { id, sport, ...entry } of JSON.parse(
     fs.readFileSync("data/boxes/index.json", "utf8"),
   )) {

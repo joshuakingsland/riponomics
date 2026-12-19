@@ -89,7 +89,7 @@ test("real hobby variants of sampled players carry the right variant kind", () =
   );
   assert(judge.kind === "simulated" && judge.src.endsWith("S126-Base-1.webp"));
 });
-test("the original renderer is used when no image applies", () => {
+test("the typographic placeholder is used when no image applies", () => {
   const svg = { kind: "svg" };
   assert.deepEqual(lookup(card({ player: "Nobody", number: "99" })), svg);
   assert.deepEqual(lookup(card({ player: "Nobody" })), svg);
@@ -185,18 +185,105 @@ test("live coverage is derived from the data files", () => {
   assert.equal(base.total + variants.total, knownCards.length);
 });
 
-test("100% real photo coverage across all 11 selectable boxes (0 SVG fallbacks)", () => {
+test("every resolved photo exists and placeholders never hide a listed photo", () => {
   assert.equal(catalog.boxes.length, 11);
   for (const box of catalog.boxes) {
     assert.equal(box.genericCards, false, box.id + " must not use genericCards");
     const resolve = artworkFor(box);
-    const cov = artworkCoverage(box.knownCards, resolve);
-    assert.equal(cov.base.svg, 0, box.id + " base.svg must be 0");
-    assert.equal(cov.variants.svg, 0, box.id + " variants.svg must be 0");
+    const photos = new Set(box.artwork.samples.map((s) => s.id));
     for (const c of box.model.cards) {
       const a = resolve(c);
-      assert(a.kind !== "svg", box.id + " " + c.id + " must have photo artwork");
-      assert(existsSync("public" + a.src), box.id + " missing " + a.src);
+      if (photos.has(c.id)) assert.equal(a.kind, "exact", box.id + " " + c.id);
+      if (a.kind !== "svg")
+        assert(existsSync("public" + a.src), box.id + " missing " + a.src);
     }
   }
+});
+
+test("dataset parallels borrow only their own player's base photo", () => {
+  const set = "2025-panini-prizm-football-hobby";
+  const other = "2026-topps-series-2-baseball-hobby";
+  const made = (variant: string, number: string, player: string) =>
+    card({
+      id: `${set}-${variant.replaceAll(" ", "-")}-${number}`,
+      number,
+      player,
+      parallel: variant,
+    });
+  const photographed = made("Base", "1", "Photo Player");
+  const plain = made("Base", "2", "Plain Player");
+  const basePrizm = made("Base Prizm", "2", "Plain Player");
+  const resolve = createArtworkLookup(
+    [
+      sample(photographed.id, "Photo Player"),
+      // A photographed parallel whose name starts with "Base" is not a base card.
+      sample(basePrizm.id, "Plain Player"),
+    ],
+    { ...catalog.get(set), knownCards: [photographed, plain, basePrizm] },
+  );
+  const svg = { kind: "svg" };
+
+  const foil = resolve(made("Rainbow Foil", "1", "Photo Player"));
+  assert(foil.kind === "simulated");
+  assert(foil.src.endsWith(`/${set}-Base-1.webp`));
+  assert.equal(foil.baseNumber, "1");
+  assert.equal(resolve(photographed).kind, "exact");
+  assert.equal(resolve(basePrizm).kind, "exact");
+
+  // No base photo means a placeholder, for the base card and its parallels.
+  assert.deepEqual(resolve(plain), svg);
+  assert.deepEqual(resolve(made("Rainbow Foil", "2", "Plain Player")), svg);
+  // Base cards never borrow, even from another card of the same player.
+  assert.deepEqual(resolve(made("Base", "3", "Photo Player")), svg);
+  // Another product never borrows, even for the same player and number.
+  assert.deepEqual(
+    resolve({
+      ...made("Rainbow Foil", "1", "Photo Player"),
+      id: other + "-Rainbow-Foil-1",
+    }),
+    svg,
+  );
+});
+test("live dataset variants borrow a listed base photo of the same player", () => {
+  const plainName = (s: string) =>
+    s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  for (const box of catalog.boxes) {
+    const resolve = artworkFor(box);
+    const bySrc = new Map(
+      box.knownCards
+        .filter((c) => c.parallel === "Base")
+        .map((c) => [artworkSrc({ id: c.id, ext: "webp" }, box.artwork.path), c]),
+    );
+    for (const c of box.knownCards) {
+      const art = resolve(c);
+      if (art.kind !== "simulated") continue;
+      assert.notEqual(c.parallel, "Base", c.id);
+      const base = bySrc.get(art.src);
+      assert(base, c.id + " borrowed " + art.src);
+      assert.equal(plainName(base.player), plainName(c.player), c.id);
+    }
+    // An unlisted parallel of a photographed base card, as expansions add them.
+    const photos = new Set(box.artwork.samples.map((s) => s.id));
+    const base = box.knownCards.find(
+      (c) => c.parallel === "Base" && photos.has(c.id),
+    );
+    assert(base, box.id + " has no base photo");
+    const art = resolve({
+      ...base,
+      id: base.id.replace("-Base-", "-Test-Foil-"),
+      parallel: "Test Foil",
+    });
+    assert(art.kind === "simulated", box.id);
+    assert.equal(bySrc.get(art.src)?.id, base.id);
+  }
+});
+test("dataset boxes have a short set label", () => {
+  for (const [id, label] of [
+    ["2026-topps-series-1-baseball-hobby", "S1 • 26"],
+    ["2026-topps-series-2-baseball-hobby", "Series 2 • 26"],
+    ["2025-panini-prizm-football-hobby", "Prizm • 25"],
+    ["2026-27-topps-hoops-basketball-hobby", "Hoops • 26"],
+    ["2026-27-upper-deck-series-1-hockey-hobby", "UD S1 • 26"],
+  ])
+    assert.equal(catalog.get(id).artwork.cardLabel, label);
 });

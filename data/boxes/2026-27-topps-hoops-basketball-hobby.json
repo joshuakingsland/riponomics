@@ -10,7 +10,7 @@
   "oddsProvenance": "mixed-official-and-guarantee",
   "priceObservedDate": "2026-12-18",
   "priceSource": "Dave & Adam's Card World",
-  "baseSetSize": 260,
+  "baseSetSize": 300,
   "totalBaseCards": null,
   "totalCards": 120,
   "releaseDate": "2026-12-10",
@@ -1778,8 +1778,1754 @@
         "subset": "Base",
         "parallel": "Base",
         "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-1",
+        "number": "1",
+        "player": "Alex Sarr",
+        "team": "Washington Wizards",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-3",
+        "number": "3",
+        "player": "Zaccharie Risacher",
+        "team": "Atlanta Hawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-4",
+        "number": "4",
+        "player": "Reed Sheppard",
+        "team": "Houston Rockets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-5",
+        "number": "5",
+        "player": "Rob Dillingham",
+        "team": "Chicago Bulls",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-8",
+        "number": "8",
+        "player": "Kelly Oubre Jr.",
+        "team": "Philadelphia 76ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-9",
+        "number": "9",
+        "player": "Tyrese Maxey",
+        "team": "Philadelphia 76ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-11",
+        "number": "11",
+        "player": "Ty Jerome",
+        "team": "Memphis Grizzlies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-12",
+        "number": "12",
+        "player": "Payton Pritchard",
+        "team": "Boston Celtics",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-13",
+        "number": "13",
+        "player": "Lonzo Ball",
+        "team": "Cleveland Cavaliers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-14",
+        "number": "14",
+        "player": "Jarrett Allen",
+        "team": "Cleveland Cavaliers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-16",
+        "number": "16",
+        "player": "Buddy Hield",
+        "team": "Atlanta Hawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-17",
+        "number": "17",
+        "player": "Coby White",
+        "team": "Charlotte Hornets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-18",
+        "number": "18",
+        "player": "Damian Lillard",
+        "team": "Portland Trail Blazers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-19",
+        "number": "19",
+        "player": "Khris Middleton",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-20",
+        "number": "20",
+        "player": "Zach Lavine",
+        "team": "Sacramento Kings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-23",
+        "number": "23",
+        "player": "Brook Lopez",
+        "team": "Los Angeles Clippers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-25",
+        "number": "25",
+        "player": "Evan Mobley",
+        "team": "Cleveland Cavaliers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-26",
+        "number": "26",
+        "player": "Darius Garland",
+        "team": "Los Angeles Clippers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-27",
+        "number": "27",
+        "player": "Naji Marshall",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-29",
+        "number": "29",
+        "player": "Jayson Tatum",
+        "team": "Boston Celtics",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-30",
+        "number": "30",
+        "player": "Kristaps Porzingis",
+        "team": "Golden State Warriors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-33",
+        "number": "33",
+        "player": "Russell Westbrook",
+        "team": "Sacramento Kings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-35",
+        "number": "35",
+        "player": "James Harden",
+        "team": "Cleveland Cavaliers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-36",
+        "number": "36",
+        "player": "Kawhi Leonard",
+        "team": "Los Angeles Clippers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-38",
+        "number": "38",
+        "player": "Norman Powell",
+        "team": "Miami Heat",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-39",
+        "number": "39",
+        "player": "Jaren Jackson Jr.",
+        "team": "Utah Jazz",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-40",
+        "number": "40",
+        "player": "Desmond Bane",
+        "team": "Orlando Magic",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-41",
+        "number": "41",
+        "player": "Ja Morant",
+        "team": "Memphis Grizzlies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-42",
+        "number": "42",
+        "player": "Malik Monk",
+        "team": "Sacramento Kings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-43",
+        "number": "43",
+        "player": "Domantas Sabonis",
+        "team": "Sacramento Kings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-44",
+        "number": "44",
+        "player": "Jordan Clarkson",
+        "team": "New York Knicks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-45",
+        "number": "45",
+        "player": "Keegan Murray",
+        "team": "Sacramento Kings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-47",
+        "number": "47",
+        "player": "Keyonte George",
+        "team": "Utah Jazz",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-52",
+        "number": "52",
+        "player": "Jimmy Butler",
+        "team": "Golden State Warriors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-53",
+        "number": "53",
+        "player": "Tyler Herro",
+        "team": "Miami Heat",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-54",
+        "number": "54",
+        "player": "Bam Adebayo",
+        "team": "Miami Heat",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-57",
+        "number": "57",
+        "player": "Trae Young",
+        "team": "Washington Wizards",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-59",
+        "number": "59",
+        "player": "Jalen Johnson",
+        "team": "Atlanta Hawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-60",
+        "number": "60",
+        "player": "De'Aaron Fox",
+        "team": "San Antonio Spurs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-61",
+        "number": "61",
+        "player": "Dereck Lively II",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-62",
+        "number": "62",
+        "player": "Derrick Jones Jr.",
+        "team": "Los Angeles Clippers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-63",
+        "number": "63",
+        "player": "P.J. Washington",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-66",
+        "number": "66",
+        "player": "Paolo Banchero",
+        "team": "Orlando Magic",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-67",
+        "number": "67",
+        "player": "Anthony Black",
+        "team": "Orlando Magic",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-68",
+        "number": "68",
+        "player": "Rui Hachimura",
+        "team": "Los Angeles Lakers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-69",
+        "number": "69",
+        "player": "Julius Randle",
+        "team": "Minnesota Timberwolves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-71",
+        "number": "71",
+        "player": "Josh Hart",
+        "team": "New York Knicks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-72",
+        "number": "72",
+        "player": "Anthony Davis",
+        "team": "Washington Wizards",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-73",
+        "number": "73",
+        "player": "D'Angelo Russell",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-74",
+        "number": "74",
+        "player": "Max Christie",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-76",
+        "number": "76",
+        "player": "Wendell Carter Jr.",
+        "team": "Orlando Magic",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-78",
+        "number": "78",
+        "player": "Cole Anthony",
+        "team": "Milwaukee Bucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-79",
+        "number": "79",
+        "player": "Kyrie Irving",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-81",
+        "number": "81",
+        "player": "Brandon Williams",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-83",
+        "number": "83",
+        "player": "Cade Cunningham",
+        "team": "Detroit Pistons",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-85",
+        "number": "85",
+        "player": "Tyrese Haliburton",
+        "team": "Indiana Pacers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-86",
+        "number": "86",
+        "player": "Dorian Finney-Smith",
+        "team": "Houston Rockets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-87",
+        "number": "87",
+        "player": "Trey Murphy III",
+        "team": "New Orleans Pelicans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-88",
+        "number": "88",
+        "player": "Dyson Daniels",
+        "team": "Atlanta Hawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-89",
+        "number": "89",
+        "player": "Andrew Nembhard",
+        "team": "Indiana Pacers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-90",
+        "number": "90",
+        "player": "Myles Turner",
+        "team": "Milwaukee Bucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-91",
+        "number": "91",
+        "player": "Nic Claxton",
+        "team": "Brooklyn Nets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-93",
+        "number": "93",
+        "player": "Cameron Johnson",
+        "team": "Denver Nuggets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-94",
+        "number": "94",
+        "player": "Zion Williamson",
+        "team": "New Orleans Pelicans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-95",
+        "number": "95",
+        "player": "Cam Thomas",
+        "team": "Milwaukee Bucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-96",
+        "number": "96",
+        "player": "Obi Toppin",
+        "team": "Indiana Pacers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-97",
+        "number": "97",
+        "player": "Jarace Walker",
+        "team": "Indiana Pacers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-98",
+        "number": "98",
+        "player": "CJ McCollum",
+        "team": "Atlanta Hawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-99",
+        "number": "99",
+        "player": "Brandon Ingram",
+        "team": "Toronto Raptors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-100",
+        "number": "100",
+        "player": "Caleb Love",
+        "team": "Portland Trail Blazers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-101",
+        "number": "101",
+        "player": "Devin Booker",
+        "team": "Phoenix Suns",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-102",
+        "number": "102",
+        "player": "Keldon Johnson",
+        "team": "San Antonio Spurs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-105",
+        "number": "105",
+        "player": "Fred VanVleet",
+        "team": "Houston Rockets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-107",
+        "number": "107",
+        "player": "Alperen Sengun",
+        "team": "Houston Rockets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-108",
+        "number": "108",
+        "player": "Jalen Green",
+        "team": "Phoenix Suns",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-109",
+        "number": "109",
+        "player": "Scottie Barnes",
+        "team": "Toronto Raptors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-110",
+        "number": "110",
+        "player": "RJ Barrett",
+        "team": "Toronto Raptors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-111",
+        "number": "111",
+        "player": "Pascal Siakam",
+        "team": "Indiana Pacers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-112",
+        "number": "112",
+        "player": "Gradey Dick",
+        "team": "Toronto Raptors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-113",
+        "number": "113",
+        "player": "OG Anunoby",
+        "team": "New York Knicks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-114",
+        "number": "114",
+        "player": "Immanuel Quickley",
+        "team": "Toronto Raptors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-115",
+        "number": "115",
+        "player": "Amen Thompson",
+        "team": "Houston Rockets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-116",
+        "number": "116",
+        "player": "Kevin Durant",
+        "team": "Houston Rockets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-117",
+        "number": "117",
+        "player": "Bradley Beal",
+        "team": "LA Clippers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-118",
+        "number": "118",
+        "player": "Grayson Allen",
+        "team": "Phoenix Suns",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-119",
+        "number": "119",
+        "player": "Mike Conley",
+        "team": "Minnesota Timberwolves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-120",
+        "number": "120",
+        "player": "Naz Reid",
+        "team": "Minnesota Timberwolves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-121",
+        "number": "121",
+        "player": "Rudy Gobert",
+        "team": "Minnesota Timberwolves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-123",
+        "number": "123",
+        "player": "Karl-Anthony Towns",
+        "team": "New York Knicks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-125",
+        "number": "125",
+        "player": "Anfernee Simons",
+        "team": "Chicago Bulls",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-126",
+        "number": "126",
+        "player": "Scoot Henderson",
+        "team": "Portland Trail Blazers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-127",
+        "number": "127",
+        "player": "Shaedon Sharpe",
+        "team": "Portland Trail Blazers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-128",
+        "number": "128",
+        "player": "Luguentz Dort",
+        "team": "Oklahoma City Thunder",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-129",
+        "number": "129",
+        "player": "Jalen Williams",
+        "team": "Oklahoma City Thunder",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-130",
+        "number": "130",
+        "player": "Isaiah Joe",
+        "team": "Oklahoma City Thunder",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-131",
+        "number": "131",
+        "player": "Cason Wallace",
+        "team": "Oklahoma City Thunder",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-132",
+        "number": "132",
+        "player": "Josh Giddey",
+        "team": "Chicago Bulls",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-133",
+        "number": "133",
+        "player": "Chet Holmgren",
+        "team": "Oklahoma City Thunder",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-135",
+        "number": "135",
+        "player": "Deni Avdija",
+        "team": "Portland Trail Blazers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-136",
+        "number": "136",
+        "player": "Bilal Coulibaly",
+        "team": "Washington Wizards",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-137",
+        "number": "137",
+        "player": "Jordan Poole",
+        "team": "New Orleans Pelicans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-138",
+        "number": "138",
+        "player": "Draymond Green",
+        "team": "Golden State Warriors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-139",
+        "number": "139",
+        "player": "Brandin Podziemski",
+        "team": "Golden State Warriors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-140",
+        "number": "140",
+        "player": "Klay Thompson",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-142",
+        "number": "142",
+        "player": "Andrew Wiggins",
+        "team": "Miami Heat",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-143",
+        "number": "143",
+        "player": "Jonathan Kuminga",
+        "team": "Atlanta Hawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-144",
+        "number": "144",
+        "player": "Moses Moody",
+        "team": "Golden State Warriors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-146",
+        "number": "146",
+        "player": "Michael Porter Jr.",
+        "team": "Brooklyn Nets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-147",
+        "number": "147",
+        "player": "Patrick Williams",
+        "team": "Chicago Bulls",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-149",
+        "number": "149",
+        "player": "Miles McBride",
+        "team": "New York Knicks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-150",
+        "number": "150",
+        "player": "Quentin Grimes",
+        "team": "Philadelphia 76ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-151",
+        "number": "151",
+        "player": "Jaden McDaniels",
+        "team": "Minnesota Timberwolves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-152",
+        "number": "152",
+        "player": "Nickeil Alexander-Walker",
+        "team": "Atlanta Hawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-153",
+        "number": "153",
+        "player": "Jamal Murray",
+        "team": "Denver Nuggets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-154",
+        "number": "154",
+        "player": "Christian Braun",
+        "team": "Denver Nuggets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-155",
+        "number": "155",
+        "player": "Nikola Joki\u0107",
+        "team": "Denver Nuggets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-156",
+        "number": "156",
+        "player": "Matas Buzelis",
+        "team": "Chicago Bulls",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-157",
+        "number": "157",
+        "player": "Zach Edey",
+        "team": "Memphis Grizzlies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-158",
+        "number": "158",
+        "player": "Kel'el Ware",
+        "team": "Miami Heat",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-159",
+        "number": "159",
+        "player": "Jared McCain",
+        "team": "Oklahoma City Thunder",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-160",
+        "number": "160",
+        "player": "Yves Missi",
+        "team": "New Orleans Pelicans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-161",
+        "number": "161",
+        "player": "Kyshawn George",
+        "team": "Washington Wizards",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-162",
+        "number": "162",
+        "player": "Jaylen Wells",
+        "team": "Memphis Grizzlies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-163",
+        "number": "163",
+        "player": "Ryan Nembhard",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-165",
+        "number": "165",
+        "player": "Bobby Portis",
+        "team": "Milwaukee Bucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-166",
+        "number": "166",
+        "player": "Ayo Dosunmu",
+        "team": "Minnesota Timberwolves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-167",
+        "number": "167",
+        "player": "Santi Aldama",
+        "team": "Memphis Grizzlies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-168",
+        "number": "168",
+        "player": "Kevin Huerter",
+        "team": "Detroit Pistons",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-169",
+        "number": "169",
+        "player": "John Collins",
+        "team": "LA Clippers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-170",
+        "number": "170",
+        "player": "Duncan Robinson",
+        "team": "Detroit Pistons",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-171",
+        "number": "171",
+        "player": "Saddiq Bey",
+        "team": "New Orleans Pelicans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-173",
+        "number": "173",
+        "player": "Collin Sexton",
+        "team": "Chicago Bulls",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-174",
+        "number": "174",
+        "player": "Harrison Barnes",
+        "team": "San Antonio Spurs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-175",
+        "number": "175",
+        "player": "Tim Hardaway Jr.",
+        "team": "Denver Nuggets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-176",
+        "number": "176",
+        "player": "Isaiah Stewart",
+        "team": "Detroit Pistons",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-177",
+        "number": "177",
+        "player": "Royce O'Neale",
+        "team": "Phoenix Suns",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-178",
+        "number": "178",
+        "player": "Tre Jones",
+        "team": "Chicago Bulls",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-179",
+        "number": "179",
+        "player": "Dennis Schr\u00f6der",
+        "team": "Cleveland Cavaliers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-180",
+        "number": "180",
+        "player": "Toumani Camara",
+        "team": "Portland Trail Blazers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-181",
+        "number": "181",
+        "player": "Ryan Rollins",
+        "team": "Milwaukee Bucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-182",
+        "number": "182",
+        "player": "Collin Gillespie",
+        "team": "Phoenix Suns",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-183",
+        "number": "183",
+        "player": "Peyton Watson",
+        "team": "Denver Nuggets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-184",
+        "number": "184",
+        "player": "Terance Mann",
+        "team": "Brooklyn Nets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-185",
+        "number": "185",
+        "player": "Marcus Smart",
+        "team": "Los Angeles Lakers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-187",
+        "number": "187",
+        "player": "T.J. McConnell",
+        "team": "Indiana Pacers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-188",
+        "number": "188",
+        "player": "Jose Alvarado",
+        "team": "New York Knicks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-189",
+        "number": "189",
+        "player": "Jusuf Nurki\u0107",
+        "team": "Utah Jazz",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-190",
+        "number": "190",
+        "player": "Daniel Gafford",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-192",
+        "number": "192",
+        "player": "Mason Plumlee",
+        "team": "San Antonio Spurs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-193",
+        "number": "193",
+        "player": "Ziaire Williams",
+        "team": "Brooklyn Nets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-195",
+        "number": "195",
+        "player": "Julian Champagnie",
+        "team": "San Antonio Spurs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-196",
+        "number": "196",
+        "player": "Kentavious Caldwell-Pope",
+        "team": "Memphis Grizzlies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-197",
+        "number": "197",
+        "player": "Craig Porter Jr.",
+        "team": "Cleveland Cavaliers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-198",
+        "number": "198",
+        "player": "Caleb Martin",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-199",
+        "number": "199",
+        "player": "Eric Gordon",
+        "team": "Philadelphia 76ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-200",
+        "number": "200",
+        "player": "Javonte Green",
+        "team": "Detroit Pistons",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-207",
+        "number": "207",
+        "player": "Jeremiah Fears",
+        "team": "New Orleans Pelicans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-210",
+        "number": "210",
+        "player": "Collin Murray-Boyles",
+        "team": "Toronto Raptors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-217",
+        "number": "217",
+        "player": "Kingston Flemings",
+        "team": "Atlanta Hawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-218",
+        "number": "218",
+        "player": "Nate Ament",
+        "team": "Milwaukee Bucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-225",
+        "number": "225",
+        "player": "Dailyn Swain",
+        "team": "Chicago Bulls",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-226",
+        "number": "226",
+        "player": "Bennett Stirtz",
+        "team": "Oklahoma City Thunder",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-229",
+        "number": "229",
+        "player": "Allen Graves",
+        "team": "Toronto Raptors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-230",
+        "number": "230",
+        "player": "Jayden Quaintance",
+        "team": "San Antonio Spurs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-231",
+        "number": "231",
+        "player": "Karim Lopez",
+        "team": "Memphis Grizzlies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-233",
+        "number": "233",
+        "player": "Zuby Ejiofor",
+        "team": "Atlanta Hawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-235",
+        "number": "235",
+        "player": "Sergio De Larrea",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-238",
+        "number": "238",
+        "player": "Joshua Jefferson",
+        "team": "Brooklyn Nets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-240",
+        "number": "240",
+        "player": "Koa Peat",
+        "team": "Phoenix Suns",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-246",
+        "number": "246",
+        "player": "Baba Miller",
+        "team": "Los Angeles Clippers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-249",
+        "number": "249",
+        "player": "Jack Kayil",
+        "team": "New York Knicks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-254",
+        "number": "254",
+        "player": "Maliq Brown",
+        "team": "San Antonio Spurs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-255",
+        "number": "255",
+        "player": "Emanuel Sharp",
+        "team": "Sacramento Kings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-256",
+        "number": "256",
+        "player": "Felix Okpara",
+        "team": "Washington Wizards",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-258",
+        "number": "258",
+        "player": "Tobi Lawal",
+        "team": "Dallas Mavericks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-259",
+        "number": "259",
+        "player": "Bryce Hopkins",
+        "team": "Denver Nuggets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-260",
+        "number": "260",
+        "player": "Jaden Bradley",
+        "team": "Toronto Raptors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-265",
+        "number": "265",
+        "player": "LeBron James",
+        "team": "Los Angeles Lakers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-268",
+        "number": "268",
+        "player": "Tyrese Maxey",
+        "team": "Philadelphia 76ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-270",
+        "number": "270",
+        "player": "Nikola Joki\u0107",
+        "team": "Denver Nuggets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-274",
+        "number": "274",
+        "player": "Kawhi Leonard",
+        "team": "Los Angeles Clippers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-275",
+        "number": "275",
+        "player": "Jalen Johnson",
+        "team": "Atlanta Hawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-279",
+        "number": "279",
+        "player": "Jalen Duren",
+        "team": "Detroit Pistons",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-283",
+        "number": "283",
+        "player": "Alperen Sengun",
+        "team": "Houston Rockets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-284",
+        "number": "284",
+        "player": "Scottie Barnes",
+        "team": "Toronto Raptors",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-285",
+        "number": "285",
+        "player": "Pascal Siakam",
+        "team": "Indiana Pacers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-286",
+        "number": "286",
+        "player": "Kevin Durant",
+        "team": "Houston Rockets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-288",
+        "number": "288",
+        "player": "Chet Holmgren",
+        "team": "Oklahoma City Thunder",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-292",
+        "number": "292",
+        "player": "Dylan Harper",
+        "team": "San Antonio Spurs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-294",
+        "number": "294",
+        "player": "Damian Lillard",
+        "team": "Portland Trail Blazers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-295",
+        "number": "295",
+        "player": "Jalen Brunson",
+        "team": "New York Knicks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-topps-hoops-basketball-hobby-Base-298",
+        "number": "298",
+        "player": "VJ Edgecombe",
+        "team": "Philadelphia 76ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
       }
     ],
     "uniquePools": true
-  }
+  },
+  "parallelExpansions": [
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Rainbow",
+      "idPrefix": "2026-27-topps-hoops-basketball-hobby-Rainbow-",
+      "defaultUsd": 2.81,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Rainbow tier median"
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Pixel Burst",
+      "idPrefix": "2026-27-topps-hoops-basketball-hobby-Pixel-Burst-",
+      "defaultUsd": 3.99,
+      "defaultSamples": 15,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Pixel Burst tier median"
+    }
+  ]
 }

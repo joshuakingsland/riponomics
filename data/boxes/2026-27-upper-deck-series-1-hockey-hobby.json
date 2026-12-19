@@ -5175,8 +5175,494 @@
         "subset": "Outburst Silver",
         "parallel": "Outburst Silver",
         "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-154",
+        "number": "154",
+        "player": "Jake Neighbours",
+        "team": "St. Louis Blues",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-155",
+        "number": "155",
+        "player": "Jake Guentzel",
+        "team": "Tampa Bay Lightning",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-156",
+        "number": "156",
+        "player": "Nick Paul",
+        "team": "Tampa Bay Lightning",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-157",
+        "number": "157",
+        "player": "Yanni Gourde",
+        "team": "Tampa Bay Lightning",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-159",
+        "number": "159",
+        "player": "Jonas Johansson",
+        "team": "Tampa Bay Lightning",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-160",
+        "number": "160",
+        "player": "Gage Goncalves",
+        "team": "Tampa Bay Lightning",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-161",
+        "number": "161",
+        "player": "Morgan Rielly",
+        "team": "Toronto Maple Leafs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-162",
+        "number": "162",
+        "player": "Steven Lorentz",
+        "team": "Toronto Maple Leafs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-163",
+        "number": "163",
+        "player": "Joseph Woll",
+        "team": "Toronto Maple Leafs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-165",
+        "number": "165",
+        "player": "Oliver Ekman-Larsson",
+        "team": "Toronto Maple Leafs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-167",
+        "number": "167",
+        "player": "Dakota Joshua",
+        "team": "Toronto Maple Leafs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-168",
+        "number": "168",
+        "player": "Karel Vejmelka",
+        "team": "Utah Mammoth",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-169",
+        "number": "169",
+        "player": "Jack McBain",
+        "team": "Utah Mammoth",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-170",
+        "number": "170",
+        "player": "Nate Schmidt",
+        "team": "Utah Mammoth",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-171",
+        "number": "171",
+        "player": "Sean Durzi",
+        "team": "Utah Mammoth",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-172",
+        "number": "172",
+        "player": "Clayton Keller",
+        "team": "Utah Mammoth",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-173",
+        "number": "173",
+        "player": "Lawson Crouse",
+        "team": "Utah Mammoth",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-174",
+        "number": "174",
+        "player": "Thatcher Demko",
+        "team": "Vancouver Canucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-175",
+        "number": "175",
+        "player": "Marcus Pettersson",
+        "team": "Vancouver Canucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-176",
+        "number": "176",
+        "player": "Linus Karlsson",
+        "team": "Vancouver Canucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-177",
+        "number": "177",
+        "player": "Brock Boeser",
+        "team": "Vancouver Canucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-178",
+        "number": "178",
+        "player": "Zeev Buium",
+        "team": "Vancouver Canucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-179",
+        "number": "179",
+        "player": "Filip Chytil",
+        "team": "Vancouver Canucks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-180",
+        "number": "180",
+        "player": "Adin Hill",
+        "team": "Vegas Golden Knights",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-181",
+        "number": "181",
+        "player": "Tomas Hertl",
+        "team": "Vegas Golden Knights",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-182",
+        "number": "182",
+        "player": "Ivan Barbashev",
+        "team": "Vegas Golden Knights",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-183",
+        "number": "183",
+        "player": "Jack Eichel",
+        "team": "Vegas Golden Knights",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-184",
+        "number": "184",
+        "player": "Kaedan Korczak",
+        "team": "Vegas Golden Knights",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-185",
+        "number": "185",
+        "player": "Shea Theodore",
+        "team": "Vegas Golden Knights",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-186",
+        "number": "186",
+        "player": "Martin Fehervary",
+        "team": "Washington Capitals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-187",
+        "number": "187",
+        "player": "Anthony Beauvillier",
+        "team": "Washington Capitals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-188",
+        "number": "188",
+        "player": "Tom Wilson",
+        "team": "Washington Capitals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-189",
+        "number": "189",
+        "player": "Dylan Strome",
+        "team": "Washington Capitals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-190",
+        "number": "190",
+        "player": "Justin Sourdif",
+        "team": "Washington Capitals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-191",
+        "number": "191",
+        "player": "Logan Thompson",
+        "team": "Washington Capitals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-192",
+        "number": "192",
+        "player": "Ryan Leonard",
+        "team": "Washington Capitals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-193",
+        "number": "193",
+        "player": "Kyle Connor",
+        "team": "Winnipeg Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-194",
+        "number": "194",
+        "player": "Dylan DeMelo",
+        "team": "Winnipeg Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-195",
+        "number": "195",
+        "player": "Alex Iafallo",
+        "team": "Winnipeg Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-196",
+        "number": "196",
+        "player": "Josh Morrissey",
+        "team": "Winnipeg Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-197",
+        "number": "197",
+        "player": "Dylan Samberg",
+        "team": "Winnipeg Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Base-198",
+        "number": "198",
+        "player": "Neal Pionk",
+        "team": "Winnipeg Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-202",
+        "number": "202",
+        "player": "Cole O'Hara",
+        "team": "Nashville Predators",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-203",
+        "number": "203",
+        "player": "Jared Wright",
+        "team": "Los Angeles Kings",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-205",
+        "number": "205",
+        "player": "Tyson Hinds",
+        "team": "Anaheim Ducks",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-212",
+        "number": "212",
+        "player": "Abram Wiebe",
+        "team": "Calgary Flames",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-215",
+        "number": "215",
+        "player": "Ludvig Jansson",
+        "team": "Florida Panthers",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-236",
+        "number": "236",
+        "player": "Hunter McDonald",
+        "team": "Philadelphia Flyers",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-238",
+        "number": "238",
+        "player": "Jorian Donovan",
+        "team": "Ottawa Senators",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-241",
+        "number": "241",
+        "player": "Mike Benning",
+        "team": "Florida Panthers",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-245",
+        "number": "245",
+        "player": "Tyson Gross",
+        "team": "Calgary Flames",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
+      },
+      {
+        "id": "2026-27-upper-deck-series-1-hockey-hobby-Young-Guns-246",
+        "number": "246",
+        "player": "Ryan Tverberg",
+        "team": "Toronto Maple Leafs",
+        "subset": "Young Guns",
+        "parallel": "Young Guns",
+        "serial": null
       }
     ],
     "uniquePools": true
-  }
+  },
+  "parallelExpansions": [
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Outburst Silver",
+      "idPrefix": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-",
+      "defaultUsd": 2.99,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Outburst Silver tier median"
+    },
+    {
+      "sourceParallel": "Young Guns",
+      "targetParallel": "Outburst Silver",
+      "idPrefix": "2026-27-upper-deck-series-1-hockey-hobby-Outburst-Silver-",
+      "defaultUsd": 2.99,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Outburst Silver tier median"
+    }
+  ]
 }

@@ -6544,8 +6544,663 @@
         "subset": "Major League Minis",
         "parallel": "Major League Minis",
         "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC7",
+        "number": "USC7",
+        "player": "Justin Crawford",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC8",
+        "number": "USC8",
+        "player": "Carter Jensen",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC9",
+        "number": "USC9",
+        "player": "James Wood",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC11",
+        "number": "USC11",
+        "player": "Eduardo Rodriguez",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC21",
+        "number": "USC21",
+        "player": "Eric Cerantola",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC24",
+        "number": "USC24",
+        "player": "Cody Ponce",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC27",
+        "number": "USC27",
+        "player": "Luis Castillo",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC30",
+        "number": "USC30",
+        "player": "Brandon Marsh",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC34",
+        "number": "USC34",
+        "player": "Kyle Harrison",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC37",
+        "number": "USC37",
+        "player": "Casey Schmitt",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC44",
+        "number": "USC44",
+        "player": "Jeferson Quero",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC68",
+        "number": "USC68",
+        "player": "Jose Franco",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC69",
+        "number": "USC69",
+        "player": "Bubba Chandler",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC70",
+        "number": "USC70",
+        "player": "Felix Reyes",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC71",
+        "number": "USC71",
+        "player": "Jack Anderson",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC72",
+        "number": "USC72",
+        "player": "Trevor Martin",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC73",
+        "number": "USC73",
+        "player": "Mike Trout",
+        "team": "Los Angeles Angels",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC74",
+        "number": "USC74",
+        "player": "Michael Harris II",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC75",
+        "number": "USC75",
+        "player": "Rodolfo Dur\u00e1n",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC76",
+        "number": "USC76",
+        "player": "Freddy Peralta",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC77",
+        "number": "USC77",
+        "player": "Brayan Rocchio",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC78",
+        "number": "USC78",
+        "player": "Tanner Murray",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC79",
+        "number": "USC79",
+        "player": "Chase Burns",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC80",
+        "number": "USC80",
+        "player": "Willson Contreras",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC82",
+        "number": "USC82",
+        "player": "Tatsuya Imai",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC83",
+        "number": "USC83",
+        "player": "Dalton Rushing",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC84",
+        "number": "USC84",
+        "player": "Dustin May",
+        "team": "Milwaukee Brewers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC85",
+        "number": "USC85",
+        "player": "Carlos Cortes",
+        "team": "Athletics",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC86",
+        "number": "USC86",
+        "player": "Tyler Glasnow",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC87",
+        "number": "USC87",
+        "player": "Tyler Schweitzer",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC89",
+        "number": "USC89",
+        "player": "Jake Burger",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC90",
+        "number": "USC90",
+        "player": "Matt Pushard",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC91",
+        "number": "USC91",
+        "player": "Dillon Dingler",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC92",
+        "number": "USC92",
+        "player": "Jacob Latz",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC93",
+        "number": "USC93",
+        "player": "Luis Arraez",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC94",
+        "number": "USC94",
+        "player": "Andy Pages",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC95",
+        "number": "USC95",
+        "player": "Dax Fulton",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC96",
+        "number": "USC96",
+        "player": "Jack Perkins",
+        "team": "Athletics",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC97",
+        "number": "USC97",
+        "player": "Ildemaro Vargas",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC98",
+        "number": "USC98",
+        "player": "Ozzie Albies",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC99",
+        "number": "USC99",
+        "player": "Aaron Nola",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC122",
+        "number": "USC122",
+        "player": "Juan Brito",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC141",
+        "number": "USC141",
+        "player": "Edward Cabrera",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC145",
+        "number": "USC145",
+        "player": "Connor Prielipp",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC149",
+        "number": "USC149",
+        "player": "Kevin Gausman",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC172",
+        "number": "USC172",
+        "player": "William Kempner",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC187",
+        "number": "USC187",
+        "player": "Alex Freeland",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC188",
+        "number": "USC188",
+        "player": "Chris Sale",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC190",
+        "number": "USC190",
+        "player": "Tyler Davis",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-update-baseball-hobby-Base-USC196",
+        "number": "USC196",
+        "player": "CJ Abrams",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
       }
     ],
     "uniquePools": true
-  }
+  },
+  "parallelExpansions": [
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Refractor-",
+      "defaultUsd": 3.5,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Refractor tier median"
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Prism Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Prism-Refractor-",
+      "defaultUsd": 2.25,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prism Refractor tier median"
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Negative Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Negative-Refractor-",
+      "defaultUsd": 6.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Negative Refractor tier median"
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Yellow Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Yellow-Refractor-",
+      "defaultUsd": 5.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Yellow Refractor tier median",
+      "serial": 275
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Pink Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Pink-Refractor-",
+      "defaultUsd": 5.25,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Pink Refractor tier median",
+      "serial": 250
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Aqua Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Aqua-Refractor-",
+      "defaultUsd": 5.25,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Aqua Refractor tier median",
+      "serial": 199
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Aqua Lava Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Aqua-Lava-Refractor-",
+      "defaultUsd": 4.99,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Aqua Lava Refractor tier median",
+      "serial": 199
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Blue Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Blue-Refractor-",
+      "defaultUsd": 9.1,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Blue Refractor tier median",
+      "serial": 150
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Blue Lava Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Blue-Lava-Refractor-",
+      "defaultUsd": 9.5,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Blue Lava Refractor tier median",
+      "serial": 150
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Green Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Green-Refractor-",
+      "defaultUsd": 7.7,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Green Refractor tier median",
+      "serial": 99
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Green Lava Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Green-Lava-Refractor-",
+      "defaultUsd": 6.99,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Green Lava Refractor tier median",
+      "serial": 99
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Purple Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Purple-Refractor-",
+      "defaultUsd": 7.5,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Purple Refractor tier median",
+      "serial": 75
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Purple Lava Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Purple-Lava-Refractor-",
+      "defaultUsd": 3.62,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Purple Lava Refractor tier median",
+      "serial": 75
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "75th Anniversary Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-75th-Anniversary-Refractor-",
+      "defaultUsd": 19.99,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 75th Anniversary Refractor tier median",
+      "serial": 75
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Gold Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Gold-Refractor-",
+      "defaultUsd": 21.5,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Gold Refractor tier median",
+      "serial": 50
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Gold Lava Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Gold-Lava-Refractor-",
+      "defaultUsd": 18.5,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Gold Lava Refractor tier median",
+      "serial": 50
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "White Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-White-Refractor-",
+      "defaultUsd": 24.99,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 White Refractor tier median",
+      "serial": 30
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Orange Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Orange-Refractor-",
+      "defaultUsd": 24.99,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Orange Refractor tier median",
+      "serial": 25
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Orange Lava Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Orange-Lava-Refractor-",
+      "defaultUsd": 36.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Orange Lava Refractor tier median",
+      "serial": 25
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "FrozenFractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-FrozenFractor-",
+      "defaultUsd": 145.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 FrozenFractor tier median"
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Black Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Black-Refractor-",
+      "defaultUsd": 114.61,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Black Refractor tier median",
+      "serial": 10
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Black Lava Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Black-Lava-Refractor-",
+      "defaultUsd": 53.74,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Black Lava Refractor tier median",
+      "serial": 10
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Red Refractor",
+      "idPrefix": "2026-topps-chrome-update-baseball-hobby-Red-Refractor-",
+      "defaultUsd": 54.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Red Refractor tier median",
+      "serial": 5
+    }
+  ]
 }

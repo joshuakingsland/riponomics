@@ -182,8 +182,14 @@ function checkModel(m: Model) {
     throw Error("Insufficient base pool");
   return m;
 }
-export const validateModel = (input: unknown) =>
-  checkModel(modelSchema.parse(input));
+export const validateModel = (
+  input: unknown,
+  /** Adds cards after the shape is checked and before the cross-field rules. */
+  expand: (m: Model) => Card[] = () => [],
+) => {
+  const m = modelSchema.parse(input);
+  return checkModel({ ...m, cards: [...m.cards, ...expand(m)] });
+};
 
 export const sportLabels = {
   baseball: "Baseball",
@@ -335,6 +341,19 @@ const boxSchema = z.strictObject({
     guarantees: oddsEvidence.guarantees.optional(),
   }),
   cardPool: cards,
+  /** Number of cards in the published base set. */
+  baseSetSize: z.int().positive().optional(),
+  /** Fallback price per variant, for cards without a sold comp of their own. */
+  parallelPricing: z
+    .record(
+      str,
+      z.strictObject({
+        cents: z.int().positive(),
+        samples: z.int().positive(),
+        provenance: str,
+      }),
+    )
+    .optional(),
   /** The pool has one generic card per variant instead of a checklist. */
   genericCards: z.boolean().optional(),
   artwork: z.strictObject({
