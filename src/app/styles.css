@@ -216,8 +216,19 @@ nav,
 .bar .logo {
   font: 900 34px/1 var(--display);
   letter-spacing: -0.045em;
+  display: block;
+  width: fit-content;
   color: var(--red);
-  padding: 14px 0 13px;
+  padding: 12px 0 3px;
+}
+.tagline {
+  margin: 0;
+  padding-bottom: 9px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 nav {
   gap: 28px;
@@ -546,6 +557,13 @@ nav a[aria-current="page"] {
   line-height: 1.05;
   letter-spacing: -0.05em;
 }
+.profitNote {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.3;
+}
 .ledgerNote {
   margin: 12px 0 0;
   color: var(--muted);
@@ -654,6 +672,7 @@ nav a[aria-current="page"] {
 }
 .topPullText {
   display: grid;
+  align-content: center;
   gap: 6px;
   justify-items: start;
 }
@@ -687,8 +706,56 @@ nav a[aria-current="page"] {
   font: 700 clamp(26px, 3.4vw, 38px) / 1 var(--mono);
   letter-spacing: -0.05em;
 }
+/* What the rip cost beside what it returns. Labels sit over their numbers. */
+.topPullVerdict {
+  grid-column: 1/-1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 2px dashed rgba(251, 248, 240, 0.45);
+  font: 800 15px/1.2 var(--display);
+}
+.topPullVerdict strong {
+  display: block;
+  margin-top: 4px;
+  font: 700 clamp(20px, 6.5vw, 38px) / 1 var(--mono);
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+}
+.verdictArrow {
+  font-size: 24px;
+  line-height: 1;
+  color: var(--foil);
+}
+/* The ledger's red and green are too dark to read on navy. */
+.topPullVerdict .gain {
+  color: #8fdcae;
+}
+.topPullVerdict .loss {
+  color: #ffa395;
+}
 
 @media (min-width: 941px) {
+  .topPullArt {
+    grid-row: span 2;
+    align-self: center;
+  }
+  .topPullVerdict {
+    grid-column: 2;
+    align-items: baseline;
+    gap: 16px;
+    font-size: 22px;
+  }
+  .topPullVerdict strong {
+    display: inline;
+    margin-left: 4px;
+    font-size: 40px;
+  }
+  .verdictArrow {
+    font-size: 30px;
+  }
   .topPullText {
     grid-template-columns: minmax(0, 1fr) auto;
     column-gap: 40px;
@@ -1558,10 +1625,8 @@ th {
     grid-template-columns: minmax(0, 1fr);
   }
 }
-@media (max-width: 700px) {
-  .width {
-    width: calc(100% - 28px);
-  }
+/* The tagline needs the row, so the menu moves below it. */
+@media (max-width: 860px) {
   .bar .width {
     flex-direction: column;
     align-items: stretch;
@@ -1569,7 +1634,11 @@ th {
   }
   .bar .logo {
     font-size: 31px;
-    padding: 12px 0 8px;
+    padding: 10px 0 2px;
+  }
+  .tagline {
+    padding-bottom: 7px;
+    font-size: min(2.6vw, 12px);
   }
   nav {
     gap: 8px;
@@ -1580,6 +1649,11 @@ th {
     font-size: clamp(11px, 3.3vw, 13px);
     letter-spacing: 0.03em;
     min-height: 42px;
+  }
+}
+@media (max-width: 700px) {
+  .width {
+    width: calc(100% - 28px);
   }
   .setBanner,
   .setBannerLeft {

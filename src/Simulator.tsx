@@ -255,7 +255,10 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
 
   const bonusCount = bonusPerBox(m);
   const isBox = unit === "box";
-  const covered = Object.keys(prices).length;
+  const coverage =
+    Object.keys(prices).length.toLocaleString("en-US") +
+    "/" +
+    box.knownCards.length.toLocaleString("en-US");
   const exp = { costs, prices, share, box };
 
   // Ledger of the active tab (this rip or the whole session)
@@ -514,7 +517,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                 className="outline full"
                 onClick={() => show("Price data")}
               >
-                Price data · {covered}/{box.knownCards.length} priced
+                Price data · {coverage} modeled cards priced
               </button>
             </section>
             {page === "simulate" ? <Batch {...exp} /> : <Chase {...exp} />}
@@ -554,7 +557,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                 className="outline full"
                 onClick={() => show("Price data")}
               >
-                Price data · {covered}/{box.knownCards.length}
+                Price data · {coverage} modeled
               </button>
               <button
                 type="button"
