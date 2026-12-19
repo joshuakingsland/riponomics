@@ -51,3 +51,30 @@ export function cardTypeWithRun(box: Pick<Box, "artwork">, card: Card) {
   const run = printRun(box, card);
   return cardTypeName(card) + (run ? " /" + run : "");
 }
+
+// A single stats or chase key can cover several print runs.
+const groupLabels = new WeakMap<Box, Map<string, string>>();
+export function cardGroupLabel(box: Box, key: string) {
+  let labels = groupLabels.get(box);
+  if (!labels) {
+    const groups = new Map<string, Set<number | null>>();
+    for (const card of box.knownCards) {
+      const type = cardTypeLabel(card);
+      const runs = groups.get(type) ?? new Set<number | null>();
+      runs.add(printRun(box, card));
+      groups.set(type, runs);
+    }
+    labels = new Map();
+    for (const [type, runs] of groups) {
+      const suffixes = [...runs]
+        .filter((run) => run !== null)
+        .sort((a, b) => a - b)
+        .map((run) => "/" + run);
+      if (!suffixes.length) continue;
+      if (runs.has(null)) suffixes.unshift("unnumbered");
+      labels.set(type, type.replace(printed, "") + " " + suffixes.join(", "));
+    }
+    groupLabels.set(box, labels);
+  }
+  return labels.get(key) ?? key;
+}

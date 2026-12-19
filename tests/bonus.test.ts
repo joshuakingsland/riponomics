@@ -1,3 +1,4 @@
+import { catalog } from "../src/boxes";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -156,7 +157,7 @@ test("result views show bonus packs only when there are some", () => {
 
   const stats = bonusStats([box, box]);
   const average = renderToStaticMarkup(
-    createElement(BonusBreakdown, { stats, perBox: true }),
+    createElement(BonusBreakdown, { stats, box: catalog.bySku(product.sku), perBox: true }),
   );
   assert.match(average, /Average per box/);
   assert.match(average, /<dt>Hits<\/dt><dd>2\.00<\/dd>/);

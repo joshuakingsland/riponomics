@@ -139,3 +139,13 @@ export function priceCards(cards: Card[], prices: Prices, c: Costs) {
     roi: profit === null ? null : roi(profit, spend),
   };
 }
+
+// Floor and liquidity adjustments alone still use the card's own comp.
+const modeled =
+  /\b(?:model(?:ed|led)?|tier|estimat\w*|fallback|median|extrapolat\w*|replac\w*|prox(?:y|ies))\b/i;
+
+export function priceSourceLabel(q: Quote): string {
+  return q.source === "SportsCardsPro" && modeled.test(q.provenance)
+    ? "Modeled estimate"
+    : q.source;
+}
