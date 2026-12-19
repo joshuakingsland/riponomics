@@ -11,7 +11,7 @@ import {
 import type { Catalog } from "./boxes/catalog";
 import { BoxThumb } from "./Artwork";
 import { Modal, usd } from "./Common";
-import { plural } from "./stats";
+import { packLayout, plural } from "./stats";
 
 const storageKey = "riponomics/selected-box";
 
@@ -103,7 +103,7 @@ export function BoxSelector({
                     <span>{box.format}</span>
                     {" · "}
                     <span>
-                      {box.packsPerBox} packs × {box.cardsPerPack} cards
+                      {packLayout(box)}
                     </span>
                     {bonusNotes(box).map((note) => (
                       <Fragment key={note}>
@@ -210,7 +210,7 @@ export function BoxSelector({
                     </span>
                     <b>{b.setName}</b>
                     <small>
-                      {b.packsPerBox} packs × {b.cardsPerPack} cards
+                      {packLayout(b)}
                     </small>
                     <strong>{usd(b.startingPrices.box)}</strong>
                   </div>

@@ -5,7 +5,7 @@ import { Modal } from "./Common";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { type Session, totals, type Opening } from "./session";
 import { usd, pct } from "./Common";
-import { roi, flags, type Quote } from "./pricing";
+import { roi, flagNotes, type Quote } from "./pricing";
 import {
   bonusStats,
   bonusText,
@@ -33,6 +33,25 @@ export type RankedPull = {
   sourceLabel: string;
   isBonus: boolean;
 };
+
+/**
+ * An ordinary card of the base set. Series 1 files these under subsets such as
+ * "Rookie" or "Team Card". In Topps Dynasty the "Base" version is itself an
+ * autographed patch card, which the subset says, so it is not plain.
+ */
+export const isPlainBase = ({ parallel, subset }: Card) =>
+  parallel === "Base" && !/auto|patch|relic|signature|material/i.test(subset);
+
+/** Badge for a pulled card. Plain base cards never get one, at any price. */
+export function pullTier(
+  { card, cents }: Pick<RankedPull, "card" | "cents">,
+  box: Pick<Box, "groupOf">,
+): "chase" | "hit" | null {
+  if (isPlainBase(card)) return null;
+  if (cents >= 2500) return "chase";
+  const group = card.parallel === "Base" ? null : box.groupOf(card.parallel);
+  return cents >= 500 || group === "Hit" || group === "Parallel" ? "hit" : null;
+}
 
 const groupRank: Record<string, number> = {
   Hit: 4,
@@ -203,7 +222,7 @@ export function resultText(o: Opening) {
     bonusLine = bonus && "\n" + bonus;
   if (!fictional) {
     const pulls = sortOpeningCards(o, box)
-      .filter((p) => p.card.parallel !== "Base")
+      .filter((p) => !isPlainBase(p.card))
       .map((p) =>
         p.card.parallel === unresolved
           ? unresolved
@@ -218,7 +237,8 @@ export function resultText(o: Opening) {
       o.seed +
       " • " +
       r.count +
-      " cards • cost " +
+      (r.count === 1 ? " card" : " cards") +
+      " • cost " +
       usd(r.spend) +
       (r.missing < r.count
         ? " • est. value " + usd(r.gross) + " • net " + usd(r.net)
@@ -291,7 +311,7 @@ export function Score({
               ? "Unknown"
               : (gain > 0 ? "+" : "") + usd(gain),
           ],
-          ["Biggest hit", r.best ? usd(r.highest) : "—"],
+          ["Best card", r.best ? usd(r.highest) : "—"],
           ["Unpriced", r.missing],
         ];
   return (
@@ -374,7 +394,7 @@ export function OpeningResult({
   const bonus = useMemo(() => bonusStats([o]), [o]);
   const ranked = useMemo(() => sortOpeningCards(o, box), [o, box]);
   const nonBase = useMemo(
-    () => ranked.filter((p) => p.card.parallel !== "Base"),
+    () => ranked.filter((p) => !isPlainBase(p.card)),
     [ranked],
   );
   const value5 = useMemo(
@@ -561,19 +581,15 @@ export function OpeningResult({
             className="outline"
             onClick={() => switchFilter("all")}
           >
-            Show all {ranked.length} cards
+            Show all {plural(ranked.length, "card")}
           </button>
         </div>
       ) : (
         <div className="pullGrid">
           {visible.map((p, idx) => {
-            const isChase = p.cents >= 2500;
-            const isHit =
-              !isChase &&
-              (p.cents >= 500 ||
-                (p.card.parallel !== "Base" &&
-                  (box.groupOf(p.card.parallel) === "Hit" ||
-                    box.groupOf(p.card.parallel) === "Parallel")));
+            const tier = pullTier(p, box);
+            const isChase = tier === "chase";
+            const isHit = tier === "hit";
             const tierCls = isChase
               ? " tierChase"
               : isHit
@@ -670,7 +686,8 @@ export function OpeningResult({
               <p className="inspectOrigin">
                 Pulled in {view.sourceLabel}
                 {view.isBonus ? " (Bonus pack)" : ""}
-                {view.price ? " · " + flags(view.price).join(", ") : ""}
+                {view.price &&
+                  flagNotes(view.price).map((note) => " · " + note)}
               </p>
               {viewArt?.kind === "simulated" && (
                 <p className="inspectNote">
