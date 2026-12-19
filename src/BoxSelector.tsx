@@ -1,6 +1,6 @@
 "use client";
-import { useState } from "react";
-import { ChevronDown, Grid2x2, Info } from "lucide-react";
+import { Fragment, useState } from "react";
+import { ChevronDown } from "lucide-react";
 import {
   bonusPerBox,
   catalog,
@@ -9,6 +9,7 @@ import {
   type Sport,
 } from "./boxes";
 import type { Catalog } from "./boxes/catalog";
+import { BoxThumb } from "./Artwork";
 import { Modal, usd } from "./Common";
 import { plural } from "./stats";
 
@@ -61,12 +62,6 @@ function Listing({ market }: { market: NonNullable<Box['marketPrice']> }) {
   );
 }
 
-function boxPhotoSrc(box: Box): string | null {
-  const photo = box.artwork.samples.find((s) => s.id === "box");
-  if (!photo) return null;
-  return box.artwork.path + photo.id + "." + photo.ext;
-}
-
 export function BoxSelector({
   catalog,
   box,
@@ -83,189 +78,147 @@ export function BoxSelector({
   const hidden =
     sport !== "all" && !box.demo && box.sport !== sport;
   const market = box.marketPrice;
-  const thumb = boxPhotoSrc(box);
+  function pick(id: string) {
+    choose(id);
+    setPickerOpen(false);
+  }
 
   return (
-    <section className="boxBar" aria-label="Product">
+    <section className="boxBar" aria-label="Product" data-box-id={box.id}>
       <div className="width">
         <div className="setCard">
-          {/* Dark navy header bar inspired by Post Chase Clarity */}
           <div className="setBanner">
             <div className="setBannerLeft">
-              {thumb && (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  className="setThumb"
-                  src={thumb}
-                  alt={box.setName}
-                  width={38}
-                  height={48}
-                />
-              )}
+              <BoxThumb box={box} className="setThumb" />
               <div className="setTitleBlock">
                 <div className="setTitleRow">
                   <strong className="setTitle">{box.setName}</strong>
                   <span className="setYear">{box.year}</span>
                 </div>
-                <span className="setSub">
-                  {sportLabels[box.sport]} · {box.packsPerBox} packs ×{" "}
-                  {box.cardsPerPack} cards
-                </span>
+                <div className="setSub boxFacts">
+                  {/* One flex item, so the facts wrap like a sentence. */}
+                  <span className="boxFactsLine">
+                    <span>{sportLabels[box.sport]}</span>
+                    {" · "}
+                    <span>{box.format}</span>
+                    {" · "}
+                    <span>
+                      {box.packsPerBox} packs × {box.cardsPerPack} cards
+                    </span>
+                    {bonusNotes(box).map((note) => (
+                      <Fragment key={note}>
+                        {" · "}
+                        <span>{note}</span>
+                      </Fragment>
+                    ))}
+                    {" · "}
+                    <strong>
+                      {usd(box.startingPrices.box)}{" "}
+                      {market ? (
+                        <Listing market={market} />
+                      ) : (
+                        <small>example price</small>
+                      )}
+                    </strong>
+                    {" · "}
+                    <button
+                      type="button"
+                      aria-label="Format details"
+                      onClick={() => show(true)}
+                    >
+                      Details
+                    </button>
+                  </span>
+                </div>
               </div>
-              <button
-                type="button"
-                className="changeSetBtn"
-                onClick={() => setPickerOpen(true)}
-              >
-                <Grid2x2 />
-                Change Box
-              </button>
             </div>
             <div className="setBannerRight">
-              <small>Hobby box market</small>
+              <small>Hobby box</small>
               <strong>{usd(box.startingPrices.box)}</strong>
             </div>
-          </div>
-
-          {/* Compact selector & facts bar */}
-          <div className="setControls">
-            {catalog.sports.length > 1 && (
-              <div
-                className="sportPills"
-                role="group"
-                aria-label="Filter by sport"
-              >
-                {(["all", ...catalog.sports] as const).map((key) => (
-                  <button
-                    key={key}
-                    aria-pressed={sport === key}
-                    onClick={() => setSport(key)}
-                  >
-                    {key === "all" ? "All" : sportLabels[key]}
-                  </button>
-                ))}
-              </div>
-            )}
-
-            <div className="setSelectRow">
-              <label className="boxPick">
-                <span className="srOnly">Choose a box</span>
-                <span className="selectWrap">
-                  <select
-                    aria-label="Choose a box"
-                    value={box.id}
-                    onChange={(e) => choose(e.target.value)}
-                  >
-                    {hidden && (
-                      <optgroup label="Selected">
-                        <option value={box.id}>{box.name}</option>
-                      </optgroup>
-                    )}
-                    {sports.map((s) => (
-                      <optgroup key={s} label={sportLabels[s]}>
-                        {catalog.inSport(s).map((b) => (
-                          <option key={b.id} value={b.id}>
-                            {b.name} — {usd(b.startingPrices.box)}
-                          </option>
-                        ))}
-                      </optgroup>
-                    ))}
-                  </select>
-                  <ChevronDown />
-                </span>
-              </label>
-
-              <div className="boxFacts">
-                <span className={"sportBadge " + box.sport}>
-                  {sportLabels[box.sport]}
-                </span>
-                <button
-                  type="button"
-                  aria-label="Format details"
-                  onClick={() => show(true)}
-                >
-                  {box.format}
-                  <Info />
-                </button>
-                <strong>
-                  {usd(box.startingPrices.box)}
-                  {market ? (
-                    <Listing market={market} />
-                  ) : (
-                    <small>example price</small>
-                  )}
-                </strong>
-                <span>
-                  {box.packsPerBox} packs × {box.cardsPerPack} cards
-                </span>
-                {bonusNotes(box).map((note) => (
-                  <span key={note}>{note}</span>
-                ))}
-              </div>
-            </div>
+            <button
+              type="button"
+              className="changeSetBtn"
+              onClick={() => setPickerOpen(true)}
+            >
+              Change box
+            </button>
           </div>
         </div>
       </div>
 
-      {pickerOpen && (
-        <Modal
-          title="Choose a Hobby Box"
-          fictional={false}
-          close={() => setPickerOpen(false)}
-        >
-          <div className="pickerPills" role="group" aria-label="Picker sport filter">
+      <Modal
+        title="Choose a Hobby Box"
+        fictional={false}
+        open={pickerOpen}
+        close={() => setPickerOpen(false)}
+      >
+        {catalog.sports.length > 1 && (
+          <div className="pickerPills" role="group" aria-label="Filter by sport">
             {(["all", ...catalog.sports] as const).map((key) => (
               <button
                 key={key}
-                type="button"
                 aria-pressed={sport === key}
                 onClick={() => setSport(key)}
               >
-                {key === "all" ? "All Sports" : sportLabels[key]}
+                {key === "all" ? "All" : sportLabels[key]}
               </button>
             ))}
           </div>
-          <div className="boxPickerGrid">
-            {catalog.boxes
-              .filter((b) => sport === "all" || b.sport === sport)
-              .map((b) => {
-                const photo = boxPhotoSrc(b);
-                const selected = b.id === box.id;
-                return (
-                  <button
-                    key={b.id}
-                    type="button"
-                    className={"boxPickerTile" + (selected ? " active" : "")}
-                    onClick={() => {
-                      choose(b.id);
-                      setPickerOpen(false);
-                    }}
-                  >
-                    {photo && (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={photo}
-                        alt={b.setName}
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    )}
-                    <div>
-                      <span className={"sportBadge " + b.sport}>
-                        {sportLabels[b.sport]}
-                      </span>
-                      <b>{b.setName}</b>
-                      <small>
-                        {b.packsPerBox} packs × {b.cardsPerPack} cards
-                      </small>
-                      <strong>{usd(b.startingPrices.box)}</strong>
-                    </div>
-                  </button>
-                );
-              })}
-          </div>
-        </Modal>
-      )}
+        )}
+        <span className="selectWrap pickerSelect">
+          <select
+            aria-label="Choose a box"
+            value={box.id}
+            onChange={(e) => pick(e.target.value)}
+          >
+            {hidden && (
+              <optgroup label="Selected">
+                <option value={box.id}>{box.name}</option>
+              </optgroup>
+            )}
+            {sports.map((s) => (
+              <optgroup key={s} label={sportLabels[s]}>
+                {catalog.inSport(s).map((b) => (
+                  <option key={b.id} value={b.id}>
+                    {b.name} — {usd(b.startingPrices.box)}
+                  </option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
+          <ChevronDown />
+        </span>
+        <div className="boxPickerGrid">
+          {catalog.boxes
+            .filter((b) => sport === "all" || b.sport === sport)
+            .map((b) => {
+              const selected = b.id === box.id;
+              return (
+                <button
+                  key={b.id}
+                  type="button"
+                  className={"boxPickerTile" + (selected ? " active" : "")}
+                  data-box-id={b.id}
+                  aria-current={selected || undefined}
+                  onClick={() => pick(b.id)}
+                >
+                  <BoxThumb box={b} lazy />
+                  <div>
+                    <span className={"sportBadge " + b.sport}>
+                      {sportLabels[b.sport]}
+                    </span>
+                    <b>{b.setName}</b>
+                    <small>
+                      {b.packsPerBox} packs × {b.cardsPerPack} cards
+                    </small>
+                    <strong>{usd(b.startingPrices.box)}</strong>
+                  </div>
+                </button>
+              );
+            })}
+        </div>
+      </Modal>
 
       {details && (
         <Modal

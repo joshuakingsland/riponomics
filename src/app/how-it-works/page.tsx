@@ -1,7 +1,6 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ArrowLeft } from "lucide-react";
 import { AdSlot, Badge } from "../../Common";
 import { BoxSelect, readChoice, saveChoice } from "../../BoxSelector";
 import { catalog, defaultBox, demoBox, provenanceLabels } from "../../boxes";
@@ -27,10 +26,7 @@ export default function Guide() {
   );
   return (
     <main className="width guide">
-      <Link href="/#rip">
-        <ArrowLeft />
-        Back to simulator
-      </Link>
+      <Link href="/#rip">Back to simulator</Link>
       <h1>How it works</h1>
       <section className="panel" id="box">
         {catalog.boxes.length > 1 && (
@@ -213,7 +209,7 @@ export default function Guide() {
         </p>
         <p>
           The original price file is dated December 18, 2026. Prices have no
-          underlying sales. Import authorized raw USD data under Price data.
+          underlying sales. Import authorized raw USD data under Settings, Price data.
           Dates are UTC. Prices older than 90 days are stale, fewer than three
           sales are thin. Missing values are unknown. Partial net assumes
           unpriced cards are kept and excludes potential additional proceeds.

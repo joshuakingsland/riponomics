@@ -1,7 +1,8 @@
 import { useMemo, useState } from "react";
 import { PlayerCard } from "./Artwork";
+import { artworkFor } from "./artworkLookup";
 import { Modal } from "./Common";
-import { Activity, ChevronLeft, ChevronRight, Gift, RotateCcw, Share2, Sparkles, Star } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { type Session, totals, type Opening } from "./session";
 import { usd, pct } from "./Common";
 import { roi, flags, type Quote } from "./pricing";
@@ -147,7 +148,6 @@ export function snapshot(prices: Opening["prices"]) {
 }
 export const BonusTag = () => (
   <span className="bonusTag">
-    <Gift />
     Bonus pack
   </span>
 );
@@ -297,12 +297,8 @@ export function Score({
   return (
     <section className="score" aria-label="Your session">
       <div className="line">
-        <h2>
-          <Activity />
-          Your session
-        </h2>
+        <h2>Your session</h2>
         <button disabled={!history.length} onClick={reset}>
-          <RotateCcw />
           Reset
         </button>
       </div>
@@ -400,6 +396,7 @@ export function OpeningResult({
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const safePage = Math.min(pageIdx, totalPages - 1);
   const start = safePage * PAGE_SIZE;
+  const viewArt = view && artworkFor(box)(view.card);
   const visible = filtered.slice(start, start + PAGE_SIZE);
 
   function switchFilter(next: PullFilter) {
@@ -424,7 +421,6 @@ export function OpeningResult({
           <div className="line">
             <h2>Latest opening</h2>
             <button type="button" className="link" onClick={share}>
-              <Share2 />
               Share receipt
             </button>
           </div>
@@ -471,7 +467,7 @@ export function OpeningResult({
         </>
       )}
 
-      {/* Filter & Pagination Bar — Post Chase Clarity style */}
+      {/* Filter & Pagination Bar */}
       <div className="pullToolbar">
         <div className="pullFilters" role="group" aria-label="Filter pulls">
           <button
@@ -591,19 +587,6 @@ export function OpeningResult({
                 onClick={() => inspect(p)}
               >
                 <div className="pullCardFrame">
-                  {(isChase || isHit) && (
-                    <span className={"pullBadge" + (isChase ? " chase" : "")}>
-                      {isChase ? (
-                        <>
-                          <Sparkles /> CHASE
-                        </>
-                      ) : (
-                        <>
-                          <Star /> HIT
-                        </>
-                      )}
-                    </span>
-                  )}
                   <PlayerCard box={box} card={p.card} eager={safePage === 0 && idx < 5} />
                 </div>
                 <div className="pullMeta">
@@ -616,11 +599,18 @@ export function OpeningResult({
                   </small>
                   <strong
                     className={
-                      "pullPrice" + (p.cents >= 500 ? " high" : "")
+                      "pullPrice" +
+                      (p.cents >= 500 ? " high" : "") +
+                      (isChase ? " chase" : "")
                     }
                   >
                     {p.price ? usd(p.price.cents) : "Unpriced"}
                   </strong>
+                  {(isChase || isHit) && (
+                    <span className={"pullBadge" + (isChase ? " chase" : "")}>
+                      {isChase ? "CHASE" : "HIT"}
+                    </span>
+                  )}
                 </div>
               </button>
             );
@@ -650,7 +640,6 @@ export function OpeningResult({
             Values &amp; model details
           </a>
           <button type="button" className="outline shareBtn" onClick={share}>
-            <Share2 />
             Share receipt
           </button>
         </div>
@@ -683,6 +672,12 @@ export function OpeningResult({
                 {view.isBonus ? " (Bonus pack)" : ""}
                 {view.price ? " · " + flags(view.price).join(", ") : ""}
               </p>
+              {viewArt?.kind === "simulated" && (
+                <p className="inspectNote">
+                  Photo shows the base card; this {viewArt.variant} has no photo
+                  of its own.
+                </p>
+              )}
             </div>
           </div>
         </Modal>

@@ -8,7 +8,6 @@ import {
   flags,
   cents,
 } from "./pricing";
-import { Download } from "lucide-react";
 import { Money } from "./Common";
 import { snapshot } from "./Results";
 import type { Box } from "./boxes";
@@ -151,7 +150,6 @@ export function PricesPanel({
               box.id + "-prices-template.csv"
             }
           >
-            <Download />
             Download {box.brand} price template
           </a>
           <p>

@@ -1,8 +1,7 @@
-import { type CSSProperties, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { cardTeam, unresolved, type Box, type Card, type Sport } from "./boxes";
 import {
   type Artwork,
-  type Finish,
   artworkCoverage,
   artworkFor,
   artworkSrc,
@@ -588,20 +587,87 @@ function PackBackdrop({ t, id }: { t: BoxTheme; id: string }) {
   );
 }
 
+// The supplied box file for these products is a "no image available" graphic.
+const missingBoxPhotos = new Set(["2026-topps-allen-ginter-baseball-hobby"]);
+
+export function boxPhotoSrc(box: Box): string | null {
+  if (missingBoxPhotos.has(box.id)) return null;
+  const photo = box.artwork.samples.find((s) => s.id === "box");
+  return photo ? artworkSrc(photo, box.artwork.path) : null;
+}
+
+/** "2026 Topps Allen & Ginter Baseball" becomes "ALLEN & GINTER". */
+const shortSetName = (box: Box) =>
+  box.setName
+    .replace(/^\d{4}(-\d{2})? /, "")
+    .replace(/^Topps /, "")
+    .replace(/ (Baseball|Football|Basketball|Hockey)$/, "")
+    .toUpperCase();
+
+/** Set name and year in type, for boxes that have no usable photo. */
+function BoxWordmark({ box }: { box: Box }) {
+  return (
+    <>
+      <b>{shortSetName(box)}</b>{" "}
+      <small>{box.year}</small>
+    </>
+  );
+}
+
+/** Box photo for the header and picker. Decorative: the name is always beside it. */
+export function BoxThumb({
+  box,
+  className = "",
+  lazy = false,
+}: {
+  box: Box;
+  className?: string;
+  lazy?: boolean;
+}) {
+  const src = boxPhotoSrc(box);
+  if (!src)
+    return (
+      <span className={(className + " boxThumbFallback").trim()} aria-hidden>
+        <BoxWordmark box={box} />
+      </span>
+    );
+  return (
+    // Plain img keeps the standalone HTML build free of the Next image server.
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      className={className || undefined}
+      src={src}
+      alt={box.setName}
+      loading={lazy ? "lazy" : undefined}
+      decoding={lazy ? "async" : undefined}
+    />
+  );
+}
+
 export function Pack({ box }: { box: Box }) {
-  const boxSample = box.artwork.samples.find((s) => s.id === "box");
-  if (boxSample) {
+  const photo = boxPhotoSrc(box);
+  if (photo) {
     return (
       // Plain img keeps the standalone HTML build free of the Next image server.
       // eslint-disable-next-line @next/next/no-img-element
       <img
         className="packet packetPhoto"
-        src={artworkSrc(boxSample, box.artwork.path)}
+        src={photo}
         alt={box.name + " sealed hobby box"}
         draggable={false}
       />
     );
   }
+  if (missingBoxPhotos.has(box.id))
+    return (
+      <div
+        className="packet packetFallback"
+        role="img"
+        aria-label={box.name + " (no box photo available)"}
+      >
+        <BoxWordmark box={box} />
+      </div>
+    );
   const { title, subtitle } = box.artwork.wrapper;
   const t = themeFor(box);
   const uid = "pk-" + box.id.replace(/[^a-z0-9]/gi, "");
@@ -813,8 +879,6 @@ export function Pack({ box }: { box: Box }) {
   );
 }
 
-// Finishes whose frame takes its color from the parallel name.
-const tinted = new Set<Finish>(["rainbow", "foilboard", "color"]);
 const tints: [RegExp, string][] = [
   [/yellow/i, "#eab308"],
   [/purple/i, "#7e22ce"],
@@ -828,12 +892,6 @@ const tints: [RegExp, string][] = [
   [/silver|outburst/i, "#94a3b8"],
   [/rainbow|prizm|refractor|pixel/i, "#0284c7"],
 ];
-const kindLabels = {
-  parallel: "Parallel",
-  insert: "Insert",
-  autograph: "Autograph",
-  relic: "Relic",
-};
 
 function PhotoCard({
   art,
@@ -857,31 +915,7 @@ function PhotoCard({
     />
   );
   const shape = art.landscape ? " landscape" : "";
-  if (art.kind === "exact")
-    return <div className={"playerCard photo" + shape}>{image}</div>;
-  const tint = tints.find(([pattern]) => pattern.test(art.label))?.[1];
-  return (
-    <div
-      className={"playerCard photo simulated " + art.finish + shape}
-      style={
-        tint && tinted.has(art.finish)
-          ? ({ "--frame": tint } as CSSProperties)
-          : undefined
-      }
-    >
-      <div>
-        <header>
-          <mark>Simulated</mark>
-          <small>{kindLabels[art.variant]}</small>
-        </header>
-        {image}
-        <footer>
-          <b>{art.label}</b>
-          {art.serial && <i>/{art.serial}</i>}
-        </footer>
-      </div>
-    </div>
-  );
+  return <div className={"playerCard photo" + shape}>{image}</div>;
 }
 
 export function ArtworkCoverage({ box }: { box: Box }) {
@@ -905,11 +939,10 @@ export function ArtworkCoverage({ box }: { box: Box }) {
       />
       <p>
         Of {n(variants.total)} variants, {n(variants.exact)} have their own
-        photo and {n(variants.simulated)} show the base photo in a simulated
-        frame.
-        {base.svg + variants.svg === 0
-          ? " 100% real card photos — 0 SVG fallbacks."
-          : ` The other ${n(base.svg + variants.svg)} cards use our original design.`}
+        photo and {n(variants.simulated)} show the photo of the player&apos;s
+        base card.
+        {base.svg + variants.svg > 0 &&
+          ` The other ${n(base.svg + variants.svg)} cards use our original design.`}
       </p>
     </div>
   );

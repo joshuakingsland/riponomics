@@ -1,16 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState, useRef, type ReactNode } from "react";
-import {
-  ChartColumn,
-  Layers,
-  Crosshair,
-  CircleHelp,
-  X,
-  Copy,
-  Check,
-  ChevronDown,
-} from "lucide-react";
+import { X, ChevronDown } from "lucide-react";
 import { demo } from "./model";
 export const usd = (x: number) =>
   new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(
@@ -39,38 +30,32 @@ export function Header() {
     <header className="bar">
       <div className="width">
         <Link className="logo" href="/#rip" aria-label="Riponomics home">
-          <svg viewBox="0 0 40 38" width="39" height="39" aria-hidden>
-            <path d="M8 2H39L29 36H0Z" fill="#d73529" />
-            <path d="M24 1L9 21H18L12 37L30 15H21Z" fill="#fffaf0" />
-          </svg>
           RIPONOMICS
         </Link>
         <nav>
           {(
             [
-              ["rip", "Rip packs", Layers],
-              ["simulate", "Simulate", ChartColumn],
-              ["chase", "Chase", Crosshair],
+              ["rip", "Rip"],
+              ["simulate", "Simulate"],
+              ["chase", "Chase"],
             ] as const
-          ).map(([key, title, Icon]) => (
+          ).map(([key, title]) => (
             <a
               key={key}
               aria-current={path === key ? "page" : undefined}
               href={"/#" + key}
             >
-              <Icon />
               {title}
             </a>
           ))}
+          <a
+            className="help"
+            href="/how-it-works"
+            aria-current={path === "help" ? "page" : undefined}
+          >
+            Methodology
+          </a>
         </nav>
-        <a
-          className="help"
-          href="/how-it-works"
-          aria-current={path === "help" ? "page" : undefined}
-        >
-          <CircleHelp />
-          How it works
-        </a>
       </div>
     </header>
   );
@@ -81,7 +66,10 @@ export function Modal({
   close,
   children,
   fictional = true,
+  open = true,
 }: {
+  /** Pass false to keep the dialog in the page while it is closed. */
+  open?: boolean;
   fictional?: boolean;
   title: string;
   close: () => void;
@@ -89,23 +77,37 @@ export function Modal({
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => {
+    if (!open) return;
     const el = ref.current!;
+    const opener = document.activeElement;
     el.showModal();
-    return () => el.close();
-  }, []);
+    return () => {
+      el.close();
+      // Return focus even when one dialog replaces another.
+      if (opener instanceof HTMLElement) opener.focus({ preventScroll: true });
+    };
+  }, [open]);
   return (
-    <dialog ref={ref} onCancel={close} aria-label={title}>
+    <dialog
+      ref={ref}
+      aria-label={title}
+      onCancel={(e) => {
+        if (e.target !== e.currentTarget) return;
+        e.preventDefault();
+        close();
+      }}
+      onClose={(e) => {
+        // Browsers can skip "cancel" on a repeated Escape and close directly.
+        if (e.currentTarget.isConnected && !e.currentTarget.open) close();
+      }}
+    >
       <div className="line">
         <h2>{title}</h2>
         <button className="icon" onClick={close} aria-label="Close">
           <X />
         </button>
       </div>
-      {fictional ? (
-        <Badge />
-      ) : (
-        <span className="badge realBadge">Estimated pulls</span>
-      )}
+      {fictional && <Badge />}
       {children}
     </dialog>
   );
@@ -131,15 +133,7 @@ export function Share({ summary }: { summary: string }) {
           }
         }}
       >
-        {copied ? (
-          <>
-            <Check /> Copied
-          </>
-        ) : (
-          <>
-            <Copy /> Copy summary
-          </>
-        )}
+        {copied ? "Copied" : "Copy summary"}
       </button>
     </>
   );
