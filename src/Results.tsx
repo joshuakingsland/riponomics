@@ -1,12 +1,12 @@
 import { useMemo, useState } from "react";
 import { PlayerCard } from "./Artwork";
 import { artworkFor } from "./artworkLookup";
-import { cardTypeLabel, cardTypeWithRun } from "./cardType";
+import { cardGroupLabel, cardTypeWithRun } from "./cardType";
 import { Modal } from "./Common";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { type Session, totals, type Opening } from "./session";
 import { usd, pct } from "./Common";
-import { roi, flagNotes, type Quote } from "./pricing";
+import { priceSourceLabel, roi, flagNotes, type Quote } from "./pricing";
 import {
   bonusStats,
   bonusText,
@@ -173,10 +173,12 @@ export const BonusTag = () => (
 );
 /** Pack count and hits from bonus packs. `perBox` shows simulation averages. */
 export function BonusBreakdown({
+  box,
   stats,
   perBox = false,
 }: {
   stats: BonusStats;
+  box: Box;
   perBox?: boolean;
 }) {
   if (!stats.packs) return null;
@@ -208,7 +210,7 @@ export function BonusBreakdown({
         {stats.hits
           ? "Hits: " +
             bonusVariants(stats)
-              .map(([name, n]) => count(n) + " " + name)
+              .map(([name, n]) => count(n) + " " + cardGroupLabel(box, name))
               .join(" · ")
           : "No hits, base cards only."}
       </p>
@@ -219,17 +221,17 @@ export function resultText(o: Opening) {
   const r = o.result,
     box = catalog.bySku(o.sku),
     { model, demo: fictional } = box,
-    bonus = bonusText(bonusStats([o])),
+    bonus = bonusText(bonusStats([o]), box),
     bonusLine = bonus && "\n" + bonus;
   if (!fictional) {
     const pulls = sortOpeningCards(o, box)
       .filter((p) => !isPlainBase(p.card))
       .map((p) =>
         p.card.parallel === unresolved
-          ? cardTypeLabel(p.card)
+          ? cardTypeWithRun(box, p.card)
           : cardTitle(box, p.card) +
             " · " +
-            cardTypeLabel(p.card) +
+            cardTypeWithRun(box, p.card) +
             (p.price ? " (" + usd(p.price.cents) + ")" : ""),
       );
     return (
@@ -270,7 +272,7 @@ export function resultText(o: Opening) {
       ? " • best priced " +
         r.best.player +
         " " +
-        cardTypeLabel(r.best) +
+        cardTypeWithRun(box, r.best) +
         " " +
         usd(r.highest)
       : "") +
@@ -345,7 +347,7 @@ export function Score({
         <div className="bonusSession">
           <BonusTag />
           <span>
-            {bonusText(r.bonus) ||
+            {bonusText(r.bonus, box) ||
               "None opened yet. Each box includes " + bonusCount + "."}
           </span>
         </div>
@@ -360,7 +362,7 @@ export function Score({
             " · Best priced card: " +
               r.best.player +
               " " +
-              cardTypeLabel(r.best) +
+              cardTypeWithRun(box, r.best) +
               " (" +
               usd(r.highest) +
               ")"}
@@ -610,7 +612,7 @@ export function OpeningResult({
                   <b>{p.card.player}</b>
                   <small>
                     {!box.genericCards ? "#" + p.card.number + " · " : ""}
-                    {cardTypeLabel(p.card)}
+                    {cardTypeWithRun(box, p.card)}
                   </small>
                   <strong
                     className={
@@ -639,7 +641,7 @@ export function OpeningResult({
           <span>{plural(bonus.packs, "bonus pack")} opened in this box</span>
         </div>
       )}
-      <BonusBreakdown stats={bonus} />
+      <BonusBreakdown box={box} stats={bonus} />
 
       <div className="stageFooterRow">
         <span className="openingMetaLine">
@@ -677,7 +679,7 @@ export function OpeningResult({
               </p>
               <p className="inspectPrice">
                 {view.price ? usd(view.price.cents) : "Unpriced"}
-                {view.price?.source ? " · " + view.price.source : ""}
+                {view.price?.source ? " · " + priceSourceLabel(view.price) : ""}
               </p>
               <p className="inspectOrigin">
                 Pulled in {view.sourceLabel}

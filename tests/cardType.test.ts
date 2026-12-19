@@ -1,7 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { catalog, unresolved } from "../src/boxes";
-import { cardTypeLabel, cardTypeName, cardTypeWithRun } from "../src/cardType";
+import {
+  printRun,
+  cardGroupLabel,
+  cardTypeLabel,
+  cardTypeName,
+  cardTypeWithRun,
+} from "../src/cardType";
 
 const label = (parallel: string, subset: string) =>
   cardTypeLabel({ parallel, subset });
@@ -62,4 +68,23 @@ test("print runs appear once", () => {
   assert.equal(card.serial, 499);
   assert.equal(cardTypeName(card), "Refractor");
   assert.equal(cardTypeWithRun(box, card), "Refractor /499");
+});
+
+test("every catalog card displays its run exactly once or keeps its original label", () => {
+  for (const box of catalog.boxes)
+    for (const card of box.model.cards) {
+      const run = printRun(box, card);
+      const shown = cardTypeWithRun(box, card);
+      if (!run) assert.equal(shown, cardTypeLabel(card), card.id);
+      else {
+        assert.ok(shown.endsWith(" /" + run), card.id);
+        assert.deepEqual(shown.match(/\/\d+\b/g), ["/" + run], card.id);
+      }
+    }
+});
+
+test("chase groups list distinct runs once under the original type key", () => {
+  const box = catalog.get("2025-26-panini-prizm-basketball-hobby");
+  const type = "Sensational Signatures Prizms Orange Pulsar";
+  assert.equal(cardGroupLabel(box, type), type + " /99, /149");
 });

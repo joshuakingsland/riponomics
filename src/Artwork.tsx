@@ -7,7 +7,7 @@ import {
   artworkSrc,
   variantKind,
 } from "./artworkLookup";
-import { cardTypeLabel, cardTypeName, printRun } from "./cardType";
+import { cardTypeWithRun, cardTypeName, printRun } from "./cardType";
 
 type PatternKind =
   | "stripes"
@@ -826,7 +826,7 @@ function FillerCard({ box, card }: { box: Box; card: Card }) {
       className="playerCard fillerCard"
       data-tone={fillerTone(box, card, serial)}
       role="img"
-      aria-label={`${card.player} · ${cardTypeLabel(card)} (no photo)`}
+      aria-label={`${card.player} · ${cardTypeWithRun(box, card)} (no photo)`}
     >
       <span className="fillerFace">
         <span className="fillerTop">
