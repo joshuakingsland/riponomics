@@ -1235,7 +1235,7 @@
         "number": "HS-AE",
         "player": "Anthony Edwards",
         "team": "Black",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1244,7 +1244,7 @@
         "number": "HS-DH",
         "player": "Dylan Harper",
         "team": "Purple",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1253,7 +1253,7 @@
         "number": "HS-KAT",
         "player": "Karl-Anthony Towns",
         "team": "Orange",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1262,7 +1262,7 @@
         "number": "HS-TH",
         "player": "Tyrese Haliburton",
         "team": "Green",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1271,7 +1271,7 @@
         "number": "HS-PB",
         "player": "Paolo Banchero",
         "team": "Gold",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1280,7 +1280,7 @@
         "number": "HS-JW",
         "player": "Jalen Williams",
         "team": "Black",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1289,7 +1289,7 @@
         "number": "HS-AB",
         "player": "Ace Bailey",
         "team": "2026/27 Topps Hoops Basketball",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1298,7 +1298,7 @@
         "number": "HS-CCO",
         "player": "Cedric Coward",
         "team": "Purple",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1307,7 +1307,7 @@
         "number": "HS-SN",
         "player": "Steve Nash",
         "team": "Green",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1316,7 +1316,7 @@
         "number": "HS-DW",
         "player": "Derrick White",
         "team": "2026/27 Topps Hoops Basketball",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1325,7 +1325,7 @@
         "number": "HS-SH",
         "player": "Scoot Henderson",
         "team": "2026/27 Topps Hoops Basketball",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1334,7 +1334,7 @@
         "number": "HS-KKU",
         "player": "Kyle Kuzma",
         "team": "Purple",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1343,7 +1343,7 @@
         "number": "HS-KW",
         "player": "Kel'el Ware",
         "team": "2026/27 Topps Hoops Basketball",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1352,7 +1352,7 @@
         "number": "HS-ABL",
         "player": "Anthony Black",
         "team": "2026/27 Topps Hoops Basketball",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1361,7 +1361,7 @@
         "number": "HS-JA",
         "player": "Jarrett Allen",
         "team": "2026/27 Topps Hoops Basketball",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1370,7 +1370,7 @@
         "number": "HS-JM",
         "player": "Jamal Murray",
         "team": "Green",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1379,7 +1379,7 @@
         "number": "HS-CB",
         "player": "Chris Bosh",
         "team": "Green",
-        "subset": "Autograph",
+        "subset": "Hoops Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1388,7 +1388,7 @@
         "number": "HPS-BSM",
         "player": "Braden Smith",
         "team": "Orange",
-        "subset": "Autograph",
+        "subset": "Hoops Rookie First Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1397,7 +1397,7 @@
         "number": "HPS-AM",
         "player": "Aday Mara",
         "team": "Green",
-        "subset": "Autograph",
+        "subset": "Hoops Rookie First Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1406,7 +1406,7 @@
         "number": "HPS-JG",
         "player": "Ja'Kobi Gillespie",
         "team": "2026/27 Topps Hoops Basketball",
-        "subset": "Autograph",
+        "subset": "Hoops Rookie First Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1415,7 +1415,7 @@
         "number": "HPS-TB",
         "player": "Trevon Brazile",
         "team": "2026/27 Topps Hoops Basketball",
-        "subset": "Autograph",
+        "subset": "Hoops Rookie First Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1424,7 +1424,7 @@
         "number": "HPS-DS",
         "player": "Dailyn Swain",
         "team": "Purple",
-        "subset": "Autograph",
+        "subset": "Hoops Rookie First Signs",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1433,7 +1433,7 @@
         "number": "HPS-CW",
         "player": "Caleb Wilson",
         "team": "Purple",
-        "subset": "Autograph",
+        "subset": "Hoops Rookie First Signs",
         "parallel": "Autograph",
         "serial": null
       },

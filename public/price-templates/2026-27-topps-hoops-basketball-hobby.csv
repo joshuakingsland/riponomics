@@ -28,10 +28,10 @@ id,condition,currency,date,source,samples,provenance,price
 2026-27-topps-hoops-basketball-hobby-Base-64,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.25 listing-floor adjusted,0.81
 2026-27-topps-hoops-basketball-hobby-Base-65,raw,USD,2026-12-18,SportsCardsPro,71,base SCP median fallback $1.79 listing-floor adjusted,0.25
 2026-27-topps-hoops-basketball-hobby-Base-70,raw,USD,2026-12-18,SportsCardsPro,71,base SCP median fallback $1.79 listing-floor adjusted,0.25
-2026-27-topps-hoops-basketball-hobby-Base-245,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $10.00,10.00
+2026-27-topps-hoops-basketball-hobby-Base-245,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $10.00 vs base median $0.25 - 40x base median - used set median,0.25
 2026-27-topps-hoops-basketball-hobby-Base-232,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $6.00,6.00
-2026-27-topps-hoops-basketball-hobby-Base-236,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $3.38,3.38
-2026-27-topps-hoops-basketball-hobby-Base-277,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $3.05,3.05
+2026-27-topps-hoops-basketball-hobby-Base-236,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $3.38 vs base median $0.25 - 14x base median - used set median,0.25
+2026-27-topps-hoops-basketball-hobby-Base-277,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $3.05 vs base median $0.25 - 12x base median - used set median,0.25
 2026-27-topps-hoops-basketball-hobby-Base-234,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $3.00,3.00
 2026-27-topps-hoops-basketball-hobby-Base-202,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $3.00,3.00
 2026-27-topps-hoops-basketball-hobby-Base-212,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.99 listing-floor adjusted,0.35

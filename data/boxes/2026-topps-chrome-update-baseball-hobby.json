@@ -502,7 +502,7 @@
         "number": "RA-CP",
         "player": "Connor Prielipp",
         "team": "2026 Topps Chrome Update Series Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -511,7 +511,7 @@
         "number": "RA-DF",
         "player": "Dax Fulton",
         "team": "2026 Topps Chrome Update Series Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -520,7 +520,7 @@
         "number": "RA-JQ",
         "player": "Jeferson Quero",
         "team": "2026 Topps Chrome Update Series Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1690,7 +1690,7 @@
         "number": "AC-TM",
         "player": "Tanner Murray",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1699,7 +1699,7 @@
         "number": "AC-WU",
         "player": "Walbert Urena",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1708,7 +1708,7 @@
         "number": "AC-ER",
         "player": "Eduardo Rivera",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1717,7 +1717,7 @@
         "number": "AC-RW",
         "player": "Ryan Ward",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1726,7 +1726,7 @@
         "number": "AC-RD",
         "player": "Rodolfo Duran",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1735,7 +1735,7 @@
         "number": "AC-WD",
         "player": "Wilber Dotel",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1744,7 +1744,7 @@
         "number": "AC-JF",
         "player": "Jose Fernandez",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1753,7 +1753,7 @@
         "number": "AC-ND",
         "player": "Nick Davila",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1762,7 +1762,7 @@
         "number": "AC-JB",
         "player": "Juan Brito",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Chrome Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1771,7 +1771,7 @@
         "number": "RA-YP",
         "player": "Yohendrick Pinango",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "Rookie Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1780,7 +1780,7 @@
         "number": "91CUA-CC",
         "player": "Corbin Carroll",
         "team": "Green Refractor",
-        "subset": "Autograph",
+        "subset": "1991 Topps Chrome Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1789,7 +1789,7 @@
         "number": "CRDA-CJ",
         "player": "Carter Jensen",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1798,7 +1798,7 @@
         "number": "CRDA-DB",
         "player": "Dylan Beavers",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1807,7 +1807,7 @@
         "number": "CRDA-GT",
         "player": "Grant Taylor",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1816,7 +1816,7 @@
         "number": "CRDA-JC",
         "player": "Jac Caglianone",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1825,7 +1825,7 @@
         "number": "CRDA-JT",
         "player": "Jonah Tong",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1834,7 +1834,7 @@
         "number": "CRDA-LM",
         "player": "Luis Morales",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1843,7 +1843,7 @@
         "number": "CRDA-MA",
         "player": "Maximo Acosta",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1852,7 +1852,7 @@
         "number": "CRDA-MB",
         "player": "Mason Barnett",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1861,7 +1861,7 @@
         "number": "CRDA-SS",
         "player": "Sal Stewart",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1870,7 +1870,7 @@
         "number": "CRDA-WBE",
         "player": "Warming Bernabel",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1879,7 +1879,7 @@
         "number": "CRDA-ZM",
         "player": "Zach Maxwell",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Rookie Debut Autograph",
         "parallel": "Autograph",
         "serial": null
       },
@@ -1888,7 +1888,7 @@
         "number": "CHRU-RL",
         "player": "Rhett Lowder",
         "team": "2026 Topps Chrome Update Baseball",
-        "subset": "Autograph",
+        "subset": "Chromeography Autograph",
         "parallel": "Autograph",
         "serial": null
       },

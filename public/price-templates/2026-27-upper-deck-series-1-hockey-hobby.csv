@@ -13,7 +13,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-27-upper-deck-series-1-hockey-hobby-Base-1,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.19 listing-floor adjusted,0.15
 2026-27-upper-deck-series-1-hockey-hobby-Base-143,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.25 listing-floor adjusted,0.35
 2026-27-upper-deck-series-1-hockey-hobby-Base-166,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.37 listing-floor adjusted,0.15
-2026-27-upper-deck-series-1-hockey-hobby-Base-83,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $3.91,3.91
+2026-27-upper-deck-series-1-hockey-hobby-Base-83,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $3.91 vs base median $0.15 - 26x base median - used set median,0.15
 2026-27-upper-deck-series-1-hockey-hobby-Base-10,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.64 listing-floor adjusted,0.25
 2026-27-upper-deck-series-1-hockey-hobby-Base-49,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.95 listing-floor adjusted,0.25
 2026-27-upper-deck-series-1-hockey-hobby-Base-135,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.11 listing-floor adjusted,0.15
