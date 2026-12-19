@@ -1,3 +1,4 @@
+import { cardTypeLabel } from "./cardType";
 import { opener } from "./engine";
 import { product, hobby, type Card, type PackSource } from "./model";
 import { type Prices, type Costs, total, settings } from "./pricing";
@@ -19,7 +20,7 @@ export type BonusStats = {
   priced: number;
   /** Known value of priced bonus cards, in cents. */
   gross: number;
-  /** Hits by variant name. */
+  /** Hits by displayed card type. */
   variants: Record<string, number>;
 };
 type Opened = { packs: Card[][]; sources: PackSource[]; prices: Prices };
@@ -48,7 +49,8 @@ function addBonus(stats: BonusStats, { packs, sources, prices }: Opened) {
       }
       if (card.parallel === "Base") continue;
       stats.hits++;
-      stats.variants[card.parallel] = (stats.variants[card.parallel] ?? 0) + 1;
+      const type = cardTypeLabel(card);
+      stats.variants[type] = (stats.variants[type] ?? 0) + 1;
     }
   });
   if (stats.hits > before) stats.withHit++;
@@ -167,14 +169,14 @@ export function hobbyBatch(
   const open = opener(model, {}, settings.parse(job.costs), seed);
   const counts: Record<string, number> = {};
   const bonus = emptyBonus();
-  for (const { parallel } of model.cards)
-    if (parallel !== "Base") counts[parallel] = 0;
+  for (const card of model.cards)
+    if (card.parallel !== "Base") counts[cardTypeLabel(card)] = 0;
   for (let i = 1; i <= n; i++) {
     const seen = new Set<string>();
     const { packs, sources } = open("box");
     addBonus(bonus, { packs, sources, prices: {} });
     for (const pack of packs)
-      for (const c of pack) if (c.parallel !== "Base") seen.add(c.parallel);
+      for (const c of pack) if (c.parallel !== "Base") seen.add(cardTypeLabel(c));
     for (const name of seen) counts[name]++;
     if (i % (n / 50) === 0) progress?.(i);
   }

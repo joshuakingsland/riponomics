@@ -5,6 +5,7 @@ import {
   type Box,
   type Card,
 } from "./boxes";
+import { cardTypeLabel, cardTypeName } from "./cardType";
 
 type Rates = Box["rateIndex"];
 export type VariantKind = "parallel" | "insert" | "autograph" | "relic";
@@ -122,27 +123,27 @@ export function createArtworkLookup(
         kind: "exact",
         src: src(own),
         landscape: own.landscape,
-        alt: `${card.player} #${card.number} · ${card.parallel}`,
+        alt: `${card.player} #${card.number} · ${cardTypeLabel(card)}`,
       };
     if (card.parallel === "Base" || card.parallel === unresolved)
       return { kind: "svg" };
     const base = findBase(card);
     if (!base) return { kind: "svg" };
     const finish = variantFinish(card.parallel, box.rateIndex);
-    const printed = /^(.*?) ?\/ ?(\d+)$/.exec(card.parallel);
+    const printed = / ?\/ ?(\d+)$/.exec(card.parallel);
     return {
       kind: "simulated",
       src: src(base.sample),
       landscape: base.sample.landscape,
-      alt: `Simulated ${card.player} #${card.number} · ${card.parallel}, shown with base card #${base.number} artwork`,
+      alt: `Simulated ${card.player} #${card.number} · ${cardTypeLabel(card)}, shown with base card #${base.number} artwork`,
       // A named parallel finish is never an insert, whatever the rate table has.
       variant: isKind(finish) ? finish : "parallel",
-      label: printed?.[1] ?? card.parallel,
+      label: cardTypeName(card),
       finish,
       serial:
         card.serial ??
         (printed
-          ? Number(printed[2])
+          ? Number(printed[1])
           : finish === "gold"
             ? (box.artwork.goldSerial ?? null)
             : null),

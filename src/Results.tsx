@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { PlayerCard } from "./Artwork";
 import { artworkFor } from "./artworkLookup";
+import { cardTypeLabel, cardTypeWithRun } from "./cardType";
 import { Modal } from "./Common";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { type Session, totals, type Opening } from "./session";
@@ -225,10 +226,10 @@ export function resultText(o: Opening) {
       .filter((p) => !isPlainBase(p.card))
       .map((p) =>
         p.card.parallel === unresolved
-          ? unresolved
+          ? cardTypeLabel(p.card)
           : cardTitle(box, p.card) +
             " · " +
-            p.card.parallel +
+            cardTypeLabel(p.card) +
             (p.price ? " (" + usd(p.price.cents) + ")" : ""),
       );
     return (
@@ -269,7 +270,7 @@ export function resultText(o: Opening) {
       ? " • best priced " +
         r.best.player +
         " " +
-        r.best.parallel +
+        cardTypeLabel(r.best) +
         " " +
         usd(r.highest)
       : "") +
@@ -359,7 +360,7 @@ export function Score({
             " · Best priced card: " +
               r.best.player +
               " " +
-              r.best.parallel +
+              cardTypeLabel(r.best) +
               " (" +
               usd(r.highest) +
               ")"}
@@ -609,9 +610,7 @@ export function OpeningResult({
                   <b>{p.card.player}</b>
                   <small>
                     {!box.genericCards ? "#" + p.card.number + " · " : ""}
-                    {p.card.parallel === unresolved
-                      ? "Unresolved hit"
-                      : p.card.parallel}
+                    {cardTypeLabel(p.card)}
                   </small>
                   <strong
                     className={
@@ -674,10 +673,7 @@ export function OpeningResult({
               <p>
                 {cardTeam(box, view.card)}
                 {cardTeam(box, view.card) ? " · " : ""}
-                {view.card.parallel === unresolved
-                  ? "Unresolved hit"
-                  : view.card.parallel}
-                {view.card.serial ? " /" + view.card.serial : ""}
+                {cardTypeWithRun(box, view.card)}
               </p>
               <p className="inspectPrice">
                 {view.price ? usd(view.price.cents) : "Unpriced"}

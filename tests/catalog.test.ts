@@ -4,6 +4,7 @@ import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
+import { cardTypeLabel } from "../src/cardType";
 import {
   bonusPerBox,
   catalog,
@@ -388,7 +389,7 @@ test("every real box rips, simulates and prices without invalid numbers", () => 
     assert.equal(stats.packs, 1000 * bonus);
     const { chance } = engine(model);
     for (const name in counts) {
-      const p = chance((c) => c.parallel === name);
+      const p = chance((c) => cardTypeLabel(c) === name);
       assert(p > 0 && p <= 1, box.id + " " + name);
       // For sparse variants the normal approximation breaks down.
       // Check the exact upper tail when fewer than five hits are expected.
@@ -541,7 +542,7 @@ test("a second box brings its own odds, artwork, prices and bonus packs", () => 
   );
   const job = { prices: {}, costs: defaultCosts, seed: 1, n: 1000 } as const;
   const { counts, bonus } = hobbyBatch(job, undefined, football.model);
-  assert.deepEqual(Object.keys(counts), ["Blue", "Signature", unresolved]);
+  assert.deepEqual(Object.keys(counts), ["Blue", "Signature", "Unmodeled hit"]);
   assert.equal(counts.Blue, 1000);
   assert.equal(bonus.packs, 2000);
 
