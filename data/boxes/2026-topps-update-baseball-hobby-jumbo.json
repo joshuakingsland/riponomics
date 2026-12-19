@@ -3994,8 +3994,477 @@
         "subset": "Base",
         "parallel": "Base",
         "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US5",
+        "number": "US5",
+        "player": "J.C. Escarra",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US8",
+        "number": "US8",
+        "player": "Mauricio Dub\u00f3n",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US18",
+        "number": "US18",
+        "player": "Jos\u00e9 Ferrer",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US24",
+        "number": "US24",
+        "player": "Emerson Hancock",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US32",
+        "number": "US32",
+        "player": "Zac Gallen",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US38",
+        "number": "US38",
+        "player": "Devin Williams",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US48",
+        "number": "US48",
+        "player": "Gus Varland",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US52",
+        "number": "US52",
+        "player": "Germ\u00e1n M\u00e1rquez",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US55",
+        "number": "US55",
+        "player": "Kevin Ginkel",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US86",
+        "number": "US86",
+        "player": "Zack Littell",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US87",
+        "number": "US87",
+        "player": "Zack Kelly",
+        "team": "Boston Red Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US91",
+        "number": "US91",
+        "player": "Jack Kochanowicz",
+        "team": "Angels",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US94",
+        "number": "US94",
+        "player": "Tanner Scott",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US95",
+        "number": "US95",
+        "player": "Alex Call",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US96",
+        "number": "US96",
+        "player": "Bryan King",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US108",
+        "number": "US108",
+        "player": "Graham Ashcraft",
+        "team": "Cincinnati Reds",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US118",
+        "number": "US118",
+        "player": "Gregory Soto",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US129",
+        "number": "US129",
+        "player": "Brent Headrick",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US141",
+        "number": "US141",
+        "player": "Carmen Mlodzinski",
+        "team": "Pittsburgh Pirates",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US142",
+        "number": "US142",
+        "player": "Jes\u00fas S\u00e1nchez",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US160",
+        "number": "US160",
+        "player": "Victor Caratini",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US171",
+        "number": "US171",
+        "player": "Jose Quintana",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US172",
+        "number": "US172",
+        "player": "James McCann",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US177",
+        "number": "US177",
+        "player": "Mitch Garver",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US181",
+        "number": "US181",
+        "player": "Travis d'Arnaud",
+        "team": "Angels",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US182",
+        "number": "US182",
+        "player": "Edward Cabrera",
+        "team": "Chicago Cubs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US201",
+        "number": "US201",
+        "player": "Justin Foscue",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US220",
+        "number": "US220",
+        "player": "Jordan Montgomery",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US237",
+        "number": "US237",
+        "player": "Drew Romo",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US253",
+        "number": "US253",
+        "player": "Fernando Cruz",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US264",
+        "number": "US264",
+        "player": "Caleb Kilian",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US270",
+        "number": "US270",
+        "player": "Orion Kerkering",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US273",
+        "number": "US273",
+        "player": "Esteury Ruiz",
+        "team": "Miami Marlins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US276",
+        "number": "US276",
+        "player": "Garrett Stubbs",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US280",
+        "number": "US280",
+        "player": "Bryce Teodosio",
+        "team": "Angels",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US283",
+        "number": "US283",
+        "player": "Tristan Gray",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US286",
+        "number": "US286",
+        "player": "Patrick Corbin",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US299",
+        "number": "US299",
+        "player": "Aaron Civale",
+        "team": "Athletics",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US300",
+        "number": "US300",
+        "player": "Craig Kimbrel",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US303",
+        "number": "US303",
+        "player": "Connor Joe",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US307",
+        "number": "US307",
+        "player": "Carlos Santana",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US311",
+        "number": "US311",
+        "player": "Jorbit Vivas",
+        "team": "Washington Nationals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US313",
+        "number": "US313",
+        "player": "Jake Fraley",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US315",
+        "number": "US315",
+        "player": "Freddy Fermin",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US320",
+        "number": "US320",
+        "player": "Amed Rosario",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US322",
+        "number": "US322",
+        "player": "Vaughn Grissom",
+        "team": "Angels",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US326",
+        "number": "US326",
+        "player": "David Fry",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US342",
+        "number": "US342",
+        "player": "Alex Vesia",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US346",
+        "number": "US346",
+        "player": "Josh Bell",
+        "team": "Minnesota Twins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-update-baseball-hobby-jumbo-Base-US348",
+        "number": "US348",
+        "player": "Yohel Pozo",
+        "team": "St. Louis Cardinals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
       }
     ],
     "uniquePools": true
-  }
+  },
+  "parallelExpansions": [
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Rainbow Foil",
+      "idPrefix": "2026-topps-update-baseball-hobby-jumbo-Rainbow-Foil-",
+      "defaultUsd": 1.0,
+      "defaultSamples": 44,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Rainbow Foil tier median"
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Gold /2026",
+      "idPrefix": "2026-topps-update-baseball-hobby-jumbo-Gold-2026-",
+      "defaultUsd": 9.75,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Gold /2026 tier median",
+      "serial": 2026
+    }
+  ]
 }

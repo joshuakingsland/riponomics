@@ -3,7 +3,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { product, real, hobby, knownCards } from "../src/model";
 import { boxLayout, catalog, sportLabels, validateModel } from "../src/boxes";
 import { engine, random } from "../src/engine";
-import { artworkCoverage, artworkFor, artworkSrc } from "../src/artworkLookup";
+import { artworkFor, artworkSrc } from "../src/artworkLookup";
 import base from "../data/topps-base.json";
 import { importPrices } from "../src/pricing";
 const prices = importPrices(
@@ -103,28 +103,70 @@ for (const box of catalog.all) {
     assert(existsSync(file), at("missing box photo " + file));
   }
 
-  // HARD GATE: Every selectable (non-demo) box must have 100% real photo
-  // coverage (0 SVG fallbacks, 0 generic slots) and every resolved image file
-  // must exist on disk.
+  // HARD GATE: Real boxes hold no generic slots, and every photo a card
+  // resolves to must exist on disk. Cards without a photo use a placeholder.
   if (!box.demo) {
     assert.equal(box.genericCards, false, at("genericCards must be false"));
-    for (const card of box.knownCards) {
-      assert(!/^Generic /i.test(card.player), at("generic card " + card.id));
-    }
     const resolve = artworkFor(box);
-    const cov = artworkCoverage(box.knownCards, resolve);
-    assert.equal(
-      cov.base.svg + cov.variants.svg,
-      0,
-      at(`SVG fallbacks not allowed: base.svg=${cov.base.svg}, variants.svg=${cov.variants.svg}`),
-    );
     for (const card of box.model.cards) {
+      assert(!/^Generic /i.test(card.player), at("generic card " + card.id));
       const art = resolve(card);
-      assert(art.kind !== "svg", at("card lacks photo artwork: " + card.id));
+      if (art.kind === "svg") continue;
       const file = "public" + art.src;
       assert(existsSync(file), at("missing resolved photo file " + file));
     }
   }
+
+  // HARD GATE: 100% base set coverage, counted by distinct card number.
+  if (!box.demo && box.baseSetSize) {
+    // Upper Deck numbers its Young Guns 201-250 as part of the base set.
+    const youngGuns = box.id === "2026-27-upper-deck-series-1-hockey-hobby";
+    const inBaseSet = ({ parallel, number }: (typeof m.cards)[number]) => {
+      if (!youngGuns) return parallel === "Base";
+      const n = Number(number);
+      return (
+        (parallel === "Base" && n >= 1 && n <= 200) ||
+        (parallel === "Young Guns" && n >= 201 && n <= 250)
+      );
+    };
+    const covered = new Set(m.cards.filter(inBaseSet).map((c) => c.number));
+    assert.equal(
+      covered.size,
+      box.baseSetSize,
+      at(`base set has ${covered.size} of ${box.baseSetSize} cards`),
+    );
+  }
+
+  // HARD GATE: 0 unreachable cards. Only slots an opened box can really use
+  // count, so packs left out of the box do not make a variant reachable.
+  const g = m.guarantee;
+  const usedSlots = new Set(g.count > 0 ? [g.slot] : []);
+  for (const { source, slots, rules } of plan) {
+    slots.forEach((slot, i) => {
+      // A guarantee in every pack always replaces this position.
+      const replaced =
+        source.kind === "regular" && i === g.index && g.count === m.packs;
+      if (!replaced) usedSlots.add(slot);
+    });
+    for (const rule of rules) usedSlots.add(rule.slot);
+  }
+  const reachable = new Set(
+    [...usedSlots].flatMap((slot) =>
+      Object.entries(m.slots[slot])
+        .filter(([, weight]) => weight > 0)
+        .map(([variant]) => variant),
+    ),
+  );
+  const unreachable = m.cards.filter((c) => !reachable.has(c.parallel));
+  assert.equal(
+    unreachable.length,
+    0,
+    at(
+      unreachable.length +
+        " unreachable cards: " +
+        [...new Set(unreachable.map((c) => c.parallel))].join(", "),
+    ),
+  );
   console.log(
     `${box.id}: ${sportLabels[box.sport]}, ${box.packsPerBox} × ${box.cardsPerPack}, ` +
       `${plan.length - regular.length} bonus packs opened, ` +

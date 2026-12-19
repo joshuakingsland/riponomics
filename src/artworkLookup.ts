@@ -79,25 +79,35 @@ export function variantFinish(
 
 export function createArtworkLookup(
   samples: readonly ArtworkSample[],
-  box: Pick<Box, "artwork" | "rateIndex"> = defaultBox,
+  box: Pick<Box, "artwork" | "rateIndex" | "knownCards"> = defaultBox,
 ) {
   const src = (s: ArtworkSample) => artworkSrc(s, box.artwork.path);
   // Base sample IDs look like "<set>-Base-<number>". The set prefix is part of
   // every key so one product never borrows another product's pictures.
   const exact = new Map(samples.map((s) => [s.id, s]));
+  const baseIds = new Set(
+    box.knownCards.filter((c) => c.parallel === "Base").map((c) => c.id),
+  );
+  const sets = new Set<string>();
   const byNumber = new Map<string, { sample: ArtworkSample; number: string }>();
   const byPlayer = new Map<string, { sample: ArtworkSample; number: string }>();
   for (const sample of samples) {
-    const match = /^([^-]+)-Base-(.+)$/.exec(sample.id);
+    // Dataset boxes use their hyphenated box ID as the set. Those samples must
+    // also be listed base cards: "<set>-Base-Prizm-1" is a parallel.
+    const match =
+      /^([^-]+)-Base-(.+)$/.exec(sample.id) ??
+      (baseIds.has(sample.id) ? /^(.+?)-base-(.+)$/i.exec(sample.id) : null);
     if (!match) continue;
     const [, set, number] = match;
+    sets.add(set);
     const entry = { sample, number };
     byNumber.set(set + "|" + number, entry);
     const player = set + "|" + normalize(sample.player);
     if (!byPlayer.has(player)) byPlayer.set(player, entry);
   }
   function findBase(card: Card) {
-    const set = card.id.split("-")[0];
+    const set = [...sets].find((s) => card.id.startsWith(s + "-"));
+    if (!set) return undefined;
     const player = normalize(card.player);
     const numbered = byNumber.get(set + "|" + card.number);
     // Insert numbering can overlap base numbering, so the subject must agree.

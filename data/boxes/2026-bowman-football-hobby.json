@@ -2211,8 +2211,201 @@
         "subset": "Base",
         "parallel": "Base",
         "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-138",
+        "number": "138",
+        "player": "Deion Burks",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-155",
+        "number": "155",
+        "player": "Mike Washington Jr.",
+        "team": "Las Vegas Raiders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-159",
+        "number": "159",
+        "player": "Eli Stowers",
+        "team": "Philadelphia Eagles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-162",
+        "number": "162",
+        "player": "Eli Raridon",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-164",
+        "number": "164",
+        "player": "Dani Dennis-Sutton",
+        "team": "Green Bay Packers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-166",
+        "number": "166",
+        "player": "Jack Endries",
+        "team": "Cincinnati Bengals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-167",
+        "number": "167",
+        "player": "Nate Boerkircher",
+        "team": "Jacksonville Jaguars",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-168",
+        "number": "168",
+        "player": "Francis Mauigoa",
+        "team": "New York Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-169",
+        "number": "169",
+        "player": "Spencer Fano",
+        "team": "Cleveland Browns",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-172",
+        "number": "172",
+        "player": "Olaivavega Ioane",
+        "team": "Baltimore Ravens",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-173",
+        "number": "173",
+        "player": "Monroe Freeling",
+        "team": "Carolina Panthers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-175",
+        "number": "175",
+        "player": "Cashius Howell",
+        "team": "Cincinnati Bengals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-177",
+        "number": "177",
+        "player": "Kaden Wetjen",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-180",
+        "number": "180",
+        "player": "David Bailey",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-181",
+        "number": "181",
+        "player": "Akheem Mesidor",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-184",
+        "number": "184",
+        "player": "CJ Allen",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-187",
+        "number": "187",
+        "player": "Chase Bisontis",
+        "team": "Arizona Cardinals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-189",
+        "number": "189",
+        "player": "Mansoor Delane",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-192",
+        "number": "192",
+        "player": "D'Angelo Ponds",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-football-hobby-Base-198",
+        "number": "198",
+        "player": "Peter Woods",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
       }
     ],
     "uniquePools": true
-  }
+  },
+  "parallelExpansions": [
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Paper veteran Yellow /275",
+      "idPrefix": "2026-bowman-football-hobby-Paper-veteran-Yellow-275-",
+      "defaultUsd": 4.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Paper veteran Yellow /275 tier median",
+      "serial": 275,
+      "numberMin": 1,
+      "numberMax": 200
+    }
+  ]
 }

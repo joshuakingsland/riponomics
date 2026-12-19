@@ -735,294 +735,6 @@
         "serial": null
       },
       {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-1",
-        "number": "BCP-1",
-        "player": "Ethan Holliday",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-145",
-        "number": "BCP-145",
-        "player": "Kevin McGonigle",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-149",
-        "number": "BCP-149",
-        "player": "Andrew Fischer",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-248",
-        "number": "BCP-248",
-        "player": "Cooper Pratt",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-96",
-        "number": "BCP-96",
-        "player": "Jesus Made",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-115",
-        "number": "BCP-115",
-        "player": "JJ Wetherholt",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-200",
-        "number": "BCP-200",
-        "player": "Luis Hernandez",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-83",
-        "number": "BCP-83",
-        "player": "Josue De Paula",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-190",
-        "number": "BCP-190",
-        "player": "Sebastian Dos Santos",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-119",
-        "number": "BCP-119",
-        "player": "Mathias Lacombe",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-244",
-        "number": "BCP-244",
-        "player": "Jesus Made",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-87",
-        "number": "BCP-87",
-        "player": "Jean Carlos Sio",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-94",
-        "number": "BCP-94",
-        "player": "Ricardo Cova",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-49",
-        "number": "BCP-49",
-        "player": "Aidan Miller",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-89",
-        "number": "BCP-89",
-        "player": "Kendry Martinez",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-68",
-        "number": "BCP-68",
-        "player": "Ike Irish",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-34",
-        "number": "BCP-34",
-        "player": "Cristopher Polanco",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-62",
-        "number": "BCP-62",
-        "player": "Josh Owens",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-8",
-        "number": "BCP-8",
-        "player": "Anderson Araujo",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-123",
-        "number": "BCP-123",
-        "player": "JR Ritchie",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-135",
-        "number": "BCP-135",
-        "player": "Wehiwa Aloy",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-147",
-        "number": "BCP-147",
-        "player": "JoJo Parker",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-71",
-        "number": "BCP-71",
-        "player": "Enyervert Perez",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-100",
-        "number": "BCP-100",
-        "player": "Marconi German",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-120",
-        "number": "BCP-120",
-        "player": "Luis Pena",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-152",
-        "number": "BCP-152",
-        "player": "Wandy Asigen",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-179",
-        "number": "BCP-179",
-        "player": "Samil Serrano",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-194",
-        "number": "BCP-194",
-        "player": "Angeibel Gomez",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-3",
-        "number": "BCP-3",
-        "player": "Yojancel Cabrera",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-48",
-        "number": "BCP-48",
-        "player": "Shotaro Morii",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-53",
-        "number": "BCP-53",
-        "player": "Braden Montgomery",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
-        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-57",
-        "number": "BCP-57",
-        "player": "Felnin Celesten",
-        "team": "2026 Bowman Chrome Baseball",
-        "subset": "Base",
-        "parallel": "Base",
-        "serial": null
-      },
-      {
         "id": "2026-bowman-chrome-baseball-hobby-Refractor-499-29",
         "number": "29",
         "player": "Cam Schlittler",
@@ -25321,8 +25033,1463 @@
         "subset": "WBC Flag Refractor",
         "parallel": "WBC Flag Black Refractor /10",
         "serial": 10
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-45",
+        "number": "45",
+        "player": "Dylan Cease",
+        "team": "Toronto Blue Jays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-49",
+        "number": "49",
+        "player": "Bryan Woo",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-50",
+        "number": "50",
+        "player": "Vinnie Pasquantino",
+        "team": "Kansas City Royals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-51",
+        "number": "51",
+        "player": "Jazz Chisholm Jr.",
+        "team": "New York Yankees",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-53",
+        "number": "53",
+        "player": "Mason Miller",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-56",
+        "number": "56",
+        "player": "Wyatt Langford",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-57",
+        "number": "57",
+        "player": "Ronald Acu\u00f1a Jr.",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-58",
+        "number": "58",
+        "player": "Jose Altuve",
+        "team": "Houston Astros",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-59",
+        "number": "59",
+        "player": "Roki Sasaki",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-62",
+        "number": "62",
+        "player": "Chris Sale",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-63",
+        "number": "63",
+        "player": "Bryce Harper",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-64",
+        "number": "64",
+        "player": "Jung Hoo Lee",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-67",
+        "number": "67",
+        "player": "Juan Soto",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-69",
+        "number": "69",
+        "player": "Willy Adames",
+        "team": "San Francisco Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-70",
+        "number": "70",
+        "player": "Colson Montgomery",
+        "team": "Chicago White Sox",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-71",
+        "number": "71",
+        "player": "Kyle Schwarber",
+        "team": "Philadelphia Phillies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-72",
+        "number": "72",
+        "player": "Tarik Skubal",
+        "team": "Detroit Tigers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-73",
+        "number": "73",
+        "player": "Freddy Peralta",
+        "team": "New York Mets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-74",
+        "number": "74",
+        "player": "Kyle Karros",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-77",
+        "number": "77",
+        "player": "TJ Rumfield",
+        "team": "Colorado Rockies",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-81",
+        "number": "81",
+        "player": "Andrew McCutchen",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-82",
+        "number": "82",
+        "player": "Corey Seager",
+        "team": "Texas Rangers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-83",
+        "number": "83",
+        "player": "Corbin Carroll",
+        "team": "Arizona Diamondbacks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-84",
+        "number": "84",
+        "player": "Yoshinobu Yamamoto",
+        "team": "Los Angeles Dodgers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-85",
+        "number": "85",
+        "player": "Gunnar Henderson",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-86",
+        "number": "86",
+        "player": "Cal Raleigh",
+        "team": "Seattle Mariners",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-87",
+        "number": "87",
+        "player": "Steven Kwan",
+        "team": "Cleveland Guardians",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-89",
+        "number": "89",
+        "player": "Michael Harris II",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-90",
+        "number": "90",
+        "player": "Manny Machado",
+        "team": "San Diego Padres",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-92",
+        "number": "92",
+        "player": "Austin Riley",
+        "team": "Atlanta Braves",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-98",
+        "number": "98",
+        "player": "Junior Caminero",
+        "team": "Tampa Bay Rays",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-99",
+        "number": "99",
+        "player": "Pete Alonso",
+        "team": "Baltimore Orioles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-166",
+        "number": "BCP-166",
+        "player": "Hagen Smith",
+        "team": "Chicago White Sox",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-167",
+        "number": "BCP-167",
+        "player": "Ezequiel Melbourne",
+        "team": "Los Angeles Dodgers",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-168",
+        "number": "BCP-168",
+        "player": "Joseph Sullivan",
+        "team": "Houston Astros",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-171",
+        "number": "BCP-171",
+        "player": "Brandon Clarke",
+        "team": "St. Louis Cardinals",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-172",
+        "number": "BCP-172",
+        "player": "Leonardo Reynoso",
+        "team": "Seattle Mariners",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-173",
+        "number": "BCP-173",
+        "player": "Luis De La Torre",
+        "team": "San Francisco Giants",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-174",
+        "number": "BCP-174",
+        "player": "Aiva Arquette",
+        "team": "Miami Marlins",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-177",
+        "number": "BCP-177",
+        "player": "Juan Rujano",
+        "team": "St. Louis Cardinals",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-181",
+        "number": "BCP-181",
+        "player": "Logan Sauve",
+        "team": "Athletics",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-185",
+        "number": "BCP-185",
+        "player": "Ricky Duran",
+        "team": "Athletics",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-186",
+        "number": "BCP-186",
+        "player": "Brendan Jones",
+        "team": "Miami Marlins",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-193",
+        "number": "BCP-193",
+        "player": "Juan Rojas",
+        "team": "Houston Astros",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-196",
+        "number": "BCP-196",
+        "player": "Jett Williams",
+        "team": "Milwaukee Brewers",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-198",
+        "number": "BCP-198",
+        "player": "Louis Andujar",
+        "team": "Boston Red Sox",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-199",
+        "number": "BCP-199",
+        "player": "Walker Jenkins",
+        "team": "Minnesota Twins",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-202",
+        "number": "BCP-202",
+        "player": "Avery Owusu-Asiedu",
+        "team": "Arizona Diamondbacks",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-203",
+        "number": "BCP-203",
+        "player": "Stharlin Torres",
+        "team": "Cincinnati Reds",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-211",
+        "number": "BCP-211",
+        "player": "Juneiker Caceres",
+        "team": "Cleveland Guardians",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-212",
+        "number": "BCP-212",
+        "player": "Nelson Rada",
+        "team": "Los Angeles Angels",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-213",
+        "number": "BCP-213",
+        "player": "Mike Sirota",
+        "team": "Los Angeles Dodgers",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-215",
+        "number": "BCP-215",
+        "player": "Gavin Fien",
+        "team": "Washington Nationals",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-216",
+        "number": "BCP-216",
+        "player": "Enmanuel Merlo",
+        "team": "Minnesota Twins",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-217",
+        "number": "BCP-217",
+        "player": "Sir Jamison Jones",
+        "team": "Washington Nationals",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-218",
+        "number": "BCP-218",
+        "player": "Caleb Bonemer",
+        "team": "Chicago White Sox",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-219",
+        "number": "BCP-219",
+        "player": "Yadier Mu\u00f1oz",
+        "team": "Chicago Cubs",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-222",
+        "number": "BCP-222",
+        "player": "Jeancer Custodio",
+        "team": "Pittsburgh Pirates",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-223",
+        "number": "BCP-223",
+        "player": "Elaineiker Coronado",
+        "team": "Toronto Blue Jays",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-224",
+        "number": "BCP-224",
+        "player": "Dax Kilby",
+        "team": "New York Yankees",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-225",
+        "number": "BCP-225",
+        "player": "Alexander Pio",
+        "team": "Pittsburgh Pirates",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-230",
+        "number": "BCP-230",
+        "player": "Jose Castro",
+        "team": "Miami Marlins",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-231",
+        "number": "BCP-231",
+        "player": "Sebastian Walcott",
+        "team": "Texas Rangers",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-232",
+        "number": "BCP-232",
+        "player": "Yunior Amparo",
+        "team": "New York Mets",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-235",
+        "number": "BCP-235",
+        "player": "Alfredo Duno",
+        "team": "Cincinnati Reds",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-237",
+        "number": "BCP-237",
+        "player": "Austin Overn",
+        "team": "Tampa Bay Rays",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-239",
+        "number": "BCP-239",
+        "player": "Samy Natera Jr.",
+        "team": "Los Angeles Angels",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-240",
+        "number": "BCP-240",
+        "player": "Ariel Roque",
+        "team": "Baltimore Orioles",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-243",
+        "number": "BCP-243",
+        "player": "Steele Hall",
+        "team": "Cincinnati Reds",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-247",
+        "number": "BCP-247",
+        "player": "Erick De La Cruz",
+        "team": "Arizona Diamondbacks",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-249",
+        "number": "BCP-249",
+        "player": "Andri Hidalgo",
+        "team": "Baltimore Orioles",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Chrome-Prospects-BCP-250",
+        "number": "BCP-250",
+        "player": "Yordani Soto",
+        "team": "Chicago White Sox",
+        "subset": "Chrome Prospects",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-1",
+        "number": "BCP-1",
+        "player": "Ethan Holliday",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-145",
+        "number": "BCP-145",
+        "player": "Kevin McGonigle",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-149",
+        "number": "BCP-149",
+        "player": "Andrew Fischer",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-248",
+        "number": "BCP-248",
+        "player": "Cooper Pratt",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-96",
+        "number": "BCP-96",
+        "player": "Jesus Made",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-115",
+        "number": "BCP-115",
+        "player": "JJ Wetherholt",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-200",
+        "number": "BCP-200",
+        "player": "Luis Hernandez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-83",
+        "number": "BCP-83",
+        "player": "Josue De Paula",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-190",
+        "number": "BCP-190",
+        "player": "Sebastian Dos Santos",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-119",
+        "number": "BCP-119",
+        "player": "Mathias Lacombe",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-244",
+        "number": "BCP-244",
+        "player": "Jesus Made",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-87",
+        "number": "BCP-87",
+        "player": "Jean Carlos Sio",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-94",
+        "number": "BCP-94",
+        "player": "Ricardo Cova",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-49",
+        "number": "BCP-49",
+        "player": "Aidan Miller",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-89",
+        "number": "BCP-89",
+        "player": "Kendry Martinez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-68",
+        "number": "BCP-68",
+        "player": "Ike Irish",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-34",
+        "number": "BCP-34",
+        "player": "Cristopher Polanco",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-62",
+        "number": "BCP-62",
+        "player": "Josh Owens",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-8",
+        "number": "BCP-8",
+        "player": "Anderson Araujo",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-123",
+        "number": "BCP-123",
+        "player": "JR Ritchie",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-135",
+        "number": "BCP-135",
+        "player": "Wehiwa Aloy",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-147",
+        "number": "BCP-147",
+        "player": "JoJo Parker",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-71",
+        "number": "BCP-71",
+        "player": "Enyervert Perez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-100",
+        "number": "BCP-100",
+        "player": "Marconi German",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-120",
+        "number": "BCP-120",
+        "player": "Luis Pena",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-152",
+        "number": "BCP-152",
+        "player": "Wandy Asigen",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-179",
+        "number": "BCP-179",
+        "player": "Samil Serrano",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-194",
+        "number": "BCP-194",
+        "player": "Angeibel Gomez",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-3",
+        "number": "BCP-3",
+        "player": "Yojancel Cabrera",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-48",
+        "number": "BCP-48",
+        "player": "Shotaro Morii",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-53",
+        "number": "BCP-53",
+        "player": "Braden Montgomery",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
+      },
+      {
+        "id": "2026-bowman-chrome-baseball-hobby-Base-BCP-57",
+        "number": "BCP-57",
+        "player": "Felnin Celesten",
+        "team": "2026 Bowman Chrome Baseball",
+        "subset": "Legacy BCP",
+        "parallel": "Chrome Prospects",
+        "serial": null
       }
     ],
     "uniquePools": true
-  }
+  },
+  "parallelExpansions": [
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Refractor /499",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Refractor-499-",
+      "defaultUsd": 4.68,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Refractor /499 tier median",
+      "serial": 499
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Gold Refractor /50",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Gold-Refractor-50-",
+      "defaultUsd": 23.24,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Gold Refractor /50 tier median",
+      "serial": 50
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Pulsar Refractor /399",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Pulsar-Refractor-399-",
+      "defaultUsd": 2.81,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Pulsar Refractor /399 tier median",
+      "serial": 399
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Red Refractor /5",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Red-Refractor-5-",
+      "defaultUsd": 3.18,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Red Refractor /5 tier median",
+      "serial": 5
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Wave Refractor /100",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Wave-Refractor-100-",
+      "defaultUsd": 6.62,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Wave Refractor /100 tier median",
+      "serial": 100
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Black Refractor /10",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Black-Refractor-10-",
+      "defaultUsd": 71.84,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Black Refractor /10 tier median",
+      "serial": 10
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Yellow Refractor /75",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Yellow-Refractor-75-",
+      "defaultUsd": 10.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Yellow Refractor /75 tier median",
+      "serial": 75
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Blue Refractor /150",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Blue-Refractor-150-",
+      "defaultUsd": 4.98,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Blue Refractor /150 tier median",
+      "serial": 150
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Fuchsia Refractor /299",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Fuchsia-Refractor-299-",
+      "defaultUsd": 3.25,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Fuchsia Refractor /299 tier median",
+      "serial": 299
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Orange Refractor /25",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Orange-Refractor-25-",
+      "defaultUsd": 31.01,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Orange Refractor /25 tier median",
+      "serial": 25
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Green Refractor /99",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Green-Refractor-99-",
+      "defaultUsd": 7.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Green Refractor /99 tier median",
+      "serial": 99
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Aqua RayWave Refractor /199",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Aqua-RayWave-Refractor-199-",
+      "defaultUsd": 5.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Aqua RayWave Refractor /199 tier median",
+      "serial": 199
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Fuchsia Wave Refractor /299",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Fuchsia-Wave-Refractor-299-",
+      "defaultUsd": 3.31,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Fuchsia Wave Refractor /299 tier median",
+      "serial": 299
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Blue Wave Refractor /150",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Blue-Wave-Refractor-150-",
+      "defaultUsd": 4.99,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Blue Wave Refractor /150 tier median",
+      "serial": 150
+    },
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Green Wave Refractor /99",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Green-Wave-Refractor-99-",
+      "defaultUsd": 6.5,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Green Wave Refractor /99 tier median",
+      "serial": 99
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect X-Fractor",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-X-Fractor-",
+      "defaultUsd": 2.88,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect X-Fractor tier median",
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Refractor /499",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Refractor-499-",
+      "defaultUsd": 3.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Refractor /499 tier median",
+      "serial": 499,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect International Refractor",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-International-Refractor-",
+      "defaultUsd": 58.5,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect International Refractor tier median",
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect League LogoFractor",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-League-LogoFractor-",
+      "defaultUsd": 18.49,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect League LogoFractor tier median",
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Pulsar Refractor /399",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Pulsar-Refractor-399-",
+      "defaultUsd": 4.88,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Pulsar Refractor /399 tier median",
+      "serial": 399,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Speckle Refractor /299",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Speckle-Refractor-299-",
+      "defaultUsd": 3.25,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Speckle Refractor /299 tier median",
+      "serial": 299,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Purple Pulsar Refractor /250",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Purple-Pulsar-Refractor-250-",
+      "defaultUsd": 10.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Purple Pulsar Refractor /250 tier median",
+      "serial": 250,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Purple Refractor /250",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Purple-Refractor-250-",
+      "defaultUsd": 6.18,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Purple Refractor /250 tier median",
+      "serial": 250,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Purple Shimmer Refractor /250",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Purple-Shimmer-Refractor-250-",
+      "defaultUsd": 5.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Purple Shimmer Refractor /250 tier median",
+      "serial": 250,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Purple Wave Refractor /250",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Purple-Wave-Refractor-250-",
+      "defaultUsd": 4.25,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Purple Wave Refractor /250 tier median",
+      "serial": 250,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Blue Refractor /150",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Blue-Refractor-150-",
+      "defaultUsd": 7.67,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Blue Refractor /150 tier median",
+      "serial": 150,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Reptilian Blue Refractor /150",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Reptilian-Blue-Refractor-150-",
+      "defaultUsd": 9.88,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Reptilian Blue Refractor /150 tier median",
+      "serial": 150,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Aqua Pulsar Refractor /125",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Aqua-Pulsar-Refractor-125-",
+      "defaultUsd": 11.25,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Aqua Pulsar Refractor /125 tier median",
+      "serial": 125,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Aqua Refractor /125",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Aqua-Refractor-125-",
+      "defaultUsd": 9.76,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Aqua Refractor /125 tier median",
+      "serial": 125,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Wave Refractor /100",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Wave-Refractor-100-",
+      "defaultUsd": 9.75,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Wave Refractor /100 tier median",
+      "serial": 100,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Green Refractor /99",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Green-Refractor-99-",
+      "defaultUsd": 10.12,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Green Refractor /99 tier median",
+      "serial": 99,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Green Wave Refractor /99",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Green-Wave-Refractor-99-",
+      "defaultUsd": 12.11,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Green Wave Refractor /99 tier median",
+      "serial": 99,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Yellow Refractor /75",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Yellow-Refractor-75-",
+      "defaultUsd": 15.56,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Yellow Refractor /75 tier median",
+      "serial": 75,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Yellow Wave Refractor /75",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Yellow-Wave-Refractor-75-",
+      "defaultUsd": 16.62,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Yellow Wave Refractor /75 tier median",
+      "serial": 75,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Gold Refractor /50",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Gold-Refractor-50-",
+      "defaultUsd": 26.14,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Gold Refractor /50 tier median",
+      "serial": 50,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Bowman Logofractor /35",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Bowman-Logofractor-35-",
+      "defaultUsd": 3.44,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Bowman Logofractor /35 tier median",
+      "serial": 35,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Orange Refractor /25",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Orange-Refractor-25-",
+      "defaultUsd": 92.52,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Orange Refractor /25 tier median",
+      "serial": 25,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Reptilian Orange Refractor /25",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Reptilian-Orange-Refractor-25-",
+      "defaultUsd": 36.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Reptilian Orange Refractor /25 tier median",
+      "serial": 25,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Fuchsia Shimmer Refractor /199",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Fuchsia-Shimmer-Refractor-199-",
+      "defaultUsd": 3.94,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Fuchsia Shimmer Refractor /199 tier median",
+      "serial": 199,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Blue Wave Refractor /150",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Blue-Wave-Refractor-150-",
+      "defaultUsd": 4.99,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Blue Wave Refractor /150 tier median",
+      "serial": 150,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Reptilian Green Refractor /99",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Reptilian-Green-Refractor-99-",
+      "defaultUsd": 7.69,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Reptilian Green Refractor /99 tier median",
+      "serial": 99,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Gold Wave Refractor /50",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Gold-Wave-Refractor-50-",
+      "defaultUsd": 16.5,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Gold Wave Refractor /50 tier median",
+      "serial": 50,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Black Wave /10",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Black-Wave-10-",
+      "defaultUsd": 237.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Black Wave /10 tier median",
+      "serial": 10,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Green Shimmer Refractor /99",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Green-Shimmer-Refractor-99-",
+      "defaultUsd": 7.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Green Shimmer Refractor /99 tier median",
+      "serial": 99,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Orange Shimmer Refractor /25",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Orange-Shimmer-Refractor-25-",
+      "defaultUsd": 28.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Orange Shimmer Refractor /25 tier median",
+      "serial": 25,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Orange Wave Refractor /25",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Orange-Wave-Refractor-25-",
+      "defaultUsd": 64.5,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Orange Wave Refractor /25 tier median",
+      "serial": 25,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Gold Shimmer Refractor /50",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Gold-Shimmer-Refractor-50-",
+      "defaultUsd": 18.5,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Gold Shimmer Refractor /50 tier median",
+      "serial": 50,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Reptilian Gold Refractor /50",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Reptilian-Gold-Refractor-50-",
+      "defaultUsd": 15.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Reptilian Gold Refractor /50 tier median",
+      "serial": 50,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Red Shimmer Refractor /5",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Red-Shimmer-Refractor-5-",
+      "defaultUsd": 1.75,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Red Shimmer Refractor /5 tier median",
+      "serial": 5,
+      "numberMin": 151,
+      "numberMax": 250
+    },
+    {
+      "sourceParallel": "Chrome Prospects",
+      "targetParallel": "Prospect Black Refractor /10",
+      "idPrefix": "2026-bowman-chrome-baseball-hobby-Prospect-Black-Refractor-10-",
+      "defaultUsd": 85.0,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Prospect Black Refractor /10 tier median",
+      "serial": 10,
+      "numberMin": 151,
+      "numberMax": 250
+    }
+  ]
 }

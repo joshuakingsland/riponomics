@@ -450,6 +450,105 @@ button[aria-selected="true"] {
   object-fit: contain;
   filter: drop-shadow(0 4px 5px #0008);
 }
+/* Typographic placeholder for cards without a photo. Sizes follow the card. */
+.fillerCard {
+  --tone: #3f4552;
+  container-type: inline-size;
+  position: relative;
+  overflow: hidden;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  background: #14161b;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  color: var(--ink);
+  text-align: left;
+}
+.fillerCard[data-tone="parallel"] {
+  --tone: #7c93b8;
+}
+.fillerCard[data-tone="gold"] {
+  --tone: #c4a259;
+}
+.fillerCard[data-tone="insert"] {
+  --tone: #4e8a87;
+}
+.fillerCard[data-tone="hit"] {
+  --tone: #b86b4b;
+}
+.fillerCard::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: var(--tone);
+}
+.fillerFace {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: calc(3px + 3cqw) 3cqw 3cqw;
+  padding: 5cqw;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 2px;
+  overflow-wrap: break-word;
+}
+.fillerTop,
+.fillerBottom {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4cqw;
+  font: 600 max(10px, 6.5cqw) / 1.15 var(--display);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #9ca3af;
+}
+.fillerTop > :first-child,
+.fillerSerial {
+  flex: none;
+}
+.fillerNumber,
+.fillerSerial {
+  font: 500 max(9px, 5.5cqw) / 1.15 var(--mono);
+  letter-spacing: 0;
+}
+.fillerNumber {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.fillerCenter {
+  display: grid;
+  gap: 3cqw;
+}
+.fillerName,
+.fillerTeam,
+.fillerLabel {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.fillerName {
+  -webkit-line-clamp: 3;
+  font: 700 14cqw/1 var(--display);
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+.fillerName.long {
+  -webkit-line-clamp: 4;
+  font-size: 11cqw;
+}
+.fillerTeam {
+  font: 400 max(10px, 5.5cqw) / 1.3 var(--body);
+  color: #9ca3af;
+}
+.fillerBottom {
+  padding-top: 4cqw;
+  border-top: var(--rule);
+  color: var(--ink);
+}
 .pullMeta {
   margin-top: 10px;
   display: grid;

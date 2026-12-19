@@ -8,10 +8,12 @@ import {
   bonusPerBox,
   catalog,
   defaultBox,
+  defaultBoxPrices,
   defineBox,
   demoBox,
   unresolved,
   type BoxDefinition,
+  type Model,
 } from "../src/boxes";
 import index from "../data/boxes/index.json";
 import { createCatalog } from "../src/boxes/catalog";
@@ -185,8 +187,31 @@ test("dataset boxes keep every verified value", () => {
     const { name, source, ...model } = box.model;
     assert.equal(name, box.setName);
     assert.equal(source, data.sources[0].id);
-    assert.deepEqual({ ...data.model, ...model }, data.model);
-    assert.deepEqual(model.cards, data.model.cards);
+    const { cards, ...fields } = model;
+    const { cards: listed, ...listedFields } = data.model as Model;
+    assert.deepEqual({ ...listedFields, ...fields }, listedFields);
+    // Listed cards come first, unchanged. Compared one by one because a diff
+    // of two whole card pools can exhaust memory.
+    assert(cards.length >= listed.length, box.id + " lost listed cards");
+    listed.forEach((c, i) => assert.deepEqual(cards[i], c, box.id));
+    // Any further card comes from an expansion and has a usable price.
+    const targets = new Set(
+      (data.parallelExpansions ?? []).map(
+        (e: { targetParallel: string }) => e.targetParallel,
+      ),
+    );
+    const defaults = defaultBoxPrices(box);
+    for (const c of cards.slice(listed.length)) {
+      assert(targets.has(c.parallel), box.id + " unexpected card " + c.id);
+      const price = defaults[c.id];
+      assert(price, box.id + " unpriced card " + c.id);
+      assert(
+        Number.isSafeInteger(price.cents) && price.cents > 0,
+        box.id + " invalid price for " + c.id,
+      );
+      assert(price.samples > 0 && price.date && price.source, c.id);
+      assert(price.provenance, c.id);
+    }
     // Real named checklist cards with verified photos (no generic slots).
     assert.equal(box.genericCards, false);
     assert(box.knownCards.length >= 30, box.id + " should have real checklist cards");
@@ -224,6 +249,79 @@ test("dataset boxes reject unknown fields, missing groups and bad layouts", () =
     /no group for Refractor/,
   );
 });
+test("parallel expansions add missing cards with a fallback price", () => {
+  const source = dataset("2026-topps-chrome-football-hobby");
+  const model = source.model as Model;
+  const bases = model.cards.filter((c) => c.parallel === "Base");
+  const listed = model.cards.find((c) => c.parallel === "Refractor")!;
+  const numberOf = (c: { number: string }) =>
+    Number(/\d+/.exec(c.number)?.[0] ?? NaN);
+  const max = numberOf(bases[Math.floor(bases.length / 2)]);
+  const refractor = {
+    sourceParallel: "Base",
+    targetParallel: "Refractor",
+    idPrefix: "X-Refractor-",
+    defaultUsd: 2.5,
+    defaultSamples: 4,
+    defaultProvenance: "Refractor tier median",
+  };
+  // Gold has no listed card at all, so it exists only through its expansion.
+  const gold = {
+    ...refractor,
+    targetParallel: "Gold",
+    idPrefix: "X-Gold-",
+    serial: 50,
+    numberMax: max,
+    defaultUsd: 40,
+  };
+  const slots = structuredClone(model.slots);
+  const slot = Object.values(slots).find((w) => w.Refractor)!;
+  slot.Gold = slot.Refractor / 2;
+  slot.Refractor /= 2;
+  const options = {
+    brand: "Topps",
+    wrapperTitle: "Chrome",
+    groups: { Autograph: "Hit", Refractor: "Parallel", Gold: "Parallel" },
+  } as const;
+  const build = (parallelExpansions: unknown[]) =>
+    datasetBox(
+      { ...source, parallelExpansions, model: { ...model, slots } },
+      options,
+    );
+  const box = build([refractor, gold]);
+  const of = (parallel: string) =>
+    box.model.cards.filter((c) => c.parallel === parallel);
+  assert.equal(box.baseSetSize, source.baseSetSize);
+
+  const refractors = of("Refractor").map((c) => c.number);
+  assert.equal(new Set(refractors).size, refractors.length);
+  for (const c of bases) assert(refractors.includes(c.number), c.number);
+  assert(box.model.cards.some((c) => c.id === listed.id));
+
+  assert.deepEqual(
+    of("Gold").map((c) => [c.id, c.number, c.player, c.team, c.serial]),
+    bases
+      .filter((c) => numberOf(c) <= max)
+      .map((c) => ["X-Gold-" + c.number, c.number, c.player, c.team, 50]),
+  );
+  assert(of("Gold").length < bases.length);
+
+  const prices = defaultBoxPrices(box);
+  assert.equal(prices[of("Gold")[0].id].cents, 4000);
+  assert.equal(prices[of("Gold")[0].id].provenance, "Refractor tier median");
+  // A sold comp for the exact card beats the variant's fallback price.
+  const original = defaultBoxPrices(catalog.get(box.id));
+  assert.deepEqual(prices[listed.id], original[listed.id]);
+
+  assert.throws(
+    () => build([refractor, { ...gold, sourceParallel: "Typo" }]),
+    /No Typo cards/,
+  );
+  assert.throws(
+    () => build([refractor, gold, { ...gold, defaultUsd: 41 }]),
+    /Conflicting default prices for Gold/,
+  );
+});
 test("every real box has a price template that imports", () => {
   for (const box of catalog.boxes) {
     assert(box.priceTemplateUrl, box.id);
@@ -236,7 +334,16 @@ test("every real box has a price template that imports", () => {
     assert(panel.includes(`href="${box.priceTemplateUrl}"`), box.id);
     if (box === defaultBox) continue;
     assert.equal(box.priceTemplateUrl, `/price-templates/${box.id}.csv`);
-    assert.equal(Object.keys(prices).length, box.knownCards.length);
+    // Templates hold every listed card. Cards added by a parallel expansion
+    // are left out because their variant has a fallback price.
+    const { cards } = dataset(box.id).model as Model;
+    const listed = new Set(cards.map((c) => c.id));
+    assert.deepEqual(Object.keys(prices).sort(), [...listed].sort());
+    for (const c of box.knownCards)
+      assert(
+        listed.has(c.id) || box.parallelPricing?.[c.parallel],
+        box.id + " has neither a template row nor a fallback for " + c.id,
+      );
     assert(panel.includes(`download="${box.id}.csv"`), box.id);
   }
 });

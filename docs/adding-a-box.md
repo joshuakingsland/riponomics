@@ -34,6 +34,26 @@ export default datasetBox(data, {
 
 `datasetBox()` reads everything else from the JSON, so never repeat a value in the box file. Use the group `"Other"` when the dataset does not say what kind of card a variant is. The price template must be `public/price-templates/<id>.csv`.
 
+### Parallel expansions
+
+When a parallel covers the same cards as another variant, list it once under the optional `parallelExpansions` key instead of repeating every card:
+
+```json
+{
+  "sourceParallel": "Base",
+  "targetParallel": "Gold Refractor /50",
+  "idPrefix": "<box id>-Gold-Refractor-",
+  "serial": 50,
+  "numberMin": 1,
+  "numberMax": 200,
+  "defaultUsd": 12.5,
+  "defaultSamples": 5,
+  "defaultProvenance": "Gold Refractor tier median"
+}
+```
+
+Each source card in the optional number range gets a copy with the ID `idPrefix` + card number, unless the target variant already lists that number. The target still needs a weight in `model.slots` and a group in the box file. Cards without an entry in `data/box-prices.json` use `defaultUsd`. It applies to the whole variant, so entries that share a target must agree on it. Cards without a photo show a typographic placeholder.
+
 ## Example
 
 ```ts

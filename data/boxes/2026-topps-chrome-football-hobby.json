@@ -1890,8 +1890,2178 @@
         "subset": "Base",
         "parallel": "Base",
         "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-4",
+        "number": "4",
+        "player": "Marvin Harrison Jr.",
+        "team": "Arizona Cardinals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-7",
+        "number": "7",
+        "player": "Denzel Burke",
+        "team": "Arizona Cardinals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-9",
+        "number": "9",
+        "player": "Budda Baker",
+        "team": "Arizona Cardinals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-20",
+        "number": "20",
+        "player": "Derrick Henry",
+        "team": "Baltimore Ravens",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-24",
+        "number": "24",
+        "player": "Mark Andrews",
+        "team": "Baltimore Ravens",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-31",
+        "number": "31",
+        "player": "DJ Moore",
+        "team": "Buffalo Bills",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-39",
+        "number": "39",
+        "player": "Chuba Hubbard",
+        "team": "Carolina Panthers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-40",
+        "number": "40",
+        "player": "Trevor Etienne",
+        "team": "Carolina Panthers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-42",
+        "number": "42",
+        "player": "Xavier Legette",
+        "team": "Carolina Panthers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-44",
+        "number": "44",
+        "player": "Tommy Tremble",
+        "team": "Carolina Panthers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-54",
+        "number": "54",
+        "player": "Darnell Wright",
+        "team": "Chicago Bears",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-62",
+        "number": "62",
+        "player": "Jonathan Allen",
+        "team": "Cincinnati Bengals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-90",
+        "number": "90",
+        "player": "Marvin Mims Jr.",
+        "team": "Denver Broncos",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-97",
+        "number": "97",
+        "player": "Isiah Pacheco",
+        "team": "Detroit Lions",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-119",
+        "number": "119",
+        "player": "Jayden Higgins",
+        "team": "Houston Texans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-120",
+        "number": "120",
+        "player": "Dalton Schultz",
+        "team": "Houston Texans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-125",
+        "number": "125",
+        "player": "Daniel Jones",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-126",
+        "number": "126",
+        "player": "Riley Leonard",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-127",
+        "number": "127",
+        "player": "Jonathan Taylor",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-128",
+        "number": "128",
+        "player": "Alec Pierce",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-129",
+        "number": "129",
+        "player": "Josh Downs",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-130",
+        "number": "130",
+        "player": "Tyler Warren",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-132",
+        "number": "132",
+        "player": "DeForest Buckner",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-133",
+        "number": "133",
+        "player": "Laiatu Latu",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-134",
+        "number": "134",
+        "player": "Sauce Gardner",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-136",
+        "number": "136",
+        "player": "Bhayshul Tuten",
+        "team": "Jacksonville Jaguars",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-138",
+        "number": "138",
+        "player": "Jakobi Meyers",
+        "team": "Jacksonville Jaguars",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-139",
+        "number": "139",
+        "player": "Travis Hunter",
+        "team": "Jacksonville Jaguars",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-140",
+        "number": "140",
+        "player": "Brenton Strange",
+        "team": "Jacksonville Jaguars",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-141",
+        "number": "141",
+        "player": "Travon Walker",
+        "team": "Jacksonville Jaguars",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-142",
+        "number": "142",
+        "player": "Josh Hines-Allen",
+        "team": "Jacksonville Jaguars",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-143",
+        "number": "143",
+        "player": "Cam Little",
+        "team": "Jacksonville Jaguars",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-146",
+        "number": "146",
+        "player": "Xavier Worthy",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-147",
+        "number": "147",
+        "player": "Rashee Rice",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-148",
+        "number": "148",
+        "player": "Tyquan Thornton",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-149",
+        "number": "149",
+        "player": "Travis Kelce",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-150",
+        "number": "150",
+        "player": "Creed Humphrey",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-151",
+        "number": "151",
+        "player": "Chris Jones",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-152",
+        "number": "152",
+        "player": "George Karlaftis",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-153",
+        "number": "153",
+        "player": "Nick Bolton",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-154",
+        "number": "154",
+        "player": "Kirk Cousins",
+        "team": "Las Vegas Raiders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-156",
+        "number": "156",
+        "player": "Jack Bech",
+        "team": "Las Vegas Raiders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-157",
+        "number": "157",
+        "player": "Tre Tucker",
+        "team": "Las Vegas Raiders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-158",
+        "number": "158",
+        "player": "Dont'e Thornton Jr.",
+        "team": "Las Vegas Raiders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-160",
+        "number": "160",
+        "player": "Maxx Crosby",
+        "team": "Las Vegas Raiders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-161",
+        "number": "161",
+        "player": "Quay Walker",
+        "team": "Las Vegas Raiders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-162",
+        "number": "162",
+        "player": "Nakobe Dean",
+        "team": "Las Vegas Raiders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-163",
+        "number": "163",
+        "player": "Jeremy Chinn",
+        "team": "Las Vegas Raiders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-164",
+        "number": "164",
+        "player": "Justin Herbert",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-165",
+        "number": "165",
+        "player": "Omarion Hampton",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-166",
+        "number": "166",
+        "player": "Quentin Johnston",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-167",
+        "number": "167",
+        "player": "Tre Harris III",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-168",
+        "number": "168",
+        "player": "Ladd McConkey",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-169",
+        "number": "169",
+        "player": "Oronde Gadsden",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-170",
+        "number": "170",
+        "player": "Joe Alt",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-171",
+        "number": "171",
+        "player": "Khalil Mack",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-172",
+        "number": "172",
+        "player": "Derwin James",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-173",
+        "number": "173",
+        "player": "Cameron Dicker",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-174",
+        "number": "174",
+        "player": "Matthew Stafford",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-175",
+        "number": "175",
+        "player": "Kyren Williams",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-176",
+        "number": "176",
+        "player": "Blake Corum",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-177",
+        "number": "177",
+        "player": "Davante Adams",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-179",
+        "number": "179",
+        "player": "Jordan Whittington",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-180",
+        "number": "180",
+        "player": "Terrance Ferguson",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-181",
+        "number": "181",
+        "player": "Byron Young",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-182",
+        "number": "182",
+        "player": "Trent McDuffie",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-183",
+        "number": "183",
+        "player": "Malik Willis",
+        "team": "Miami Dolphins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-184",
+        "number": "184",
+        "player": "Quinn Ewers",
+        "team": "Miami Dolphins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-185",
+        "number": "185",
+        "player": "De'Von Achane",
+        "team": "Miami Dolphins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-186",
+        "number": "186",
+        "player": "Jaylen Wright",
+        "team": "Miami Dolphins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-187",
+        "number": "187",
+        "player": "Malik Washington",
+        "team": "Miami Dolphins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-188",
+        "number": "188",
+        "player": "Ollie Gordon II",
+        "team": "Miami Dolphins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-189",
+        "number": "189",
+        "player": "Kenneth Grant",
+        "team": "Miami Dolphins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-190",
+        "number": "190",
+        "player": "Chop Robinson",
+        "team": "Miami Dolphins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-191",
+        "number": "191",
+        "player": "Kyler Murray",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-192",
+        "number": "192",
+        "player": "J.J. McCarthy",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-194",
+        "number": "194",
+        "player": "Justin Jefferson",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-195",
+        "number": "195",
+        "player": "Jordan Addison",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-196",
+        "number": "196",
+        "player": "Jauan Jennings",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-197",
+        "number": "197",
+        "player": "T.J. Hockenson",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-198",
+        "number": "198",
+        "player": "Dallas Turner",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-199",
+        "number": "199",
+        "player": "Byron Murphy Jr.",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-200",
+        "number": "200",
+        "player": "Drake Maye",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-201",
+        "number": "201",
+        "player": "Rhamondre Stevenson",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-202",
+        "number": "202",
+        "player": "TreVeyon Henderson",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-203",
+        "number": "203",
+        "player": "Kayshon Boutte",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-204",
+        "number": "204",
+        "player": "Kyle Williams",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-205",
+        "number": "205",
+        "player": "Mack Hollins",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-206",
+        "number": "206",
+        "player": "Hunter Henry",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-207",
+        "number": "207",
+        "player": "Robert Spillane",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-208",
+        "number": "208",
+        "player": "Christian Gonzalez",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-209",
+        "number": "209",
+        "player": "Tyler Shough",
+        "team": "New Orleans Saints",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-210",
+        "number": "210",
+        "player": "Spencer Rattler",
+        "team": "New Orleans Saints",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-211",
+        "number": "211",
+        "player": "Travis Etienne Jr.",
+        "team": "New Orleans Saints",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-212",
+        "number": "212",
+        "player": "Alvin Kamara",
+        "team": "New Orleans Saints",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-214",
+        "number": "214",
+        "player": "Juwan Johnson",
+        "team": "New Orleans Saints",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-215",
+        "number": "215",
+        "player": "Taysom Hill",
+        "team": "New Orleans Saints",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-216",
+        "number": "216",
+        "player": "Bryan Bresee",
+        "team": "New Orleans Saints",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-217",
+        "number": "217",
+        "player": "Kool-Aid McKinstry",
+        "team": "New Orleans Saints",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-219",
+        "number": "219",
+        "player": "Cam Skattebo",
+        "team": "New York Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-220",
+        "number": "220",
+        "player": "Tyrone Tracy Jr.",
+        "team": "New York Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-221",
+        "number": "221",
+        "player": "Malik Nabers",
+        "team": "New York Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-222",
+        "number": "222",
+        "player": "Darius Slayton",
+        "team": "New York Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-224",
+        "number": "224",
+        "player": "Theo Johnson",
+        "team": "New York Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-225",
+        "number": "225",
+        "player": "Brian Burns",
+        "team": "New York Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-228",
+        "number": "228",
+        "player": "Breece Hall",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-229",
+        "number": "229",
+        "player": "Braelon Allen",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-230",
+        "number": "230",
+        "player": "Adonai Mitchell",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-231",
+        "number": "231",
+        "player": "Garrett Wilson",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-232",
+        "number": "232",
+        "player": "Mason Taylor",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-233",
+        "number": "233",
+        "player": "T'Vondre Sweat",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-234",
+        "number": "234",
+        "player": "Demario Davis",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-235",
+        "number": "235",
+        "player": "Minkah Fitzpatrick",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-236",
+        "number": "236",
+        "player": "Jalen Hurts",
+        "team": "Philadelphia Eagles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-237",
+        "number": "237",
+        "player": "Saquon Barkley",
+        "team": "Philadelphia Eagles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-238",
+        "number": "238",
+        "player": "Tank Bigsby",
+        "team": "Philadelphia Eagles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-239",
+        "number": "239",
+        "player": "DeVonta Smith",
+        "team": "Philadelphia Eagles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-240",
+        "number": "240",
+        "player": "Dallas Goedert",
+        "team": "Philadelphia Eagles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-241",
+        "number": "241",
+        "player": "Jordan Mailata",
+        "team": "Philadelphia Eagles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-242",
+        "number": "242",
+        "player": "Jalen Carter",
+        "team": "Philadelphia Eagles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-243",
+        "number": "243",
+        "player": "Jihaad Campbell",
+        "team": "Philadelphia Eagles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-244",
+        "number": "244",
+        "player": "Cooper DeJean",
+        "team": "Philadelphia Eagles",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-245",
+        "number": "245",
+        "player": "Aaron Rodgers",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-246",
+        "number": "246",
+        "player": "Will Howard",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-247",
+        "number": "247",
+        "player": "Jaylen Warren",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-248",
+        "number": "248",
+        "player": "Kaleb Johnson",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-249",
+        "number": "249",
+        "player": "DK Metcalf",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-250",
+        "number": "250",
+        "player": "Pat Freiermuth",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-251",
+        "number": "251",
+        "player": "Cameron Heyward",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-253",
+        "number": "253",
+        "player": "Joey Porter Jr.",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-257",
+        "number": "257",
+        "player": "Mike Evans",
+        "team": "San Francisco 49ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-258",
+        "number": "258",
+        "player": "Christian Kirk",
+        "team": "San Francisco 49ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-259",
+        "number": "259",
+        "player": "Ricky Pearsall",
+        "team": "San Francisco 49ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-260",
+        "number": "260",
+        "player": "George Kittle",
+        "team": "San Francisco 49ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-261",
+        "number": "261",
+        "player": "Trent Williams",
+        "team": "San Francisco 49ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-262",
+        "number": "262",
+        "player": "Nick Bosa",
+        "team": "San Francisco 49ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-263",
+        "number": "263",
+        "player": "Fred Warner",
+        "team": "San Francisco 49ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-264",
+        "number": "264",
+        "player": "Sam Darnold",
+        "team": "Seattle Seahawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-265",
+        "number": "265",
+        "player": "Zach Charbonnet",
+        "team": "Seattle Seahawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-267",
+        "number": "267",
+        "player": "Rashid Shaheed",
+        "team": "Seattle Seahawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-268",
+        "number": "268",
+        "player": "Cooper Kupp",
+        "team": "Seattle Seahawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-269",
+        "number": "269",
+        "player": "AJ Barner",
+        "team": "Seattle Seahawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-270",
+        "number": "270",
+        "player": "Byron Murphy II",
+        "team": "Seattle Seahawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-271",
+        "number": "271",
+        "player": "Devon Witherspoon",
+        "team": "Seattle Seahawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-272",
+        "number": "272",
+        "player": "Nick Emmanwori",
+        "team": "Seattle Seahawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-273",
+        "number": "273",
+        "player": "Baker Mayfield",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-274",
+        "number": "274",
+        "player": "Bucky Irving",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-275",
+        "number": "275",
+        "player": "Kenneth Gainwell",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-276",
+        "number": "276",
+        "player": "Emeka Egbuka",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-277",
+        "number": "277",
+        "player": "Jalen McMillan",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-278",
+        "number": "278",
+        "player": "Chris Godwin",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-279",
+        "number": "279",
+        "player": "Tez Johnson",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-280",
+        "number": "280",
+        "player": "Cade Otton",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-281",
+        "number": "281",
+        "player": "Vita Vea",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-282",
+        "number": "282",
+        "player": "Antoine Winfield Jr.",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-283",
+        "number": "283",
+        "player": "Cam Ward",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-284",
+        "number": "284",
+        "player": "Tony Pollard",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-285",
+        "number": "285",
+        "player": "Tyjae Spears",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-286",
+        "number": "286",
+        "player": "Calvin Ridley",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-287",
+        "number": "287",
+        "player": "Elic Ayomanor",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-288",
+        "number": "288",
+        "player": "Gunnar Helm",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-289",
+        "number": "289",
+        "player": "Jeffery Simmons",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-290",
+        "number": "290",
+        "player": "Kevin Winston Jr.",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-291",
+        "number": "291",
+        "player": "Chimere Dike",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-293",
+        "number": "293",
+        "player": "Jacory Croskey-Merritt",
+        "team": "Washington Commanders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-294",
+        "number": "294",
+        "player": "Rachaad White",
+        "team": "Washington Commanders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-295",
+        "number": "295",
+        "player": "Terry McLaurin",
+        "team": "Washington Commanders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-296",
+        "number": "296",
+        "player": "Luke McCaffrey",
+        "team": "Washington Commanders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-297",
+        "number": "297",
+        "player": "Chig Okonkwo",
+        "team": "Washington Commanders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-298",
+        "number": "298",
+        "player": "Laremy Tunsil",
+        "team": "Washington Commanders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-299",
+        "number": "299",
+        "player": "K'Lavon Chaisson",
+        "team": "Washington Commanders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-300",
+        "number": "300",
+        "player": "Mike Sainristil",
+        "team": "Washington Commanders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-303",
+        "number": "303",
+        "player": "Reggie Virgil",
+        "team": "Arizona Cardinals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-304",
+        "number": "304",
+        "player": "Zachariah Branch",
+        "team": "Atlanta Falcons",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-305",
+        "number": "305",
+        "player": "Avieon Terrell",
+        "team": "Atlanta Falcons",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-308",
+        "number": "308",
+        "player": "Elijah Sarratt",
+        "team": "Baltimore Ravens",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-309",
+        "number": "309",
+        "player": "Zion Young",
+        "team": "Baltimore Ravens",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-310",
+        "number": "310",
+        "player": "Skyler Bell",
+        "team": "Buffalo Bills",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-311",
+        "number": "311",
+        "player": "T.J. Parker",
+        "team": "Buffalo Bills",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-312",
+        "number": "312",
+        "player": "Davison Igbinosun",
+        "team": "Buffalo Bills",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-313",
+        "number": "313",
+        "player": "Chris Brazzell II",
+        "team": "Carolina Panthers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-315",
+        "number": "315",
+        "player": "Will Lee III",
+        "team": "Carolina Panthers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-316",
+        "number": "316",
+        "player": "Zavion Thomas",
+        "team": "Chicago Bears",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-317",
+        "number": "317",
+        "player": "Sam Roush",
+        "team": "Chicago Bears",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-318",
+        "number": "318",
+        "player": "Dillon Thieneman",
+        "team": "Chicago Bears",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-319",
+        "number": "319",
+        "player": "Colbie Young",
+        "team": "Cincinnati Bengals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-320",
+        "number": "320",
+        "player": "Cashius Howell",
+        "team": "Cincinnati Bengals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-321",
+        "number": "321",
+        "player": "Tacario Davis",
+        "team": "Cincinnati Bengals",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-322",
+        "number": "322",
+        "player": "Taylen Green",
+        "team": "Cleveland Browns",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-325",
+        "number": "325",
+        "player": "Emmanuel McNeil-Warren",
+        "team": "Cleveland Browns",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-327",
+        "number": "327",
+        "player": "Jaishawn Barham",
+        "team": "Dallas Cowboys",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-330",
+        "number": "330",
+        "player": "Justin Joly",
+        "team": "Denver Broncos",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-331",
+        "number": "331",
+        "player": "Dallen Bentley",
+        "team": "Denver Broncos",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-332",
+        "number": "332",
+        "player": "Kendrick Law",
+        "team": "Detroit Lions",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-334",
+        "number": "334",
+        "player": "Keith Abney II",
+        "team": "Detroit Lions",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-335",
+        "number": "335",
+        "player": "Chris McClellan",
+        "team": "Green Bay Packers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-336",
+        "number": "336",
+        "player": "Dani Dennis-Sutton",
+        "team": "Green Bay Packers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-338",
+        "number": "338",
+        "player": "Marlin Klein",
+        "team": "Houston Texans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-339",
+        "number": "339",
+        "player": "Keylan Rutledge",
+        "team": "Houston Texans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-340",
+        "number": "340",
+        "player": "Kayden McDonald",
+        "team": "Houston Texans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-341",
+        "number": "341",
+        "player": "Deion Burks",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-342",
+        "number": "342",
+        "player": "CJ Allen",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-343",
+        "number": "343",
+        "player": "A.J. Haulcy",
+        "team": "Indianapolis Colts",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-345",
+        "number": "345",
+        "player": "Nate Boerkircher",
+        "team": "Jacksonville Jaguars",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-346",
+        "number": "346",
+        "player": "Albert Regis",
+        "team": "Jacksonville Jaguars",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-347",
+        "number": "347",
+        "player": "Garrett Nussmeier",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-348",
+        "number": "348",
+        "player": "Emmett Johnson",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-349",
+        "number": "349",
+        "player": "Peter Woods",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-350",
+        "number": "350",
+        "player": "Mansoor Delane",
+        "team": "Kansas City Chiefs",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-353",
+        "number": "353",
+        "player": "Jermod McCoy",
+        "team": "Las Vegas Raiders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-354",
+        "number": "354",
+        "player": "Brenen Thompson",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-355",
+        "number": "355",
+        "player": "Akheem Mesidor",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-356",
+        "number": "356",
+        "player": "Genesis Smith",
+        "team": "Los Angeles Chargers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-357",
+        "number": "357",
+        "player": "Ty Simpson",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-358",
+        "number": "358",
+        "player": "CJ Daniels",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-359",
+        "number": "359",
+        "player": "Max Klare",
+        "team": "Los Angeles Rams",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-362",
+        "number": "362",
+        "player": "Chris Bell",
+        "team": "Miami Dolphins",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-363",
+        "number": "363",
+        "player": "Demond Claiborne",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-364",
+        "number": "364",
+        "player": "Caleb Banks",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-365",
+        "number": "365",
+        "player": "Jake Golday",
+        "team": "Minnesota Vikings",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-366",
+        "number": "366",
+        "player": "Behren Morton",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-367",
+        "number": "367",
+        "player": "Eli Raridon",
+        "team": "New England Patriots",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-370",
+        "number": "370",
+        "player": "Bryce Lance",
+        "team": "New Orleans Saints",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-371",
+        "number": "371",
+        "player": "Christen Miller",
+        "team": "New Orleans Saints",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-373",
+        "number": "373",
+        "player": "Francis Mauigoa",
+        "team": "New York Giants",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-376",
+        "number": "376",
+        "player": "Cade Klubnik",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-377",
+        "number": "377",
+        "player": "Omar Cooper Jr.",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-378",
+        "number": "378",
+        "player": "Kenyon Sadiq",
+        "team": "New York Jets",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-383",
+        "number": "383",
+        "player": "Drew Allar",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-384",
+        "number": "384",
+        "player": "Germie Bernard",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-385",
+        "number": "385",
+        "player": "Daylen Everette",
+        "team": "Pittsburgh Steelers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-386",
+        "number": "386",
+        "player": "Kaelon Black",
+        "team": "San Francisco 49ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-388",
+        "number": "388",
+        "player": "Romello Height",
+        "team": "San Francisco 49ers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-390",
+        "number": "390",
+        "player": "Julian Neal",
+        "team": "Seattle Seahawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-391",
+        "number": "391",
+        "player": "Bud Clark",
+        "team": "Seattle Seahawks",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-392",
+        "number": "392",
+        "player": "Ted Hurst",
+        "team": "Tampa Bay Buccaneers",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-395",
+        "number": "395",
+        "player": "Nick Singleton",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-397",
+        "number": "397",
+        "player": "Keldric Faulk",
+        "team": "Tennessee Titans",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-398",
+        "number": "398",
+        "player": "Kaytron Allen",
+        "team": "Washington Commanders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
+      },
+      {
+        "id": "2026-topps-chrome-football-hobby-Base-399",
+        "number": "399",
+        "player": "Antonio Williams",
+        "team": "Washington Commanders",
+        "subset": "Base",
+        "parallel": "Base",
+        "serial": null
       }
     ],
     "uniquePools": true
-  }
+  },
+  "parallelExpansions": [
+    {
+      "sourceParallel": "Base",
+      "targetParallel": "Refractor",
+      "idPrefix": "2026-topps-chrome-football-hobby-Refractor-",
+      "defaultUsd": 2.27,
+      "defaultSamples": 1,
+      "defaultProvenance": "SportsCardsPro Dec 2026 Refractor tier median"
+    }
+  ]
 }

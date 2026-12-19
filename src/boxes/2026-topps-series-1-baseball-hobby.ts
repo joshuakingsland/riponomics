@@ -51,6 +51,7 @@ export default defineBox({
   },
   odds: { slots, rates },
   cardPool,
+  baseSetSize: 350,
   artwork: {
     path: artwork.path,
     samples: artwork.samples,

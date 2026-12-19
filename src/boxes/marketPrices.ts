@@ -114,14 +114,18 @@ export function defaultBoxPrices(box: Box): Prices {
   const realMap = (realBoxPrices as Record<string, Record<string, number>>)[
     box.id
   ];
-  if (realMap) {
+  if (realMap || box.parallelPricing) {
     const out: Prices = {};
     for (const card of box.knownCards) {
-      const usdVal = realMap[card.id];
+      const usdVal = realMap?.[card.id];
       if (typeof usdVal === "number" && usdVal > 0) {
         const [samples, method] = (provenance as Record<string, (string | number)[]>)[card.id];
         out[card.id] = quote(Math.round(usdVal * 100), Number(samples), String(method));
+        continue;
       }
+      const tier = box.parallelPricing?.[card.parallel];
+      if (tier)
+        out[card.id] = quote(tier.cents, tier.samples, tier.provenance);
     }
     return out;
   }
