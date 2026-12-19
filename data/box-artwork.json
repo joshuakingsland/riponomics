@@ -35366,7 +35366,9 @@
         "id": "box",
         "player": "2026 Topps Allen & Ginter Baseball Hobby Box",
         "ext": "webp",
-        "landscape": true
+        "landscape": true,
+        "source": "https://www.checklistinsider.com/2026-topps-allen-ginter-baseball",
+        "asset": "https://xcdn.checklistinsider.com/public/2026/09/2026-Topps-Allen-Ginter-Baseball-Sealed-Hobby-box.jpeg"
       },
       {
         "id": "2026-topps-allen-ginter-baseball-hobby-Base-78",
@@ -46078,7 +46080,9 @@
         "id": "box",
         "player": "2026/27 Topps Hoops Basketball Hobby Box",
         "ext": "webp",
-        "landscape": false
+        "landscape": false,
+        "source": "https://www.checklistinsider.com/2026-27-topps-nba-hoops-basketball",
+        "asset": "https://xcdn.checklistinsider.com/public/2026/11/2026-27-Topps-NBA-Hoops-Basketball-Sealed-hobby-box.jpeg"
       },
       {
         "id": "2026-27-topps-hoops-basketball-hobby-Base-92",

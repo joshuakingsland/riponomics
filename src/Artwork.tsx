@@ -446,11 +446,7 @@ function PackBackdrop({ t, id }: { t: BoxTheme; id: string }) {
   );
 }
 
-// The supplied box file for these products is a "no image available" graphic.
-const missingBoxPhotos = new Set(["2026-topps-allen-ginter-baseball-hobby"]);
-
 export function boxPhotoSrc(box: Box): string | null {
-  if (missingBoxPhotos.has(box.id)) return null;
   const photo = box.artwork.samples.find((s) => s.id === "box");
   return photo ? artworkSrc(photo, box.artwork.path) : null;
 }
@@ -517,16 +513,6 @@ export function Pack({ box }: { box: Box }) {
       />
     );
   }
-  if (missingBoxPhotos.has(box.id))
-    return (
-      <div
-        className="packet packetFallback"
-        role="img"
-        aria-label={box.name + " (no box photo available)"}
-      >
-        <BoxWordmark box={box} />
-      </div>
-    );
   const { title, subtitle } = box.artwork.wrapper;
   const t = themeFor(box);
   const uid = "pk-" + box.id.replace(/[^a-z0-9]/gi, "");
