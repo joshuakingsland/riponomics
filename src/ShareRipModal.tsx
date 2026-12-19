@@ -26,11 +26,11 @@ function siteUrl() {
 // X allows 280 characters and counts any link as 23 plus a space.
 const POST_LIMIT = 250;
 
-function postText(box: Box, opening: Opening, best: RankedPull | undefined) {
+export function postText(box: Box, opening: Opening, best: RankedPull | undefined) {
   const s = shareStats(opening);
   const head =
     `Simulated rip: ${box.setName} ${opening.unit === "box" ? box.format : "pack"}\n\n` +
-    `Spent ${s.spent}\nPulled ${s.pulled}\nNet ${s.net} (ROI ${s.roi})`;
+    `Spent ${s.spent}\nGross value ${s.gross}\nNet proceeds ${s.netProceeds}\nProfit / loss ${s.profitLoss} (ROI ${s.roi})`;
   if (!best) return head;
   const value = best.price ? ` (${usd(best.price.cents)})` : "";
   const name = `${best.card.player} ${cardTypeWithRun(box, best.card)}`;
@@ -95,7 +95,7 @@ export function ShareRipModal({
     }
   }
 
-  const { spent, pulled, net, roi } = shareStats(opening);
+  const { spent, gross, netProceeds, profitLoss, roi } = shareStats(opening);
   // Encode spaces as %20: some X apps show a "+" literally.
   const intent =
     "https://x.com/intent/tweet?text=" +
@@ -105,7 +105,7 @@ export function ShareRipModal({
 
   return (
     <Modal title="Share rip" fictional={box.demo} close={close}>
-      <div className="sharePreview" aria-busy={!image && !failed}>
+      <div className="sharePreview" style={{ aspectRatio: "4 / 5", width: "min(100%, 48vh)", marginInline: "auto" }} aria-busy={!image && !failed}>
         {image ? (
           // A generated data URL has nothing for the Next image server to do.
           // eslint-disable-next-line @next/next/no-img-element
@@ -113,7 +113,7 @@ export function ShareRipModal({
             src={image.url}
             width={SHARE_WIDTH}
             height={SHARE_HEIGHT}
-            alt={`${box.setName} rip. Spent ${spent}, pulled ${pulled}, net ${net}, ROI ${roi}.`}
+            alt={`${box.setName} rip. Spent ${spent}, gross value ${gross}, net proceeds ${netProceeds}, profit / loss ${profitLoss}, ROI ${roi}.`}
           />
         ) : (
           <p role={failed ? "alert" : undefined}>

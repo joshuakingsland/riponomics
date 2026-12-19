@@ -1,5 +1,5 @@
 import { pullTier } from "./badges";
-// Draws one finished rip as a 1200x675 receipt, sized for a post on X.
+import { boxPhotoSrc } from "./Artwork";
 import { cardTeam, type Box, type Card } from "./boxes";
 import { artworkFor, variantKind } from "./artworkLookup";
 import { cardTypeName, cardTypeWithRun, printRun } from "./cardType";
@@ -8,10 +8,9 @@ import { roi } from "./pricing";
 import type { RankedPull } from "./Results";
 import type { Opening } from "./session";
 
-export const SHARE_WIDTH = 1200;
-export const SHARE_HEIGHT = 675;
+export const SHARE_WIDTH = 1080;
+export const SHARE_HEIGHT = 1350;
 const MARGIN = 48;
-const MAX_PULLS = 4;
 
 export const sharePalette = {
   bg: "#F3ECDD",
@@ -40,17 +39,19 @@ export type ShareCardInput = {
   pulls: readonly RankedPull[];
 };
 
-/** The four scoreboard figures, counted the same way as the rip scoreboard. */
 export function shareStats({ result: r }: Opening) {
-  const known = r.missing < r.count;
-  const profit = known ? r.net - r.spend : null;
-  const ratio = profit === null ? null : roi(profit, r.spend);
+  const profit = r.net - r.spend;
+  const ratio = roi(profit, r.spend);
   return {
     spent: usd(r.spend),
-    pulled: known ? usd(r.gross) : "—",
-    net: profit === null ? "—" : (profit > 0 ? "+" : "") + usd(profit),
+    gross: usd(r.gross),
+    netProceeds: usd(r.net),
+    profitLoss: (profit > 0 ? "+" : "") + usd(profit),
     roi: ratio === null ? "—" : pct(ratio),
-    profit: profit ?? 0,
+    profit,
+    excludedNote: r.missing
+      ? `excludes ${r.missing} unpriced card${r.missing === 1 ? "" : "s"}`
+      : null,
   };
 }
 
@@ -224,6 +225,10 @@ function drawCard(
     });
     return;
   }
+  drawPhoto(ctx, photo, area);
+}
+
+function drawPhoto(ctx: Ctx, photo: HTMLImageElement, area: Rect) {
   const scale = Math.min(
     area.w / photo.naturalWidth,
     area.h / photo.naturalHeight,
@@ -249,119 +254,51 @@ const priceText = (p: RankedPull) =>
   p.price ? usd(p.price.cents) : "Unpriced";
 function priceColor(p: RankedPull, box: Box) {
   const tier = pullTier(p, box);
-  return tier === "chase" ? color.gold : tier === "hit" ? color.gain : color.ink;
+  return tier === "chase"
+    ? color.gold
+    : tier === "hit"
+      ? color.gain
+      : color.ink;
 }
 
-function drawPulls(
-  ctx: Ctx,
-  box: Box,
-  pulls: readonly RankedPull[],
-  photos: readonly (HTMLImageElement | null)[],
-  { x, y, w, h }: Rect,
-) {
-  const n = pulls.length;
-  const column = w / n - 16;
-
-  pulls.forEach((pull, i) => {
-    const photo = photos[i];
-    const left = x + i * (column + 16) + 6;
-    ctx.fillStyle = color.ink;
-    ctx.fillRect(left + 4, y - 8, column, h + 24);
-    ctx.fillStyle = color.card;
-    ctx.fillRect(left, y - 12, column, h + 24);
-    ctx.strokeStyle = color.ink;
-    ctx.lineWidth = 2;
-    ctx.strokeRect(left, y - 12, column, h + 24);
-    ctx.strokeStyle = color.muted;
-    ctx.lineWidth = 1;
-    ctx.strokeRect(left + 5, y - 7, column - 10, h + 14);
-    const name = pull.card.player.toUpperCase();
-    const detail = cardLine(box, pull.card);
-
-    if (n > 2) {
-      // Card above its caption.
-      const inner = column - 32;
-      const mid = left + column / 2;
-      drawCard(ctx, box, pull, photo, {
-        x: left + 16,
-        y,
-        w: inner,
-        h: h - 94,
-      });
-      ctx.font = font(700, 26, "display");
-      write(
-        ctx,
-        ellipsize(ctx, name, inner),
-        mid,
-        y + h - 62,
-        color.ink,
-        "center",
-      );
-      ctx.font = font(400, 15, "body");
-      write(
-        ctx,
-        ellipsize(ctx, detail, inner),
-        mid,
-        y + h - 37,
-        color.muted,
-        "center",
-      );
-      ctx.font = font(700, 25, "mono");
-      write(ctx, priceText(pull), mid, y + h - 5, priceColor(pull, box), "center");
-      return;
-    }
-
-    // One or two cards: a large card with its details beside it.
-    const solo = n === 1;
-    const gap = solo ? 56 : 28;
-    const pad = 16;
-    const wide = photo && photo.naturalWidth > photo.naturalHeight;
-    const cardWidth = wide ? (solo ? 440 : 270) : (h * 5) / 7;
-    const space = column - 2 * pad - cardWidth - gap;
-    const size = solo
-      ? { name: 68, detail: 23, price: 60 }
-      : { name: 38, detail: 17, price: 34 };
-    ctx.font = font(700, size.name, "display");
-    const names = wrap(ctx, name, space, 2);
-    let textWidth = Math.max(...names.map((s) => ctx.measureText(s).width));
-    ctx.font = font(400, size.detail, "body");
-    const details = wrap(ctx, detail, space, 2);
-    textWidth = Math.max(
-      textWidth,
-      ...details.map((s) => ctx.measureText(s).width),
-    );
-    fit(ctx, priceText(pull), space, 700, size.price, "mono");
-    const priceFont = ctx.font;
-    textWidth = Math.max(textWidth, ctx.measureText(priceText(pull)).width);
-
-    const start = left + (column - cardWidth - gap - textWidth) / 2;
-    drawCard(ctx, box, pull, photo, { x: start, y, w: cardWidth, h });
-    const tx = start + cardWidth + gap;
-    const block =
-      names.length * size.name +
-      details.length * size.detail * 1.45 +
-      size.price * 1.35;
-    let ty = y + (h - block) / 2 + size.name * 0.8;
-    ctx.font = font(700, size.name, "display");
-    for (const s of names) {
-      write(ctx, s, tx, ty, color.ink);
-      ty += size.name;
-    }
-    ty += size.detail * 0.8 - size.name * 0.55;
-    ctx.font = font(400, size.detail, "body");
-    for (const s of details) {
-      write(ctx, s, tx, ty, color.muted);
-      ty += size.detail * 1.45;
-    }
-    ctx.font = priceFont;
-    write(ctx, priceText(pull), tx, ty + size.price * 0.8, priceColor(pull, box));
-  });
+export function shareCardText({ box, opening, pulls }: ShareCardInput) {
+  const best = pulls[0];
+  const stats = shareStats(opening);
+  return {
+    brand: "RIPONOMICS",
+    badge: "SIMULATED",
+    title: box.setName,
+    format:
+      box.format.toUpperCase() +
+      (opening.unit === "pack" ? " · SINGLE PACK" : "") +
+      (box.demo ? " · FICTIONAL DATA" : ""),
+    player: best?.card.player ?? "No cards",
+    detail: best ? cardLine(box, best.card) : "",
+    price: best ? priceText(best) : "",
+    rows: [
+      ["Spent", stats.spent],
+      ["Gross value", stats.gross],
+      ["Net proceeds", stats.netProceeds],
+      ["Profit / loss", stats.profitLoss],
+      ["ROI", stats.roi],
+    ] as const,
+    profit: stats.profit,
+    note: stats.excludedNote,
+    site: "riponomics.vercel.app",
+    footer: "Simulated opening · No real cards or purchases",
+  };
 }
 
 function draw(
-  { box, opening, pulls }: ShareCardInput,
-  photos: readonly (HTMLImageElement | null)[],
+  input: ShareCardInput,
+  photo: HTMLImageElement | null,
+  boxPhoto: HTMLImageElement | null,
 ) {
+  const {
+    box,
+    pulls: [best],
+  } = input;
+  const copy = shareCardText(input);
   const canvas = document.createElement("canvas");
   canvas.width = SHARE_WIDTH;
   canvas.height = SHARE_HEIGHT;
@@ -377,101 +314,88 @@ function draw(
   ctx.strokeStyle = color.ink;
   ctx.lineWidth = 2;
   for (const inset of [8, 14]) {
-    ctx.strokeRect(inset, inset, SHARE_WIDTH - inset * 2, SHARE_HEIGHT - inset * 2);
+    ctx.strokeRect(
+      inset,
+      inset,
+      SHARE_WIDTH - inset * 2,
+      SHARE_HEIGHT - inset * 2,
+    );
   }
   ctx.fillStyle = color.loss;
   ctx.fillRect(15, 15, SHARE_WIDTH - 30, 6);
 
-  // Header
-  ctx.font = font(800, 46, "display");
-  write(ctx, "RIPONOMICS", MARGIN, 69, color.ink);
-  const room = width - ctx.measureText("RIPONOMICS").width - 48;
-  const title = box.setName.toUpperCase();
-  fit(ctx, title, room, 700, 30, "display", 18);
-  write(ctx, ellipsize(ctx, title, room), right, 53, color.navy, "right");
-  ctx.font = font(600, 19, "display");
-  const format =
-    box.format.toUpperCase() +
-    (opening.unit === "pack" ? " · SINGLE PACK" : "");
-  write(ctx, format, right, 78, color.muted, "right");
-  ctx.fillStyle = color.kraft;
-  ctx.fillRect(24, 92, SHARE_WIDTH - 48, 118);
+  fit(ctx, copy.brand, 660, 800, 94, "display");
+  write(ctx, copy.brand, MARGIN, 124, color.ink);
   ctx.save();
-  ctx.setLineDash([6, 4]);
+  ctx.translate(880, 93);
+  ctx.rotate(-0.06);
+  ctx.strokeStyle = color.loss;
+  ctx.lineWidth = 5;
+  ctx.strokeRect(-148, -36, 296, 72);
   ctx.lineWidth = 1;
-  ctx.beginPath();
-  for (const y of [92, 210, 618]) {
-    ctx.moveTo(24, y + 0.5);
-    ctx.lineTo(SHARE_WIDTH - 24, y + 0.5);
-  }
-  ctx.stroke();
+  ctx.strokeRect(-141, -29, 282, 58);
+  fit(ctx, copy.badge, 260, 800, 43, "display");
+  write(ctx, copy.badge, 0, 14, color.loss, "center");
   ctx.restore();
 
-  // Scoreboard
-  const stats = shareStats(opening);
+  ctx.fillStyle = color.kraft;
+  ctx.fillRect(MARGIN, 164, width, 172);
+  if (boxPhoto) drawPhoto(ctx, boxPhoto, { x: 67, y: 174, w: 152, h: 152 });
+  const titleX = boxPhoto ? 243 : 76;
+  const room = right - titleX - 24;
+  fit(ctx, copy.title, room, 700, 52, "display");
+  write(ctx, copy.title, titleX, 244, color.navy);
+  fit(ctx, copy.format, room, 700, 30, "mono");
+  write(ctx, copy.format, titleX, 296, color.muted);
+
+  ctx.fillStyle = color.ink;
+  ctx.fillRect(54, 366, width, 398);
+  ctx.fillStyle = color.card;
+  ctx.fillRect(MARGIN, 360, width, 398);
+  ctx.strokeRect(MARGIN, 360, width, 398);
+  if (best) drawCard(ctx, box, best, photo, { x: 72, y: 384, w: 280, h: 350 });
+  const x = 388;
+  const space = right - x - 24;
+  ctx.fillStyle = color.navy;
+  ctx.fillRect(x, 393, 208, 48);
+  ctx.font = font(700, 30, "mono");
+  write(ctx, "BEST PULL", x + 104, 427, color.card, "center");
+  fit(ctx, copy.player, space, 800, 62, "display");
+  write(ctx, copy.player, x, 519, color.ink);
+  ctx.font = font(400, 30, "body");
+  wrap(ctx, copy.detail, space, 3).forEach((line, i) =>
+    write(ctx, line, x, 568 + i * 36, color.muted),
+  );
+  if (best) {
+    fit(ctx, copy.price, space, 700, 66, "mono");
+    write(ctx, copy.price, x, 717, priceColor(best, box));
+    if (photo && artworkFor(box)(best.card).kind === "simulated") {
+      ctx.font = font(400, 20, "body");
+      write(ctx, "Base card shown", right - 24, 746, color.muted, "right");
+    }
+  }
+
   const signed =
-    stats.profit > 0 ? color.gain : stats.profit < 0 ? color.loss : color.ink;
-  const cell = width / 4;
-  (
-    [
-      ["SPENT", stats.spent, color.ink],
-      ["PULLED", stats.pulled, color.ink],
-      ["NET", stats.net, signed],
-      ["ROI", stats.roi, signed],
-    ] as const
-  ).forEach(([label, value, fill], i) => {
-    const x = MARGIN + i * cell + (i ? 24 : 0);
-    if (i) rule(ctx, Math.round(MARGIN + i * cell), 92, 1, 118);
-    ctx.font = font(600, 19, "display");
-    write(ctx, label, x, 128, color.navy);
-    fit(ctx, value, cell - (i ? 40 : 24), 700, 46, "mono");
-    write(ctx, value, x, 182, fill);
+    copy.profit > 0 ? color.gain : copy.profit < 0 ? color.loss : color.ink;
+  rule(ctx, MARGIN, 986, width, 3);
+  rule(ctx, MARGIN, 994, width, 1);
+  copy.rows.forEach(([label, value], i) => {
+    const emphasized = i >= 3;
+    const y = [838, 901, 964, 1074, 1150][i];
+    ctx.font = font(700, emphasized ? 49 : 37, "display");
+    write(ctx, label, MARGIN, y, color.navy);
+    fit(ctx, value, 615, 700, emphasized ? 78 : 47, "mono");
+    write(ctx, value, right, y, emphasized ? signed : color.ink, "right");
   });
-
-  // Pulls
-  const r = opening.result;
-  const standIn = pulls.some(
-    ({ card }, i) => photos[i] && artworkFor(box)(card).kind === "simulated",
-  );
-  ctx.font = font(700, 21, "display");
-  write(
-    ctx,
-    pulls.length > 1 ? "TOP PULLS" : "THE PULL",
-    MARGIN,
-    238,
-    color.navy,
-  );
-  ctx.font = font(400, 14, "body");
-  write(
-    ctx,
-    [
-      box.demo ? "Demo, fictional data" : "Simulated rip",
-      r.count + (r.count === 1 ? " card" : " cards"),
-      r.missing ? r.missing + " unpriced" : "",
-      "Net after selling costs",
-      standIn ? "Some photos show the base card" : "",
-    ]
-      .filter(Boolean)
-      .join("  ·  "),
-    right,
-    237,
-    color.muted,
-    "right",
-  );
-  drawPulls(ctx, box, pulls, photos, { x: MARGIN, y: 266, w: width, h: 328 });
-
-  // Footer
-  ctx.font = font(700, 23, "display");
-  write(ctx, "riponomics.com", MARGIN, 647, color.navy);
-  ctx.font = font(400, 16, "body");
-  write(
-    ctx,
-    "Real odds. Real comps. Rip before you buy.",
-    right,
-    646,
-    color.muted,
-    "right",
-  );
+  if (copy.note) {
+    ctx.font = font(400, 27, "body");
+    write(ctx, copy.note, right, 1193, color.muted, "right");
+  }
+  rule(ctx, MARGIN, 1214, width, 2);
+  ctx.font = font(700, 36, "display");
+  write(ctx, copy.site, 540, 1261, color.navy, "center");
+  ctx.font = font(400, 25, "body");
+  write(ctx, copy.footer, 540, 1304, color.muted, "center");
   return canvas;
 }
 
@@ -502,39 +426,29 @@ function loadPhoto(src: string) {
     image.onload = () => resolve(image.naturalWidth ? image : null);
     image.onerror = () => resolve(null);
   });
+  image.crossOrigin = "anonymous";
   image.src = src;
   return Promise.race([loaded, timeout(6000)]);
 }
 
 /** Draws the receipt. Missing photos become typographic cards. */
 export async function renderShareCard(input: ShareCardInput) {
-  const top = { ...input, pulls: input.pulls.slice(0, MAX_PULLS) };
-  const resolve = artworkFor(input.box);
-  const text =
-    "RIPONOMICS $0123456789 " +
-    input.box.setName +
-    top.pulls
-      .map((p) => p.card.player + p.card.team + cardTypeName(p.card))
-      .join("");
-  const [photos] = await Promise.all([
-    Promise.all(
-      top.pulls.map(({ card }) => {
-        const art = resolve(card);
-        return art.kind === "svg" ? null : loadPhoto(art.src);
-      }),
-    ),
+  const best = input.pulls[0];
+  const art = best && artworkFor(input.box)(best.card);
+  const boxSrc = boxPhotoSrc(input.box);
+  const text = JSON.stringify(shareCardText(input));
+  const [photo, boxPhoto] = await Promise.all([
+    art && art.kind !== "svg" ? loadPhoto(art.src) : null,
+    boxSrc ? loadPhoto(boxSrc) : null,
     loadFonts(text + text.toUpperCase()),
   ]);
-  const canvas = draw(top, photos);
+  const canvas = draw(input, photo, boxPhoto);
   try {
     canvas.getContext("2d")!.getImageData(0, 0, 1, 1);
     return canvas;
   } catch {
     // Photos opened from a file:// page block export, so leave them out.
-    return draw(
-      top,
-      photos.map(() => null),
-    );
+    return draw(input, null, null);
   }
 }
 

@@ -45,11 +45,18 @@ export function Header() {
   return (
     <header className="bar">
       <div className="width">
-        {/* A plain link: next/link changes the hash without a hashchange event. */}
-        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-        <a className="logo" href="/#rip" aria-label="Riponomics home">
-          RIPONOMICS
-        </a>
+        <div className="brand">
+          {/* A plain link: next/link changes the hash without a hashchange event. */}
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+          <a className="logo" href="/#rip" aria-label="Riponomics home">
+            RIPONOMICS
+          </a>
+          <p className="tagline">
+            {
+              "Rip virtual boxes. Discover the real odds. See what you'd actually make."
+            }
+          </p>
+        </div>
         <nav>
           {(
             [

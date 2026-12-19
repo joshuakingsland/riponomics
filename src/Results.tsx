@@ -197,6 +197,12 @@ export function resultText(o: Opening) {
     { model, demo: fictional } = box,
     bonus = bonusText(bonusStats([o]), box),
     bonusLine = bonus && "\n" + bonus;
+  const { value, note } = sessionProfitDisplay(r.net, r.spend, r.missing);
+  const ratio = roi(r.net - r.spend, r.spend);
+  const ledger =
+    ` • Spent ${usd(r.spend)} • Gross value ${usd(r.gross)} • Net proceeds ${usd(r.net)}` +
+    ` • Profit / loss ${value}${note ? " (" + note + ")" : ""}` +
+    ` • ROI ${ratio === null ? "—" : pct(ratio)}`;
   if (!fictional) {
     const pulls = sortOpeningCards(o, box)
       .filter((p) => !isPlainBase(p.card))
@@ -215,14 +221,8 @@ export function resultText(o: Opening) {
       " • " +
       r.count +
       (r.count === 1 ? " card" : " cards") +
-      " • cost " +
-      usd(r.spend) +
-      (r.missing < r.count
-        ? " • est. value " + usd(r.gross) + " • net " + usd(r.net)
-        : "") +
-      " • " +
-      r.missing +
-      " unpriced.\n" +
+      ledger +
+      ".\n" +
       (pulls.join(" | ") || "All base cards") +
       bonusLine
     );
@@ -233,15 +233,8 @@ export function resultText(o: Opening) {
     o.seed +
     " • " +
     r.count +
-    " cards • cost " +
-    usd(r.spend) +
-    " • gross " +
-    usd(r.gross) +
-    " • net " +
-    usd(r.net) +
-    (r.missing
-      ? " partial only, " + r.missing + " unpriced"
-      : " • P/L " + usd(r.profit!)) +
+    " cards" +
+    ledger +
     (r.best
       ? " • best priced " +
         r.best.player +
@@ -253,6 +246,23 @@ export function resultText(o: Opening) {
     bonusLine
   );
 }
+/**
+ * Profit or loss as the Rip ledger counts it, with unpriced cards at $0. The
+ * note says how many cards that leaves out.
+ */
+export function sessionProfitDisplay(
+  net: number,
+  spend: number,
+  missing: number,
+): { value: string; note: string | null } {
+  const profit = net - spend;
+  return {
+    value: (profit > 0 ? "+" : "") + usd(profit),
+    note: missing ? "excludes " + plural(missing, "unpriced card") : null,
+  };
+}
+const profitClass = (profit: number) =>
+  profit < 0 ? "loss" : profit > 0 ? "gain" : "";
 export function Score({
   model,
   history,
@@ -263,7 +273,7 @@ export function Score({
   reset: () => void;
 }) {
   const r = totals(history),
-    gain = r.net - r.spend;
+    profit = sessionProfitDisplay(r.net, r.spend, r.missing);
   const box = catalog.bySku(model.sku),
     real = !box.demo;
   const bonusCount = bonusPerBox(model);
@@ -275,19 +285,14 @@ export function Score({
           ["Cards", r.count],
           ["Gross value", "—"],
           ["Net proceeds", "—"],
-          ["Profit / loss", "Unknown"],
+          ["Profit / loss", profit.value],
           ["Unpriced", r.missing],
         ]
       : [
           ["Spent", usd(r.spend)],
           ["Gross value", usd(r.gross)],
           ["Net proceeds", usd(r.net)],
-          [
-            "Profit / loss",
-            r.missing
-              ? "Unknown"
-              : (gain > 0 ? "+" : "") + usd(gain),
-          ],
+          ["Profit / loss", profit.value],
           ["Best card", r.best ? usd(r.highest) : "—"],
           ["Unpriced", r.missing],
         ];
@@ -305,15 +310,14 @@ export function Score({
             <small>{key}</small>
             <strong
               className={
-                key === "Profit / loss" && gain && !r.missing
-                  ? gain < 0
-                    ? "loss"
-                    : "gain"
-                  : ""
+                key === "Profit / loss" ? profitClass(r.net - r.spend) : ""
               }
             >
               {value}
             </strong>
+            {key === "Profit / loss" && profit.note && (
+              <span className="profitNote">{profit.note}</span>
+            )}
           </div>
         ))}
       </div>
@@ -363,6 +367,7 @@ export function OpeningResult({
   const noPrices = o.result.count === o.result.missing;
   const r = o.result;
   const ratio = roi(r.net - r.spend, r.spend);
+  const profit = sessionProfitDisplay(r.net, r.spend, r.missing);
   const bonus = useMemo(() => bonusStats([o]), [o]);
   const ranked = useMemo(() => sortOpeningCards(o, box), [o, box]);
   const inner = (
@@ -390,14 +395,9 @@ export function OpeningResult({
               ["Net proceeds", noPrices ? "—" : usd(r.net), ""],
               [
                 "Profit / loss",
-                noPrices || r.profit === null
-                  ? "Unknown"
-                  : (r.profit > 0 ? "+" : "") + usd(r.profit),
-                !noPrices && r.profit !== null && r.profit !== 0
-                  ? r.profit < 0
-                    ? "loss"
-                    : "gain"
-                  : "",
+                profit.value,
+                profitClass(r.net - r.spend),
+                profit.note,
               ],
               [
                 "ROI",
@@ -408,10 +408,11 @@ export function OpeningResult({
                     : "gain"
                   : "",
               ],
-            ].map(([k, v, cls]) => (
+            ].map(([k, v, cls, excluded]) => (
               <div key={k}>
                 <small>{k}</small>
-                <strong className={cls}>{v}</strong>
+                <strong className={cls ?? ""}>{v}</strong>
+                {excluded && <span className="profitNote">{excluded}</span>}
               </div>
             ))}
           </div>
@@ -481,13 +482,15 @@ const TierStamp = ({ tier }: { tier: ReturnType<typeof pullTier> }) =>
     </span>
   );
 
-/** Showcase of the most valuable card of a rip, above its card grid. */
+/** Showcase of a rip's most valuable card and what the rip cost and returned. */
 function TopPull({
   pull: { card, cents, sourceLabel, ...pull },
+  result: { spend, net },
   box,
   open,
 }: {
   pull: RankedPull;
+  result: Opening["result"];
   box: Box;
   open: () => void;
 }) {
@@ -516,6 +519,16 @@ function TopPull({
           <strong>{usd(cents)}</strong>
           <SerialStamp run={printRun(box, card)} />
           <TierStamp tier={tier} />
+        </span>
+      </span>
+      <span className="topPullVerdict">
+        <span>
+          You spent <strong>{usd(spend)}</strong>
+        </span>{" "}
+        <span className="verdictArrow">→</span>{" "}
+        <span>
+          {"you'd net "}
+          <strong className={profitClass(net - spend)}>{usd(net)}</strong>
         </span>
       </span>
     </button>
@@ -583,7 +596,14 @@ function PullGrid({
 
   return (
     <>
-      {top && <TopPull pull={top} box={box} open={() => inspect(top)} />}
+      {o && top && (
+        <TopPull
+          pull={top}
+          result={o.result}
+          box={box}
+          open={() => inspect(top)}
+        />
+      )}
 
       {/* Filter & Pagination Bar */}
       <div className="pullToolbar">

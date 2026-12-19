@@ -111,7 +111,9 @@ export function PricesPanel({
 }) {
   const [error, message] = useState("");
   const real = !box.demo,
-    cards = box.knownCards;
+    cards = box.knownCards,
+    // The model's only cards outside knownCards are its unmodeled hits.
+    hasUnmodeled = box.model.cards.length > cards.length;
   const quotes = Object.values(prices);
   // Boxes without a template file offer a few generated placeholder rows.
   const template =
@@ -130,8 +132,15 @@ export function PricesPanel({
   return (
     <>
       <h3>
-        {quotes.length}/{cards.length} variants priced
+        {quotes.length.toLocaleString("en-US")}/
+        {cards.length.toLocaleString("en-US")} modeled variants priced
       </h3>
+      {hasUnmodeled && (
+        <p>
+          This box can also produce unmodeled hits. They aren’t in the modeled
+          checklist, have no price and count as $0.00.
+        </p>
+      )}
       <p>{snapshot(prices)}</p>
       <p>
         {quotes.filter((q) => flags(q).includes("Stale")).length} stale (over 90

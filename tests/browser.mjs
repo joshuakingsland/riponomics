@@ -137,7 +137,7 @@ async function assertShareRip(boxId) {
     };
   });
   assert(image.png, `${boxId}: share preview is not a PNG data URL`);
-  assert.deepEqual([image.width, image.height], [1200, 675], boxId);
+  assert.deepEqual([image.width, image.height], [1080, 1350], boxId);
   assert(image.colors > 50, `${boxId}: share preview looks blank`);
 
   const [download] = await Promise.all([
@@ -158,8 +158,10 @@ async function assertShareRip(boxId) {
   const intent = new URL(await post.getAttribute("href"));
   assert.equal(intent.origin + intent.pathname, "https://x.com/intent/tweet");
   const text = intent.searchParams.get("text");
-  for (const part of ["Spent $", "Pulled ", "Net ", "ROI "])
+  for (const part of ["Spent $", "Gross value ", "Net proceeds ", "Profit / loss ", "ROI "])
     assert(text.includes(part), `${boxId}: post is missing "${part}"`);
+  for (const part of ["Pulled $", "Net $"])
+    assert(!text.includes(part), `${boxId}: post contains "${part}"`);
   // A plain base card can be the most valuable pull, but it is not a hit.
   assert.match(text, /Top (hit|pull): /, boxId);
   assert.doesNotMatch(text, /Top hit: .* Base( \(|$)/m, boxId);
