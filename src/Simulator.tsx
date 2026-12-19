@@ -38,7 +38,7 @@ import {
 } from "./session";
 import { Money, Badge, Modal, Share, usd, pct, seed } from "./Common";
 import { ArtworkCoverage, Pack } from "./Artwork";
-import { OpeningResult, Score, resultText } from "./Results";
+import { OpeningResult, SessionResult, Score, resultText } from "./Results";
 import { ShareRipModal } from "./ShareRipModal";
 
 const Batch = dynamic(
@@ -386,7 +386,9 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
             </div>
 
             {/* Card Grid Area */}
-            {latest ? (
+            {latest && scoreTab === "session" ? (
+              <SessionResult history={session.history} />
+            ) : latest ? (
               <OpeningResult
                 key={latest.seed + "-" + session.history.length}
                 opening={latest}

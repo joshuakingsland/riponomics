@@ -7,7 +7,7 @@ import { Modal } from "./Common";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { type Session, totals, type Opening } from "./session";
 import { usd, pct } from "./Common";
-import { priceSourceLabel, roi, flagNotes, type Quote } from "./pricing";
+import { priceSourceLabel, roi, flagNotes } from "./pricing";
 import {
   bonusStats,
   bonusText,
@@ -22,75 +22,12 @@ import {
   catalog,
   unresolved,
   type Box,
-  type Card,
 } from "./boxes";
 import { demo, product, type Model } from "./model";
 
-export type RankedPull = {
-  card: Card;
-  price: Quote | undefined;
-  cents: number;
-  packIndex: number;
-  cardIndex: number;
-  sourceLabel: string;
-  isBonus: boolean;
-};
+import { sortOpeningCards, sortSessionCards, type RankedPull, type SessionPull } from "./sessionCards";
 
-export { isPlainBase, pullTier };
-
-const groupRank: Record<string, number> = {
-  Hit: 4,
-  Parallel: 3,
-  Insert: 2,
-  Other: 1,
-  Base: 0,
-};
-
-/**
- * Flatten an opening's packs and sort all cards highest-to-lowest by market
- * value, with deterministic tie-breaking (rarity group, player, card number,
- * then original draw order). Unpriced cards always sort after priced cards.
- */
-export function sortOpeningCards(
-  o: Pick<Opening, "packs" | "prices" | "sources" | "sku">,
-  box: Pick<Box, "groupOf"> = catalog.bySku(o.sku),
-): RankedPull[] {
-  const flat: RankedPull[] = [];
-  o.packs.forEach((pack, packIndex) => {
-    const src = o.sources[packIndex];
-    const isBonus = src?.kind === "bonus";
-    const sourceLabel = src?.label || (isBonus ? "Bonus pack" : "Pack " + (packIndex + 1));
-    pack.forEach((card, cardIndex) => {
-      const price = o.prices[card.id];
-      flat.push({
-        card,
-        price,
-        cents: price ? price.cents : -1,
-        packIndex,
-        cardIndex,
-        sourceLabel,
-        isBonus,
-      });
-    });
-  });
-
-  flat.sort((a, b) => {
-    if (b.cents !== a.cents) return b.cents - a.cents;
-    const ga = groupRank[box.groupOf(a.card.parallel) ?? "Base"] ?? 0;
-    const gb = groupRank[box.groupOf(b.card.parallel) ?? "Base"] ?? 0;
-    if (gb !== ga) return gb - ga;
-    const byPlayer = a.card.player.localeCompare(b.card.player);
-    if (byPlayer !== 0) return byPlayer;
-    const byNumber = a.card.number.localeCompare(b.card.number, undefined, {
-      numeric: true,
-    });
-    if (byNumber !== 0) return byNumber;
-    if (a.packIndex !== b.packIndex) return a.packIndex - b.packIndex;
-    return a.cardIndex - b.cardIndex;
-  });
-
-  return flat;
-}
+export { isPlainBase, pullTier, sortOpeningCards, type RankedPull };
 
 export function describe(
   unit: string,
@@ -368,11 +305,6 @@ export function OpeningResult({
   share: () => void;
   embedded?: boolean;
 }) {
-  const [view, inspect] = useState<RankedPull | null>(null);
-  const [filter, setFilter] = useState<PullFilter>("all");
-  const [selectedPack, setSelectedPack] = useState(0);
-  const [pageIdx, setPageIdx] = useState(0);
-
   const box = catalog.bySku(o.sku);
   const real = !box.demo;
   const noPrices = o.result.count === o.result.missing;
@@ -380,48 +312,6 @@ export function OpeningResult({
   const ratio = roi(r.net - r.spend, r.spend);
   const bonus = useMemo(() => bonusStats([o]), [o]);
   const ranked = useMemo(() => sortOpeningCards(o, box), [o, box]);
-  const nonBase = useMemo(
-    () => ranked.filter((p) => !isPlainBase(p.card)),
-    [ranked],
-  );
-  const { hit } = badgeThresholds(box);
-  const value = useMemo(
-    () => nonBase.filter((p) => p.cents >= hit),
-    [nonBase, hit],
-  );
-
-  const filtered = useMemo(() => {
-    if (filter === "hits") return nonBase;
-    if (filter === "value") return value;
-    if (filter === "pack") {
-      return ranked
-        .filter((p) => p.packIndex === selectedPack)
-        .sort((a, b) => a.cardIndex - b.cardIndex);
-    }
-    return ranked;
-  }, [filter, nonBase, value, ranked, selectedPack]);
-
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-  const safePage = Math.min(pageIdx, totalPages - 1);
-  const start = safePage * PAGE_SIZE;
-  const viewArt = view && artworkFor(box)(view.card);
-  const visible = filtered.slice(start, start + PAGE_SIZE);
-
-  function switchFilter(next: PullFilter) {
-    setFilter(next);
-    setPageIdx(0);
-  }
-
-  const rangeText =
-    filtered.length === 0
-      ? "0 cards"
-      : "Cards " +
-        (start + 1) +
-        "–" +
-        Math.min(start + visible.length, filtered.length) +
-        " of " +
-        filtered.length;
-
   const inner = (
     <>
       {!embedded && (
@@ -475,6 +365,112 @@ export function OpeningResult({
         </>
       )}
 
+      <PullGrid ranked={ranked} box={box} opening={o} />
+
+      {bonus.packs > 0 && (
+        <div className="bonusHeader">
+          <BonusTag />
+          <span>{plural(bonus.packs, "bonus pack")} opened in this box</span>
+        </div>
+      )}
+      <BonusBreakdown box={box} stats={bonus} />
+
+      <div className="stageFooterRow">
+        <span className="openingMetaLine">
+          {o.unit === "box"
+            ? "Full box · " +
+              plural(o.packs.length - bonus.packs, "pack") +
+              (bonus.packs ? " + " + bonus.packs + " bonus" : "")
+            : "Single pack"}{" "}
+          · {r.count - r.missing}/{r.count} priced · Seed {o.seed}
+        </span>
+        <div className="stageFooterActions">
+          <a href={"/how-it-works" + (real ? "#box" : "")}>
+            Values &amp; model details
+          </a>
+          <button type="button" className="outline shareBtn" onClick={share}>
+            Share receipt
+          </button>
+        </div>
+      </div>
+    </>
+  );
+
+  return embedded ? (
+    <div className="latest embedded">{inner}</div>
+  ) : (
+    <section className="panel latest">{inner}</section>
+  );
+}
+
+export function SessionResult({ history, box }: { history: Opening[]; box?: Box }) {
+  const ranked = useMemo(() => sortSessionCards(history, box), [history, box]);
+  if (!history.length) return null;
+  return (
+    <div className="latest embedded">
+      <PullGrid ranked={ranked} box={box ?? catalog.bySku(history[0].sku)} />
+    </div>
+  );
+}
+
+function PullGrid({
+  ranked,
+  box,
+  opening: o,
+}: {
+  ranked: (RankedPull | SessionPull)[];
+  box: Box;
+  opening?: Opening;
+}) {
+  const [view, inspect] = useState<RankedPull | null>(null);
+  const [filter, setFilter] = useState<PullFilter>("all");
+  const [selectedPack, setSelectedPack] = useState(0);
+  const [pageIdx, setPageIdx] = useState(0);
+
+  const nonBase = useMemo(
+    () => ranked.filter((p) => !isPlainBase(p.card)),
+    [ranked],
+  );
+  const { hit } = badgeThresholds(box);
+  const value = useMemo(
+    () => nonBase.filter((p) => p.cents >= hit),
+    [nonBase, hit],
+  );
+
+  const filtered = useMemo(() => {
+    if (filter === "hits") return nonBase;
+    if (filter === "value") return value;
+    if (filter === "pack") {
+      return ranked
+        .filter((p) => p.packIndex === selectedPack)
+        .sort((a, b) => a.cardIndex - b.cardIndex);
+    }
+    return ranked;
+  }, [filter, nonBase, value, ranked, selectedPack]);
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const safePage = Math.min(pageIdx, totalPages - 1);
+  const start = safePage * PAGE_SIZE;
+  const viewArt = view && artworkFor(box)(view.card);
+  const visible = filtered.slice(start, start + PAGE_SIZE);
+
+  function switchFilter(next: PullFilter) {
+    setFilter(next);
+    setPageIdx(0);
+  }
+
+  const rangeText =
+    filtered.length === 0
+      ? "0 cards"
+      : "Cards " +
+        (start + 1) +
+        "–" +
+        Math.min(start + visible.length, filtered.length) +
+        " of " +
+        filtered.length;
+
+  return (
+    <>
       {/* Filter & Pagination Bar */}
       <div className="pullToolbar">
         <div className="pullFilters" role="group" aria-label="Filter pulls">
@@ -499,7 +495,7 @@ export function OpeningResult({
           >
             ${hit / 100}+ ({value.length})
           </button>
-          {o.packs.length > 1 && (
+          {o && o.packs.length > 1 && (
             <button
               type="button"
               className={filter === "pack" ? "active" : ""}
@@ -511,7 +507,7 @@ export function OpeningResult({
         </div>
 
         <div className="pullPager">
-          {filter === "pack" && o.packs.length > 1 && (
+          {filter === "pack" && o && o.packs.length > 1 && (
             <select
               aria-label="Choose pack"
               className="packSelect"
@@ -563,7 +559,7 @@ export function OpeningResult({
       {/* Visual Card Pull Grid (5 cols desktop / 2 cols mobile) */}
       {visible.length === 0 ? (
         <div className="emptyFilter">
-          <p>No cards match this filter in this opening.</p>
+          <p>No cards match this filter in this {o ? "opening" : "session"}.</p>
           <button
             type="button"
             className="outline"
@@ -587,7 +583,7 @@ export function OpeningResult({
               <button
                 type="button"
                 className={"pullTile" + tierCls}
-                key={p.card.id + "-" + p.packIndex + "-" + p.cardIndex + "-" + idx}
+                key={[ "ripIndex" in p ? p.ripIndex : idx, p.packIndex, p.cardIndex, p.card.id ].join("-")}
                 onClick={() => inspect(p)}
               >
                 <div className="pullCardFrame">
@@ -619,33 +615,6 @@ export function OpeningResult({
           })}
         </div>
       )}
-
-      {bonus.packs > 0 && (
-        <div className="bonusHeader">
-          <BonusTag />
-          <span>{plural(bonus.packs, "bonus pack")} opened in this box</span>
-        </div>
-      )}
-      <BonusBreakdown box={box} stats={bonus} />
-
-      <div className="stageFooterRow">
-        <span className="openingMetaLine">
-          {o.unit === "box"
-            ? "Full box · " +
-              plural(o.packs.length - bonus.packs, "pack") +
-              (bonus.packs ? " + " + bonus.packs + " bonus" : "")
-            : "Single pack"}{" "}
-          · {r.count - r.missing}/{r.count} priced · Seed {o.seed}
-        </span>
-        <div className="stageFooterActions">
-          <a href={"/how-it-works" + (real ? "#box" : "")}>
-            Values &amp; model details
-          </a>
-          <button type="button" className="outline shareBtn" onClick={share}>
-            Share receipt
-          </button>
-        </div>
-      </div>
 
       {view && (
         <Modal
@@ -683,11 +652,5 @@ export function OpeningResult({
         </Modal>
       )}
     </>
-  );
-
-  return embedded ? (
-    <div className="latest embedded">{inner}</div>
-  ) : (
-    <section className="panel latest">{inner}</section>
   );
 }
