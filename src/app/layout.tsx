@@ -8,6 +8,7 @@ import "@fontsource/libre-franklin/latin-700.css";
 import "@fontsource/courier-prime/latin-400.css";
 import "@fontsource/courier-prime/latin-700.css";
 import "./styles.css";
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Header } from "../Common";
 
@@ -58,6 +59,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             payouts.
           </p>
         </footer>
+        <Analytics />
       </body>
     </html>
   );
