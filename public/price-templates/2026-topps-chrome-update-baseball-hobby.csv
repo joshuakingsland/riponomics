@@ -12,7 +12,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-chrome-update-baseball-hobby-Base-USC10,raw,USD,2026-12-18,SportsCardsPro,129,base SCP median fallback $1.99 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC100,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.17 listing-floor adjusted,0.35
 2026-topps-chrome-update-baseball-hobby-Base-USC101,raw,USD,2026-12-18,SportsCardsPro,129,base SCP median fallback $1.99 listing-floor adjusted,0.25
-2026-topps-chrome-update-baseball-hobby-Base-USC102,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $5.00,5.00
+2026-topps-chrome-update-baseball-hobby-Base-USC102,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $5.00 vs base median $0.25 - 20x base median - used set median,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC103,raw,USD,2026-12-18,SportsCardsPro,129,base SCP median fallback $1.99 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC104,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.99 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC105,raw,USD,2026-12-18,SportsCardsPro,129,base SCP median fallback $1.99 listing-floor adjusted,0.25
@@ -42,7 +42,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-chrome-update-baseball-hobby-Autograph-RA-JQ,raw,USD,2026-12-18,SportsCardsPro,1,rookie-autograph exact SCP $5.27,5.27
 2026-topps-chrome-update-baseball-hobby-Base-USC113,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.99 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC111,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.11 listing-floor adjusted,0.35
-2026-topps-chrome-update-baseball-hobby-Base-USC110,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $3.99,3.99
+2026-topps-chrome-update-baseball-hobby-Base-USC110,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $3.99 vs base median $0.25 - 16x base median - used set median,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC112,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $4.00,4.00
 2026-topps-chrome-update-baseball-hobby-Base-USC115,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.19 listing-floor adjusted,0.35
 2026-topps-chrome-update-baseball-hobby-Base-USC116,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.38 listing-floor adjusted,0.15
@@ -72,7 +72,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-chrome-update-baseball-hobby-Base-USC142,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.75 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC14,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.99 listing-floor adjusted,0.10
 2026-topps-chrome-update-baseball-hobby-Base-USC143,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.35 listing-floor adjusted,0.10
-2026-topps-chrome-update-baseball-hobby-Base-USC139,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $4.08,4.08
+2026-topps-chrome-update-baseball-hobby-Base-USC139,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $4.08 vs base median $0.25 - 16x base median - used set median,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC140,raw,USD,2026-12-18,SportsCardsPro,129,base SCP median fallback $1.99 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC138,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.99 listing-floor adjusted,0.10
 2026-topps-chrome-update-baseball-hobby-Base-USC144,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.49 listing-floor adjusted,0.10
@@ -104,11 +104,11 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-chrome-update-baseball-hobby-Base-USC177,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.39 listing-floor adjusted,0.15
 2026-topps-chrome-update-baseball-hobby-Base-USC174,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
 2026-topps-chrome-update-baseball-hobby-Base-USC171,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.99 listing-floor adjusted,0.25
-2026-topps-chrome-update-baseball-hobby-Base-USC175,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $15.00,15.00
+2026-topps-chrome-update-baseball-hobby-Base-USC175,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $15.00 vs base median $0.25 - 60x base median - used set median,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC178,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.93 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC180,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.47 listing-floor adjusted,0.35
 2026-topps-chrome-update-baseball-hobby-Base-USC181,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.75 listing-floor adjusted,0.25
-2026-topps-chrome-update-baseball-hobby-Base-USC179,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $4.00,4.00
+2026-topps-chrome-update-baseball-hobby-Base-USC179,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $4.00 vs base median $0.25 - 16x base median - used set median,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC18,raw,USD,2026-12-18,SportsCardsPro,129,base SCP median fallback $1.99 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC183,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.99 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC184,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.78 listing-floor adjusted,0.35
@@ -157,7 +157,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-chrome-update-baseball-hobby-Base-USC42,raw,USD,2026-12-18,SportsCardsPro,129,base SCP median fallback $1.99 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC54,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.00 listing-floor adjusted,0.35
 2026-topps-chrome-update-baseball-hobby-Base-USC57,raw,USD,2026-12-18,SportsCardsPro,129,base SCP median fallback $1.99 listing-floor adjusted,0.25
-2026-topps-chrome-update-baseball-hobby-Base-USC58,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $4.11,4.11
+2026-topps-chrome-update-baseball-hobby-Base-USC58,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $4.11 vs base median $0.25 - 16x base median - used set median,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC59,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.74 listing-floor adjusted,0.10
 2026-topps-chrome-update-baseball-hobby-Base-USC6,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.69 listing-floor adjusted,0.25
 2026-topps-chrome-update-baseball-hobby-Base-USC56,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.42 listing-floor adjusted,0.35

@@ -59,7 +59,7 @@ id,condition,currency,date,source,samples,provenance,price
 2026-topps-allen-ginter-baseball-hobby-Base-217,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.77 listing-floor adjusted,0.25
 2026-topps-allen-ginter-baseball-hobby-Base-40,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.52 listing-floor adjusted,0.25
 2026-topps-allen-ginter-baseball-hobby-Base-58,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.89 listing-floor adjusted,0.25
-2026-topps-allen-ginter-baseball-hobby-Base-157,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $10.50,10.50
+2026-topps-allen-ginter-baseball-hobby-Base-157,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $10.50 vs base median $0.15 - TCDB median $0.20 and Series 2 $0.15 - used set median,0.15
 2026-topps-allen-ginter-baseball-hobby-Base-300,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.55 listing-floor adjusted,0.25
 2026-topps-allen-ginter-baseball-hobby-Base-12,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.50 listing-floor adjusted,0.10
 2026-topps-allen-ginter-baseball-hobby-Base-14,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.99 listing-floor adjusted,0.25

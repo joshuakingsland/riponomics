@@ -62,3 +62,52 @@ test("hobby hit pools preserve the reviewed subset counts", () => {
     assert.deepEqual(counts, expected, product);
   }
 });
+
+test("plain base prices stay within reviewed product limits", () => {
+  // Cents. National Treasures has premium base cards. Chrome and Prizm
+  // include higher-priced rookies. Young Guns are a separate parallel.
+  const limits: Record<string, number> = {
+    "2025-panini-national-treasures-football-hobby": 2500,
+    "2026-topps-chrome-football-hobby": 500,
+    "2026-topps-chrome-update-baseball-hobby": 500,
+    "2026-bowman-chrome-baseball-hobby": 500,
+    "2025-panini-prizm-football-hobby": 500,
+    "2025-26-panini-prizm-basketball-hobby": 500,
+    "2026-27-topps-hoops-basketball-hobby": 400,
+  };
+  const exceptions: Record<string, number> = {
+    // MVP buyback demand. Purdy base sold for $22.50 (eBay 138001256959).
+    "2026-topps-chrome-football-hobby-Base-254": 2400,
+    // Burrow also trades at a premium in the SCP Chrome guide ($7.81).
+    "2026-topps-chrome-football-hobby-Base-57": 864,
+    // Philon rookie corroborated by HobbyCardIndex card 23883021.
+    "2026-27-topps-hoops-basketball-hobby-Base-232": 600,
+  };
+  for (const box of catalog.boxes) {
+    if (box.demo) continue;
+    const prices = defaultBoxPrices(box);
+    for (const card of box.model.cards) {
+      if (card.parallel !== "Base") continue;
+      if (card.subset !== "Base" && !box.id.includes("topps-series-1")) continue;
+      const limit = exceptions[card.id] ?? limits[box.id] ?? 300;
+      assert.ok(prices[card.id].cents <= limit, card.id + " exceeds base limit");
+    }
+  }
+});
+
+test("mixed slots show specific checklist types without splitting the draw pool", () => {
+  const cases = [
+    ["allen-ginter", "RIP-162", "Shea Langeliers", "Autograph, relic, rip or printing plate", "Rip Card"],
+    ["allen-ginter", "AGLC-BB", "Barry Bonds", "Autograph, relic, rip or printing plate", "Autograph Relic"],
+    ["series-2", "91B2-KMC", "Kevin McGonigle", "Autograph or relic", "1991 Topps Baseball Autograph"],
+    ["prizm-football", "1", "Cam Skattebo", "Insert or insert parallel", "Emergent"],
+    ["prizm-football", "1", "Cam Ward", "Insert or insert parallel", "Fireworks"],
+  ];
+  for (const [product, number, player, parallel, subset] of cases) {
+    const box = catalog.boxes.find((entry) => entry.id.includes(product))!;
+    const card = box.model.cards.find(
+      (c) => c.number === number && c.player === player && c.parallel === parallel,
+    );
+    assert.equal(card?.subset, subset, player);
+  }
+});

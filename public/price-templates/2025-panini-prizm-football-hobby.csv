@@ -35,7 +35,7 @@ id,condition,currency,date,source,samples,provenance,price
 2025-panini-prizm-football-hobby-Base-329,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.49 listing-floor adjusted,0.15
 2025-panini-prizm-football-hobby-Base-339,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.53 listing-floor adjusted,0.25
 2025-panini-prizm-football-hobby-Base-367,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.37 listing-floor adjusted,0.15
-2025-panini-prizm-football-hobby-Base-135,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $5.99,5.99
+2025-panini-prizm-football-hobby-Base-135,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $5.99 vs base median $0.15 - 40x base median - used set median,0.15
 2025-panini-prizm-football-hobby-Base-62,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.35 listing-floor adjusted,0.15
 2025-panini-prizm-football-hobby-Base-218,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.99 listing-floor adjusted,0.25
 2025-panini-prizm-football-hobby-Base-318,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.48 listing-floor adjusted,0.15
@@ -234,8 +234,8 @@ id,condition,currency,date,source,samples,provenance,price
 2025-panini-prizm-football-hobby-Base-27,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.00 listing-floor adjusted,0.15
 2025-panini-prizm-football-hobby-Base-107,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.88 listing-floor adjusted,0.10
 2025-panini-prizm-football-hobby-Base-28,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.21 listing-floor adjusted,0.15
-2025-panini-prizm-football-hobby-Base-39,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $5.34,5.34
-2025-panini-prizm-football-hobby-Base-34,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $13.13,13.13
+2025-panini-prizm-football-hobby-Base-39,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $5.34 vs base median $0.15 - 36x base median - used set median,0.15
+2025-panini-prizm-football-hobby-Base-34,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $13.13 vs base median $0.15 - 88x base median - used set median,0.15
 2025-panini-prizm-football-hobby-Base-382,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.12 listing-floor adjusted,0.15
 2025-panini-prizm-football-hobby-Base-67,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.99 listing-floor adjusted,0.25
 2025-panini-prizm-football-hobby-Base-150,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.99 listing-floor adjusted,0.35
@@ -243,7 +243,7 @@ id,condition,currency,date,source,samples,provenance,price
 2025-panini-prizm-football-hobby-Base-241,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $0.99 listing-floor adjusted,0.10
 2025-panini-prizm-football-hobby-Base-166,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.73 listing-floor adjusted,0.35
 2025-panini-prizm-football-hobby-Base-278,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.46 listing-floor adjusted,0.15
-2025-panini-prizm-football-hobby-Base-292,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $3.12,3.12
+2025-panini-prizm-football-hobby-Base-292,raw,USD,2026-12-18,SportsCardsPro,1,Outlier replaced: SCP $3.12 vs base median $0.15 - 21x base median - used set median,0.15
 2025-panini-prizm-football-hobby-Base-172,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $2.28 listing-floor adjusted,0.35
 2025-panini-prizm-football-hobby-Base-279,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.40 listing-floor adjusted,0.15
 2025-panini-prizm-football-hobby-Base-284,raw,USD,2026-12-18,SportsCardsPro,1,base exact SCP $1.19 listing-floor adjusted,0.15
