@@ -8,12 +8,27 @@ const retailers: Record<string, string> = {
   "2025-topps-dynasty-baseball-hobby": "Fast Break Trading Cards",
   "2025-26-panini-prizm-basketball-hobby": "Break Point Cards",
   "2025-bowman-draft-baseball-hobby": "Chicago Sports Cards",
+  "2026-topps-chrome-baseball-hobby": "Steel City Collectibles",
+  "2026-bowman-baseball-hobby": "Midwest Cards",
+  "2026-topps-heritage-baseball-hobby": "Steel City Collectibles",
+  "2025-topps-chrome-football-hobby": "Midwest Cards",
 };
+/** Boxes whose price was observed after 2026-12-19. */
+const laterObserved = new Set([
+  "2026-topps-chrome-baseball-hobby",
+  "2026-bowman-baseball-hobby",
+  "2026-topps-heritage-baseball-hobby",
+  "2025-topps-chrome-football-hobby",
+]);
 const expected = {
   "2025-panini-national-treasures-football-hobby": [2770, 1, 10, 0],
   "2025-topps-dynasty-baseball-hobby": [3750, 1, 1, 0],
   "2025-26-panini-prizm-basketball-hobby": [268, 12, 12, 0],
   "2025-bowman-draft-baseball-hobby": [950, 12, 32, 0],
+  "2026-topps-chrome-baseball-hobby": [479.95, 20, 4, 0],
+  "2026-bowman-baseball-hobby": [399.95, 20, 8, 0],
+  "2026-topps-heritage-baseball-hobby": [199.95, 20, 8, 0],
+  "2025-topps-chrome-football-hobby": [429.95, 20, 4, 0],
 
   "2026-topps-chrome-update-baseball-hobby": [444.95, 20, 4, 0],
   "2026-topps-update-baseball-hobby-jumbo": [374.95, 10, 40, 2],
@@ -50,7 +65,14 @@ for (const { file, priceTemplate, sourceUrls, ...entry } of index)
       "sources",
     ])
       assert.ok(b[key].length);
-    assert.equal(b.priceObservedDate, retailers[id] ? "2026-12-19" : "2026-12-18");
+    assert.equal(
+      b.priceObservedDate,
+      laterObserved.has(id)
+        ? "2026-12-21"
+        : retailers[id]
+          ? "2026-12-19"
+          : "2026-12-18",
+    );
     assert.equal(b.priceSource, retailers[id] ?? "Dave & Adam's Card World");
     assert.ok(b.baseSetSize > 0 && b.totalBaseCards === null);
     assert.ok(
@@ -112,6 +134,20 @@ for (const { file, priceTemplate, sourceUrls, ...entry } of index)
         );
         assert.ok(["dedicated", "replace-base"].includes(r.replacement));
         const denominator = b.publishedPackOdds[r.slot];
+        const guaranteed = b.boxGuarantees.some(
+          (h: { slot: string }) => h.slot === r.slot,
+        );
+        if (!denominator && !guaranteed) {
+          // A pooled slot combines the published odds of all its variants.
+          const weights = Object.entries(m.slots[r.slot]);
+          const rates = weights.map(([v]) => 1 / b.publishedPackOdds[v]);
+          const total = rates.reduce((sum, rate) => sum + rate, 0);
+          assert.ok(Math.abs(r.probability - total) < 1e-9, r.slot);
+          weights.forEach(([v, w], i) =>
+            assert.ok(Math.abs(w - rates[i] / total) < 1e-9, v),
+          );
+          continue;
+        }
         assert.equal(
           r.probability,
           denominator

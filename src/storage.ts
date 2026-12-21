@@ -80,14 +80,17 @@ export function encodeStore(db: Store, box: Box, defaults: Prices) {
  * Old saves do not say whether prices were edited. An import replaced the whole
  * map, so one that prices every card and only names the default source is an
  * earlier copy of the defaults. Those follow the current defaults instead.
- * Price templates name that source too but never list every card, so imports
- * based on them are kept.
+ * Price templates name that source too. Most leave out some cards, but a full
+ * one is told apart by its dates: an earlier copy is never newer than the
+ * current defaults, so newer quotes were imported.
  */
 function dropDefaults(prices: Prices, defaults: Prices) {
-  const sources = new Set(Object.values(defaults).map((q) => q.source));
+  const quotes = Object.values(defaults);
+  const sources = new Set(quotes.map((q) => q.source));
+  const newest = quotes.reduce((max, q) => (q.date > max ? q.date : max), "");
   return sources.size > 0 &&
     Object.keys(defaults).every((id) => prices[id]) &&
-    Object.values(prices).every((q) => sources.has(q.source))
+    Object.values(prices).every((q) => sources.has(q.source) && q.date <= newest)
     ? defaults
     : prices;
 }

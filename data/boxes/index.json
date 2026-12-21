@@ -250,5 +250,79 @@
       "https://breakpointchicago.com/products/2025-26-panini-prizm-basketball-hobby-box",
       "https://www.sportscardspro.com/console/basketball-cards-2025-panini-prizm"
     ]
+  },
+  {
+    "id": "2026-topps-chrome-baseball-hobby",
+    "name": "2026 Topps Chrome Baseball Hobby Box",
+    "sport": "Baseball",
+    "format": "Hobby Box",
+    "marketPrice": 479.95,
+    "packsPerBox": 20,
+    "cardsPerPack": 4,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-topps-chrome-baseball-hobby.json",
+    "priceTemplate": "public/price-templates/2026-topps-chrome-baseball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-topps-chrome-baseball",
+      "https://www.steelcitycollectibles.com/i/2026-topps-chrome-baseball-hobby-box",
+      "https://www.steelcitycollectibles.com/storage/img/uploads/products/large/Image-Mockups-00518513700.jpeg"
+    ]
+  },
+  {
+    "id": "2026-bowman-baseball-hobby",
+    "name": "2026 Bowman Baseball Hobby Box",
+    "sport": "Baseball",
+    "format": "Hobby Box",
+    "marketPrice": 399.95,
+    "packsPerBox": 20,
+    "cardsPerPack": 8,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-bowman-baseball-hobby.json",
+    "priceTemplate": "public/price-templates/2026-bowman-baseball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-bowman-baseball",
+      "https://www.midwestcards.com/products/2026-bowman-baseball-hobby-box",
+      "https://www.sportscardspro.com/console/baseball-cards-2026-bowman",
+      "https://www.sportscardspro.com/console/baseball-cards-2026-bowman-paper-prospect",
+      "https://www.sportscardspro.com/console/baseball-cards-2026-bowman-chrome-prospect",
+      "https://www.sportscardspro.com/console/baseball-cards-2026-bowman-chrome-prospect-autograph"
+    ]
+  },
+  {
+    "id": "2026-topps-heritage-baseball-hobby",
+    "name": "2026 Topps Heritage Baseball Hobby Box",
+    "sport": "Baseball",
+    "format": "Hobby Box",
+    "marketPrice": 199.95,
+    "packsPerBox": 20,
+    "cardsPerPack": 8,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2026-topps-heritage-baseball-hobby.json",
+    "priceTemplate": "public/price-templates/2026-topps-heritage-baseball-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2026-topps-heritage-baseball",
+      "https://www.steelcitycollectibles.com/i/2026-topps-heritage-baseball-hobby-box"
+    ]
+  },
+  {
+    "id": "2025-topps-chrome-football-hobby",
+    "name": "2025 Topps Chrome Football Hobby Box",
+    "sport": "Football",
+    "format": "Hobby Box",
+    "marketPrice": 429.95,
+    "packsPerBox": 20,
+    "cardsPerPack": 4,
+    "bonusPacksSummary": "None confirmed",
+    "oddsProvenance": "mixed-official-and-guarantee",
+    "file": "data/boxes/2025-topps-chrome-football-hobby.json",
+    "priceTemplate": "public/price-templates/2025-topps-chrome-football-hobby.csv",
+    "sourceUrls": [
+      "https://www.checklistinsider.com/2025-topps-chrome-football",
+      "https://www.midwestcards.com/products/2025-topps-chrome-football-hobby-box",
+      "https://www.sportscardspro.com/console/football-cards-2025-topps-chrome"
+    ]
   }
 ]

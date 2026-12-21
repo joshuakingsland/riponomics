@@ -113,6 +113,30 @@ const picks: Record<string, PickOverride> = {
       "2026 Bowman Chrome JJ Wetherholt Crystallized Orange Refractor /25",
     note: "SCP guide $983.25. December 2026 sales $950-$999.99.",
   },
+  "2026-topps-chrome-baseball-hobby": {
+    sourceBoxId: "2026-topps-chrome-baseball-hobby",
+    cardId:
+      "2026-topps-chrome-baseball-hobby-Orange-Refractor-74",
+    note: "SCP ungraded guide 2026-12-21 $472.50.",
+  },
+  "2026-bowman-baseball-hobby": {
+    sourceBoxId: "2026-bowman-baseball-hobby",
+    cardId:
+      "2026-bowman-baseball-hobby-Chrome-Prospect-Autograph-Orange-X-Fractor-25-CPA-KAN",
+    note: "SCP ungraded guide 2026-12-21 $370.00.",
+  },
+  "2026-topps-heritage-baseball-hobby": {
+    sourceBoxId: "2026-topps-heritage-baseball-hobby",
+    cardId:
+      "2026-topps-heritage-baseball-hobby-Real-One-Autograph-Red-Ink-ROA-RS",
+    note: "SCP ungraded guide 2026-12-21 $184.27.",
+  },
+  "2025-topps-chrome-football-hobby": {
+    sourceBoxId: "2025-topps-chrome-football-hobby",
+    cardId:
+      "2025-topps-chrome-football-hobby-Base-Autograph-Orange-Lava-Refractor-BA-JSN",
+    note: "SCP ungraded guide 2026-12-21 $396.00.",
+  },
 };
 
 async function main() {

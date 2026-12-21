@@ -97,7 +97,7 @@ test("edits between rips replay exactly from a small save", () => {
   assert(text.length < 3000, text.length + " characters");
   assert.deepEqual(decodeStore(text, treasures, defaults), db);
 });
-test("a full history for every box stays under 100 KB and keeps its totals", () => {
+test("a full history stays under 7 KB per box and keeps its totals", () => {
   let size = 0;
   for (const box of catalog.boxes) {
     const prices = defaultBoxPrices(box);
@@ -107,11 +107,13 @@ test("a full history for every box stays under 100 KB and keeps its totals", () 
     assert.equal(session.history.length, MAX_HISTORY);
     const text = encodeStore({ ...freshStore(prices, box), session }, box, prices);
     size += text.length;
+    assert(text.length < 7_000, `${box.id}: ${text.length} characters`);
     const back = decodeStore(text, box, prices).session;
     assert.deepEqual(totals(back.history), totals(session.history));
   }
   console.log("All boxes with a full history:", size, "characters");
-  assert(size < 100_000, size + " characters");
+  // All boxes share one quota of about 5 MB.
+  assert(size < 250_000, size + " characters");
 });
 test("old saves load, follow current defaults and keep imported prices", () => {
   // Earlier defaults: same source, one price since changed.

@@ -136,13 +136,13 @@ test("the installed catalog has unique, self-consistent boxes", () => {
   assert.deepEqual(catalog.demos, [demoBox]);
   assert(!catalog.boxes.includes(football));
 });
-test("fifteen real boxes are registered across four sports", () => {
-  assert.equal(catalog.boxes.length, 15);
+test("nineteen real boxes are registered across four sports", () => {
+  assert.equal(catalog.boxes.length, 19);
   assert.deepEqual(
     catalog.sports.map((s) => [s, catalog.inSport(s).length]),
     [
-      ["baseball", 8],
-      ["football", 4],
+      ["baseball", 11],
+      ["football", 5],
       ["basketball", 2],
       ["hockey", 1],
     ],
@@ -327,7 +327,7 @@ test("every real box has a price template that imports", () => {
   for (const box of catalog.boxes) {
     assert(box.priceTemplateUrl, box.id);
     const csv = readFileSync("public" + box.priceTemplateUrl, "utf8");
-    const prices = importPrices(csv, box.knownCards, "2026-12-19");
+    const prices = importPrices(csv, box.knownCards, "2026-12-21");
     assert(Object.keys(prices).length > 0);
     const panel = renderToStaticMarkup(
       createElement(PricesPanel, { box, prices: {}, initial: {}, save: noop }),

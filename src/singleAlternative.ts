@@ -83,6 +83,18 @@ export const singleAlternatives: Readonly<Record<string, SingleAlternative>> = {
     sampleSize: 10000,
     beatsBoxPct: 99.99,
   },
+  "2026-topps-chrome-baseball-hobby": {
+    sourceBoxId: "2026-topps-chrome-baseball-hobby",
+    sameBox: true,
+    cardId: "2026-topps-chrome-baseball-hobby-Orange-Refractor-74",
+    player: "Konnor Griffin",
+    variant: "Orange Refractor /25",
+    setName: "2026 Topps Chrome",
+    priceCents: 47250,
+    ebayQuery: "2026 Topps Chrome Konnor Griffin Orange Refractor /25",
+    sampleSize: 10000,
+    beatsBoxPct: 96.3,
+  },
   "2026-topps-chrome-update-baseball-hobby": {
     sourceBoxId: "2026-topps-chrome-update-baseball-hobby",
     sameBox: true,
@@ -96,6 +108,20 @@ export const singleAlternatives: Readonly<Record<string, SingleAlternative>> = {
     sampleSize: 10000,
     beatsBoxPct: 99.4,
   },
+  "2026-bowman-baseball-hobby": {
+    sourceBoxId: "2026-bowman-baseball-hobby",
+    sameBox: true,
+    cardId:
+      "2026-bowman-baseball-hobby-Chrome-Prospect-Autograph-Orange-X-Fractor-25-CPA-KAN",
+    player: "Kade Anderson",
+    variant: "Chrome Prospect Autograph Orange X-Fractor /25",
+    setName: "2026 Bowman",
+    priceCents: 37000,
+    ebayQuery:
+      "2026 Bowman Kade Anderson Chrome Prospect Autograph Orange X-Fractor /25",
+    sampleSize: 10000,
+    beatsBoxPct: 95.2,
+  },
   "2026-bowman-chrome-baseball-hobby": {
     sourceBoxId: "2026-bowman-chrome-baseball-hobby",
     sameBox: true,
@@ -108,6 +134,19 @@ export const singleAlternatives: Readonly<Record<string, SingleAlternative>> = {
     ebayQuery: "2026 Bowman Chrome Nick Kurtz Crystallized Gold Refractor /50",
     sampleSize: 10000,
     beatsBoxPct: 98.6,
+  },
+  "2026-topps-heritage-baseball-hobby": {
+    sourceBoxId: "2026-topps-heritage-baseball-hobby",
+    sameBox: true,
+    cardId:
+      "2026-topps-heritage-baseball-hobby-Real-One-Autograph-Red-Ink-ROA-RS",
+    player: "Roki Sasaki",
+    variant: "Real One Autograph Red Ink /77",
+    setName: "2026 Topps Heritage",
+    priceCents: 18427,
+    ebayQuery: "2026 Topps Heritage Roki Sasaki Real One Autograph Red Ink /77",
+    sampleSize: 10000,
+    beatsBoxPct: 97.7,
   },
   "2026-topps-allen-ginter-baseball-hobby": {
     sourceBoxId: "2026-topps-allen-ginter-baseball-hobby",
@@ -133,6 +172,20 @@ export const singleAlternatives: Readonly<Record<string, SingleAlternative>> = {
     ebayQuery: "2026 Topps Chrome Fernando Mendoza Autograph",
     sampleSize: 10000,
     beatsBoxPct: 99.99,
+  },
+  "2025-topps-chrome-football-hobby": {
+    sourceBoxId: "2025-topps-chrome-football-hobby",
+    sameBox: true,
+    cardId:
+      "2025-topps-chrome-football-hobby-Base-Autograph-Orange-Lava-Refractor-BA-JSN",
+    player: "Jaxon Smith-Njigba",
+    variant: "Base Autograph Orange Lava Refractor /25",
+    setName: "2025 Topps Chrome",
+    priceCents: 39600,
+    ebayQuery:
+      "2025 Topps Chrome Jaxon Smith-Njigba Base Autograph Orange Lava Refractor /25",
+    sampleSize: 10000,
+    beatsBoxPct: 97.6,
   },
   "2025-panini-prizm-football-hobby": {
     sourceBoxId: "2025-panini-national-treasures-football-hobby",

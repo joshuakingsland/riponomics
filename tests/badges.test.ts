@@ -30,6 +30,10 @@ const expected: Record<string, [hit: number, chase: number]> = {
   "2025-topps-dynasty-baseball-hobby": [950, 1875],
   "2025-26-panini-prizm-basketball-hobby": [25, 95],
   "2025-bowman-draft-baseball-hobby": [95, 325],
+  "2026-topps-chrome-baseball-hobby": [50, 175],
+  "2026-bowman-baseball-hobby": [40, 150],
+  "2026-topps-heritage-baseball-hobby": [20, 70],
+  "2025-topps-chrome-football-hobby": [45, 150],
 };
 const treasures = catalog.get("2025-panini-national-treasures-football-hobby");
 const dynasty = catalog.get("2025-topps-dynasty-baseball-hobby");

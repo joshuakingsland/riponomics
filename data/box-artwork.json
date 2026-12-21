@@ -80928,5 +80928,54 @@
         "asset": "https://storage.googleapis.com/images.pricecharting.com/corrkewfhcpokvuyv7hu/1600.jpg"
       }
     ]
+  },
+  "2026-topps-chrome-baseball-hobby": {
+    "path": "/card-art/2026-topps-chrome-baseball-hobby/",
+    "samples": [
+      {
+        "id": "box",
+        "player": "2026 Topps Chrome Baseball Hobby Box",
+        "ext": "webp",
+        "landscape": false
+      }
+    ]
+  },
+  "2026-bowman-baseball-hobby": {
+    "path": "/card-art/2026-bowman-baseball-hobby/",
+    "samples": [
+      {
+        "id": "box",
+        "player": "2026 Bowman Baseball Hobby Box",
+        "ext": "webp",
+        "landscape": false,
+        "source": "https://s3.us-east-1.amazonaws.com/medusajs.cloud-data-prod-use1-20241127093450366600000001/ed2d3d71debc8fb6ae7/bc-12924-493420-09f21a0f32bd8fc4af52e5dbd414fa635ce955e71dcbc1570eabe107f99a2e59-01M3J6JDPFMH9KSTGPGP6Q78SJ.jpg"
+      }
+    ]
+  },
+  "2026-topps-heritage-baseball-hobby": {
+    "path": "/card-art/2026-topps-heritage-baseball-hobby/",
+    "samples": [
+      {
+        "id": "box",
+        "player": "2026 Topps Heritage Baseball Hobby Box",
+        "ext": "webp",
+        "landscape": false,
+        "source": "https://www.steelcitycollectibles.com/i/2026-topps-heritage-baseball-hobby-box",
+        "asset": "https://www.steelcitycollectibles.com/storage/img/uploads/products/large/sue32494587456.jpg"
+      }
+    ]
+  },
+  "2025-topps-chrome-football-hobby": {
+    "path": "/card-art/2025-topps-chrome-football-hobby/",
+    "samples": [
+      {
+        "id": "box",
+        "player": "2025 Topps Chrome Football Hobby Box",
+        "ext": "webp",
+        "landscape": false,
+        "source": "https://www.midwestcards.com/products/2025-topps-chrome-football-hobby-box",
+        "asset": "https://s3.us-east-1.amazonaws.com/medusajs.cloud-data-prod-use1-20241127093450366600000001/ed2d3d71debc8fb6ae7/bc-15807-484674-646cb9bc13815e86d1a16c1f6d9395176ce67d87c8dfd099794011932fdddb2a-01M3J6TVRK9PD5ZVDEJ92CPEPT.jpg"
+      }
+    ]
   }
 }

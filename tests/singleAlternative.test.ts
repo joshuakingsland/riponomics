@@ -10,7 +10,7 @@ import {
 } from "../src/singleAlternative";
 
 test("only live boxes have alternatives", () => {
-  assert.equal(catalog.boxes.length, 15);
+  assert.equal(catalog.boxes.length, 19);
   assert.deepEqual(
     Object.keys(singleAlternatives).sort(),
     catalog.boxes.map((b) => b.id).sort(),
