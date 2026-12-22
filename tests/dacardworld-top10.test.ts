@@ -12,6 +12,7 @@ const retailers: Record<string, string> = {
   "2026-bowman-baseball-hobby": "Midwest Cards",
   "2026-topps-heritage-baseball-hobby": "Steel City Collectibles",
   "2025-topps-chrome-football-hobby": "Midwest Cards",
+  "2026-topps-stadium-club-football-hobby": "Fanatics",
 };
 /** Boxes whose price was observed after 2026-12-19. */
 const laterObserved = new Set([
@@ -19,6 +20,7 @@ const laterObserved = new Set([
   "2026-bowman-baseball-hobby",
   "2026-topps-heritage-baseball-hobby",
   "2025-topps-chrome-football-hobby",
+  "2026-topps-stadium-club-football-hobby",
 ]);
 const expected = {
   "2025-panini-national-treasures-football-hobby": [2770, 1, 10, 0],
@@ -29,6 +31,7 @@ const expected = {
   "2026-bowman-baseball-hobby": [399.95, 20, 8, 0],
   "2026-topps-heritage-baseball-hobby": [199.95, 20, 8, 0],
   "2025-topps-chrome-football-hobby": [429.95, 20, 4, 0],
+  "2026-topps-stadium-club-football-hobby": [179.99, 16, 8, 0],
 
   "2026-topps-chrome-update-baseball-hobby": [444.95, 20, 4, 0],
   "2026-topps-update-baseball-hobby-jumbo": [374.95, 10, 40, 2],
@@ -181,7 +184,11 @@ for (const { file, priceTemplate, sourceUrls, ...entry } of index)
     for (const row of rows) {
       const [id, cond, cur, date, source, samples, provenance, price] = row.split(",");
       assert.ok(id && cond === "raw" && cur === "USD");
-      assert.equal(date, b.priceObservedDate);
+      if (entry.id === "2026-topps-stadium-club-football-hobby") {
+        // Card estimates predate the Fanatics box price.
+        assert.equal(date, "2026-12-19");
+        assert.equal(source, "Modeled estimate");
+      } else assert.equal(date, b.priceObservedDate);
       assert.notEqual(source, "TEMPLATE");
       assert.ok(Number(samples) > 0, id + " should have positive comp sample count");
       assert.ok(!/placeholder/i.test(provenance), id + " should have real provenance");

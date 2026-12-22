@@ -50,6 +50,7 @@ const awaitingPhotos = new Set([
   "2026-bowman-baseball-hobby",
   "2026-topps-heritage-baseball-hobby",
   "2025-topps-chrome-football-hobby",
+  "2026-topps-stadium-club-football-hobby",
 ]);
 /** Whether a box has photos of cards, not just of the sealed box. */
 const hasCardPhotos = (box: (typeof catalog.boxes)[number]) =>
@@ -197,7 +198,7 @@ test("live coverage is derived from the data files", () => {
 });
 
 test("every resolved photo exists and placeholders never hide a listed photo", () => {
-  assert.equal(catalog.boxes.length, 19);
+  assert.equal(catalog.boxes.length, 20);
   for (const box of catalog.boxes) {
     assert.equal(box.genericCards, false, box.id + " must not use genericCards");
     const resolve = artworkFor(box);

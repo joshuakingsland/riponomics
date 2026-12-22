@@ -5,8 +5,8 @@ import { purchase } from "../src/session";
 import { defaultCosts } from "../src/pricing";
 import { sortOpeningCards } from "../src/Results";
 
-test("all 19 real hobby boxes have real-world default market prices", () => {
-  assert.equal(catalog.boxes.length, 19);
+test("all 20 real hobby boxes have real-world default market prices", () => {
+  assert.equal(catalog.boxes.length, 20);
   for (const box of catalog.boxes) {
     const prices = defaultBoxPrices(box);
     const count = Object.keys(prices).length;

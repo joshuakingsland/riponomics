@@ -9,11 +9,15 @@ import {
   buildEbaySearchUrl,
 } from "../src/singleAlternative";
 
-test("only live boxes have alternatives", () => {
-  assert.equal(catalog.boxes.length, 19);
+const stadiumId = "2026-topps-stadium-club-football-hobby";
+const verifiedBoxes = catalog.boxes.filter((box) => box.id !== stadiumId);
+
+test("Stadium Club has no verified single alternative yet", () => {
+  assert.equal(getSingleAlternative(stadiumId), null);
+  assert.equal(catalog.boxes.length, 20);
   assert.deepEqual(
     Object.keys(singleAlternatives).sort(),
-    catalog.boxes.map((b) => b.id).sort(),
+    verifiedBoxes.map((b) => b.id).sort(),
   );
   for (const id of [demoBox.id, "unknown", "constructor"])
     assert.equal(getSingleAlternative(id), null);
@@ -62,7 +66,7 @@ test("2025-topps-dynasty-baseball-hobby keeps Aaron Judge Dynasty Sponsor Patch 
   assert.equal(pick.priceCents, 304407);
 });
 
-for (const box of catalog.boxes)
+for (const box of verifiedBoxes)
   test(box.id + " has a verified hit", () => {
     const s = getSingleAlternative(box.id);
     assert.ok(s);

@@ -14,6 +14,7 @@ import toppsChromeUpdate2026BaseballHobby from "./2026-topps-chrome-update-baseb
 import toppsHeritage2026BaseballHobby from "./2026-topps-heritage-baseball-hobby";
 import topps2026Series1BaseballHobby from "./2026-topps-series-1-baseball-hobby";
 import topps2026Series2BaseballHobby from "./2026-topps-series-2-baseball-hobby";
+import stadiumClub from "./2026-topps-stadium-club-football-hobby";
 import topps2026UpdateBaseballHobbyJumbo from "./2026-topps-update-baseball-hobby-jumbo";
 import nationalTreasures from "./2025-panini-national-treasures-football-hobby";
 import dynasty from "./2025-topps-dynasty-baseball-hobby";
@@ -43,6 +44,7 @@ export const catalog = createCatalog(
     dynasty,
     prizmBasketball,
     bowmanDraft,
+    stadiumClub,
   ],
   [pennantLeagueDemo],
 );
