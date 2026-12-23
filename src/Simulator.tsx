@@ -16,7 +16,7 @@ import {
   setRipSoundEnabled,
   unlockRipAudio,
 } from "./ripAudio";
-import { RipFx } from "./RipFx";
+import { preloadRipArt, RipFx } from "./RipFx";
 import {
   type Costs,
   type Prices,
@@ -157,6 +157,8 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
   const [scoreTab, setScoreTab] = useState<ScoreTab>("opening");
   const [db, set] = useState(() => freshStore(initial, box));
   const [ready, start] = useState(false);
+  // Fetch the real pack artwork now so the first tear never shows a blank.
+  useEffect(() => preloadRipArt(box), [box]);
   const [storageError, fail] = useState(false);
   // Dialogs opened from another dialog stack up, so closing one returns to it.
   const [dialogs, stack] = useState<Dialog[]>([]);

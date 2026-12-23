@@ -718,6 +718,44 @@ export function boxPhotoSrc(box: Box): string | null {
   return photo ? artworkSrc(photo, box.artwork.path) : null;
 }
 
+export type RipArt =
+  | { kind: "photo"; src: string; photo: "pack" | "box" }
+  | { kind: "illustrated" };
+
+const ripPhotos = new Map<string, "pack" | "box">([
+  ["2025-26-panini-prizm-basketball-hobby", "box"],
+  ["2025-bowman-draft-baseball-hobby", "pack"],
+  ["2025-panini-national-treasures-football-hobby", "box"],
+  ["2025-panini-prizm-football-hobby", "pack"],
+  ["2025-topps-chrome-football-hobby", "pack"],
+  ["2025-topps-dynasty-baseball-hobby", "box"],
+  ["2026-27-topps-hoops-basketball-hobby", "pack"],
+  ["2026-27-upper-deck-series-1-hockey-hobby", "box"],
+  ["2026-bowman-baseball-hobby", "pack"],
+  ["2026-bowman-chrome-baseball-hobby", "pack"],
+  ["2026-bowman-football-hobby", "box"],
+  ["2026-topps-allen-ginter-baseball-hobby", "pack"],
+  ["2026-topps-chrome-baseball-hobby", "pack"],
+  ["2026-topps-chrome-football-hobby", "box"],
+  ["2026-topps-chrome-update-baseball-hobby", "pack"],
+  ["2026-topps-heritage-baseball-hobby", "pack"],
+  ["2026-topps-series-1-baseball-hobby", "pack"],
+  ["2026-topps-series-2-baseball-hobby", "pack"],
+  ["2026-topps-stadium-club-football-hobby", "box"],
+  ["2026-topps-update-baseball-hobby-jumbo", "pack"],
+]);
+
+/** Real product artwork for the pack-tear animation. Illustrated only for the demo box. */
+export function ripArtFor(box: Box): RipArt {
+  if (box.id === "pennant-league-demo") return { kind: "illustrated" };
+
+  const photo = ripPhotos.get(box.id);
+  if (photo) return { kind: "photo", src: `/pack-art/${box.id}.webp`, photo };
+
+  const src = boxPhotoSrc(box);
+  return src ? { kind: "photo", src, photo: "box" } : { kind: "illustrated" };
+}
+
 /** "2026 Topps Allen & Ginter Baseball" becomes "ALLEN & GINTER". */
 const shortSetName = (box: Box) =>
   box.setName

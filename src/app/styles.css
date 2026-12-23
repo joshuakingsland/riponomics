@@ -2047,6 +2047,88 @@ th {
     inset 0 0 0 3px var(--stock),
     2px 2px 0 var(--ink);
 }
+
+/* Real product artwork. The stage takes the photo's own shape (--ar is its
+   width / height): tall packs, the wide Prizm Football pack and wide box
+   shots all fit inside --maxw x --maxh without stretching. The same image
+   is stacked twice and cut along one jagged edge: the top crimp strip tears
+   away, the body stays. */
+.ripFxPhoto {
+  --maxw: min(300px, 78vw);
+  --maxh: 250px;
+  --w: min(var(--maxw), calc(var(--maxh) * var(--ar)));
+  --h: calc(var(--w) / var(--ar));
+  /* Card backs scale with the art but never outgrow a short, wide photo. */
+  --cw: min(calc(var(--w) * 0.64), calc(var(--h) * 0.54));
+  width: var(--w);
+  height: var(--h);
+}
+.ripFxPhoto .ripFxFoil {
+  filter: drop-shadow(3px 3px 0 var(--ink));
+}
+.ripFxArtImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.ripFxArtBody,
+.ripFxArtTop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.ripFxArtTop {
+  z-index: 1;
+  transform-origin: 100% 12%;
+  animation: ripFxTearOff 0.36s cubic-bezier(0.5, 0, 0.7, 0.4) 0.18s forwards;
+}
+.ripFxArtBody {
+  transform-origin: 50% 100%;
+  animation: ripFxOpen 0.3s ease-out 0.42s both;
+}
+/* Foil catching the light: a soft highlight band sweeps across the art. */
+.ripFxSheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 34%,
+    rgba(255, 255, 255, 0.08) 41%,
+    rgba(255, 255, 255, 0.42) 47%,
+    rgba(255, 250, 235, 0.14) 52%,
+    transparent 60%
+  );
+  background-size: 250% 100%;
+  background-position: 100% 0;
+  mix-blend-mode: screen;
+  animation: ripFxSheen 0.85s ease-in-out 0.05s forwards;
+}
+.ripFxPhoto .ripFxTear {
+  z-index: 2;
+  left: 0;
+  top: 9.5%;
+  width: 100%;
+  height: 5%;
+}
+.ripFxPhoto .ripFxGhost {
+  transform: translate(-14%, 3%) rotate(-7deg);
+  opacity: 0.75;
+  filter: drop-shadow(3px 3px 0 var(--ink));
+}
+.ripFxPhoto .ripFxCard {
+  left: calc((var(--w) - var(--cw)) / 2);
+  top: 12%;
+  width: var(--cw);
+}
+@keyframes ripFxSheen {
+  to {
+    background-position: 0 0;
+  }
+}
 .ripFxSkip {
   position: absolute;
   right: 8px;
@@ -2411,5 +2493,9 @@ main.reduced .pullTile::after {
   .ripFxPack {
     --pw: 140px;
     margin-top: 56px;
+  }
+  .ripFxPhoto {
+    --maxw: min(240px, 70vw);
+    --maxh: 180px;
   }
 }
