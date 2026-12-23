@@ -1921,3 +1921,495 @@ th {
     grid-template-columns: 1fr;
   }
 }
+
+/* Rip effect toggles */
+.ripPrefs {
+  display: flex;
+  gap: 6px;
+  margin-left: auto;
+}
+.ripPref {
+  min-height: 32px;
+  min-width: 32px;
+  padding: 4px 9px;
+  gap: 5px;
+  font: 700 12px/1 var(--body);
+  color: var(--muted);
+  background: var(--stock);
+  border: 1.5px solid var(--line);
+  white-space: nowrap;
+}
+.ripPref svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+.ripPref:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.ripPref[aria-pressed="true"] {
+  color: var(--stock);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+/* Pack tear: the top crimp rips off, the pack opens, cards fan out. */
+.ripFx {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 380px;
+  margin: 16px 0 8px;
+  overflow: hidden;
+  cursor: pointer;
+  background: radial-gradient(
+    closest-side,
+    rgba(227, 178, 60, 0.22),
+    transparent
+  );
+  animation: ripFxOut 0.12s ease-in 0.88s forwards;
+}
+.ripFxPack {
+  --pw: 190px;
+  position: relative;
+  width: var(--pw);
+  aspect-ratio: 260/380;
+  margin-top: 70px;
+  animation: ripFxIn 0.22s cubic-bezier(0.2, 0.8, 0.3, 1.2) backwards;
+}
+.ripFxFoil,
+.ripFxGhost {
+  position: absolute;
+  inset: 0;
+}
+.ripFxFoil {
+  z-index: 1;
+  animation: ripFxSink 0.22s ease-in 0.76s forwards;
+}
+.ripFx .packet {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  filter: drop-shadow(3px 3px 0 var(--ink));
+}
+.ripFxGhost {
+  transform: translate(-24%, 3%) rotate(-9deg);
+  opacity: 0.8;
+  animation: ripFxGhost 0.26s ease-out backwards;
+}
+.ripFx .foilPackTop {
+  transform-box: fill-box;
+  transform-origin: 100% 100%;
+  animation: ripFxTearOff 0.36s cubic-bezier(0.5, 0, 0.7, 0.4) 0.18s forwards;
+}
+.ripFx .foilPackBody {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: ripFxOpen 0.3s ease-out 0.42s both;
+}
+/* Jagged tear line that runs along under the crimp. */
+.ripFxTear {
+  position: absolute;
+  left: -3%;
+  top: 4.2%;
+  width: 106%;
+  height: 5.5%;
+  overflow: visible;
+  fill: none;
+  stroke: #fffaf0;
+  stroke-width: 3;
+  stroke-linejoin: bevel;
+  vector-effect: non-scaling-stroke;
+  filter: drop-shadow(0 0 3px var(--foil));
+  opacity: 0;
+  clip-path: inset(0 100% 0 0);
+  animation: ripFxTearLine 0.4s ease-out 0.16s;
+}
+.ripFxCards {
+  position: absolute;
+  inset: 0;
+}
+.ripFxCard {
+  position: absolute;
+  left: 18%;
+  top: 10%;
+  width: 64%;
+  transform-origin: 50% 100%;
+  opacity: 0;
+  animation: ripFxCard 0.42s cubic-bezier(0.2, 0.7, 0.3, 1)
+    calc(0.44s + var(--i) * 0.04s) forwards;
+}
+.ripFxCard .cardBackInner {
+  box-shadow:
+    inset 0 0 0 3px var(--stock),
+    2px 2px 0 var(--ink);
+}
+.ripFxSkip {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  z-index: 3;
+  padding: 5px 10px;
+  font: 700 12px/1 var(--body);
+  background: var(--stock);
+  border: 1.5px solid var(--ink);
+}
+@keyframes ripFxIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.86);
+  }
+}
+@keyframes ripFxGhost {
+  from {
+    opacity: 0;
+    transform: translate(0, 3%) rotate(0);
+  }
+}
+@keyframes ripFxTearOff {
+  0% {
+    transform: none;
+  }
+  25% {
+    transform: translate(-2px, -3px) rotate(-4deg);
+  }
+  100% {
+    transform: translate(90px, -120px) rotate(32deg);
+    opacity: 0;
+  }
+}
+@keyframes ripFxTearLine {
+  0% {
+    opacity: 1;
+    clip-path: inset(0 100% 0 0);
+  }
+  55% {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+  100% {
+    opacity: 0;
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes ripFxOpen {
+  0% {
+    transform: none;
+  }
+  45% {
+    transform: translateY(3%) scale(1.03, 0.97);
+  }
+  100% {
+    transform: translateY(2%);
+  }
+}
+@keyframes ripFxCard {
+  0% {
+    opacity: 0;
+    z-index: 0;
+    transform: translateY(30%);
+  }
+  15% {
+    opacity: 1;
+  }
+  50% {
+    z-index: 0;
+    transform: translateY(-62%);
+  }
+  51% {
+    z-index: 2;
+  }
+  100% {
+    opacity: 1;
+    z-index: 2;
+    transform: translate(calc(var(--f) * 58%), -44%)
+      rotate(calc(var(--f) * 9deg));
+  }
+}
+@keyframes ripFxSink {
+  to {
+    opacity: 0;
+    transform: translateY(26%);
+  }
+}
+@keyframes ripFxOut {
+  to {
+    opacity: 0;
+  }
+}
+
+/* Rarity colors for pulled cards: chrome, gold /50, red /10, 1/1 prism. */
+.pullTile[data-fx] {
+  --fx: #b9c3cf;
+  --sheen: rgba(255, 255, 255, 0.5);
+}
+.pullTile[data-fx="gold"] {
+  --fx: var(--foil);
+  --sheen: rgba(255, 221, 140, 0.55);
+}
+.pullTile[data-fx="red"] {
+  --fx: #e0402f;
+  --sheen: rgba(255, 170, 150, 0.5);
+}
+.pullTile[data-fx="one"] {
+  --fx: #d36bff;
+}
+.pullTile[data-fx]::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border: 3px solid var(--fx);
+  box-shadow:
+    0 0 14px 2px var(--fx),
+    inset 0 0 10px var(--fx);
+  opacity: 0;
+  pointer-events: none;
+}
+.pullTile[data-chase]::after {
+  inset: -8px;
+  border-width: 4px;
+  box-shadow:
+    0 0 22px 5px var(--fx),
+    inset 0 0 14px var(--fx);
+}
+.pullTile[data-fx="one"]::after {
+  border: 0;
+  padding: 4px;
+  box-shadow: none;
+  background: conic-gradient(
+    #ff4d6d,
+    #ffb84d,
+    #f5ff4d,
+    #4dff88,
+    #4dd8ff,
+    #6d6dff,
+    #e14dff,
+    #ff4d6d
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+}
+
+/* Holo sheen on the card art, following the pointer. */
+.pullTile[data-fx] .pullCardFrame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+      115deg,
+      transparent 32%,
+      var(--sheen) 46%,
+      transparent 60%
+    )
+    var(--mx, 50%) var(--my, 50%) / 260% 260%;
+  mix-blend-mode: overlay;
+  opacity: 0;
+  transition: opacity 0.2s ease-out;
+}
+.pullTile:is([data-fx="one"], [data-chase]) .pullCardFrame::after {
+  background: linear-gradient(
+      115deg,
+      transparent 22%,
+      rgba(255, 77, 136, 0.42) 34%,
+      rgba(255, 214, 77, 0.42) 42%,
+      rgba(77, 255, 170, 0.42) 50%,
+      rgba(77, 170, 255, 0.42) 58%,
+      rgba(200, 77, 255, 0.42) 66%,
+      transparent 78%
+    )
+    var(--mx, 50%) var(--my, 50%) / 260% 260%;
+  mix-blend-mode: color-dodge;
+}
+/* Touch screens get a gentle still sheen and no tilt. */
+@media (hover: none) {
+  .pullTile[data-fx] .pullCardFrame::after {
+    opacity: 0.3;
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  main:not(.reduced) .pullTile[data-tilt] .pullCardFrame::after {
+    opacity: 1;
+  }
+  main:not(.reduced) .pullTile[data-tilt]:hover {
+    transform: translate(-2px, -2px) perspective(700px)
+      rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  }
+  main:not(.reduced) .pullTile[data-tilt]:active {
+    transform: translate(2px, 2px);
+  }
+}
+
+/* First reveal of a fresh rip. Every entrance only runs backwards, so a
+   card is always fully shown once its animation ends or is removed. */
+@media (prefers-reduced-motion: no-preference) {
+  main:not(.reduced) .pullGrid[data-reveal="full"] .pullTile {
+    animation: tileIn 0.34s cubic-bezier(0.2, 0.75, 0.3, 1) var(--d, 0ms)
+      backwards;
+  }
+  main:not(.reduced) .pullGrid[data-reveal="full"] .pullTile[data-sweat] {
+    animation: tileSweat 0.9s ease-out var(--d, 0ms) backwards;
+  }
+  main:not(.reduced)
+    .pullGrid[data-reveal="full"]
+    .pullTile[data-sweat][data-chase] {
+    animation-name: tileChase;
+  }
+  main:not(.reduced) .pullGrid[data-reveal="full"] .pullTile[data-sweat]::after {
+    animation: tierGlow 1.6s ease-out var(--d, 0ms) backwards;
+  }
+  main:not(.reduced)
+    .pullGrid[data-reveal="full"]
+    .pullTile[data-fx]:not([data-sweat])::after,
+  main:not(.reduced) .pullGrid[data-reveal="flash"] .pullTile[data-fx]::after {
+    animation: tierFlash 1.1s ease-out calc(var(--d, 0ms) + 0.15s) backwards;
+  }
+  main:not(.reduced) .pullGrid[data-reveal] .pullTile[data-fx="one"]::after {
+    animation-duration: 1.8s, 1.8s;
+    animation-name: tierFlash, prism;
+  }
+  main:not(.reduced)
+    .pullGrid[data-reveal="full"]
+    .pullTile[data-fx="one"][data-sweat]::after {
+    animation-name: tierGlow, prism;
+  }
+  main:not(.reduced) .topPull[data-sweat] {
+    animation: tileIn 0.42s cubic-bezier(0.2, 0.75, 0.3, 1.2) var(--d, 0ms)
+      backwards;
+  }
+}
+@keyframes tileIn {
+  from {
+    opacity: 0;
+    transform: perspective(700px) rotateY(-75deg) scale(0.95);
+  }
+}
+@keyframes tileSweat {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+    filter: brightness(0.35) saturate(0);
+  }
+  12% {
+    opacity: 1;
+  }
+  22% {
+    transform: scale(0.97) rotate(-1.2deg);
+  }
+  32% {
+    transform: scale(0.97) rotate(1.2deg);
+  }
+  42% {
+    transform: scale(0.97) rotate(-1deg);
+  }
+  55% {
+    transform: scale(0.98);
+    filter: brightness(0.35) saturate(0);
+  }
+  68% {
+    transform: scale(1.05);
+    filter: brightness(1.25) saturate(1.2);
+  }
+}
+@keyframes tileChase {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+    filter: brightness(0.3) saturate(0);
+  }
+  12% {
+    opacity: 1;
+  }
+  20% {
+    transform: scale(0.96) rotate(-1.6deg);
+  }
+  30% {
+    transform: scale(0.96) rotate(1.6deg);
+  }
+  40% {
+    transform: scale(0.97) rotate(-1.4deg);
+  }
+  55% {
+    transform: scale(0.98);
+    filter: brightness(0.3) saturate(0);
+  }
+  70% {
+    transform: scale(1.1);
+    filter: brightness(1.4) saturate(1.3);
+  }
+}
+@keyframes tierGlow {
+  0% {
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.55;
+  }
+  25% {
+    opacity: 0.15;
+  }
+  35% {
+    opacity: 0.65;
+  }
+  45% {
+    opacity: 0.2;
+  }
+  55% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes tierFlash {
+  0% {
+    opacity: 0;
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes prism {
+  to {
+    filter: hue-rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ripFx,
+  .ripFx *,
+  .pullGrid[data-reveal] .pullTile,
+  .pullGrid[data-reveal] .pullTile::after,
+  .topPull[data-sweat] {
+    animation: none !important;
+  }
+}
+main.reduced :is(.ripFx, .ripFx *, .pullTile, .topPull),
+main.reduced .pullTile::after {
+  animation: none !important;
+}
+
+@media (max-width: 700px) {
+  .ripPrefs {
+    margin-left: 0;
+  }
+  .ripFx {
+    height: 300px;
+    margin: 10px 0 4px;
+  }
+  .ripFxPack {
+    --pw: 140px;
+    margin-top: 56px;
+  }
+}

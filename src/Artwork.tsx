@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import { cardTeam, type Box, type Card, type Sport } from "./boxes";
 import {
   type Artwork,
@@ -10,6 +10,15 @@ import {
 import { cardTypeWithRun, cardTypeName, printRun } from "./cardType";
 
 type PatternKind =
+  | "stadium"
+  | "heritage"
+  | "spectrum"
+  | "prospect"
+  | "dynasty"
+  | "gridiron"
+  | "treasures"
+  | "draft"
+  | "facets"
   | "stripes"
   | "speed"
   | "jumbo"
@@ -204,6 +213,142 @@ const themes: Record<string, BoxTheme> = {
     pattern: "ice",
     banner: "YOUNG GUNS · HOBBY",
   },
+  "2025-26-panini-prizm-basketball-hobby": {
+    bg1: "#351078",
+    bg2: "#194da2",
+    bg3: "#140933",
+    accent: "#ff883a",
+    accent2: "#62ffff",
+    ink: "#ffffff",
+    trim: "#aefaff",
+    ball1: "#ffd694",
+    ball2: "#ef7532",
+    ball3: "#863218",
+    emblemStroke: "#341326",
+    pattern: "facets",
+    banner: "PRIZM · HARDWOOD",
+  },
+  "2025-bowman-draft-baseball-hobby": {
+    bg1: "#833316",
+    bg2: "#512319",
+    bg3: "#210e13",
+    accent: "#ffb548",
+    accent2: "#f46731",
+    ink: "#fff6dd",
+    trim: "#ffcd74",
+    ball1: "#ffffff",
+    ball2: "#f4dfbf",
+    ball3: "#b97c59",
+    emblemStroke: "#9c2820",
+    pattern: "draft",
+    banner: "BOWMAN · DRAFT CLASS",
+  },
+  "2025-panini-national-treasures-football-hobby": {
+    bg1: "#152845",
+    bg2: "#091225",
+    bg3: "#03050c",
+    accent: "#f4c876",
+    accent2: "#bb8534",
+    ink: "#fff6df",
+    trim: "#e6bd71",
+    ball1: "#fff8dc",
+    ball2: "#dba854",
+    ball3: "#77501e",
+    emblemStroke: "#392410",
+    pattern: "treasures",
+    banner: "NATIONAL TREASURES",
+  },
+  "2025-topps-chrome-football-hobby": {
+    bg1: "#075154",
+    bg2: "#093636",
+    bg3: "#02141b",
+    accent: "#c7ff38",
+    accent2: "#28e6ba",
+    ink: "#f2ffff",
+    trim: "#b9ffca",
+    ball1: "#ffffff",
+    ball2: "#99e8d5",
+    ball3: "#36857d",
+    emblemStroke: "#083231",
+    pattern: "gridiron",
+    banner: "CHROME · GRIDIRON",
+  },
+  "2025-topps-dynasty-baseball-hobby": {
+    bg1: "#390f21",
+    bg2: "#601127",
+    bg3: "#100810",
+    accent: "#e4ae50",
+    accent2: "#fce9ac",
+    ink: "#fff1ce",
+    trim: "#f4cd82",
+    ball1: "#fff8dc",
+    ball2: "#efcc89",
+    ball3: "#aa6e38",
+    emblemStroke: "#651433",
+    pattern: "dynasty",
+    banner: "TOPPS · DYNASTY",
+  },
+  "2026-bowman-baseball-hobby": {
+    bg1: "#144491",
+    bg2: "#122e68",
+    bg3: "#091733",
+    accent: "#ff525c",
+    accent2: "#ffffff",
+    ink: "#ffffff",
+    trim: "#ffded8",
+    ball1: "#ffffff",
+    ball2: "#e2edff",
+    ball3: "#99aed3",
+    emblemStroke: "#cb2534",
+    pattern: "prospect",
+    banner: "BOWMAN · PROSPECTS",
+  },
+  "2026-topps-chrome-baseball-hobby": {
+    bg1: "#075088",
+    bg2: "#252567",
+    bg3: "#090b2a",
+    accent: "#ff528e",
+    accent2: "#5dfaff",
+    ink: "#ffffff",
+    trim: "#c0faff",
+    ball1: "#ffffff",
+    ball2: "#bceaff",
+    ball3: "#8675bc",
+    emblemStroke: "#a01857",
+    pattern: "spectrum",
+    banner: "CHROME · DIAMOND",
+  },
+  "2026-topps-heritage-baseball-hobby": {
+    bg1: "#eed4a1",
+    bg2: "#faefce",
+    bg3: "#d7b47c",
+    accent: "#a3311b",
+    accent2: "#306054",
+    ink: "#382415",
+    trim: "#724126",
+    ball1: "#fffbe2",
+    ball2: "#ebcd96",
+    ball3: "#b67c4a",
+    emblemStroke: "#a73729",
+    pattern: "heritage",
+    banner: "TOPPS · HERITAGE",
+    light: true,
+  },
+  "2026-topps-stadium-club-football-hobby": {
+    bg1: "#233341",
+    bg2: "#305769",
+    bg3: "#080d17",
+    accent: "#ff5231",
+    accent2: "#ffc886",
+    ink: "#ffffff",
+    trim: "#ffe9cb",
+    ball1: "#fff5dd",
+    ball2: "#c27642",
+    ball3: "#693627",
+    emblemStroke: "#361919",
+    pattern: "stadium",
+    banner: "STADIUM CLUB · FOOTBALL",
+  },
   "pennant-league-demo": {
     bg1: "#184733",
     bg2: "#0e2e20",
@@ -221,8 +366,14 @@ const themes: Record<string, BoxTheme> = {
   },
 };
 
+export function hasPackTheme(boxId: string): boolean {
+  return Object.hasOwn(themes, boxId);
+}
+
 function themeFor(box: Box): BoxTheme {
-  return themes[box.id] ?? themes["2026-topps-series-1-baseball-hobby"];
+  return hasPackTheme(box.id)
+    ? themes[box.id]
+    : themes["2026-topps-series-1-baseball-hobby"];
 }
 
 /** Sport-distinctive emblem drawn in the center medallion of the pack. */
@@ -325,6 +476,122 @@ function Emblem({ sport, stroke }: { sport: Sport; stroke: string }) {
 
 /** Background graphic layer per product pattern on the sealed foil pack. */
 function PackBackdrop({ t, id }: { t: BoxTheme; id: string }) {
+  if (t.pattern === "dynasty" || t.pattern === "treasures") {
+    const ornate = t.pattern === "dynasty";
+    return (
+      <g fill="none" stroke={t.trim}>
+        <rect
+          x="11"
+          y="31"
+          width="238"
+          height="318"
+          rx={ornate ? 18 : 2}
+          strokeWidth="2"
+        />
+        <rect
+          x="16"
+          y="36"
+          width="228"
+          height="308"
+          rx={ornate ? 13 : 0}
+          strokeWidth=".7"
+        />
+        {[0, 1, 2, 3].map((corner) => (
+          <g
+            key={corner}
+            transform={`translate(130 190) scale(${corner % 2 ? -1 : 1} ${corner > 1 ? -1 : 1}) translate(-114 -154)`}
+          >
+            <path
+              d={
+                ornate
+                  ? "M0 78Q30 40 8 30C-4 24 10 13 12 25Q28 50 37 24Q16 29 12 8"
+                  : "M0 90L9 81V24L0 15M0 64L16 48L0 32M0 55L7 48L0 41"
+              }
+            />
+          </g>
+        ))}
+      </g>
+    );
+  }
+  if (t.pattern === "stadium") {
+    return (
+      <>
+        <radialGradient id={id + "-lens"} cy=".41" r=".62">
+          <stop stopColor="#fff" stopOpacity=".22" />
+          <stop offset="1" stopOpacity=".76" />
+        </radialGradient>
+        <path
+          fill={t.accent2}
+          opacity=".24"
+          d="M0 84Q120 110 260 38V105Q130 128 0 84"
+        />
+        <path fill="#fff" opacity=".17" d="M0 193L260 72V93Z" />
+        <rect width="260" height="380" fill={`url(#${id}-lens)`} />
+      </>
+    );
+  }
+  if (t.pattern === "heritage" || t.pattern === "facets") {
+    const linen = t.pattern === "heritage";
+    const size = linen ? 5 : 44;
+    return (
+      <>
+        <pattern
+          id={id + "-tile"}
+          width={size}
+          height={size}
+          patternUnits="userSpaceOnUse"
+        >
+          <path
+            d={linen ? "M1 0V5M4 2V4" : "M0 0L44 22L0 44Z"}
+            stroke={t.trim}
+            fill={t.accent}
+          />
+          <path
+            d={linen ? "M0 2H5" : "M0 0L22 44L44 22Z"}
+            stroke={t.accent2}
+            fill={t.accent2}
+          />
+        </pattern>
+        <rect
+          width="260"
+          height="380"
+          fill={`url(#${id}-tile)`}
+          opacity=".18"
+        />
+      </>
+    );
+  }
+  if (
+    t.pattern === "spectrum" ||
+    t.pattern === "gridiron" ||
+    t.pattern === "prospect" ||
+    t.pattern === "draft"
+  ) {
+    const paths = {
+      spectrum: "M-80 230L340 -10",
+      gridiron: "M-40 90L130 170L300 90",
+      prospect: "M130 44L238 150L130 256L22 150Z",
+      draft: "M-20 260L70 110H190L280 260",
+    };
+    const path = paths[t.pattern];
+    return (
+      <g fill="none" opacity=".45">
+        {Array.from({ length: 8 }, (_, i) => (
+          <path
+            key={i}
+            d={path}
+            transform={
+              t.pattern === "prospect"
+                ? `translate(130 150) scale(${1 + i * 0.14}) translate(-130 -150)`
+                : `translate(0 ${i * 29})`
+            }
+            stroke={[t.accent, t.trim, t.accent2][i % 3]}
+            strokeWidth={i % 2 ? 2 : 11}
+          />
+        ))}
+      </g>
+    );
+  }
   if (t.pattern === "vintage") {
     return (
       <>
@@ -463,8 +730,7 @@ const shortSetName = (box: Box) =>
 function BoxWordmark({ box }: { box: Box }) {
   return (
     <>
-      <b>{shortSetName(box)}</b>{" "}
-      <small>{box.year}</small>
+      <b>{shortSetName(box)}</b> <small>{box.year}</small>
     </>
   );
 }
@@ -521,13 +787,152 @@ export function Pack({ box }: { box: Box }) {
       />
     );
   }
+  return <IllustratedPack box={box} />;
+}
+
+export function FoilPack({
+  box,
+  uidSuffix = "",
+}: {
+  box: Box;
+  uidSuffix?: string;
+}) {
+  const instance = useId().replace(/[^a-z0-9_-]/gi, "");
+  return (
+    <IllustratedPack
+      box={box}
+      suffix={`-foil-${uidSuffix.replace(/[^a-z0-9_-]/gi, "")}-${instance}`}
+    />
+  );
+}
+
+function IllustratedPack({ box, suffix = "" }: { box: Box; suffix?: string }) {
   const { title, subtitle } = box.artwork.wrapper;
   const t = themeFor(box);
-  const uid = "pk-" + box.id.replace(/[^a-z0-9]/gi, "");
+  const uid = "pk-" + box.id.replace(/[^a-z0-9]/gi, "") + suffix;
+  const crimp = (y: number) => (
+    <g>
+      <rect y={y} width="260" height="26" fill={`url(#${uid}-crimp)`} />
+      <rect y={y} width="260" height="26" fill={`url(#${uid}-edge)`} />
+    </g>
+  );
   const strokeInk = t.light ? "#f8eed7" : t.bg3;
+  const body = (
+    <g
+      clipPath={"url(#" + uid + "-wrap)"}
+      fill={t.ink}
+      fontFamily="Bitter, Georgia, serif"
+      fontWeight="700"
+      textAnchor="middle"
+    >
+      <rect width="260" height="380" fill={"url(#" + uid + "-ink)"} />
+      <PackBackdrop t={t} id={uid} />
+      {/* Top edition ribbon */}
+      <rect
+        x="38"
+        y="33"
+        width="184"
+        height="16"
+        rx="8"
+        fill={t.light ? "#362012" : "#00000055"}
+        stroke={t.trim}
+        strokeWidth="0.9"
+      />
+      <text
+        x="130"
+        y="44"
+        fontSize="9.5"
+        textLength="160"
+        lengthAdjust="spacingAndGlyphs"
+        fill={t.light ? "#f8eed7" : t.trim}
+      >
+        {t.banner}
+      </text>
+      <g transform="translate(130 67)">
+        <path d="M-86 0h38M48 0h38" stroke={t.trim} strokeWidth="1.25" />
+        <use href={"#" + uid + "-star"} x="-34" fill={t.accent} />
+        <use href={"#" + uid + "-star"} x="34" fill={t.accent} />
+        <text y="6" fontSize="19" letterSpacing="1.5">
+          {box.year}
+        </text>
+      </g>
+      <g transform="translate(133 149) rotate(22)">
+        <circle
+          r="62"
+          fill={t.light ? "#52321d" : t.bg3}
+          stroke={t.trim}
+          strokeWidth="3"
+        />
+        <circle r="54" fill={"url(#" + uid + "-ball)"} />
+        <Emblem sport={box.sport} stroke={t.emblemStroke} />
+      </g>
+      <g transform="rotate(-8 130 220)">
+        <text
+          x="127"
+          y="239"
+          fontWeight="900"
+          fontSize="70"
+          stroke={strokeInk}
+          strokeWidth="13"
+          paintOrder="stroke"
+          textLength="222"
+          lengthAdjust="spacingAndGlyphs"
+        >
+          {title}
+        </text>
+        <path
+          d="M31 261Q111 236 229 248L224 256Q136 246 31 261"
+          stroke={strokeInk}
+          strokeLinejoin="round"
+          strokeWidth="8"
+          paintOrder="stroke"
+        />
+        <text
+          x="127"
+          y="237"
+          fontWeight="900"
+          fontSize="70"
+          textLength="222"
+          lengthAdjust="spacingAndGlyphs"
+        >
+          {title}
+        </text>
+        <text
+          x="135"
+          y="279"
+          letterSpacing="4.6"
+          fontSize="20"
+          stroke={strokeInk}
+          strokeWidth="5"
+          paintOrder="stroke"
+        >
+          {subtitle}
+        </text>
+      </g>
+      <g fill={t.accent}>
+        <use href={"#" + uid + "-star"} x="50" y="311" />
+        <use href={"#" + uid + "-star"} x="210" y="311" />
+      </g>
+      <text x="131" y="319" fontSize="23" letterSpacing="3.5">
+        {box.model.sport.toUpperCase()}
+      </text>
+      <text x="131" y="339" fontSize="12" letterSpacing="2.4">
+        {box.cardsPerPack} TRADING {box.cardsPerPack === 1 ? "CARD" : "CARDS"}
+      </text>
+      {!suffix && crimp(0)}
+      {crimp(354)}
+      <path
+        fill="#fff"
+        opacity=".14"
+        d="M2 28L51 38L12 35L25 90ZM224 25L260 29L248 67L246 34ZM257 353L223 351L253 344L238 290ZM3 335L23 296L11 340L56 353L6 350Z"
+      />
+      <rect width="260" height="380" fill={"url(#" + uid + "-gloss)"} />
+    </g>
+  );
   return (
     <svg
-      className="packet"
+      className={suffix ? "packet foilPack" : "packet"}
+      overflow={suffix ? "visible" : undefined}
       viewBox="0 0 260 380"
       role="img"
       aria-label={box.setName + " · simulated " + box.shortFormat + " pack"}
@@ -594,6 +999,11 @@ export function Pack({ box }: { box: Box }) {
           id={uid + "-star"}
           d="M0 -7L1.8 -2L7 -2L3 1L4 6L0 3L-4 6L-3 1L-7 -2L-1.8 -2Z"
         />
+        {suffix && (
+          <clipPath id={uid + "-lower"}>
+            <rect y="26" width="260" height="354" />
+          </clipPath>
+        )}
         <clipPath id={uid + "-wrap"}>
           <path d="M1 0H259V22L256 37L259 122L257 202L259 345L258 351L260 380H0L2 355L0 346L3 230L1 109L4 28Z" />
         </clipPath>
@@ -603,130 +1013,20 @@ export function Pack({ box }: { box: Box }) {
           <stop offset="1" stopColor={t.ball3} />
         </radialGradient>
       </defs>
-      <g
-        clipPath={"url(#" + uid + "-wrap)"}
-        fill={t.ink}
-        fontFamily="Bitter, Georgia, serif"
-        fontWeight="700"
-        textAnchor="middle"
-      >
-        <rect width="260" height="380" fill={"url(#" + uid + "-ink)"} />
-        <PackBackdrop t={t} id={uid} />
-        {/* Top edition ribbon */}
-        <rect
-          x="38"
-          y="33"
-          width="184"
-          height="16"
-          rx="8"
-          fill={t.light ? "#362012" : "#00000055"}
-          stroke={t.trim}
-          strokeWidth="0.9"
-        />
-        <text
-          x="130"
-          y="44"
-          fontSize="9.5"
-          textLength="160"
-          lengthAdjust="spacingAndGlyphs"
-          fill={t.light ? "#f8eed7" : t.trim}
-        >
-          {t.banner}
-        </text>
-        <g transform="translate(130 67)">
-          <path d="M-86 0h38M48 0h38" stroke={t.trim} strokeWidth="1.25" />
-          <use href={"#" + uid + "-star"} x="-34" fill={t.accent} />
-          <use href={"#" + uid + "-star"} x="34" fill={t.accent} />
-          <text y="6" fontSize="19" letterSpacing="1.5">
-            {box.year}
-          </text>
+      {suffix && (
+        <g className="foilPackTop" clipPath={`url(#${uid}-wrap)`}>
+          <rect width="260" height="26" fill={t.bg1} />
+          {crimp(0)}
+          <rect width="260" height="26" fill={`url(#${uid}-gloss)`} />
         </g>
-        <g transform="translate(133 149) rotate(22)">
-          <circle
-            r="62"
-            fill={t.light ? "#52321d" : t.bg3}
-            stroke={t.trim}
-            strokeWidth="3"
-          />
-          <circle r="54" fill={"url(#" + uid + "-ball)"} />
-          <Emblem sport={box.sport} stroke={t.emblemStroke} />
+      )}
+      {suffix ? (
+        <g className="foilPackBody" clipPath={`url(#${uid}-lower)`}>
+          {body}
         </g>
-        <g transform="rotate(-8 130 220)">
-          <text
-            x="127"
-            y="239"
-            fontWeight="900"
-            fontSize="70"
-            stroke={strokeInk}
-            strokeWidth="13"
-            paintOrder="stroke"
-            textLength="222"
-            lengthAdjust="spacingAndGlyphs"
-          >
-            {title}
-          </text>
-          <path
-            d="M31 261Q111 236 229 248L224 256Q136 246 31 261"
-            stroke={strokeInk}
-            strokeLinejoin="round"
-            strokeWidth="8"
-            paintOrder="stroke"
-          />
-          <text
-            x="127"
-            y="237"
-            fontWeight="900"
-            fontSize="70"
-            textLength="222"
-            lengthAdjust="spacingAndGlyphs"
-          >
-            {title}
-          </text>
-          <text
-            x="135"
-            y="279"
-            letterSpacing="4.6"
-            fontSize="20"
-            stroke={strokeInk}
-            strokeWidth="5"
-            paintOrder="stroke"
-          >
-            {subtitle}
-          </text>
-        </g>
-        <g fill={t.accent}>
-          <use href={"#" + uid + "-star"} x="50" y="311" />
-          <use href={"#" + uid + "-star"} x="210" y="311" />
-        </g>
-        <text x="131" y="319" fontSize="23" letterSpacing="3.5">
-          {box.model.sport.toUpperCase()}
-        </text>
-        <text x="131" y="339" fontSize="12" letterSpacing="2.4">
-          {box.cardsPerPack} TRADING {box.cardsPerPack === 1 ? "CARD" : "CARDS"}
-        </text>
-        {[0, 354].map((y) => (
-          <g key={y}>
-            <rect
-              y={y}
-              width="260"
-              height="26"
-              fill={"url(#" + uid + "-crimp)"}
-            />
-            <rect
-              y={y}
-              width="260"
-              height="26"
-              fill={"url(#" + uid + "-edge)"}
-            />
-          </g>
-        ))}
-        <path
-          fill="#fff"
-          opacity=".14"
-          d="M2 28L51 38L12 35L25 90ZM224 25L260 29L248 67L246 34ZM257 353L223 351L253 344L238 290ZM3 335L23 296L11 340L56 353L6 350Z"
-        />
-        <rect width="260" height="380" fill={"url(#" + uid + "-gloss)"} />
-      </g>
+      ) : (
+        body
+      )}
     </svg>
   );
 }
@@ -786,12 +1086,27 @@ export function ArtworkCoverage({ box }: { box: Box }) {
   );
 }
 
-export function PlayerCard({ box, card, eager = false }: { box: Box; card: Card; eager?: boolean }) {
+export function PlayerCard({
+  box,
+  card,
+  eager = false,
+}: {
+  box: Box;
+  card: Card;
+  eager?: boolean;
+}) {
   const [failedSrc, fail] = useState<string | null>(null);
   const art = artworkFor(box)(card);
   if (art.kind === "svg" || art.src === failedSrc)
     return <FillerCard box={box} card={card} />;
-  return <PhotoCard key={art.src} art={art} eager={eager} failed={() => fail(art.src)} />;
+  return (
+    <PhotoCard
+      key={art.src}
+      art={art}
+      eager={eager}
+      failed={() => fail(art.src)}
+    />
+  );
 }
 
 type FillerTone = "base" | "parallel" | "gold" | "insert" | "hit";

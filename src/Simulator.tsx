@@ -1,7 +1,22 @@
 "use client";
 import dynamic from "next/dynamic";
-import { useEffect, useMemo, useState } from "react";
-import { SlidersHorizontal } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { SlidersHorizontal, Volume2, VolumeX, Zap } from "lucide-react";
+import {
+  RIP_MS,
+  SLIDE_AT,
+  TEAR_AT,
+  readFastRip,
+  saveFastRip,
+  type RevealMode,
+} from "./revealFx";
+import {
+  isRipSoundEnabled,
+  playRipSound,
+  setRipSoundEnabled,
+  unlockRipAudio,
+} from "./ripAudio";
+import { RipFx } from "./RipFx";
 import {
   type Costs,
   type Prices,
@@ -230,15 +245,87 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
     costs = { ...db[unit], price: cents(value) };
   } catch {}
 
+  // Reveal preferences live in their own storage keys, not the saved store.
+  const [fastRip, setFastRip] = useState(false);
+  const [sound, setSound] = useState(false);
+  useEffect(() => {
+    queueMicrotask(() => {
+      setFastRip(readFastRip());
+      setSound(isRipSoundEnabled());
+    });
+  }, []);
+  // The pack tear playing for a rip that is already saved, and the rip whose
+  // cards are still to get their first reveal in the grid.
+  const [tearing, setTearing] = useState<{ seed: number; box: boolean } | null>(
+    null,
+  );
+  const [fresh, setFresh] = useState<{ seed: number; mode: RevealMode } | null>(
+    null,
+  );
+  const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  const clearTimers = () => {
+    timers.current.forEach(clearTimeout);
+    timers.current = [];
+  };
+  useEffect(() => clearTimers, []);
+
+  /** Ends the pack tear and shows the rip's cards. */
+  function finishTear(seed: number, mode: RevealMode) {
+    clearTimers();
+    setTearing(null);
+    setFresh({ seed, mode });
+  }
+  function skipTear() {
+    if (tearing) finishTear(tearing.seed, "flash");
+  }
+  function showTab(tab: ScoreTab) {
+    clearTimers();
+    setTearing(null);
+    setFresh(null);
+    setScoreTab(tab);
+  }
+
   function rip() {
+    if (tearing) return skipTear();
     if (!costs || !ready) return;
+    unlockRipAudio();
     const o = purchase(unit, costs, prices, seed(), m);
-    // Instant full reveal
+    // Saved and fully revealed at once, so leaving mid-animation loses nothing.
     set((prev) => ({
       ...prev,
       session: reveal(add(prev.session, o), o.result.count),
     }));
     setScoreTab("opening");
+    clearTimers();
+    const still =
+      db.motion ||
+      (typeof matchMedia === "function" &&
+        matchMedia("(prefers-reduced-motion: reduce)").matches);
+    if (still || fastRip) {
+      setTearing(null);
+      setFresh({ seed: o.seed, mode: still ? "still" : "flash" });
+      return;
+    }
+    setFresh(null);
+    setTearing({ seed: o.seed, box: o.unit === "box" });
+    timers.current = [
+      setTimeout(() => playRipSound("tear"), TEAR_AT),
+      setTimeout(() => playRipSound("slide"), SLIDE_AT),
+      setTimeout(() => finishTear(o.seed, "full"), RIP_MS),
+    ];
+  }
+
+  function toggleFastRip() {
+    const next = !fastRip;
+    setFastRip(next);
+    saveFastRip(next);
+    if (next) skipTear();
+  }
+  function toggleSound() {
+    const next = !sound;
+    setSound(next);
+    setRipSoundEnabled(next);
+    if (next) unlockRipAudio();
   }
 
   const show = (next: Dialog) => stack((prev) => [...prev, next]);
@@ -349,6 +436,28 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                     </span>
                   )}
                 </div>
+                <div className="ripPrefs" role="group" aria-label="Rip effects">
+                  <button
+                    type="button"
+                    className="ripPref"
+                    aria-pressed={fastRip}
+                    title="Skip the pack opening animation"
+                    onClick={toggleFastRip}
+                  >
+                    <Zap aria-hidden />
+                    Fast rip
+                  </button>
+                  <button
+                    type="button"
+                    className="ripPref"
+                    aria-pressed={sound}
+                    aria-label="Sound effects"
+                    title={sound ? "Sound effects on" : "Sound effects off"}
+                    onClick={toggleSound}
+                  >
+                    {sound ? <Volume2 aria-hidden /> : <VolumeX aria-hidden />}
+                  </button>
+                </div>
               </div>
             </div>
 
@@ -359,7 +468,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                   role="tab"
                   aria-selected={scoreTab === "opening"}
                   className={scoreTab === "opening" ? "active" : ""}
-                  onClick={() => setScoreTab("opening")}
+                  onClick={() => showTab("opening")}
                 >
                   This rip
                 </button>
@@ -368,7 +477,7 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
                   role="tab"
                   aria-selected={scoreTab === "session"}
                   className={scoreTab === "session" ? "active" : ""}
-                  onClick={() => setScoreTab("session")}
+                  onClick={() => showTab("session")}
                 >
                   Session
                 </button>
@@ -427,12 +536,21 @@ function Workspace({ box, initial }: { box: CatalogBox; initial: Prices }) {
             {/* Card Grid Area */}
             {latest && scoreTab === "session" ? (
               <SessionResult history={history} />
+            ) : latest && tearing?.seed === latest.seed ? (
+              <RipFx
+                box={box}
+                isBox={tearing.box}
+                cards={latest.result.count}
+                skip={skipTear}
+              />
             ) : latest ? (
               <OpeningResult
                 key={latest.seed + "-" + history.length}
                 opening={latest}
                 share={() => share(resultText(latest))}
                 embedded
+                reveal={fresh?.seed === latest.seed ? fresh.mode : undefined}
+                revealed={() => setFresh(null)}
               />
             ) : (
               <div className="readyStage">

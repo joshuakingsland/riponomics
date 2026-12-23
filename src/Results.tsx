@@ -1,5 +1,5 @@
 import { badgeThresholds, isPlainBase, pullTier } from "./badges";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { PlayerCard } from "./Artwork";
 import { artworkFor } from "./artworkLookup";
 import { cardGroupLabel, cardTypeWithRun, printRun } from "./cardType";
@@ -26,6 +26,17 @@ import {
 import { demo, product, type Model } from "./model";
 
 import { SingleAlternativeCallout } from "./SingleAlternativeCallout";
+import {
+  SWEAT_MS,
+  SWEAT_POP,
+  revealEnd,
+  revealFx,
+  revealSchedule,
+  revealSound,
+  type RevealMode,
+} from "./revealFx";
+import { playRipSound } from "./ripAudio";
+import { tiltLeave, tiltMove } from "./RipFx";
 import { sortOpeningCards, sortSessionCards, type RankedPull, type SessionPull } from "./sessionCards";
 
 export { isPlainBase, pullTier, sortOpeningCards, type RankedPull };
@@ -358,10 +369,16 @@ export function OpeningResult({
   opening: o,
   share,
   embedded = false,
+  reveal,
+  revealed,
 }: {
   opening: Opening;
   share: () => void;
   embedded?: boolean;
+  /** Set only on the first appearance of a fresh rip. */
+  reveal?: RevealMode;
+  /** Called once that first reveal has finished. */
+  revealed?: () => void;
 }) {
   const box = catalog.bySku(o.sku);
   const real = !box.demo;
@@ -420,7 +437,13 @@ export function OpeningResult({
         </>
       )}
 
-      <PullGrid ranked={ranked} box={box} opening={o} />
+      <PullGrid
+        ranked={ranked}
+        box={box}
+        opening={o}
+        reveal={reveal}
+        revealed={revealed}
+      />
 
       {bonus.packs > 0 && (
         <div className="bonusHeader">
@@ -489,16 +512,29 @@ function TopPull({
   result: { spend, net },
   box,
   open,
+  delay,
 }: {
   pull: RankedPull;
   result: Opening["result"];
   box: Box;
   open: () => void;
+  /** Hold the showcase back until the grid has revealed its hits. */
+  delay?: number;
 }) {
   const tier = pullTier({ card, cents }, box);
   const team = cardTeam(box, card);
   return (
-    <button type="button" className="topPull" onClick={open}>
+    <button
+      type="button"
+      className="topPull"
+      onClick={open}
+      data-sweat={delay === undefined ? undefined : ""}
+      style={
+        delay === undefined
+          ? undefined
+          : ({ "--d": delay + "ms" } as CSSProperties)
+      }
+    >
       <span className="topPullArt">
         <PlayerCard box={box} card={card} eager />
       </span>
@@ -540,10 +576,14 @@ function PullGrid({
   ranked,
   box,
   opening: o,
+  reveal,
+  revealed,
 }: {
   ranked: (RankedPull | SessionPull)[];
   box: Box;
   opening?: Opening;
+  reveal?: RevealMode;
+  revealed?: () => void;
 }) {
   const [view, inspect] = useState<RankedPull | null>(null);
   const [filter, setFilter] = useState<PullFilter>("all");
@@ -577,9 +617,58 @@ function PullGrid({
   const viewArt = view && artworkFor(box)(view.card);
   const visible = filtered.slice(start, start + PAGE_SIZE);
 
+  // Rarity treatment of each card shown and, on the first page of a fresh
+  // rip, when each one appears. The plan is fixed at mount so it never replays.
+  const fxs = useMemo(
+    () => visible.map((p) => revealFx(p, box)),
+    [visible, box],
+  );
+  const [plan] = useState(() => {
+    if (!reveal) return null;
+    const sweat = fxs.map((f) => f.sweat && reveal === "full");
+    const delays = revealSchedule(sweat);
+    const hasSweat = sweat.some(Boolean);
+    const last = Math.max(0, ...delays.filter((_, i) => sweat[i]));
+    return {
+      mode: reveal,
+      delays,
+      sweat,
+      end:
+        reveal === "full"
+          ? revealEnd(delays, sweat)
+          : reveal === "flash"
+            ? 1300
+            : 0,
+      top: hasSweat ? last + 250 : undefined,
+      sound: revealSound(ranked.map((p) => revealFx(p, box))),
+      soundAt: hasSweat ? last + SWEAT_MS * SWEAT_POP : 120,
+    };
+  });
+  // True only while that first reveal plays. Changing filter or page ends it,
+  // so no card is ever left waiting to appear.
+  const [sweeping, setSweeping] = useState(plan !== null);
+  const done = useRef(revealed);
+  useEffect(() => {
+    done.current = revealed;
+  });
+  useEffect(() => {
+    if (!plan) return;
+    const timers = [
+      setTimeout(() => {
+        setSweeping(false);
+        done.current?.();
+      }, plan.end + 60),
+    ];
+    const sound = plan.sound;
+    if (sound) timers.push(setTimeout(() => playRipSound(sound), plan.soundAt));
+    return () => timers.forEach(clearTimeout);
+  }, [plan]);
+  const live = sweeping ? plan : null;
+
   function switchFilter(next: PullFilter) {
     setFilter(next);
     setPageIdx(0);
+    setSweeping(false);
   }
 
   // The list is sorted by value, so its first card is the best of the rip.
@@ -603,6 +692,7 @@ function PullGrid({
           result={o.result}
           box={box}
           open={() => inspect(top)}
+          delay={live?.top}
         />
       )}
       {o && <SingleAlternativeCallout box={box} opening={o} />}
@@ -651,6 +741,7 @@ function PullGrid({
               onChange={(e) => {
                 setSelectedPack(Number(e.target.value));
                 setPageIdx(0);
+                setSweeping(false);
               }}
             >
               {o.packs.map((_, i) => (
@@ -675,7 +766,10 @@ function PullGrid({
                 type="button"
                 aria-label="Previous page"
                 disabled={safePage === 0}
-                onClick={() => setPageIdx((p) => Math.max(0, p - 1))}
+                onClick={() => {
+                  setPageIdx((p) => Math.max(0, p - 1));
+                  setSweeping(false);
+                }}
               >
                 <ChevronLeft />
               </button>
@@ -683,7 +777,10 @@ function PullGrid({
                 type="button"
                 aria-label="Next page"
                 disabled={safePage >= totalPages - 1}
-                onClick={() => setPageIdx((p) => Math.min(totalPages - 1, p + 1))}
+                onClick={() => {
+                  setPageIdx((p) => Math.min(totalPages - 1, p + 1));
+                  setSweeping(false);
+                }}
               >
                 <ChevronRight />
               </button>
@@ -705,7 +802,7 @@ function PullGrid({
           </button>
         </div>
       ) : (
-        <div className="pullGrid">
+        <div className="pullGrid" data-reveal={live ? live.mode : undefined}>
           {visible.map((p, idx) => {
             const tier = pullTier(p, box);
             const isChase = tier === "chase";
@@ -715,12 +812,24 @@ function PullGrid({
                 ? " tierHit"
                 : "";
             const serial = printRun(box, p.card);
+            const fx = fxs[idx];
+            const shine = fx.tier !== "base";
             return (
               <button
                 type="button"
                 className={"pullTile" + tierCls}
                 key={[ "ripIndex" in p ? p.ripIndex : idx, p.packIndex, p.cardIndex, p.card.id ].join("-")}
                 onClick={() => inspect(p)}
+                data-fx={shine ? fx.tier : undefined}
+                data-chase={fx.chase ? "" : undefined}
+                data-sweat={live?.sweat[idx] ? "" : undefined}
+                style={
+                  live
+                    ? ({ "--d": live.delays[idx] + "ms" } as CSSProperties)
+                    : undefined
+                }
+                onPointerMove={shine ? tiltMove : undefined}
+                onPointerLeave={shine ? tiltLeave : undefined}
               >
                 <div className="pullCardFrame">
                   <PlayerCard box={box} card={p.card} eager={safePage === 0 && idx < 5} />
