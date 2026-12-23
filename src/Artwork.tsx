@@ -723,25 +723,25 @@ export type RipArt =
   | { kind: "illustrated" };
 
 const ripPhotos = new Map<string, "pack" | "box">([
-  ["2025-26-panini-prizm-basketball-hobby", "box"],
+  ["2025-26-panini-prizm-basketball-hobby", "pack"],
   ["2025-bowman-draft-baseball-hobby", "pack"],
   ["2025-panini-national-treasures-football-hobby", "box"],
   ["2025-panini-prizm-football-hobby", "pack"],
   ["2025-topps-chrome-football-hobby", "pack"],
   ["2025-topps-dynasty-baseball-hobby", "box"],
   ["2026-27-topps-hoops-basketball-hobby", "pack"],
-  ["2026-27-upper-deck-series-1-hockey-hobby", "box"],
+  ["2026-27-upper-deck-series-1-hockey-hobby", "pack"],
   ["2026-bowman-baseball-hobby", "pack"],
   ["2026-bowman-chrome-baseball-hobby", "pack"],
-  ["2026-bowman-football-hobby", "box"],
+  ["2026-bowman-football-hobby", "pack"],
   ["2026-topps-allen-ginter-baseball-hobby", "pack"],
   ["2026-topps-chrome-baseball-hobby", "pack"],
-  ["2026-topps-chrome-football-hobby", "box"],
+  ["2026-topps-chrome-football-hobby", "pack"],
   ["2026-topps-chrome-update-baseball-hobby", "pack"],
   ["2026-topps-heritage-baseball-hobby", "pack"],
   ["2026-topps-series-1-baseball-hobby", "pack"],
   ["2026-topps-series-2-baseball-hobby", "pack"],
-  ["2026-topps-stadium-club-football-hobby", "box"],
+  ["2026-topps-stadium-club-football-hobby", "pack"],
   ["2026-topps-update-baseball-hobby-jumbo", "pack"],
 ]);
 

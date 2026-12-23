@@ -5,11 +5,6 @@ import { boxPhotoSrc, ripArtFor } from "../src/Artwork";
 import { catalog, demoBox } from "../src/boxes";
 
 const sealedBoxes = new Set([
-  "2026-topps-chrome-football-hobby",
-  "2026-bowman-football-hobby",
-  "2026-27-upper-deck-series-1-hockey-hobby",
-  "2025-26-panini-prizm-basketball-hobby",
-  "2026-topps-stadium-club-football-hobby",
   "2025-topps-dynasty-baseball-hobby",
   "2025-panini-national-treasures-football-hobby",
 ]);
@@ -27,7 +22,7 @@ test("every real box has a WebP rip photo of the expected product", () => {
     assert.equal(bytes.toString("latin1", 0, 4), "RIFF", art.src);
     assert.equal(bytes.toString("latin1", 8, 12), "WEBP", art.src);
   }
-  assert.deepEqual(counts, { pack: 13, box: 7 });
+  assert.deepEqual(counts, { pack: 18, box: 2 });
 });
 
 test("the demo uses illustrated rip art", () => {
